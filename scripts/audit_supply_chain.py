@@ -197,6 +197,17 @@ SQLSERVER_REFERENCE_PATHS = {
 }
 
 
+# R5.6a: only these five immutable external theme sources have spaced filenames.
+# Do not allow arbitrary encoded paths, revisions or repositories.
+THEME_REFERENCE_PATHS = {
+    ("MarioRicalde", "TextMate-Kuroir-Theme", "9898a1f309e2790a2bdfaf7fa8b3402868f5fbbd", "Kuroir Theme.tmTheme"),
+    ("MarioRicalde", "TextMate-Kuroir-Theme", "c7726c12992ae0b02eae7e8259b7a5821780df0f", "Kuroir Theme.tmTheme"),
+    ("MarioRicalde", "TextMate-Kuroir-Theme", "beedeed405a6893ded94cfcd348faf5cdaef5fbf", "Kuroir Theme.tmTheme"),
+    ("MarioRicalde", "TextMate-Kuroir-Theme", "142d089b8c09948cbb5bfb1e5ae23490816c471f", "Kuroir Theme.tmTheme"),
+    ("crmne", "xcode-default.tmtheme", "88df84daf46d6d5e57742f5c9e82ac0a408cbd67", "Xcode default.tmTheme"),
+}
+
+
 def immutable_raw_url(url):
     """Only exact public GitHub commit/blob evidence, never mutable tags."""
     match = re.fullmatch(
@@ -207,7 +218,7 @@ def immutable_raw_url(url):
     owner, repo, commit, filename = match.groups()
     if "%" in filename:
         # No encoded separators, dot aliases, double encoding, query or
-        # control characters. The exception is confined to one filename.
+        # control characters. Exceptions are confined to reviewed sources.
         decoded = unquote(filename, encoding="ascii", errors="strict")
         allowed = any(f"{owner}/{repo}" == project and commit == revision
                       and decoded.endswith(extension)
@@ -215,7 +226,8 @@ def immutable_raw_url(url):
         textmate = allowed and re.fullmatch(r'Snippets/[A-Za-z0-9_. ()"@:\-]+', decoded)
         ssms = (owner == "microsoft" and repo == "sql-server-samples"
                 and commit == SQLSERVER_REFERENCE_REV and decoded in SQLSERVER_REFERENCE_PATHS)
-        if (not (textmate or ssms or url in vala_historical_pins())
+        theme = (owner, repo, commit, decoded) in THEME_REFERENCE_PATHS
+        if (not (textmate or ssms or theme or url in vala_historical_pins())
                 or quote(decoded, safe="/") != filename):
             raise ValueError("Unsafe encoded embedded evidence URL: " + url)
     path = PurePosixPath(filename)

@@ -775,6 +775,46 @@ class SupplyChainTests(unittest.TestCase):
                              for q in scan_queries(inv, [])))
 
 
+    def test_r56a_theme_encoded_paths_are_exact_and_canonical(self):
+        # Independent literal expectations; do not generate from validator allowlist.
+        expected = {
+            "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/9898a1f309e2790a2bdfaf7fa8b3402868f5fbbd/Kuroir%20Theme.tmTheme",
+            "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/c7726c12992ae0b02eae7e8259b7a5821780df0f/Kuroir%20Theme.tmTheme",
+            "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/beedeed405a6893ded94cfcd348faf5cdaef5fbf/Kuroir%20Theme.tmTheme",
+            "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/142d089b8c09948cbb5bfb1e5ae23490816c471f/Kuroir%20Theme.tmTheme",
+            "https://github.com/crmne/xcode-default.tmtheme/blob/88df84daf46d6d5e57742f5c9e82ac0a408cbd67/Xcode%20default.tmTheme",
+        }
+        embedded = json.loads(read_file(PACKAGE, EMBEDDED))
+        record = next(c for c in embedded["components"]
+                      if c["id"] == "ace-theme-snippet-attribution")
+        encoded = {x["url"] for x in record["evidence"] if "%" in x["url"]}
+        self.assertEqual(encoded, expected)
+        for url in sorted(expected):
+            with self.subTest(url=url):
+                self.assertEqual(immutable_raw_url(url),
+                                 url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))
+            prefix, filename = url.rsplit("/", 1)
+            owner, repo, _, rev, _ = url.removeprefix("https://github.com/").split("/")
+            other = "a" * 40
+            invalid = (
+                url.replace(rev, other), url.replace(rev, "master"),
+                url.replace("/" + owner + "/", "/other/", 1),
+                url.replace("/" + repo + "/", "/other-repo/", 1),
+                prefix + "/Other%20Theme.tmTheme",
+                prefix + "/dir/" + filename,
+                url.replace("%20", " "), url.replace("%20", "%2520"),
+                url.replace("%20", "%2F"), url.replace("%20", "%5C"),
+                url.replace("%20", "%00"), url.replace("%20", "%0A"),
+                url.replace("%20", "%2E%2E%2F"),
+                url.replace("%20", "%3F"), url.replace("%20", "%23"),
+                prefix + "/%" + format(ord(filename[0]), "02X") + filename[1:],
+                url + "?raw=1", url + "#x",
+                prefix + "/../" + filename,
+            )
+            for bad in invalid:
+                with self.subTest(bad=bad), self.assertRaises(ValueError):
+                    immutable_raw_url(bad)
+
     def test_textmate_encoded_paths_are_scoped_and_canonical(self):
         base = "https://github.com/textmate/io.tmbundle/blob/e8f7b3773544cfc14a7ede7344ed94683f7ed602/Snippets/"
         vala = "https://github.com/technosophos/Vala-TMBundle/blob/2fd9373f90bf74eef0b15f43c7240c28d55bebaa/Snippets/"
