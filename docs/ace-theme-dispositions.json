@@ -160,16 +160,18 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Legacy CSS origin not established; PR #5597 did not locate original source."
+      "remaining_review": "R5.6c.2: Ace PR #799 explicitly cites GitHub Pygments CSS and Gollum live preview. Gollum v2.0.0 MIT template.css predates Ace import and matches representative declarations; Gollum credits Smeagol via PR #191. Exact immediate source and Smeagol rights unresolved; retain elevated review."
     },
     {
       "theme": "github_dark",
       "distribution": "retained",
       "historical_declaration": "root-only",
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #5154 contributor grant; external origin open, no Primer grant inferred."
+      "remaining_review": "R5.6c.2: PR #5154 explicit contribution grant; original/current CSS exact blob match. Pre-PR Tomorrow Night Blue shares all 42 normalized selectors, 29 equal declaration sets and both indent images; existing Tomorrow MIT attribution extended to derived payload. Residual changed palette provenance remains open; no Primer grant inferred."
     },
     {
       "theme": "github_light_default",

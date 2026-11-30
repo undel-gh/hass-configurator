@@ -118,8 +118,8 @@ files, including modified/minified copies under Apache-2.0, with no
 additional requirements (author response: https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132).
 Existing notices retained; grammar provenance remains open.
 
-Historical theme attribution: Tomorrow (Chris Kempson, MIT, five themes,
-Ace PR #432), Solarized (Ethan Schoonover, MIT, two themes, initial import
+Historical theme attribution: Tomorrow (Chris Kempson, MIT, five original themes plus retained
+Tomorrow Night Blue-derived material in GitHub Dark, Ace PRs #432 and #5154), Solarized (Ethan Schoonover, MIT, two themes, initial import
 69778adb; Ace wrapper BSD relicensing PR #917), and Gruvbox Hard port
 (Brian Reilly, MIT, two themes, Ace PR #3673) now retain pinned original
 whole-file notices. Nine historical TextMate inputs match current Ace Git
