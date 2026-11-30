@@ -1,6 +1,6 @@
 # Ace theme disposition matrix (R5.2j)
 
-Proposed review dispositions, not legal clearance or release acceptance. The [machine-readable matrix](ace-theme-dispositions.json) is canonical. All retained rows require independent review. krTheme and Kuroir remain physically excluded. BSD denotes a historical wrapper declaration, not authority over third-party inputs. MIT-labelled-BSD denotes MIT permission text with a BSD heading. Root-only denotes absence of an individual declaration in the inspected wrapper. Additional records refer to `third_party/embedded.json` (base Ace notices and scoped TextMate reference apply separately). Priority is proposed review order, not a risk rating.
+Proposed review dispositions, not legal clearance or release acceptance. The [machine-readable matrix](ace-theme-dispositions.json) is canonical. All retained rows require independent review. krTheme and Kuroir remain physically excluded. BSD denotes a historical wrapper declaration, not authority over third-party inputs. MIT-labelled-BSD denotes MIT permission text with a BSD heading. Root-only denotes absence of an individual declaration in the inspected wrapper. Additional records refer to `third_party/embedded.json` (base Ace notices and scoped TextMate reference apply separately). Priority is proposed review order, not a risk rating. See [R5.6d.3 proportional review policy](ACE_THEME_PROPORTIONAL_REVIEW.md).
 
 | Theme | Historical declaration | Additional attribution | Priority | Disposition | Remaining review |
 |---|---|---|---|---|---|

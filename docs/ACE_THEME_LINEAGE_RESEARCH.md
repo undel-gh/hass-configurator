@@ -129,3 +129,7 @@ Maintainer decision: physically exclude optional Kuroir, given unresolved Stanle
 - Slate / Wilson Miner: email sent as reported by maintainer; not independently inspected, no private address or correspondence stored.
 
 Silence is neither consent nor refusal. GitHub Dark remains standard/review-open; all prior gates remain. Baseline 22d24c4d workflows 46438752482, 46438752938, 46438752315 completed SUCCESS; archives not inspected. New CI pending; no local checkout/network test executed. PR #36/#32 Draft/HOLD.
+
+## R5.6d.3 — Upstream comparison and proportional review policy
+
+[Comparative baseline and policy](ACE_THEME_PROPORTIONAL_REVIEW.md) records immutable official File Editor, original HASS Configurator and Ace Builds references, bounded evidence thresholds and R5.6e grouped work queue. No disposition, license, inventory, runtime or release-gate change.

@@ -479,3 +479,10 @@ Physical removal at target source is distinct from installed acceptance;
 exact-HEAD CI, artifact inspection, independent review and real HAOS
 warm-cache upgrade/rollback remain release gates. Reopen if an asset,
 profile, version or later discovery invalidates removal evidence.
+
+## R5.6d.3 — comparative baseline and proportional theme review
+
+See [ACE_THEME_PROPORTIONAL_REVIEW.md](ACE_THEME_PROPORTIONAL_REVIEW.md).
+Upstream File Editor CDN practice is contextual only, not a grant. Apply
+bounded per-theme retained-expression review; escalate concrete unresolved
+rights and preserve mandatory attribution. No existing release gate waived.
