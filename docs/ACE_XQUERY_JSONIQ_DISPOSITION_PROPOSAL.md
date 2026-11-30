@@ -81,3 +81,7 @@ Actual reports: 55 SBOM components, 47 embedded records, 69 verified notices, 44
 ## 7. Round 11 decision questions
 
 Independently confirm bounded provenance and license scope, relative merits of retention vs both-mode exclusion, app mappings and module/metadata references, exclusive mappings and forecast counts; flag missing dependencies or user compatibility risks. Review R5.5a–c together with separate technical verdict and component-specific rights/disposition recommendations. A proposal endorsement is not implementation authorization. PR #36/#32 remain Draft/HOLD; issues #9/#24/#33/#34/#35/#37 remain open. No merge, P1/AT-12, full clearance, real HAOS or release signoff.
+
+## R5.5c.2 update (2026-11-30)
+
+See [Zorba and W3C grammar attribution](ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md). New Candillon evidence, Zorba corroboration and W3C 2015 announcement strengthen the retain option. Both-mode exclusion remains a fallback pending independent review and maintainer decision; do not implement it now. All gates remain open.

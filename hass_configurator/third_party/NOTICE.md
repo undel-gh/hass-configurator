@@ -201,3 +201,47 @@ header; later Ace header changes) in retained XQuery/JSONiq modes remain
 review-open. PR #645 CLA receipt is not proof of the original rightsholder's
 grant. No blanket license classification or risk acceptance asserted.
 See docs/ACE_XQLINT_GRAMMAR_RESEARCH.md.
+
+JSONiq grammar attribution (R5.5c.2): William Candillon identifies Zorba as the
+source of JSONiq additions and four lexical adaptations
+(https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671).
+The historical Zorba scanner.l (2014-03-20 snapshot) bears the FLWOR
+Foundation copyright and Apache-2.0 header. The original LICENSE.txt,
+scanner header and master NOTICE excerpt (including FLWOR Foundation and
+ETH Zurich) are retained under third_party/licenses/embedded/zorba-*.txt.
+This is source-specific partial attribution to lexical material in
+mode-jsoniq.js, not inclusion of the Zorba engine or its full dependencies.
+
+W3C grammar source-family attribution (review-open; exact historical source
+revisions not established): Candillon identifies XQuery 3.0, Update Facility,
+Full Text and Scripting Extension as grammar input families. W3C made prior
+publications available under the 2015 Document License on 2015-02-05:
+https://www.w3.org/news/2015/w3c-updates-general-document-license/
+License: https://www.w3.org/copyright/document-license-2015/
+The 2023 successor https://www.w3.org/copyright/document-license-2023/
+retains the software-implementation permission. The following dated
+documents are attribution witnesses, not asserted exact input revisions.
+
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document
+includes material copied from or derived from the W3C XQuery grammar
+specification families listed below (as adapted in XQLint, then generated
+and minified in Ace XQuery/JSONiq modes):
+
+- XQuery 3.0: An XML Query Language, Working Draft 2011-12-13,
+  https://www.w3.org/TR/2011/WD-xquery-30-20111213/
+- XQuery Update Facility 1.0, Recommendation 2011-03-17,
+  https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/
+- XQuery Update Facility 3.0, Working Draft 2011-12-13,
+  https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/
+- XQuery and XPath Full Text 1.0, Recommendation 2011-03-17,
+  https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/
+- XQuery Scripting Extension 1.0, Working Draft 2010-04-08,
+  https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/
+
+Original copyright © 2010 or 2011 W3C® (MIT, ERCIM, Keio), All Rights
+Reserved, as specified by the dated documents above. This is a software
+implementation, not a normative or modified W3C specification. W3C
+attribution is provisional and human-readable; exact source revision and
+final notice review remain open, and the W3C material is not assigned
+Apache-2.0 by this statement. See docs/ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md.
+

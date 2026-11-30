@@ -118,6 +118,33 @@ class SupplyChainTests(unittest.TestCase):
         self.assertNotIn("purl", component)
         self.assertNotIn("version", component)
 
+    def test_zorba_jsoniq_scoped_attribution(self):
+        inv, vendor = source_inventory()
+        record = next(c for c in inv["embedded"]["components"]
+                      if c["id"] == "ace-zorba-jsoniq-grammar-material")
+        self.assertEqual(record["status"], "partial")
+        self.assertEqual(record["license"], "Apache-2.0")
+        self.assertIsNone(record["version"])
+        self.assertIsNone(record["ecosystem"])
+        self.assertEqual([x["file"] for x in record["locations"]],
+                         ["vendor/ace/mode-jsoniq.js"])
+        self.assertEqual(len(record["notices"]), 3)
+        license_path, header, master = record["notices"]
+        for path, kind in ((license_path, "whole-file"),
+                           (header, "source-excerpt"), (master, "source-excerpt")):
+            with self.subTest(path=path):
+                self.assertEqual(inv["embedded"]["notices"][path]["kind"], kind)
+        self.assertIn(b"Copyright 2006-2008 The FLWOR Foundation.",
+                      read_file(PACKAGE, header))
+        self.assertIn(b"Copyright 2006-2011 The FLWOR Foundation",
+                      read_file(PACKAGE, master))
+        self.assertIn(b"Group of the ETH Zurich, Switzerland.",
+                      read_file(PACKAGE, master))
+        component = next(c for c in sbom(inv, vendor)["components"]
+                         if c["bom-ref"] == "embedded:ace-zorba-jsoniq-grammar-material")
+        self.assertNotIn("version", component)
+        self.assertNotIn("purl", component)
+
     def test_source_inventory_and_bom(self):
         inv, vendor = source_inventory()
         self.assertEqual(len(inv["components"]), 7)

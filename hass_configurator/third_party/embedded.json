@@ -3630,6 +3630,70 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "id": "ace-zorba-jsoniq-grammar-material",
+      "parent": "ace",
+      "kind": "library",
+      "name": "Zorba JSONiq-derived lexical grammar material in XQLint",
+      "version": null,
+      "ecosystem": null,
+      "status": "partial",
+      "license": "Apache-2.0",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-jsoniq.js",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/src/compiler/parser/scanner.l",
+          "git_blob": "82d0d96d6b8d55d593d1a4048b670a424664805e",
+          "marker": "JsoniqCharRef"
+        },
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/src/compiler/parser/scanner.l",
+          "git_blob": "82d0d96d6b8d55d593d1a4048b670a424664805e",
+          "marker": "PredefinedCharRef"
+        },
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/src/compiler/parser/scanner.l",
+          "git_blob": "82d0d96d6b8d55d593d1a4048b670a424664805e",
+          "marker": "UnterminatedStringLiteral"
+        },
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.xml",
+          "git_blob": "2f25517ea9472a0e1c2d89ffa874fc4abdd5f14b",
+          "marker": "Group of the ETH Zurich, Switzerland."
+        },
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.txt",
+          "git_blob": "50cb1e898b46ac3dde498945bfdeb8fe3b27c669",
+          "marker": "Copyright 2006-2011 The FLWOR Foundation"
+        },
+        {
+          "url": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/LICENSE.txt",
+          "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "marker": "Apache License"
+        },
+        {
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/JSONiqTokenizer.ebnf",
+          "git_blob": "eff1da00eda14040b50cb2891ea2bcd0f9ba4385",
+          "marker": "JSONPredefinedCharRef"
+        },
+        {
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-jsoniq.js",
+          "git_blob": "afb8381588080c01ba4566cbaf7427075447bed8",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/zorba-jsoniq-apache-2.0.txt",
+        "third_party/licenses/embedded/zorba-jsoniq-scanner-header.txt",
+        "third_party/licenses/embedded/zorba-master-notice.txt"
+      ],
+      "note": "Candillon explicitly identifies Zorba as the source of JSONiq additions and four March 2014 lexical rule adaptations (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671). Pinned 2014-03-20 scanner.l corroborates character exclusion, four hex digits, same ordered nine escapes including apostrophe, and corresponding quoted string alternatives. Flex-to-EBNF comparison is documentary, not an exact source relation or semantic equivalence; precise original revision and earlier parser input remain open. Include original Apache-2.0 license, exact scanner copyright header and master NOTICE excerpt; no full Zorba package/runtime/version/PURL/OSV identity. Unrelated third-party NOTICE entries are not asserted shipped. Independent review and W3C/eXide rights disposition pending."
     }
   ],
   "font_provenance": {
@@ -4150,6 +4214,24 @@
       "sha256": "d03753fc0657312d42bda508aacd675e7552a9668e58db025b141b0087e2edd9",
       "source": "https://github.com/rasshofer/yaml-lint/blob/5d6c0a8a5ce540075c94e6fd09546f7415925469/LICENSE",
       "source_blob": "ede49191426f8fc0440bcfadf9f57c16ea72a6ef"
+    },
+    "third_party/licenses/embedded/zorba-jsoniq-apache-2.0.txt": {
+      "kind": "whole-file",
+      "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/LICENSE.txt",
+      "source_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "third_party/licenses/embedded/zorba-jsoniq-scanner-header.txt": {
+      "kind": "source-excerpt",
+      "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/src/compiler/parser/scanner.l",
+      "source_blob": "82d0d96d6b8d55d593d1a4048b670a424664805e",
+      "sha256": "048f38b1a570890557e3dabb860c55b4ad78737e4ee2957d2f199d814d975972"
+    },
+    "third_party/licenses/embedded/zorba-master-notice.txt": {
+      "kind": "source-excerpt",
+      "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.txt",
+      "source_blob": "50cb1e898b46ac3dde498945bfdeb8fe3b27c669",
+      "sha256": "d1e3655eb5b7ff81f26bfa20e1c9331cf8d1bbd061581ab7e93f8217c428dc36"
     }
   },
   "schema": 1,

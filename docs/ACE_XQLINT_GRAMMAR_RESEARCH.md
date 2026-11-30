@@ -181,3 +181,7 @@ Corrections P4-1 through P4-4: exact Readme.md path/blob, discarded-wrapper limi
 ## R5.5c — decision proposal (2026-11-30)
 
 See [XQuery/JSONiq mode disposition proposal](ACE_XQUERY_JSONIQ_DISPOSITION_PROPOSAL.md) for the bounded rights assessment, actual UI/dependency scope, recommended both-mode exclusion subject to independent review and explicit maintainer authorization, compatibility contract and R5.5b exact-HEAD verification. This proposal does not change the retained/review-open state of either mode or authorize implementation. Existing release gates remain in force.
+
+## R5.5c.2 — upstream clarification and grammar attribution (2026-11-30)
+
+See [Zorba and W3C grammar attribution](ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md). Candillon has confirmed own Apache-2.0 rights and named W3C/Zorba sources. Four Zorba lexical correspondences corroborated; scoped Zorba notices added. W3C 2015 announcement explicitly extends the new implementation-derivative permission to existing publications; source-family attribution added to NOTICE.md, final exact-source and notice review open. No automatic CC BY-SA assignment, no blanket clearance, no runtime changes.
