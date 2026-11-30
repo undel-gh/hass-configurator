@@ -1,6 +1,6 @@
 # Ace theme disposition matrix (R5.2j)
 
-Proposed review dispositions, not legal clearance or release acceptance. The [machine-readable matrix](ace-theme-dispositions.json) is canonical. All retained rows require independent review. krTheme remains physically excluded. BSD denotes a historical wrapper declaration, not authority over third-party inputs. MIT-labelled-BSD denotes MIT permission text with a BSD heading. Root-only denotes absence of an individual declaration in the inspected wrapper. Additional records refer to `third_party/embedded.json` (base Ace notices and scoped TextMate reference apply separately). Priority is proposed review order, not a risk rating.
+Proposed review dispositions, not legal clearance or release acceptance. The [machine-readable matrix](ace-theme-dispositions.json) is canonical. All retained rows require independent review. krTheme and Kuroir remain physically excluded. BSD denotes a historical wrapper declaration, not authority over third-party inputs. MIT-labelled-BSD denotes MIT permission text with a BSD heading. Root-only denotes absence of an individual declaration in the inspected wrapper. Additional records refer to `third_party/embedded.json` (base Ace notices and scoped TextMate reference apply separately). Priority is proposed review order, not a risk rating.
 
 | Theme | Historical declaration | Additional attribution | Priority | Disposition | Remaining review |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | iplastic | ajax-bsd | — | standard | retained-review-open | Exact historical TextMate input; Sublime rename and CSS lineage open. |
 | katzenmilch | ajax-bsd | — | standard | retained-review-open | BSD wrapper and converter input; original source and permission open. |
 | kr_theme | ajax-bsd | — | elevated | excluded-reassessment-open | Near-identical Reitz TextMate input (two color changes); All Rights Reserved. Sphinx license separate. No restoration without independent reassessment and explicit approval. |
-| kuroir | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact 2012 port head/merge raw input; Kevin Yank markup.other addition not supported by 2013 converter and corresponding selectors/colors absent in initial/current CSS. Original Stanley Rost source and Ricalde adaptations remain open; contact Ricalde for ancestry and own grant first. |
+| kuroir | ajax-bsd | — | elevated | excluded-reassessment-open | R5.6d.1: maintainer-approved physical exclusion; optional light theme, unresolved Stanley Rost source and Ricalde adaptations, disproportionate outreach cost. Historical pins retained; no infringement finding. Restore only after rights reassessment, independent review and explicit approval. |
 | merbivore | ajax-bsd | — | standard | retained-review-open | BSD wrapper and changed converter input; origin and terms open. |
 | merbivore_soft | ajax-bsd | — | standard | retained-review-open | BSD wrapper and changed converter input; origin and terms open. |
 | mono_industrial | ajax-bsd | — | standard | retained-review-open | Licensed inline CSS history; external input origin and terms open. |

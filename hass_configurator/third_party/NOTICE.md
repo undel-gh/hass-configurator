@@ -258,3 +258,8 @@ attribution is provisional and human-readable; exact source revision and
 final notice review remain open, and the W3C material is not assigned
 Apache-2.0 by this statement. See docs/ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md.
 
+
+R5.6d.1: Kuroir is excluded from the curated runtime by maintainer decision
+(optional theme, unresolved original-source rights and disproportionate
+clarification effort). Historical source pins remain for audit only; no
+active Kuroir payload location or infringement finding. See docs/history/ace-theme-exclusions.json.

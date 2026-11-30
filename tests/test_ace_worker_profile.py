@@ -16,13 +16,13 @@ class AceWorkerProfileTests(unittest.TestCase):
     def test_agreed_profile_preserves_all_other_upstream_assets(self):
         selected = selected_family(self.profile, self.lock)
         excluded = {"worker-coffee.js", "worker-lua.js", "worker-php.js",
-                    "worker-xml.js", "worker-xquery.js", "theme-kr_theme.js",
+                    "worker-xml.js", "worker-xquery.js", "theme-kr_theme.js", "theme-kuroir.js",
                     "snippets/abc.js", "snippets/cedar.js", "snippets/cedarschema.js", "snippets/csound_document.js", "snippets/csound_orchestra.js", "snippets/drools.js", "snippets/edifact.js", "snippets/fsl.js", "snippets/gobstones.js", "snippets/jsoniq.js", "snippets/lsl.js", "snippets/maze.js", "snippets/razor.js", "snippets/velocity.js", "snippets/wollok.js", "snippets/xquery.js"}
-        self.assertEqual(self.profile["excluded_themes"], ["theme-kr_theme.js"])
+        self.assertEqual(self.profile["excluded_themes"], ["theme-kr_theme.js", "theme-kuroir.js"])
         self.assertEqual(set(self.lock["files_sha256"]) - set(selected), excluded)
         self.assertEqual(set(self.profile["languages"]), {"ace/mode/" + name for name in
                          ("yaml", "json", "javascript", "css", "html")})
-        self.assertEqual(len(selected), 473)
+        self.assertEqual(len(selected), 472)
         self.assertEqual(self.profile["excluded_snippets"], ["snippets/abc.js","snippets/cedar.js","snippets/cedarschema.js","snippets/csound_document.js","snippets/csound_orchestra.js","snippets/drools.js","snippets/edifact.js","snippets/fsl.js","snippets/gobstones.js","snippets/jsoniq.js","snippets/lsl.js","snippets/maze.js","snippets/razor.js","snippets/velocity.js","snippets/wollok.js","snippets/xquery.js"])
         self.assertEqual(selected, {n: h for n, h in self.lock["files_sha256"].items() if n not in excluded})
 
@@ -67,6 +67,7 @@ class AceWorkerProfileTests(unittest.TestCase):
         validate_manifest(self.profile, self.lock, {"resources": expected})
         for change in ({**expected, "vendor/ace/worker-xml.js": self.lock["files_sha256"]["worker-xml.js"]},
                        {**expected, "vendor/ace/theme-kr_theme.js": self.lock["files_sha256"]["theme-kr_theme.js"]},
+                       {**expected, "vendor/ace/theme-kuroir.js": self.lock["files_sha256"]["theme-kuroir.js"]},
                        {**expected, "vendor/ace/snippets/abc.js": self.lock["files_sha256"]["snippets/abc.js"]},
                        {**expected, "vendor/ace/ace.js": "0" * 64}):
             with self.assertRaisesRegex(ValueError, "Curated Ace manifest"):

@@ -16,7 +16,7 @@
             "ace/mode/yaml": {"module": "ace/mode/yaml_worker", "file": "worker-yaml.js", "class": "YamlWorker"}
         },
         "excluded": ["worker-coffee.js", "worker-lua.js", "worker-php.js", "worker-xml.js", "worker-xquery.js"],
-        "excluded_themes": ["theme-kr_theme.js"],
+        "excluded_themes": ["theme-kr_theme.js", "theme-kuroir.js"],
         "excluded_snippets": ["snippets/abc.js","snippets/cedar.js","snippets/cedarschema.js","snippets/csound_document.js","snippets/csound_orchestra.js","snippets/drools.js","snippets/edifact.js","snippets/fsl.js","snippets/gobstones.js","snippets/jsoniq.js","snippets/lsl.js","snippets/maze.js","snippets/razor.js","snippets/velocity.js","snippets/wollok.js","snippets/xquery.js"]
     } /* HC_WORKER_PROFILE_END */;
     var aceBase = new URL('vendor/ace/', document.currentScript.src).href;
@@ -92,12 +92,12 @@
     };
 
     // Saved settings from earlier versions may name a physically absent theme.
-    // Preserve every other option and choose a retained dark theme instead.
+    // Preserve every other option and choose a retained theme of the same kind.
     window.hcAceResolveTheme = function (theme) {
         if (typeof theme === 'string') {
             var name = theme.replace(/^ace\/theme\//, '');
             if (profile.excluded_themes.indexOf('theme-' + name + '.js') !== -1) {
-                return 'ace/theme/monokai';
+                return name === 'kuroir' ? 'ace/theme/chrome' : 'ace/theme/monokai';
             }
         }
         return theme;
