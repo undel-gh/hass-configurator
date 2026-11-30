@@ -88,18 +88,18 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Licensed inline CSS history; original TextMate input origin and terms open."
+      "remaining_review": "R5.6e.2: Exact Fred LeBlanc author snapshot and pre-import July 2010 collection; no explicit original grant located. Retained palette correspondence; focused author clarification candidate."
     },
     {
       "theme": "clouds_midnight",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Licensed inline CSS history; original TextMate input origin and terms open."
+      "remaining_review": "R5.6e.2: Exact Fred LeBlanc author snapshot and pre-import July 2010 collection; no explicit original grant located. Shared source family with Clouds; focused author clarification candidate."
     },
     {
       "theme": "cobalt",
@@ -126,7 +126,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact TextMate input; scope and timing of directory permission review."
+      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open."
     },
     {
       "theme": "dracula",
@@ -241,27 +241,27 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Licensed inline CSS history; external input origin and terms open."
+      "remaining_review": "R5.6e.2: Damien Timewell 2008 source, same UUID and all 26 RGB prefixes as 2010 Ace input; exact 2010 collection, no author grant located. Focused clarification candidate."
     },
     {
       "theme": "iplastic",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact historical TextMate input; Sublime rename and CSS lineage open."
+      "remaining_review": "R5.6e.2: Jeroen van der Ham original TextMate; PR #2421 manual Sublime-derived port (CLA requested, execution unverified). Exact 2015 renamed CSS retained except added selector; intermediate input and two historical/current unique image sources open."
     },
     {
       "theme": "katzenmilch",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper and converter input; original source and permission open."
+      "remaining_review": "R5.6e.2: Exact 2012 Eibbor source; README identifies Bubububububad and influences Text Ex Machina/Coal Graal/Monokai; no explicit source grant located. Retained-expression and source rights review."
     },
     {
       "theme": "kr_theme",
@@ -286,27 +286,27 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper and changed converter input; origin and terms open."
+      "remaining_review": "R5.6e.2: Exact July 2010 third-party collection copy of 2011 Ace input; original author and grant not established; later input modified. No license inferred from collection."
     },
     {
       "theme": "merbivore_soft",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper and changed converter input; origin and terms open."
+      "remaining_review": "R5.6e.2: Exact July 2010 third-party collection copy of 2011 Ace input; original author and grant not established; later input modified. Review with Merbivore."
     },
     {
       "theme": "mono_industrial",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Licensed inline CSS history; external input origin and terms open."
+      "remaining_review": "R5.6e.2: July 2010 collection same UUID and 29/29 RGB prefixes, different blob. Original author/grant unestablished; third-party port license not original grant."
     },
     {
       "theme": "monokai",
@@ -346,7 +346,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact initial TextMate input and subsequent changes; directory terms and contribution review."
+      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review."
     },
     {
       "theme": "solarized_dark",
@@ -459,16 +459,16 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact initial TextMate input and later change; directory permission scope review."
+      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority."
     },
     {
       "theme": "vibrant_ink",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper and changed converter input; external origin and terms open."
+      "remaining_review": "R5.6e.2: Justin Palmer attribution corroborated by historical ports, 2009/2010 mirrors same UUID, original grant not established; downstream port terms not original permission."
     },
     {
       "theme": "xcode",

@@ -928,6 +928,216 @@
           "git_blob": "d96e6c01e36ab059d64d77c5c6dd27bf33a09d1b",
           "marker": "supportsCloudEditorThemes",
           "url": "https://github.com/cloudscape-design/components/blob/463e9eb3805559da03e735476fa4ba716cc30ac0/src/code-editor/util.ts"
+        },
+        {
+          "git_blob": "498f2422eaeb6a8add5d1ac97b935de91afdd41d",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/clouds-css.js"
+        },
+        {
+          "git_blob": "c4a7e19ff6551c4d04627c18d9eb577165153794",
+          "marker": "ace/theme/clouds",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-clouds.js"
+        },
+        {
+          "git_blob": "59a9ed6821c95b4d6d5b9b6cf5302c921a558cea",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/clouds_midnight-css.js"
+        },
+        {
+          "git_blob": "3af88e87739f0d5dce9e37f9ee55d8052dba543d",
+          "marker": "ace/theme/clouds_midnight",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-clouds_midnight.js"
+        },
+        {
+          "git_blob": "a691c26bbbee1020423deb5a4fff20db667003bc",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/dawn-css.js"
+        },
+        {
+          "git_blob": "e83014c95f148924f7cc3088791ccb2f36ed9224",
+          "marker": "ace/theme/dawn",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-dawn.js"
+        },
+        {
+          "git_blob": "bb371fb12dcff94870d5704a830fb4ce65ba1511",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/idle_fingers-css.js"
+        },
+        {
+          "git_blob": "314d8916d9cd55f1879b1928c947e29bac886067",
+          "marker": "ace/theme/idle_fingers",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-idle_fingers.js"
+        },
+        {
+          "git_blob": "b34f955fadfcbb3bc4013b7bfc04f5204b0c8515",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/iplastic-css.js"
+        },
+        {
+          "git_blob": "3acd29655a2e7fcede83d6e42c72e4747d63f171",
+          "marker": "ace/theme/iplastic",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-iplastic.js"
+        },
+        {
+          "git_blob": "83322ad4dcd62c621613096595473e29ccf27963",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/katzenmilch-css.js"
+        },
+        {
+          "git_blob": "5571532dfa8168f9c092d920780c9af72dccda8f",
+          "marker": "ace/theme/katzenmilch",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-katzenmilch.js"
+        },
+        {
+          "git_blob": "2dba7da1391627c4a55f654bd4906851ad2f6ad3",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/merbivore-css.js"
+        },
+        {
+          "git_blob": "2878a4a8e798d32addd56df12488a2d7003fce1a",
+          "marker": "ace/theme/merbivore",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-merbivore.js"
+        },
+        {
+          "git_blob": "14acf11e779e9c90067206b5f2f6fb35d2b91345",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/merbivore_soft-css.js"
+        },
+        {
+          "git_blob": "3a48eedf06f512405000a86ec1d4ada6b7865438",
+          "marker": "ace/theme/merbivore_soft",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-merbivore_soft.js"
+        },
+        {
+          "git_blob": "507facfd00bbcdfe11ae9021cff0bffd9906f2d8",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/mono_industrial-css.js"
+        },
+        {
+          "git_blob": "e9c244fb0bcd5fe6bd157308cd96833a1f048d13",
+          "marker": "ace/theme/mono_industrial",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-mono_industrial.js"
+        },
+        {
+          "git_blob": "a7eb58a309b2202cbc619a47e615c40bd7055897",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/pastel_on_dark-css.js"
+        },
+        {
+          "git_blob": "553a2e6c4577798b2dbbd686f9809e4d1a35069c",
+          "marker": "ace/theme/pastel_on_dark",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-pastel_on_dark.js"
+        },
+        {
+          "git_blob": "bf76dda502d36d459c63bc43989775f0c12c5062",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/twilight-css.js"
+        },
+        {
+          "git_blob": "d94e0cf40749e922aa008538266a475f439a78ec",
+          "marker": "ace/theme/twilight",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-twilight.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": "module.exports",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "0930e2718f1e2f7025b7d70bf4907582058e68df",
+          "marker": "ace/theme/vibrant_ink",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-vibrant_ink.js"
+        },
+        {
+          "git_blob": "3258e669c36883186c18b2ccdf47796d2514dfec",
+          "marker": "created by Fred LeBlanc",
+          "url": "https://github.com/fredleblanc/clouds/blob/5483d693b4501a8ea637ed3076d758905ba13ecb/README.markdown"
+        },
+        {
+          "git_blob": "821476be783ba004772b44d5de72b66ae0b62efc",
+          "marker": "47536290-6FC1-4B09-A08F-B219909E1A69",
+          "url": "https://github.com/fredleblanc/clouds/blob/5483d693b4501a8ea637ed3076d758905ba13ecb/Themes/Clouds.tmTheme"
+        },
+        {
+          "git_blob": "6f1797caac6c3680fe14839d127a627c821be067",
+          "marker": "95BEF169-A2E5-4041-A84A-AAFC1DD61558",
+          "url": "https://github.com/idlefingers/idlefingers_textmate_theme/blob/094d026fccf9639991ee3f04084da0710852c2f9/idleFingers.tmTheme"
+        },
+        {
+          "git_blob": "0c517a203ecf65153c8f9bf49e536956eb9ace4d",
+          "marker": "95BEF169-A2E5-4041-A84A-AAFC1DD61558",
+          "url": "https://github.com/idlefingers/idlefingers_textmate_theme/blob/2cb6e798486acd547ab08103bb8bee20c95b1cd3/idleFingers.tmTheme"
+        },
+        {
+          "git_blob": "861a840d6ac24b391e53a1c544162670e0391b",
+          "marker": "Theme for Textmate",
+          "url": "https://github.com/idlefingers/idlefingers_textmate_theme/blob/a059734d666c9aa8a5e4c9da6967fabb0762a20b/README"
+        },
+        {
+          "git_blob": "3878ffe9c3b7911bc27d6cca60e24661bc496b03",
+          "marker": "Katzen-Milch",
+          "url": "https://github.com/eibbors/Bubububububad/blob/20ba138d01d179f8ee1bfa97e9a4fe8b328d1a75/Katzenmilch.tmTheme"
+        },
+        {
+          "git_blob": "859fd09f1358b7a9e90b8e6c8dc1aef04a2709f0",
+          "marker": "Text Ex Machina",
+          "url": "https://github.com/eibbors/Bubububububad/blob/20ba138d01d179f8ee1bfa97e9a4fe8b328d1a75/README.md"
+        },
+        {
+          "git_blob": "821476be783ba004772b44d5de72b66ae0b62efc",
+          "marker": "47536290-6FC1-4B09-A08F-B219909E1A69",
+          "url": "https://github.com/filmgirl/TextMate-Themes/blob/5f55dce00d448310305538795424ad352258ef47/Clouds.tmTheme"
+        },
+        {
+          "git_blob": "ce8e56e3ad9d0906bbf9c1987140dc22dc66cf96",
+          "marker": "2ABC646D-06F3-48A5-94E9-18EF34474C97",
+          "url": "https://github.com/filmgirl/TextMate-Themes/blob/5f55dce00d448310305538795424ad352258ef47/Merbivore.tmTheme"
+        },
+        {
+          "git_blob": "51666df3fc100fd15ed9156ee4224bcff5c31958",
+          "marker": "95BEF169-A2E5-4041-A84A-AAFC1DD61558",
+          "url": "https://github.com/filmgirl/TextMate-Themes/blob/5f55dce00d448310305538795424ad352258ef47/idleFingers.tmTheme"
+        },
+        {
+          "git_blob": "3596802a4ad5740fa2fd608ceddad35fba9d46f4",
+          "marker": "EEA328BA-54E5-49DC-81F3-1F25BF8AF163",
+          "url": "https://github.com/filmgirl/TextMate-Themes/blob/5f55dce00d448310305538795424ad352258ef47/monoindustrial.tmTheme"
+        },
+        {
+          "git_blob": "1bc1b5fcd817144dcbf2b3e467101585d31db2d8",
+          "marker": "4B7A9AA6-C472-4460-BA48-199E2624956B",
+          "url": "https://github.com/pluton1/vibrant-ink-textmate/blob/0ef01203b304de02afdc610d16a8d3c964aa5965/VibrantInk.tmTheme"
+        },
+        {
+          "git_blob": "12cff9b6e2e9d6e1255678e7af2a685116c5ac32",
+          "marker": "David Powers",
+          "url": "https://github.com/textmate/themes.tmbundle/blob/2746dd84db7e3ba0d6a40000c42278854cb73460/Themes/Dawn.tmTheme"
+        },
+        {
+          "git_blob": "a83f7ecbbe46792e321a1c823fb56d159bade152",
+          "marker": "Michael Sheets",
+          "url": "https://github.com/textmate/themes.tmbundle/blob/c2fcd871773e33529fecd77fd484f8aa9b66fe8b/Themes/Twilight.tmTheme"
+        },
+        {
+          "git_blob": "7253df6a7516986b50acb280acb6d8d2959d8b7b",
+          "marker": "Jeroen van der Ham",
+          "url": "https://github.com/textmate/themes.tmbundle/blob/c2fcd871773e33529fecd77fd484f8aa9b66fe8b/Themes/iPlastic.tmTheme"
+        },
+        {
+          "git_blob": "1999abf27a86791e29955ab964d855853bbdd9b2",
+          "marker": ".ace-sublime",
+          "url": "https://github.com/ajaxorg/ace/blob/22f802a9ffe3acd91ffde1d235576c4de77134f8/lib/ace/theme/sublime.css"
+        },
+        {
+          "git_blob": "b07dc8f926c47006c1e8d16eb11493170f3dcdff",
+          "marker": ".ace-iplastic",
+          "url": "https://github.com/ajaxorg/ace/blob/fb5f272f815d4ea44eb0e1279cf858137624f37a/lib/ace/theme/iplastic.css"
+        },
+        {
+          "git_blob": "a3a063dfdc728ea66c50ee5838a78f841ac783ca",
+          "marker": ".ace-monokai",
+          "url": "https://github.com/ajaxorg/ace/blob/a2e05ac438e9021d0858f3dffb51fbc2b719d812/lib/ace/theme/monokai.css"
         }
       ],
       "id": "ace-theme-snippet-attribution",
@@ -961,10 +1171,58 @@
         {
           "file": "vendor/ace/theme-cloud_editor_dark.js",
           "marker": "ace/theme/cloud_editor_dark"
+        },
+        {
+          "file": "vendor/ace/theme-clouds.js",
+          "marker": "ace/theme/clouds"
+        },
+        {
+          "file": "vendor/ace/theme-clouds_midnight.js",
+          "marker": "ace/theme/clouds_midnight"
+        },
+        {
+          "file": "vendor/ace/theme-dawn.js",
+          "marker": "ace/theme/dawn"
+        },
+        {
+          "file": "vendor/ace/theme-idle_fingers.js",
+          "marker": "ace/theme/idle_fingers"
+        },
+        {
+          "file": "vendor/ace/theme-iplastic.js",
+          "marker": "ace/theme/iplastic"
+        },
+        {
+          "file": "vendor/ace/theme-katzenmilch.js",
+          "marker": "ace/theme/katzenmilch"
+        },
+        {
+          "file": "vendor/ace/theme-merbivore.js",
+          "marker": "ace/theme/merbivore"
+        },
+        {
+          "file": "vendor/ace/theme-merbivore_soft.js",
+          "marker": "ace/theme/merbivore_soft"
+        },
+        {
+          "file": "vendor/ace/theme-mono_industrial.js",
+          "marker": "ace/theme/mono_industrial"
+        },
+        {
+          "file": "vendor/ace/theme-pastel_on_dark.js",
+          "marker": "ace/theme/pastel_on_dark"
+        },
+        {
+          "file": "vendor/ace/theme-twilight.js",
+          "marker": "ace/theme/twilight"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": "ace/theme/vibrant_ink"
         }
       ],
       "name": "Ace theme conversion and snippet attribution review",
-      "note": "Current source tool/tmthemes/LICENSE has explicit per-file exceptions, and tmtheme.js maps only a subset of themes to TextMate files. tmsnippets.js is a generic converter, not proof of individual snippet origin. Dracula MIT block separately mapped. Per-file scan and original payload comparison are required; absence of a marker is not blanket BSD clearance. Research #4 verified 47 theme and 50 snippet static payloads; remaining packaging cases investigated separately. Per-file original lineage/terms remain open. Research #9 CI completed successfully; external current-reference comparison is not historical input equality. Separate partial theme records now preserve original MIT notices for Tomorrow, Solarized and Gruvbox Hard; remaining per-file lineage/terms open. Historical TextMate bundle README (2011) contains corresponding permission and exceptions; Ace directory LICENSE introduced 2010. Research pins four exact initial TextMate imports and later Ace input changes, plus three Ace-only historical inputs. License scope and per-file exceptions remain under review. No new component or blanket license designation. External port references: exact Xcode author-source and Kuroir port input blobs; krTheme author archive has differing input and README All Rights Reserved, exact third-party collection copy is not original permission. Individual permissions OPEN; no MIT/BSD inference or clearance. Research gate pins four external source/README pairs. krTheme excluded by maintainer-approved #37 curated theme disposition; historical source and copyright evidence retained, no active payload location. Exact package/image evidence and independent review pending. R5.2f: original Monokai author Wimer Hazenberg and 2006 publication corroborated by author-site history; historical third-party mirror shares UUID with Ace input but differs in palette settings, original redistribution grant not established. Chrome initial 2011 Ace contribution followed by 2012 import from Austin Cummings credited input; external source and terms open. Mac Classic exact historic TextMate input and early Ace implementation, conversion lineage remains open. All three 2012 CSS snapshots differ from current literal payloads; historical wrappers contain existing Ajax.org BSD notice. Source pins only, no full attribution clearance or new license assignment. R5.2g verifies historical implementation declarations separately from original-input rights: 11 header-only additions, nine with inline CSS in 2010; all eleven had inline CSS under historic tri-license before exact source-text extraction in May 2012, BSD wrappers in September. Research pins all historical snapshots; current BSD root license unchanged. Monokai retained review-open, krTheme excluded reassessment-open; no automatic license clearance or restoration. R5.2h: all 26 wrappers in September 2012 merge tree have Ajax.org BSD declarations; 15 additional wrappers pinned separately, not proof of inline CSS rights. krTheme author archive and 2010 Ace input differ only at background and invisibles values, all other bytes match. This strengthens close lineage, not independent creation. Keep excluded-reassessment-open pending separate rights assessment and independent review. R5.2i pins 22 remaining named historical wrapper/CSS snapshots: 15 Ajax BSD wrappers, three Gozalishvili MIT-text wrappers with BSD label, four without individual declaration and with verified historical root BSD license. Dracula CSS contains separately retained MIT notice; other CSS marker scans are not rights clearance. PR #5597 identifies official GitHub VS Code port; pinned Primer MIT license is a historical reference, exact version remains open; Primer MIT notice now retained under ace-theme-github-light-default. All retained themes now have historical snapshot coverage, not completed attribution. R5.2j consolidates proposed dispositions for 47 retained themes and excluded krTheme; Sphinx project license is separate, not a grant for TextMate. Independent review pending. R5.6a narrows Chrome risk: f1e5e6f Cummings-derived CSS was restored at 520c0b8; merge and current colors follow pre-import palette (0/9 import-only values retained; current 33 subset of 35). Later exact Colorsublime input is not original grant. Proposed standard priority and retain, no Cummings outreach absent retained-expression evidence; independent CSS review open. Kuroir 2012 Kevin Yank markup.other addition is unsupported by 2013 converter; corresponding selector/colors absent in initial/current CSS, not full rights closure. Xcode author input and current UUID/color evidence, archived upstream; Monokai historical own author grant still open. See docs/ACE_THEME_TARGETED_RESEARCH.md. New pins establish file/marker identity, not automatic license conclusions. R5.6b: Mac Classic 2007 exact TextMate input imported in 2010 with directory grant, 2012 rename; early Ace CSS predates import, unchanged by 2012 rename, converter commented out; core default remains review-open. Dreamweaver Adam Jimenez 2011 inline tri-license and later BSD wrapper; Jim Isaacs plist added in 2012 with no CSS change and disabled converter. Bounded normalized declaration and color comparisons support earlier Ace lineage, not complete source independence; proposed standard priority. Cobalt direct Rus 2006 credit to Miner Slate and exact 2009 input; original Slate grant/retained material unresolved. Spaced Mac Classic pins kept in documentary research only, no encoded-path policy change. See docs/ACE_THEME_LINEAGE_RESEARCH.md. R5.6d.1: Kuroir optional theme excluded by maintainer decision due to disproportionate clarification cost and unresolved original rights; no infringement determination. Historical evidence retained; no active Kuroir payload location. See docs/history/ace-theme-exclusions.json. R5.6e.1: Cloud9 Day shares 32/39 normalized declarations with 2016 TextMate and 33/40 current; include its retained material in elevated TextMate review. Cloud Editor pair first contributed in #5404; root BSD and contemporaneous CONTRIBUTING, explicit PR grant absent from body despite template. Historical Apache-2.0 Cloudscape palette matches are color-value evidence only; downstream #1951 uses Ace, not proof of source import or separate Apache component. Both remain standard review-open.",
+      "note": "Current source tool/tmthemes/LICENSE has explicit per-file exceptions, and tmtheme.js maps only a subset of themes to TextMate files. tmsnippets.js is a generic converter, not proof of individual snippet origin. Dracula MIT block separately mapped. Per-file scan and original payload comparison are required; absence of a marker is not blanket BSD clearance. Research #4 verified 47 theme and 50 snippet static payloads; remaining packaging cases investigated separately. Per-file original lineage/terms remain open. Research #9 CI completed successfully; external current-reference comparison is not historical input equality. Separate partial theme records now preserve original MIT notices for Tomorrow, Solarized and Gruvbox Hard; remaining per-file lineage/terms open. Historical TextMate bundle README (2011) contains corresponding permission and exceptions; Ace directory LICENSE introduced 2010. Research pins four exact initial TextMate imports and later Ace input changes, plus three Ace-only historical inputs. License scope and per-file exceptions remain under review. No new component or blanket license designation. External port references: exact Xcode author-source and Kuroir port input blobs; krTheme author archive has differing input and README All Rights Reserved, exact third-party collection copy is not original permission. Individual permissions OPEN; no MIT/BSD inference or clearance. Research gate pins four external source/README pairs. krTheme excluded by maintainer-approved #37 curated theme disposition; historical source and copyright evidence retained, no active payload location. Exact package/image evidence and independent review pending. R5.2f: original Monokai author Wimer Hazenberg and 2006 publication corroborated by author-site history; historical third-party mirror shares UUID with Ace input but differs in palette settings, original redistribution grant not established. Chrome initial 2011 Ace contribution followed by 2012 import from Austin Cummings credited input; external source and terms open. Mac Classic exact historic TextMate input and early Ace implementation, conversion lineage remains open. All three 2012 CSS snapshots differ from current literal payloads; historical wrappers contain existing Ajax.org BSD notice. Source pins only, no full attribution clearance or new license assignment. R5.2g verifies historical implementation declarations separately from original-input rights: 11 header-only additions, nine with inline CSS in 2010; all eleven had inline CSS under historic tri-license before exact source-text extraction in May 2012, BSD wrappers in September. Research pins all historical snapshots; current BSD root license unchanged. Monokai retained review-open, krTheme excluded reassessment-open; no automatic license clearance or restoration. R5.2h: all 26 wrappers in September 2012 merge tree have Ajax.org BSD declarations; 15 additional wrappers pinned separately, not proof of inline CSS rights. krTheme author archive and 2010 Ace input differ only at background and invisibles values, all other bytes match. This strengthens close lineage, not independent creation. Keep excluded-reassessment-open pending separate rights assessment and independent review. R5.2i pins 22 remaining named historical wrapper/CSS snapshots: 15 Ajax BSD wrappers, three Gozalishvili MIT-text wrappers with BSD label, four without individual declaration and with verified historical root BSD license. Dracula CSS contains separately retained MIT notice; other CSS marker scans are not rights clearance. PR #5597 identifies official GitHub VS Code port; pinned Primer MIT license is a historical reference, exact version remains open; Primer MIT notice now retained under ace-theme-github-light-default. All retained themes now have historical snapshot coverage, not completed attribution. R5.2j consolidates proposed dispositions for 47 retained themes and excluded krTheme; Sphinx project license is separate, not a grant for TextMate. Independent review pending. R5.6a narrows Chrome risk: f1e5e6f Cummings-derived CSS was restored at 520c0b8; merge and current colors follow pre-import palette (0/9 import-only values retained; current 33 subset of 35). Later exact Colorsublime input is not original grant. Proposed standard priority and retain, no Cummings outreach absent retained-expression evidence; independent CSS review open. Kuroir 2012 Kevin Yank markup.other addition is unsupported by 2013 converter; corresponding selector/colors absent in initial/current CSS, not full rights closure. Xcode author input and current UUID/color evidence, archived upstream; Monokai historical own author grant still open. See docs/ACE_THEME_TARGETED_RESEARCH.md. New pins establish file/marker identity, not automatic license conclusions. R5.6b: Mac Classic 2007 exact TextMate input imported in 2010 with directory grant, 2012 rename; early Ace CSS predates import, unchanged by 2012 rename, converter commented out; core default remains review-open. Dreamweaver Adam Jimenez 2011 inline tri-license and later BSD wrapper; Jim Isaacs plist added in 2012 with no CSS change and disabled converter. Bounded normalized declaration and color comparisons support earlier Ace lineage, not complete source independence; proposed standard priority. Cobalt direct Rus 2006 credit to Miner Slate and exact 2009 input; original Slate grant/retained material unresolved. Spaced Mac Classic pins kept in documentary research only, no encoded-path policy change. See docs/ACE_THEME_LINEAGE_RESEARCH.md. R5.6d.1: Kuroir optional theme excluded by maintainer decision due to disproportionate clarification cost and unresolved original rights; no infringement determination. Historical evidence retained; no active Kuroir payload location. See docs/history/ace-theme-exclusions.json. R5.6e.1: Cloud9 Day shares 32/39 normalized declarations with 2016 TextMate and 33/40 current; include its retained material in elevated TextMate review. Cloud Editor pair first contributed in #5404; root BSD and contemporaneous CONTRIBUTING, explicit PR grant absent from body despite template. Historical Apache-2.0 Cloudscape palette matches are color-value evidence only; downstream #1951 uses Ace, not proof of source import or separate Apache component. Both remain standard review-open. R5.6e.2: 12 historical TextMate-input themes explicitly mapped as review-only locations; not additional library components or license grants. Original TextMate evidence for Dawn/Pastels/Twilight supports standard independent review. Exact author-source Clouds/Clouds Midnight/Katzenmilch, same-UUID idleFingers source, exact/differing third-party Merbivore/Mono Industrial/Vibrant Ink inputs, and manual iPlastic Sublime port require elevated follow-up. No clearance or extra license inferred. See docs/ACE_TEXTMATE_FAMILY_RESEARCH.md.",
       "notices": [
         "third_party/licenses/embedded/ace-tmthemes-reference.txt"
       ],

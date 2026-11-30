@@ -808,6 +808,22 @@ class SupplyChainTests(unittest.TestCase):
                              for q in scan_queries(inv, [])))
 
 
+    def test_historical_textmate_family_review_only_locations(self):
+        embedded = json.loads(read_file(PACKAGE, EMBEDDED))
+        record = next(c for c in embedded["components"]
+                      if c["id"] == "ace-theme-snippet-attribution")
+        self.assertEqual(record["kind"], "review")
+        self.assertEqual(record["status"], "partial")
+        self.assertIsNone(record["license"])
+        self.assertEqual(record["notices"], ["third_party/licenses/embedded/ace-tmthemes-reference.txt"])
+        for name in ("clouds", "clouds_midnight", "dawn", "idle_fingers", "iplastic", "katzenmilch", "merbivore", "merbivore_soft", "mono_industrial", "pastel_on_dark", "twilight", "vibrant_ink"):
+            with self.subTest(theme=name):
+                self.assertIn({"file": "vendor/ace/theme-" + name + ".js",
+                               "marker": "ace/theme/" + name}, record["locations"])
+                self.assertFalse(any(c["kind"] == "library" and any(
+                    loc["file"] == "vendor/ace/theme-" + name + ".js"
+                    for loc in c["locations"]) for c in embedded["components"]))
+
     def test_r56a_theme_encoded_paths_are_exact_and_canonical(self):
         # Independent literal expectations; do not generate from validator allowlist.
         expected = {

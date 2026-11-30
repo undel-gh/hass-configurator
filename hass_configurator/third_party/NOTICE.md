@@ -271,3 +271,10 @@ Cloudscape palette matches do not establish an Apache-2.0 code import.
 Nested historical Cloud9 SDK Ace LICENSE is identical to the parent Ace
 BSD-3-Clause notice; no SDK license applied to the shipped themes.
 See docs/ACE_CLOUD_THEME_RESEARCH.md.
+
+R5.6e.2: twelve historical TextMate-input theme locations mapped to the
+existing review-only reference, not a blanket grant or new library
+component. Original official-bundle and third-party rights are assessed
+separately. See docs/ACE_TEXTMATE_FAMILY_RESEARCH.md; unresolved original
+rights and manual iPlastic port remain open. No additional license
+asserted by color similarity or collection membership.
