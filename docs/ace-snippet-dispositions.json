@@ -2827,7 +2827,7 @@
       ],
       "review_priority": "elevated",
       "proposed_disposition": "retain-review-open",
-      "remaining_review": "Retain for targeted research: PRs #2457/#2460 and three immutable historical snapshots verified; official 2018 MIT SSMS source, 4+6 scoped shared blocks; earlier source grant and adapted content remain open.",
+      "remaining_review": "R5.5b: recommend retain all 12 unchanged under parent Ace BSD and existing scoped Microsoft MIT attribution. Eight conventional calls unchanged; two idioms, two SSMS templates. Existing 4+6 spans plus documentary cross-template comment account for 28/28 nonblank template body lines; not full derivation or rights clearance. 2015 CLA policy, no public receipt; original input revision and residual rights remain open. Independent review and maintainer disposition pending.",
       "exclusion_reason": null
     },
     {
