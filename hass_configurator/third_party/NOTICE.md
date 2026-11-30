@@ -154,6 +154,19 @@ Historical Primer MIT LICENSE (Copyright (c) 2020 Primer) retained verbatim
 as github-vscode-theme-mit.txt. Exact variant/version open. Applies only to
 this theme, not legacy GitHub or GitHub Dark. See docs/ace-theme-dispositions.json.
 
+Legacy GitHub (Ace PR #799): conservative source-family attribution for
+retained Pygments highlighting declarations, not the entire Ace theme.
+Gollum v2.0.0 MIT LICENSE (Copyright (c) Tom Preston-Werner, Rick Olson)
+is retained verbatim as gollum-theme-mit.txt. Smeagol copyright 2009 Ben
+Johnson, Rubyworks and BSD-2-Clause declaration are retained as an exact
+README excerpt (smeagol-theme-license-reference.txt), with the separate,
+unmodified SPDX BSD-2-Clause standard text (smeagol-theme-bsd-2-clause-standard-reference.txt;
+placeholder copyright, not an original historical LICENSE). Read the
+actual Smeagol copyright declaration together with that standard text.
+The initial 2010 Smeagol CSS and June 2012 licensed snapshot are identical;
+all 60 normalized rules match Gollum v2.0.0. Earlier GitHub CSS rights and
+exact immediate Ace input remain open. No blanket clearance or risk acceptance.
+
 SnipMate snippets collection (honza/vim-snippets): historical January 2013 MIT
 LICENSE and its referenced AUTHORS file retained verbatim. The embedded
 record maps historical MIT material in 31 retained Ace payloads: 22 exact

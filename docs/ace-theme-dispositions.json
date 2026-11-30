@@ -157,10 +157,13 @@
       "theme": "github",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-github-gollum",
+        "ace-theme-github-smeagol"
+      ],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6c.3: same Ace author bootstraponline confirmed Gollum import 0bc883ee in PR #191 before PR #799; 60 Smeagol CSS rules match Gollum v2.0.0 after prefix/whitespace normalization. Smeagol 2011 CSS exact blob retained at 2012-06-13 BSD-2-Clause README declaration. Earlier CSS origin, rights scope and final notices remain open."
+      "remaining_review": "R5.6c closeout: conservative Gollum MIT and Smeagol BSD-2-Clause source-family notices added; Ben Johnson initial CSS 2010-09-17 identical to 2012 declared snapshot. Earlier GitHub CSS rights and exact immediate source open; bounded author clarification and independent review."
     },
     {
       "theme": "github_dark",
@@ -169,9 +172,9 @@
       "additional_components": [
         "ace-theme-tomorrow"
       ],
-      "review_priority": "elevated",
+      "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6c.3: Tomorrow Night Blue derivation and MIT attribution retained. Pre-import GitHub VS Code Theme 6.3.4 classic palette contains #24292e; Primer Primitives 7.10.0 dark scale contains #ff7b72 and #79c0ff. Both MIT; #9fcef6 unmatched in inspected base palettes. Color matches do not establish copied expression or exact source; independent review remains open."
+      "remaining_review": "R5.6c closeout: retain Tomorrow MIT attribution and explicit PR #5154 grant; three of four changed palette values match historical MIT palettes, #9fcef6 unresolved. Proposed standard priority for independent review; isolated color uncertainty not a standalone blocker absent evidence of retained third-party expression. No Primer grant inferred."
     },
     {
       "theme": "github_light_default",

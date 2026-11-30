@@ -493,6 +493,31 @@ class SupplyChainTests(unittest.TestCase):
         self.assertNotIn("purl", component)
         self.assertNotIn("version", component)
 
+    def test_legacy_github_scoped_attribution(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        for cid, license_id, expected in (
+                ("ace-theme-github-gollum", "MIT", ["third_party/licenses/embedded/gollum-theme-mit.txt"]),
+                ("ace-theme-github-smeagol", "BSD-2-Clause", ["third_party/licenses/embedded/smeagol-theme-license-reference.txt", "third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt"])):
+            record = records[cid]
+            self.assertEqual(record["status"], "partial")
+            self.assertEqual(record["license"], license_id)
+            self.assertIsNone(record["version"])
+            self.assertIsNone(record["ecosystem"])
+            self.assertEqual(record["locations"], [{"file": "vendor/ace/theme-github.js", "marker": "ace/theme/github"}])
+            self.assertEqual(record["notices"], expected)
+            component = next(c for c in sbom(inv, vendor)["components"]
+                             if c["bom-ref"] == "embedded:" + cid)
+            self.assertNotIn("version", component)
+            self.assertNotIn("purl", component)
+        self.assertIn(b"Tom Preston-Werner, Rick Olson", read_file(PACKAGE, "third_party/licenses/embedded/gollum-theme-mit.txt"))
+        self.assertIn(b"Copyright 2009 Ben Johnson, Rubyworks", read_file(PACKAGE, "third_party/licenses/embedded/smeagol-theme-license-reference.txt"))
+        self.assertIn(b"BSD-2-Clause", read_file(PACKAGE, "third_party/licenses/embedded/smeagol-theme-license-reference.txt"))
+        self.assertIn(b"<year> <owner>", read_file(PACKAGE, "third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt"))
+        self.assertEqual(inv["embedded"]["notices"]["third_party/licenses/embedded/smeagol-theme-license-reference.txt"]["kind"], "source-excerpt")
+        self.assertEqual(inv["embedded"]["notices"]["third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt"]["kind"], "whole-file")
+        self.assertEqual(inv["embedded"]["notices"]["third_party/licenses/embedded/gollum-theme-mit.txt"]["kind"], "whole-file")
+
     def test_snipmate_template_literal_exact_and_fail_closed(self):
         relation = "ace-snippet-template-literal"
         raw = b"snippet test\n\t\x24{1}\n"

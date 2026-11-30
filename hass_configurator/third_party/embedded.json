@@ -3928,6 +3928,96 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "54f55516adc9099ad9699e2ad6b1fbbca5759a11",
+          "marker": "Tom Preston-Werner, Rick Olson",
+          "url": "https://github.com/gollum/gollum/blob/d817a4fdb6de156c937c1a449be15af9ead1915d/LICENSE"
+        },
+        {
+          "git_blob": "398546f2fa9699e132590991cf26fb9c3cdcb248",
+          "marker": "Highlight rules from pull req 191",
+          "url": "https://github.com/gollum/gollum/blob/d817a4fdb6de156c937c1a449be15af9ead1915d/lib/gollum/frontend/public/gollum/css/template.css"
+        },
+        {
+          "git_blob": "ecc574d0f45d3c2ed2c9317726a567e61bb72ca7",
+          "marker": "github's default pygments highlighter template",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/github-css.js"
+        }
+      ],
+      "id": "ace-theme-github-gollum",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/theme-github.js",
+          "marker": "ace/theme/github"
+        }
+      ],
+      "name": "Historical Gollum Pygments CSS (Ace Legacy GitHub attribution)",
+      "note": "Conservative source-family attribution for retained highlighting declarations only; Ace PR #799 and Gollum PR #191 establish strong lineage, not exact immediate input or blanket MIT rights. Gollum v2.0.0 LICENSE retained verbatim; original upstream GitHub CSS rights remain review-open.",
+      "notices": [
+        "third_party/licenses/embedded/gollum-theme-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "e24ea3ec6adaccc4a3cb54fea3067a0f4fee8034",
+          "marker": "#009926",
+          "url": "https://github.com/rubyworks/smeagol/blob/028da939b1c5699f806ce8280dc40150440c5631/lib/smeagol/public/smeagol/pygment.css"
+        },
+        {
+          "git_blob": "e24ea3ec6adaccc4a3cb54fea3067a0f4fee8034",
+          "marker": "#009926",
+          "url": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/lib/smeagol/public/smeagol/pygment.css"
+        },
+        {
+          "git_blob": "0f0527c3240757d8c81d0ed5a8275db95ca01f9b",
+          "marker": "BSD-2-Clause",
+          "url": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md"
+        },
+        {
+          "git_blob": "5f662b354cd40cd5339d5aa05d74b15405138230",
+          "marker": "<year> <owner>",
+          "url": "https://github.com/spdx/license-list-data/blob/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/BSD-2-Clause.txt"
+        },
+        {
+          "git_blob": "398546f2fa9699e132590991cf26fb9c3cdcb248",
+          "marker": "Highlight rules from pull req 191",
+          "url": "https://github.com/gollum/gollum/blob/d817a4fdb6de156c937c1a449be15af9ead1915d/lib/gollum/frontend/public/gollum/css/template.css"
+        },
+        {
+          "git_blob": "ecc574d0f45d3c2ed2c9317726a567e61bb72ca7",
+          "marker": "github's default pygments highlighter template",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/github-css.js"
+        }
+      ],
+      "id": "ace-theme-github-smeagol",
+      "kind": "library",
+      "license": "BSD-2-Clause",
+      "locations": [
+        {
+          "file": "vendor/ace/theme-github.js",
+          "marker": "ace/theme/github"
+        }
+      ],
+      "name": "Historical Smeagol Pygments CSS (Ace Legacy GitHub attribution)",
+      "note": "Conservative source-family attribution only. Initial Ben Johnson contribution 2010-09-17 and 2012-06-13 declared BSD-2-Clause snapshot share exact CSS blob; 60 normalized Smeagol rules present in Gollum v2.0.0. Exact declaration excerpt plus unmodified SPDX standard template (placeholders, not historical LICENSE); actual copyright in excerpt and NOTICE. Earlier third-party rights, exact immediate Ace source and grant scope remain review-open.",
+      "notices": [
+        "third_party/licenses/embedded/smeagol-theme-license-reference.txt",
+        "third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -4040,6 +4130,12 @@
       "sha256": "e2c871bb6effe9f6ec8d94d6596db33c4bfe4dd94969a6a9a2fb0473ebe6442e",
       "source": "https://github.com/primer/github-vscode-theme/blob/38b50d41bdc6b190b7351e220956af043221d763/LICENSE",
       "source_blob": "fcc8ec1341626589ac053947aea5279928966bc3"
+    },
+    "third_party/licenses/embedded/gollum-theme-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "2f0dbe781de32c9f28d7d7562247b981368aaa87427c09d5c1e1b5b6cfff7b76",
+      "source": "https://github.com/gollum/gollum/blob/d817a4fdb6de156c937c1a449be15af9ead1915d/LICENSE",
+      "source_blob": "54f55516adc9099ad9699e2ad6b1fbbca5759a11"
     },
     "third_party/licenses/embedded/gozalishvili-theme-wrapper-reference.txt": {
       "kind": "source-excerpt",
@@ -4364,6 +4460,18 @@
       "sha256": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761",
       "source": "https://github.com/jquery/sizzle/blob/b87bbfab22dddfe8af5793ea2c9e155759c8d692/LICENSE.txt",
       "source_blob": "88fcd178b2d37f872481d686d1ddcdd3b4929648"
+    },
+    "third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df",
+      "source": "https://github.com/spdx/license-list-data/blob/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/BSD-2-Clause.txt",
+      "source_blob": "5f662b354cd40cd5339d5aa05d74b15405138230"
+    },
+    "third_party/licenses/embedded/smeagol-theme-license-reference.txt": {
+      "kind": "source-excerpt",
+      "sha256": "dce3ea2403d9b170cd11e7a5c391ab7d994fb69c234952c454ea03093883ae51",
+      "source": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md",
+      "source_blob": "0f0527c3240757d8c81d0ed5a8275db95ca01f9b"
     },
     "third_party/licenses/embedded/snipmate-snippets-authors.txt": {
       "kind": "whole-file",
