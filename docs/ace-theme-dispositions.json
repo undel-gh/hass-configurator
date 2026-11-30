@@ -39,27 +39,31 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #4715 contributor grant; c9 branch CSS ancestry open."
+      "remaining_review": "R5.6e.1: 2016 c9 SDK nested Ace BSD; 2022 PR #4715 explicit grant. TextMate shares all 39 historical selectors, 32 identical declarations; current 33/40. Proposed elevated linked TextMate retained-expression review; no separate outreach or grant inferred."
     },
     {
       "theme": "cloud9_night",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #4715 contributor grant; c9 branch CSS ancestry open."
+      "remaining_review": "R5.6e.1: 2016 nested Ace BSD and 2022 PR #4715 grant; Tomorrow Night Bright-derived CSS, 38/44 historical and 39/45 current common declarations equal. Scoped original Tomorrow MIT notice mapped; exact original c9 authorship and source scope open."
     },
     {
       "theme": "cloud9_night_low_color",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #4715 contributor grant; c9 branch CSS ancestry open."
+      "remaining_review": "R5.6e.1: 2016 nested Ace BSD and 2022 PR #4715 grant; Night/Tomorrow Night Bright-derived CSS, 26/36 historical and 27/37 current common declarations equal to Bright. Scoped original Tomorrow MIT notice mapped; exact original c9 authorship and source scope open."
     },
     {
       "theme": "cloud_editor",
@@ -68,7 +72,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #5404 and root BSD; CSS origin and external inputs review."
+      "remaining_review": "R5.6e.1: initial PR #5404 lacks explicit grant despite template; contemporaneous root BSD and CONTRIBUTING, source history traced. Pre-import Apache-2.0 Cloudscape palette color matches only; downstream #1951 uses Ace. No proven external CSS import or separate component; standard independent review."
     },
     {
       "theme": "cloud_editor_dark",
@@ -77,7 +81,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "PR #5404 and root BSD; CSS origin and external inputs review."
+      "remaining_review": "R5.6e.1: same #5404/root BSD and CONTRIBUTING; 1/26 common original declarations equal to pre-import One Dark, two color matches. Pre-import Apache-2.0 Cloudscape palette color matches only. No proven external CSS import or separate component; standard independent review."
     },
     {
       "theme": "clouds",

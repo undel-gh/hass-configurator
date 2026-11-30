@@ -813,6 +813,121 @@
           "git_blob": "71fbac5e246c19f450ff5e19d191906e5ddba3cd",
           "marker": "2018 GitHub Inc.",
           "url": "https://github.com/primer/primitives/blob/f82864eb33c37f8624704bd996bc21b97d3c311b/LICENSE"
+        },
+        {
+          "git_blob": "95c506ef3c90fd4f4847b0b6af5bc30d0aa5a70c",
+          "marker": "1.5 Certain items",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/LICENSE"
+        },
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/LICENSE"
+        },
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/plugins/node_modules/ace/LICENSE"
+        },
+        {
+          "git_blob": "ec1b56b1ab13f0b64e4140f7126724930a3b9e5e",
+          "marker": "#FBFBFB",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/lib/ace/theme/cloud9_day.css"
+        },
+        {
+          "git_blob": "ec1b56b1ab13f0b64e4140f7126724930a3b9e5e",
+          "marker": "#FBFBFB",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/plugins/node_modules/ace/lib/ace/theme/cloud9_day.css"
+        },
+        {
+          "git_blob": "8df0dbe5ddaaddb6495193073b95a2ca49607081",
+          "marker": "#FBFBFB",
+          "url": "https://github.com/ajaxorg/ace/blob/87ad55daf243bdc619e15fbf220dc5ded235ed4c/lib/ace/theme/cloud9_day.css"
+        },
+        {
+          "git_blob": "57a08a0c8adccedec3f8e3a8c4b94ee304065b87",
+          "marker": "#FBFBFB",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/cloud9_day-css.js"
+        },
+        {
+          "git_blob": "a002a0b931b1f06f254f7f3a7332bc27a149bc96",
+          "marker": "ace/theme/cloud9_day",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-cloud9_day.js"
+        },
+        {
+          "git_blob": "18e2b4ee6939ce941361b42fe0d7fc919eac9c4b",
+          "marker": "rgb(3, 106, 7)",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/lib/ace/theme/textmate.css"
+        },
+        {
+          "git_blob": "4ec44de04bda12403d959bbc60839f9038b65d42",
+          "marker": "#9749d1",
+          "url": "https://github.com/ajaxorg/ace/blob/b0ee067fadaf9593ed2207f363a402eb9ab8d57a/src/theme/cloud_editor-css.js"
+        },
+        {
+          "git_blob": "a6cc1eb93ccea561cd860d262e29d594d5b278f9",
+          "marker": "#9749d1",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/cloud_editor-css.js"
+        },
+        {
+          "git_blob": "bb64b11470f5cd2d3077e4ee8834c7e80b89ea12",
+          "marker": "ace/theme/cloud_editor",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-cloud_editor.js"
+        },
+        {
+          "git_blob": "14df54d84370abb16788bdaeee50d3f15cdcf29c",
+          "marker": "#c674dc",
+          "url": "https://github.com/ajaxorg/ace/blob/b0ee067fadaf9593ed2207f363a402eb9ab8d57a/src/theme/cloud_editor_dark-css.js"
+        },
+        {
+          "git_blob": "3ac9ddd6930a026903b88aadb371051192adbb70",
+          "marker": "#c674dc",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/cloud_editor_dark-css.js"
+        },
+        {
+          "git_blob": "67c34eab819d68001ac81af9553205b3baaa35d5",
+          "marker": "ace/theme/cloud_editor_dark",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-cloud_editor_dark.js"
+        },
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/ajaxorg/ace/blob/b0ee067fadaf9593ed2207f363a402eb9ab8d57a/LICENSE"
+        },
+        {
+          "git_blob": "fbfb7de127ddff2d450187ba9aedb6795e77ea35",
+          "marker": "The Ace source code is released under the BSD License",
+          "url": "https://github.com/ajaxorg/ace/blob/b0ee067fadaf9593ed2207f363a402eb9ab8d57a/CONTRIBUTING.md"
+        },
+        {
+          "git_blob": "6bdaa999fc45c5676086faa986da6a6b561d5e3a",
+          "marker": "By submitting this pull request",
+          "url": "https://github.com/ajaxorg/ace/blob/b0ee067fadaf9593ed2207f363a402eb9ab8d57a/.github/PULL_REQUEST_TEMPLATE.md"
+        },
+        {
+          "git_blob": "26a2507abf5461ff4575f6730510171bc77d5684",
+          "marker": "#d13212",
+          "url": "https://github.com/cloudscape-design/components/blob/b032180beff66946ab7bf3d960ef36d9f5766d80/style-dictionary/classic/color-palette.ts"
+        },
+        {
+          "git_blob": "ef869109f3cd516b8588ceb5b5cf557970000ece",
+          "marker": "#e0ca57",
+          "url": "https://github.com/cloudscape-design/components/blob/b032180beff66946ab7bf3d960ef36d9f5766d80/style-dictionary/visual-refresh/color-palette.ts"
+        },
+        {
+          "git_blob": "67db8588217f266eb561f75fae738656325deac9",
+          "marker": "Apache License",
+          "url": "https://github.com/cloudscape-design/components/blob/b032180beff66946ab7bf3d960ef36d9f5766d80/LICENSE"
+        },
+        {
+          "git_blob": "8348ce0bbc9976a2acbfc6698a70625392ef11fb",
+          "marker": "cloud_editor_dark",
+          "url": "https://github.com/cloudscape-design/components/blob/463e9eb3805559da03e735476fa4ba716cc30ac0/src/code-editor/ace-themes.ts"
+        },
+        {
+          "git_blob": "d96e6c01e36ab059d64d77c5c6dd27bf33a09d1b",
+          "marker": "supportsCloudEditorThemes",
+          "url": "https://github.com/cloudscape-design/components/blob/463e9eb3805559da03e735476fa4ba716cc30ac0/src/code-editor/util.ts"
         }
       ],
       "id": "ace-theme-snippet-attribution",
@@ -834,10 +949,22 @@
         {
           "file": "vendor/ace/ace.js",
           "marker": "ace/theme/textmate"
+        },
+        {
+          "file": "vendor/ace/theme-cloud9_day.js",
+          "marker": "ace/theme/cloud9_day"
+        },
+        {
+          "file": "vendor/ace/theme-cloud_editor.js",
+          "marker": "ace/theme/cloud_editor"
+        },
+        {
+          "file": "vendor/ace/theme-cloud_editor_dark.js",
+          "marker": "ace/theme/cloud_editor_dark"
         }
       ],
       "name": "Ace theme conversion and snippet attribution review",
-      "note": "Current source tool/tmthemes/LICENSE has explicit per-file exceptions, and tmtheme.js maps only a subset of themes to TextMate files. tmsnippets.js is a generic converter, not proof of individual snippet origin. Dracula MIT block separately mapped. Per-file scan and original payload comparison are required; absence of a marker is not blanket BSD clearance. Research #4 verified 47 theme and 50 snippet static payloads; remaining packaging cases investigated separately. Per-file original lineage/terms remain open. Research #9 CI completed successfully; external current-reference comparison is not historical input equality. Separate partial theme records now preserve original MIT notices for Tomorrow, Solarized and Gruvbox Hard; remaining per-file lineage/terms open. Historical TextMate bundle README (2011) contains corresponding permission and exceptions; Ace directory LICENSE introduced 2010. Research pins four exact initial TextMate imports and later Ace input changes, plus three Ace-only historical inputs. License scope and per-file exceptions remain under review. No new component or blanket license designation. External port references: exact Xcode author-source and Kuroir port input blobs; krTheme author archive has differing input and README All Rights Reserved, exact third-party collection copy is not original permission. Individual permissions OPEN; no MIT/BSD inference or clearance. Research gate pins four external source/README pairs. krTheme excluded by maintainer-approved #37 curated theme disposition; historical source and copyright evidence retained, no active payload location. Exact package/image evidence and independent review pending. R5.2f: original Monokai author Wimer Hazenberg and 2006 publication corroborated by author-site history; historical third-party mirror shares UUID with Ace input but differs in palette settings, original redistribution grant not established. Chrome initial 2011 Ace contribution followed by 2012 import from Austin Cummings credited input; external source and terms open. Mac Classic exact historic TextMate input and early Ace implementation, conversion lineage remains open. All three 2012 CSS snapshots differ from current literal payloads; historical wrappers contain existing Ajax.org BSD notice. Source pins only, no full attribution clearance or new license assignment. R5.2g verifies historical implementation declarations separately from original-input rights: 11 header-only additions, nine with inline CSS in 2010; all eleven had inline CSS under historic tri-license before exact source-text extraction in May 2012, BSD wrappers in September. Research pins all historical snapshots; current BSD root license unchanged. Monokai retained review-open, krTheme excluded reassessment-open; no automatic license clearance or restoration. R5.2h: all 26 wrappers in September 2012 merge tree have Ajax.org BSD declarations; 15 additional wrappers pinned separately, not proof of inline CSS rights. krTheme author archive and 2010 Ace input differ only at background and invisibles values, all other bytes match. This strengthens close lineage, not independent creation. Keep excluded-reassessment-open pending separate rights assessment and independent review. R5.2i pins 22 remaining named historical wrapper/CSS snapshots: 15 Ajax BSD wrappers, three Gozalishvili MIT-text wrappers with BSD label, four without individual declaration and with verified historical root BSD license. Dracula CSS contains separately retained MIT notice; other CSS marker scans are not rights clearance. PR #5597 identifies official GitHub VS Code port; pinned Primer MIT license is a historical reference, exact version remains open; Primer MIT notice now retained under ace-theme-github-light-default. All retained themes now have historical snapshot coverage, not completed attribution. R5.2j consolidates proposed dispositions for 47 retained themes and excluded krTheme; Sphinx project license is separate, not a grant for TextMate. Independent review pending. R5.6a narrows Chrome risk: f1e5e6f Cummings-derived CSS was restored at 520c0b8; merge and current colors follow pre-import palette (0/9 import-only values retained; current 33 subset of 35). Later exact Colorsublime input is not original grant. Proposed standard priority and retain, no Cummings outreach absent retained-expression evidence; independent CSS review open. Kuroir 2012 Kevin Yank markup.other addition is unsupported by 2013 converter; corresponding selector/colors absent in initial/current CSS, not full rights closure. Xcode author input and current UUID/color evidence, archived upstream; Monokai historical own author grant still open. See docs/ACE_THEME_TARGETED_RESEARCH.md. New pins establish file/marker identity, not automatic license conclusions. R5.6b: Mac Classic 2007 exact TextMate input imported in 2010 with directory grant, 2012 rename; early Ace CSS predates import, unchanged by 2012 rename, converter commented out; core default remains review-open. Dreamweaver Adam Jimenez 2011 inline tri-license and later BSD wrapper; Jim Isaacs plist added in 2012 with no CSS change and disabled converter. Bounded normalized declaration and color comparisons support earlier Ace lineage, not complete source independence; proposed standard priority. Cobalt direct Rus 2006 credit to Miner Slate and exact 2009 input; original Slate grant/retained material unresolved. Spaced Mac Classic pins kept in documentary research only, no encoded-path policy change. See docs/ACE_THEME_LINEAGE_RESEARCH.md. R5.6d.1: Kuroir optional theme excluded by maintainer decision due to disproportionate clarification cost and unresolved original rights; no infringement determination. Historical evidence retained; no active Kuroir payload location. See docs/history/ace-theme-exclusions.json.",
+      "note": "Current source tool/tmthemes/LICENSE has explicit per-file exceptions, and tmtheme.js maps only a subset of themes to TextMate files. tmsnippets.js is a generic converter, not proof of individual snippet origin. Dracula MIT block separately mapped. Per-file scan and original payload comparison are required; absence of a marker is not blanket BSD clearance. Research #4 verified 47 theme and 50 snippet static payloads; remaining packaging cases investigated separately. Per-file original lineage/terms remain open. Research #9 CI completed successfully; external current-reference comparison is not historical input equality. Separate partial theme records now preserve original MIT notices for Tomorrow, Solarized and Gruvbox Hard; remaining per-file lineage/terms open. Historical TextMate bundle README (2011) contains corresponding permission and exceptions; Ace directory LICENSE introduced 2010. Research pins four exact initial TextMate imports and later Ace input changes, plus three Ace-only historical inputs. License scope and per-file exceptions remain under review. No new component or blanket license designation. External port references: exact Xcode author-source and Kuroir port input blobs; krTheme author archive has differing input and README All Rights Reserved, exact third-party collection copy is not original permission. Individual permissions OPEN; no MIT/BSD inference or clearance. Research gate pins four external source/README pairs. krTheme excluded by maintainer-approved #37 curated theme disposition; historical source and copyright evidence retained, no active payload location. Exact package/image evidence and independent review pending. R5.2f: original Monokai author Wimer Hazenberg and 2006 publication corroborated by author-site history; historical third-party mirror shares UUID with Ace input but differs in palette settings, original redistribution grant not established. Chrome initial 2011 Ace contribution followed by 2012 import from Austin Cummings credited input; external source and terms open. Mac Classic exact historic TextMate input and early Ace implementation, conversion lineage remains open. All three 2012 CSS snapshots differ from current literal payloads; historical wrappers contain existing Ajax.org BSD notice. Source pins only, no full attribution clearance or new license assignment. R5.2g verifies historical implementation declarations separately from original-input rights: 11 header-only additions, nine with inline CSS in 2010; all eleven had inline CSS under historic tri-license before exact source-text extraction in May 2012, BSD wrappers in September. Research pins all historical snapshots; current BSD root license unchanged. Monokai retained review-open, krTheme excluded reassessment-open; no automatic license clearance or restoration. R5.2h: all 26 wrappers in September 2012 merge tree have Ajax.org BSD declarations; 15 additional wrappers pinned separately, not proof of inline CSS rights. krTheme author archive and 2010 Ace input differ only at background and invisibles values, all other bytes match. This strengthens close lineage, not independent creation. Keep excluded-reassessment-open pending separate rights assessment and independent review. R5.2i pins 22 remaining named historical wrapper/CSS snapshots: 15 Ajax BSD wrappers, three Gozalishvili MIT-text wrappers with BSD label, four without individual declaration and with verified historical root BSD license. Dracula CSS contains separately retained MIT notice; other CSS marker scans are not rights clearance. PR #5597 identifies official GitHub VS Code port; pinned Primer MIT license is a historical reference, exact version remains open; Primer MIT notice now retained under ace-theme-github-light-default. All retained themes now have historical snapshot coverage, not completed attribution. R5.2j consolidates proposed dispositions for 47 retained themes and excluded krTheme; Sphinx project license is separate, not a grant for TextMate. Independent review pending. R5.6a narrows Chrome risk: f1e5e6f Cummings-derived CSS was restored at 520c0b8; merge and current colors follow pre-import palette (0/9 import-only values retained; current 33 subset of 35). Later exact Colorsublime input is not original grant. Proposed standard priority and retain, no Cummings outreach absent retained-expression evidence; independent CSS review open. Kuroir 2012 Kevin Yank markup.other addition is unsupported by 2013 converter; corresponding selector/colors absent in initial/current CSS, not full rights closure. Xcode author input and current UUID/color evidence, archived upstream; Monokai historical own author grant still open. See docs/ACE_THEME_TARGETED_RESEARCH.md. New pins establish file/marker identity, not automatic license conclusions. R5.6b: Mac Classic 2007 exact TextMate input imported in 2010 with directory grant, 2012 rename; early Ace CSS predates import, unchanged by 2012 rename, converter commented out; core default remains review-open. Dreamweaver Adam Jimenez 2011 inline tri-license and later BSD wrapper; Jim Isaacs plist added in 2012 with no CSS change and disabled converter. Bounded normalized declaration and color comparisons support earlier Ace lineage, not complete source independence; proposed standard priority. Cobalt direct Rus 2006 credit to Miner Slate and exact 2009 input; original Slate grant/retained material unresolved. Spaced Mac Classic pins kept in documentary research only, no encoded-path policy change. See docs/ACE_THEME_LINEAGE_RESEARCH.md. R5.6d.1: Kuroir optional theme excluded by maintainer decision due to disproportionate clarification cost and unresolved original rights; no infringement determination. Historical evidence retained; no active Kuroir payload location. See docs/history/ace-theme-exclusions.json. R5.6e.1: Cloud9 Day shares 32/39 normalized declarations with 2016 TextMate and 33/40 current; include its retained material in elevated TextMate review. Cloud Editor pair first contributed in #5404; root BSD and contemporaneous CONTRIBUTING, explicit PR grant absent from body despite template. Historical Apache-2.0 Cloudscape palette matches are color-value evidence only; downstream #1951 uses Ace, not proof of source import or separate Apache component. Both remain standard review-open.",
       "notices": [
         "third_party/licenses/embedded/ace-tmthemes-reference.txt"
       ],
@@ -1963,6 +2090,81 @@
           "git_blob": "116ab49a9449e6b59f46b868ed7a5050a6467a1a",
           "marker": "#24292e",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/github_dark-css.js"
+        },
+        {
+          "git_blob": "95c506ef3c90fd4f4847b0b6af5bc30d0aa5a70c",
+          "marker": "1.5 Certain items",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/LICENSE"
+        },
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/LICENSE"
+        },
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/plugins/node_modules/ace/LICENSE"
+        },
+        {
+          "git_blob": "e30842b390ca5590b903f471fa3174de3cb01fde",
+          "marker": "#E78C45",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/lib/ace/theme/cloud9_night.css"
+        },
+        {
+          "git_blob": "e30842b390ca5590b903f471fa3174de3cb01fde",
+          "marker": "#E78C45",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/plugins/node_modules/ace/lib/ace/theme/cloud9_night.css"
+        },
+        {
+          "git_blob": "5577fd2d454b1ee3f063ac33b20e20f9ab75c2ef",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/87ad55daf243bdc619e15fbf220dc5ded235ed4c/lib/ace/theme/cloud9_night.css"
+        },
+        {
+          "git_blob": "a43e550817176199735e28b3cc24f0cb04542aac",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/cloud9_night-css.js"
+        },
+        {
+          "git_blob": "954366fbaa887a0283c598349dac86e05a209769",
+          "marker": "ace/theme/cloud9_night",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-cloud9_night.js"
+        },
+        {
+          "git_blob": "99d1344eabe1a6feba0c7a5b8f8c6734955969a4",
+          "marker": "#DAA637",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/lib/ace/theme/cloud9_night_low_color.css"
+        },
+        {
+          "git_blob": "99d1344eabe1a6feba0c7a5b8f8c6734955969a4",
+          "marker": "#DAA637",
+          "url": "https://github.com/c9/core/blob/7e1ac98f51b85e8bed401c593774ef73ada3cd07/plugins/node_modules/ace/lib/ace/theme/cloud9_night_low_color.css"
+        },
+        {
+          "git_blob": "bbeaf2690914b336d5dfbe5087c40a17ea245225",
+          "marker": "#DAA637",
+          "url": "https://github.com/ajaxorg/ace/blob/87ad55daf243bdc619e15fbf220dc5ded235ed4c/lib/ace/theme/cloud9_night_low_color.css"
+        },
+        {
+          "git_blob": "fc2d55e9b7bf68575ac3191cd57515cd2cd048a1",
+          "marker": "#DAA637",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/cloud9_night_low_color-css.js"
+        },
+        {
+          "git_blob": "546d10d70198729cce2c39ad89ecbcefb3b1107f",
+          "marker": "ace/theme/cloud9_night_low_color",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-cloud9_night_low_color.js"
+        },
+        {
+          "git_blob": "c0c33739a331fffca4229d7e8ab94aba28f8840a",
+          "marker": "#E78C45",
+          "url": "https://github.com/c9/core/blob/106832d7b6f5f10fd83553db34e84c6478b42af3/node_modules/ace/lib/ace/theme/tomorrow_night_bright.css"
+        },
+        {
+          "git_blob": "1d0b598958375323f2273d60f9648e9698e58001",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/95af5608b655259d12cdbc4ca28cf450f9e649c7/src/theme/tomorrow_night_bright-css.js"
         }
       ],
       "id": "ace-theme-tomorrow",
@@ -1992,10 +2194,18 @@
         {
           "file": "vendor/ace/theme-github_dark.js",
           "marker": "ace/theme/github_dark"
+        },
+        {
+          "file": "vendor/ace/theme-cloud9_night.js",
+          "marker": "ace/theme/cloud9_night"
+        },
+        {
+          "file": "vendor/ace/theme-cloud9_night_low_color.js",
+          "marker": "ace/theme/cloud9_night_low_color"
         }
       ],
       "name": "Tomorrow theme family",
-      "note": "Direct author contribution PR #432; signed CLA promised, actual agreement not inspected. Current external reference differs from historical input; MIT notice retained for original theme contribution, not exhaustive historical clearance. GitHub Dark (Ace PR #5154) is a Tomorrow Night Blue-derived CSS payload; attribution extends to retained Tomorrow material only. Residual palette provenance remains open.",
+      "note": "Direct author contribution PR #432; signed CLA promised, actual agreement not inspected. Current external reference differs from historical input; MIT notice retained for original theme contribution, not exhaustive historical clearance. GitHub Dark (Ace PR #5154) is a Tomorrow Night Blue-derived CSS payload; attribution extends to retained Tomorrow material only. Residual palette provenance remains open. R5.6e.1: historical 2016 Cloud9 Night/Low Color share 38/44 and 26/36 common normalized declarations with Tomorrow Night Bright; current 39/45 and 27/37. Extend original Tomorrow MIT attribution to retained derived material in both, not the complete themes. Earliest c9 author/branch and precise external revision remain open.",
       "notices": [
         "third_party/licenses/embedded/tomorrow-theme-mit.txt"
       ],

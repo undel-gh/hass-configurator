@@ -119,7 +119,8 @@ additional requirements (author response: https://github.com/GuntherRademacher/r
 Existing notices retained; grammar provenance remains open.
 
 Historical theme attribution: Tomorrow (Chris Kempson, MIT, five original themes plus retained
-Tomorrow Night Blue-derived material in GitHub Dark, Ace PRs #432 and #5154), Solarized (Ethan Schoonover, MIT, two themes, initial import
+Tomorrow Night Blue-derived material in GitHub Dark and Tomorrow Night Bright-derived
+material in Cloud9 Night and Cloud9 Night Low Color, Ace PRs #432, #5154 and #4715), Solarized (Ethan Schoonover, MIT, two themes, initial import
 69778adb; Ace wrapper BSD relicensing PR #917), and Gruvbox Hard port
 (Brian Reilly, MIT, two themes, Ace PR #3673) now retain pinned original
 whole-file notices. Nine historical TextMate inputs match current Ace Git
@@ -263,3 +264,10 @@ R5.6d.1: Kuroir is excluded from the curated runtime by maintainer decision
 (optional theme, unresolved original-source rights and disproportionate
 clarification effort). Historical source pins remain for audit only; no
 active Kuroir payload location or infringement finding. See docs/history/ace-theme-exclusions.json.
+
+R5.6e.1: Cloud9 Day shares retained CSS with TextMate and remains linked to
+its elevated review. Cloud Editor themes remain standard review-open;
+Cloudscape palette matches do not establish an Apache-2.0 code import.
+Nested historical Cloud9 SDK Ace LICENSE is identical to the parent Ace
+BSD-3-Clause notice; no SDK license applied to the shipped themes.
+See docs/ACE_CLOUD_THEME_RESEARCH.md.

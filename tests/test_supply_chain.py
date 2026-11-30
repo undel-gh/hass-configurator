@@ -163,7 +163,7 @@ class SupplyChainTests(unittest.TestCase):
         self.assertEqual(yaml["purl"], "pkg:npm/yaml@2.8.3")
         self.assertEqual(inv["legacy_archive_locks"]["js-yaml.min.js"]["relation"], "exact")
         self.assertEqual(len(inv["embedded"]["worker_review"]), 6)
-        for theme, count in (("tomorrow", 6), ("solarized", 2), ("gruvbox-hard", 2)):
+        for theme, count in (("tomorrow", 8), ("solarized", 2), ("gruvbox-hard", 2)):
             record = next(c for c in inv["embedded"]["components"] if c["id"] == "ace-theme-" + theme)
             self.assertEqual(record["status"], "partial")
             self.assertEqual(len(record["locations"]), count)
@@ -173,6 +173,11 @@ class SupplyChainTests(unittest.TestCase):
             self.assertEqual(inv["embedded"]["notices"][record["notices"][0]]["kind"], "whole-file")
         tomorrow = next(c for c in inv["embedded"]["components"] if c["id"] == "ace-theme-tomorrow")
         self.assertIn({"file": "vendor/ace/theme-github_dark.js", "marker": "ace/theme/github_dark"}, tomorrow["locations"])
+        for name in ("cloud9_night", "cloud9_night_low_color"):
+            self.assertIn({"file": "vendor/ace/theme-" + name + ".js",
+                           "marker": "ace/theme/" + name}, tomorrow["locations"])
+        self.assertNotIn({"file": "vendor/ace/theme-cloud_editor_dark.js",
+                          "marker": "ace/theme/cloud_editor_dark"}, tomorrow["locations"])
         self.assertEqual(tomorrow["notices"], ["third_party/licenses/embedded/tomorrow-theme-mit.txt"])
         historical = json.loads((PACKAGE.parent / "docs/history/ace-1.9.6-embedded.json").read_text("utf-8"))
         self.assertIn("ace-jshint", {c["id"] for c in historical["components"]})

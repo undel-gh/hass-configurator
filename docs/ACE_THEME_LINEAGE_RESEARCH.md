@@ -133,3 +133,7 @@ Silence is neither consent nor refusal. GitHub Dark remains standard/review-open
 ## R5.6d.3 — Upstream comparison and proportional review policy
 
 [Comparative baseline and policy](ACE_THEME_PROPORTIONAL_REVIEW.md) records immutable official File Editor, original HASS Configurator and Ace Builds references, bounded evidence thresholds and R5.6e grouped work queue. No disposition, license, inventory, runtime or release-gate change.
+
+## R5.6e.1 — Cloud9 and Cloud Editor family assessment
+
+See [ACE_CLOUD_THEME_RESEARCH.md](ACE_CLOUD_THEME_RESEARCH.md). Historical 2016/2021 c9 SDK copies and nested BSD license recovered; Cloud9 Day linked to TextMate elevated review; scoped Tomorrow MIT attribution extended to both night variants. Cloud Editor initial and later changes, historical Cloudscape palette and downstream adoption examined without inferring an Apache code import. Five payloads match exact Ace build and static source CSS. No exclusion, new outreach or release clearance.
