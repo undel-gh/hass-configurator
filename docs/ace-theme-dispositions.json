@@ -104,7 +104,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact historical TextMate input; Slate derivative credit and rights review."
+      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient."
     },
     {
       "theme": "crimson_editor",
@@ -140,9 +140,9 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "elevated",
+      "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper; Jim Isaacs input and CSS relation open."
+      "remaining_review": "R5.6b: Adam Jimenez 2011 inline tri-licensed Ace contribution precedes Jim Isaacs plist addition; 2012 CSS unchanged at import and converter disabled. Current 35/43 selectors match normalized initial declarations; only 3/34 current color values in Isaacs input. Proposed retain and standard review priority; defer Isaacs outreach absent retained-source evidence. Independent lineage review open."
     },
     {
       "theme": "eclipse",
@@ -386,7 +386,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact historical Mac Classic input; CSS also in ace.js; conversion lineage and source terms open."
+      "remaining_review": "R5.6b: exact Mac Classic 2007 input imported 2010 with directory grant, renamed 2012. Ace tm.css predates import; 2012 converter disables TextMate and CSS unchanged by rename. Current core CSS follows early Ace lineage; precise external scope/rights not cleared. High architectural importance (core default); retain pending independent review."
     },
     {
       "theme": "tomorrow",

@@ -837,3 +837,7 @@ despite later Ace headers and Candillon CLA receipt. No runtime change.
 ## R5.6a — targeted core theme research (2026-11-30)
 
 See [ACE_THEME_TARGETED_RESEARCH.md](ACE_THEME_TARGETED_RESEARCH.md). Chrome Cummings-derived CSS was replaced by the earlier palette in the 2012 Restore themes commit; current normalized colors are a subset of pre-import values, no import-only colors. Proposed standard priority, not complete CSS or rights clearance. Xcode and Kuroir exact source evidence expanded; Kevin Yank's added markup.other scope is not supported by the historical converter and is not evident in current CSS. Monokai remains high-value and review-open. Four matrix rows updated; no runtime, license notice, component or relation changes, no author outreach. Independent review pending.
+
+## R5.6b — TextMate, Cobalt and Dreamweaver (2026-11-30)
+
+See [ACE_THEME_LINEAGE_RESEARCH.md](ACE_THEME_LINEAGE_RESEARCH.md). Mac Classic exact 2007 input imported 2010-11-05 and renamed 2012; Ace CSS already existed in September 2010 and was unchanged at rename. Dreamweaver initial Adam Jimenez contribution in 2011; Jim Isaacs reference plist added in 2012 without CSS changes. Both converter entries disabled in 2012 and current. Cobalt remains an active conversion source; original Slate rights unresolved. Dreamweaver priority standard proposed, all three retained-review-open; no removal, new grants, notices or runtime changes.

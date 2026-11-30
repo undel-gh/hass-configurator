@@ -14,11 +14,11 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | cloud_editor_dark | root-only | — | standard | retained-review-open | PR #5404 and root BSD; CSS origin and external inputs review. |
 | clouds | ajax-bsd | — | standard | retained-review-open | Licensed inline CSS history; original TextMate input origin and terms open. |
 | clouds_midnight | ajax-bsd | — | standard | retained-review-open | Licensed inline CSS history; original TextMate input origin and terms open. |
-| cobalt | ajax-bsd | — | elevated | retained-review-open | Exact historical TextMate input; Slate derivative credit and rights review. |
+| cobalt | ajax-bsd | — | elevated | retained-review-open | R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. |
 | crimson_editor | ajax-bsd | — | standard | retained-review-open | BSD wrapper; separate CSS and external source review. |
 | dawn | ajax-bsd | — | standard | retained-review-open | Exact TextMate input; scope and timing of directory permission review. |
 | dracula | ajax-bsd | ace-theme-dracula | standard | retained-review-open | MIT CSS notice retained; independent review of final notice/payload mapping. |
-| dreamweaver | ajax-bsd | — | elevated | retained-review-open | BSD wrapper; Jim Isaacs input and CSS relation open. |
+| dreamweaver | ajax-bsd | — | standard | retained-review-open | R5.6b: Adam Jimenez 2011 inline tri-licensed Ace contribution precedes Jim Isaacs plist addition; 2012 CSS unchanged at import and converter disabled. Current 35/43 selectors match normalized initial declarations; only 3/34 current color values in Isaacs input. Proposed retain and standard review priority; defer Isaacs outreach absent retained-source evidence. Independent lineage review open. |
 | eclipse | ajax-bsd | — | standard | retained-review-open | BSD and exact 2012 split; pre-inline CSS origin review. |
 | github | ajax-bsd | — | elevated | retained-review-open | Legacy CSS origin not established; PR #5597 did not locate original source. |
 | github_dark | root-only | — | elevated | retained-review-open | PR #5154 contributor grant; external origin open, no Primer grant inferred. |
@@ -43,7 +43,7 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | solarized_light | ajax-bsd | ace-theme-solarized | standard | retained-review-open | MIT notice retained; exact external version and individual relicensing evidence open. |
 | sqlserver | ajax-bsd | — | standard | retained-review-open | BSD wrapper; separate CSS and external source review. |
 | terminal | ajax-bsd | — | standard | retained-review-open | BSD wrapper; separate CSS and external source review. |
-| textmate | ajax-bsd | — | elevated | retained-review-open | Exact historical Mac Classic input; CSS also in ace.js; conversion lineage and source terms open. |
+| textmate | ajax-bsd | — | elevated | retained-review-open | R5.6b: exact Mac Classic 2007 input imported 2010 with directory grant, renamed 2012. Ace tm.css predates import; 2012 converter disables TextMate and CSS unchanged by rename. Current core CSS follows early Ace lineage; precise external scope/rights not cleared. High architectural importance (core default); retain pending independent review. |
 | tomorrow | ajax-bsd | ace-theme-tomorrow | standard | retained-review-open | MIT notice and direct author contribution; exact version and promised CLA unverified. |
 | tomorrow_night | ajax-bsd | ace-theme-tomorrow | standard | retained-review-open | MIT notice and direct author contribution; exact version and promised CLA unverified. |
 | tomorrow_night_blue | ajax-bsd | ace-theme-tomorrow | standard | retained-review-open | MIT notice and direct author contribution; exact version and promised CLA unverified. |

@@ -1,0 +1,78 @@
+# R5.6b — TextMate, Cobalt and Dreamweaver lineage
+
+Date: 2026-11-30. Baseline `32f5e16c361df3602d6d5681aa26b256d0fa98b2`. Status: research, proposed dispositions, independent review pending. All three themes remain retained-review-open; no final clearance or removal.
+
+## TextMate / Mac Classic: separate Ace CSS from upstream input
+
+The actual [renderer](https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/virtual_renderer.js#L2425) initializes its theme to ./theme/textmate (blob 2e09a83968685d035d29fad348ee9ec199fd1977). Baseline native payload report explicitly locates ace/theme/textmate-css in ace.js; source/minified/unminified static equality true. theme-textmate.js contains wrapper, not the CSS. Removing only wrapper would not remove material. All three themes manually selectable in dev.html; no telemetry. TextMate is architectural dependency (not the app's Chrome/Monokai light/dark policy).
+
+| Source | Git blob |
+|---|---|
+| [Early Ace CSS 2010-09-30](https://github.com/ajaxorg/ace/blob/140d80a15ea8bf28b605fed68d77acfa48a6acd9/src/ace/theme/tm.css) | 0bfb0beeeffdd258166f0d5cc5d20e7364c9ef5b |
+| [2010-10-25](https://github.com/ajaxorg/ace/blob/242cfb76eb3eb68d3ad8806c98b1e79428eac336/src/ace/theme/tm.css) | 0310bcf1df54dbcea679a8cbfe045fb1bee3145c |
+| [2010-11-09 renamed CSS](https://github.com/ajaxorg/ace/blob/2c0368ff6c914734fb27d9b7fce603bd059a10fc/lib/ace/theme/tm.css) | 4e999fa15cc7bffd4248c862ac7e9bca79c74f0c |
+| [Tri-license wrapper 2010-11-18](https://github.com/ajaxorg/ace/blob/bb6854aeeb62efd0a5bf084175c170b100bcaa3c/lib/ace/theme/textmate.js) | 30689c8397d9a88a82da47a29da2bc1eb041cf04 |
+| [BSD wrapper 2012-09-06](https://github.com/ajaxorg/ace/blob/8b971619b73f23df37c8ef915bd76d656b711943/lib/ace/theme/textmate.js) | 47bbae0b57a75e31a0dc22773e519e56e79b7afc |
+| [TextMate Mac Classic 2007-06-11](https://github.com/textmate/themes.tmbundle/blob/c2fcd871773e33529fecd77fd484f8aa9b66fe8b/Themes/Mac%20Classic.tmTheme) | 4b789dfea34e1328a9b4a6fa4c7172aeb023310f |
+| [Ace input 2010-11-05](https://github.com/ajaxorg/ace/blob/cba64d86be96864665b26e109603f021e1141e67/tool/tmthemes/Mac%20Classic.tmTheme) | same 4b789dfea34e1328a9b4a6fa4c7172aeb023310f |
+| [2012-09-12 rename](https://github.com/ajaxorg/ace/commit/ecfdc5fbc4691b7d3933416b65da340768111f04) | same blob, zero input changes |
+| [Current input](https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/tool/tmthemes/Textmate%20%28Mac%20Classic%29.tmTheme) | same 4b789dfea34e1328a9b4a6fa4c7172aeb023310f |
+| [Current CSS](https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/textmate-css.js) | f9954255941a3f10c5a7d9e70b9de5edd836ffe7 |
+
+Chronology: current name appeared in 2012, original imported under Mac Classic.tmTheme in cba64d86 (2010-11-05), same commit adding permissive tool/tmthemes/LICENSE (08f1380f3a9bce3135253bc69f5861dec3dcae17). Existing license reference and TextMate repository README 2011-11-12 (32d8f85a4c5f41b1fd636664c7a4ca776f511b9f) grant use/modification/distribution subject to file-specific exceptions. No own license markers found in inspected Mac Classic plist. No companion Mac Classic license in inspected 2011 tree. This supports repository-level terms but not proof of every pre-import permission or source origin. TextMate README postdates import. Not a claim that TextMate editor GPL covers these separately licensed themes.
+
+[Historical discussion, 2006–2007](https://lists.macromates.com/hyperkitty/list/textmate@lists.macromates.com/thread/VN4JIEXY6NA57YWQ5LHGPDH5FOTTHKHE/): Odgaard attributes name and majority of colors to Chris Thomas; Thomas confirms inspiration from classic Mac editors, participates in color change; Jacob Rus describes selection adaptation, corroborating b2ca97e9 (2007-03-16, 7f4cd12d16993159ed68a31db3b208d3ba989673). Chris Thomas discussion is authorship/permission to contribute changes, not separate downstream BSD grant. 2011 Mac Classic snapshot 15108eaa8dd38e24e2a41c2ff493564b02415ebf differs from Ace's exact 2007 input.
+
+CSS existed before imported reference; early Ace strings rgb(3,106,7), comments rgb(76,136,107), selection rgb(181,213,255) are present in Sept 2010 and current. Imported Mac Classic comment #0066FF italic, selection #4D97FF54: different values (alpha not composited by our comparison). At parent 021d169f and rename ecfdc5fb textmate.css Git blob identical c328b3aa6e152693af967b31f1c6e2e956b98a40; converter at ecfdc5fb comments out TextMate and Dreamweaver, still disabled current. No exact replay of all earlier sources, no proof Mac Classic had no influence. Recommend retain and keep elevated review priority. If needed, address Ace/TextMate maintainers and original contributors about early CSS inspiration/permissions, not demand blanket relicensing. Spaced-path Mac Classic evidence is documentary only; no new encoded URL exceptions in validator or embedded evidence. Existing native research and source pins unaffected.
+
+## Dreamweaver: prior Ace contribution, reference added later
+
+[Initial commit 4e2764df](https://github.com/ajaxorg/ace/commit/4e2764dfdd4029f7c71f603809db9ff5e3afb0cd) 2011-12-12, Adam Jimenez, inline CSS `727910f3f9a710408cdd0b7a7d878cefbdae4f20`. Header credits Jimenez as contributor and declares MPL 1.1/GPL 2.0/LGPL 2.1 for file. Initial prefix .ace-tm, later .ace-dreamweaver. Many identical rules to TextMate, with targeted PHP/HTML color differences. [BSD wrapper 2012-09-06](https://github.com/ajaxorg/ace/blob/8b971619b73f23df37c8ef915bd76d656b711943/lib/ace/theme/dreamweaver.js) 25a7fcba3157c7004746b1d128d9077b3523b48e. No individual CLA receipt or separately executed BSD grant established.
+[Jim Isaacs plist added 2012-09-12](https://github.com/ajaxorg/ace/blob/ecfdc5fbc4691b7d3933416b65da340768111f04/tool/tmthemes/Dreamweaver.tmTheme) 466863af2208c84a2ee4b54f378f9945331ba85a, unchanged current, no explicit license in inspected plist. Parent 021d169f and addition ecfdc5fb dreamweaver.css identical blob de6056fc008e442657da9d36ff3e924253226997. Converter entry commented out at ecfdc5fb and current. Current CSS blob 0b85ca4dc189f8f5e707e4486c28d9eef0b40677. The contemporaneous addition of reference plist did not change CSS. No evidence that this input was the actual source for Jimenez's earlier implementation; cannot rule out earlier use without independent lineage evidence.
+
+### Bounded comparative checks (documentary, not CI comparators)
+
+Palette extraction: strip CSS comments and url(...) values; extract case-insensitive HEX 3–8 digits, rgb/rgba and named white/black/red/blue. Lowercase, strip spaces, expand short HEX, map names and integer rgb to 6-digit HEX; keep rgba normalized as text. For plist remove XML comments, extract HEX strings only, same HEX normalization. No alpha compositing, rule mapping or semantic CSS parse. Results:
+
+| Comparison (first / second) | Distinct first / second | Shared |
+|---|---:|---:|
+| Ace TextMate 2010-11-09 / current | 26 / 36 | 22 |
+| Ace TextMate 2012-09-12 / current | 38 / 36 | 36 |
+| Mac Classic imported input / current TextMate | 31 / 36 | 18 |
+| Jimenez initial / current Dreamweaver | 34 / 34 | 32 |
+| Ace Dreamweaver 2012-09-12 / current | 35 / 34 | 33 |
+| Isaacs plist / current Dreamweaver | 30 / 34 | 3 |
+| Current TextMate / current Dreamweaver | 36 / 34 | 27 |
+
+Declaration probe: extract inline literal by removing line-continuation backslash/newline; current template literal by stripping wrapper; strip comments, replace url(...) with URL and omit URL-bearing rules. Regex simple non-nested rule blocks; expand comma selectors, replace .ace-tm and .ace-dreamweaver prefix with .THEME, remove descendant .ace_line; normalize whitespace and known old underscore spelling in active_line/gutter_active_line/xml_pe/print_margin/indent_guide/text_layer/marker_layer/selected_word tokens to hyphen spelling (retain ace_ prefix); sort nonempty declarations after lowercase and whitespace removal. Last occurrence per selector wins. No CSS grammar, cascade or color semantic normalization.
+
+| Comparison | Unique selectors first / second | Shared | Equal normalized declarations |
+|---|---:|---:|---:|
+| Jimenez initial / current Dreamweaver | 46 / 43 | 37 | 35 |
+| 2012 TextMate / current | 41 / 38 | 34 | 33 |
+| Current TextMate / Dreamweaver | 38 / 43 | 36 | 27 |
+| TextMate 3b7871ce (2011-12-20, after Jimenez addition) / initial Dreamweaver | 38 / 46 | 37 | 30 |
+
+Last comparison is structural similarity, not causal pre-Jimenez evidence. Seven current Dreamweaver-only selectors vs current TextMate are PHP tag and six HTML tag subcategories (anchor/form/image/script/style/table); all seven in initial Jimenez source. Other initial/current shared selector differences gutter/cursor; current-only six include root/fold/storage/heading/list/gutter-active-line. Evidence supports early Ace implementation rather than later Isaacs reference as the direct current source. Palette counts alone do not prove absence of all copyrighted expression. Recommend retain; downgrade Dreamweaver to standard priority subject to independent review; defer contacting Isaacs unless retained material identified. If necessary seek narrow clarification from original Ace contributor Jimenez or Ace maintainers. Do not equate visual similarity with copying Adobe code.
+
+## Cobalt and Slate: actual external lineage remains open
+
+[Jacob Rus original contribution](https://github.com/textmate/themes.tmbundle/blob/1460c67affd930b7ee5d75346719eca10f38e304/Themes/Cobalt.tmTheme) 2006-07-03 (21aea24e85732c2d588db8de8d32190a73c6c1d2) explicitly credits Wilson Miner Slate as basis. Later Rus edits 2006-10-29, 2007-10-02; author key restored 16c607bf. [2009 snapshot](https://github.com/textmate/themes.tmbundle/blob/0635502e6a3c8ca63c05cb80cdcb372a9c1340ce/Themes/Cobalt.tmTheme) 3c685f253c723122c55800f7ce7ee7374963c428 matches Ace 2010 import and current input byte-for-byte; converter active. Baseline native report confirms source-to-bundle static equality (not entire input regeneration). Current CSS c03a84d41aec8e661a6729bd394e24366343267f. Original 2006 background #001B33, caret #B8CBE7, selection #805740BF; later #002240, #FFFFFF, #B36539BF, retained in adapted current CSS (selection rgba(179,101,57,0.75)). Scope/color changes documented; do not infer Slate residual percentage without original.
+
+[Wilson Miner announcement](https://lists.macromates.com/hyperkitty/list/textmate@lists.macromates.com/latest?count=100&page=87), subject tmTheme: Slate, says shared a personal theme. [Contemporaneous May 2006 discussion](https://lists.macromates.com/hyperkitty/list/textmate@lists.macromates.com/thread/6GKJDEZ7FM3G2DFIH5ZMW2QYQW23XOIP/?sort=date) identifies Cobalt as a modified Slate. BSD statement in that thread concerns separate Code Styler tool, not a Slate license. Original attachment/terms not retrieved; later unrelated Slate schemes not treated as original. Positive TextMate directory/repository grant evidence for Cobalt as contributed, but no established specific Miner permission. Public contact at [Wilson Miner's official website](https://wilsonminer.com/); Jacob Rus GitHub identity jrus linked by historical commit author metadata. One bounded clarification attempt to Rus and Miner if authorized: original Slate source/terms, scope of modifications, own-material downstream permission and notices. No author outreach sent, no assumption of current activity. Cobalt optional dark theme, prefer preserve if adequate evidence, otherwise consider separately authorized exclusion. Do not contact unrelated modern Cobalt/Cobalt2 authors.
+
+## Evidence and baseline verification
+
+14 new immutable unencoded URL/marker pins in existing theme review record from retrieved files. Mac Classic spaced filenames recorded here with exact blobs; no allowlist change or new transformed relation. Matrix and readable counterpart updated for exactly three rows; Dreamweaver elevated -> standard only. No added notices, records, version/PURL, runtime/vendor/profile/lock change. Independent review of comparison method, original rights and attribution remains open.
+
+Exact previous HEAD `32f5e16c361df3602d6d5681aa26b256d0fa98b2`: Offline 46426222781 4/4, rehearsal 46426221365 1/1, research 46426221276 2/2 SUCCESS. Python job 141873750013: 226 tests in 13.583s. Actual five archives downloaded, CRC and SHA-256 verified; JSON and embedded Playwright reports read:
+
+| Artifact | ID | SHA-256 |
+|---|---:|---|
+| source | 15381412011 | c31c262f69c67b1995d063c7b016da579fbc5802936278ac450e0a96b78a190e |
+| installed/E2E | 15381577019 | e7d05cdb3ef9f5d578e3fe0275e6784d1807801e8494d5d3b9987f4019e0c814 |
+| rehearsal | 15382630344 | fda7d3c772954154813faf85652d0090ad7283edc3cd95c18c143659512d588e |
+| native | 15382690055 | fe99473d277f3f79c9cd3f8a3b685d71e2757a737fe61ef3095b415acff8f872 |
+| rebuild | 15382625048 | 609ca909b0e599aaea6580d238398875f74649d02d67bf40d475125c9bbdd2d0 |
+
+Actual 56 SBOM components, 48 records, 72 notices, 463 upstream source files, 4 literal +48 transformed relations, 473 curated Ace assets; wheel/sdist/Docker each 577 app resources and 5 first-party, curated closure true. Docker lock true, 10 layers /481 JS /zero hits, runtime attempts empty. Browser 14/14 and 24/24 expected, no unexpected/flaky/skipped. Native 47 theme static equality; TextMate CSS container ace.js confirmed. Worker rebuild exact 5/16 paths, no missing/unexpected. Author-side report checks, not independent review or real HAOS. New exact HEAD CI/artifacts pending. PR #36/#32 Draft/HOLD; #9/#24/#33/#34/#35/#37 remain open.
