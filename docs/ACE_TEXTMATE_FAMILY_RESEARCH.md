@@ -298,3 +298,7 @@ maintainer approval required before additional outreach or exclusion.
 CI baseline all three workflows SUCCESS 46450818281, 46450817343,
 46450817306. No local suite, published wheel/sdist/image inspection or
 new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
+
+## R5.6e.2a — Follow-up on Clouds and idleFingers
+
+[Detailed research](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) supersedes the earlier lack of author permission evidence for Clouds: issue #2 records contextual consent for an Atom port, with suggested credit/link; no general grant or explicit Midnight scope. idleFingers July 2008 author input is identical to first Ace except XML DOCTYPE; current input adds only collab.user1. Reproducible checks added; all three retained/elevated. No new contact.

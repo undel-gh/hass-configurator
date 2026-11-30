@@ -141,3 +141,7 @@ See [ACE_CLOUD_THEME_RESEARCH.md](ACE_CLOUD_THEME_RESEARCH.md). Historical 2016/
 ## R5.6e.2 — Historical TextMate family assessment
 
 See [ACE_TEXTMATE_FAMILY_RESEARCH.md](ACE_TEXTMATE_FAMILY_RESEARCH.md). Twelve exact source/build/vendor payload checks, author and collection histories, scoped directory-license analysis and manual iPlastic port traced. Nine proposed elevated, three standard; no exclusion or new grant. Existing review-only component extended; no new notice file or library mapping.
+
+## R5.6e.2a — Clouds / idleFingers historical publications
+
+See [ACE_CLOUDS_IDLEFINGERS_RESEARCH.md](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md). Direct 2014 Fred LeBlanc contextual permission for Atom port and requested credit recovered; actual MIT-declared port verified, not a general grant. Exact idleFingers author input evolution reproduced; original grant unresolved. No new outreach/exclusion or clearance.

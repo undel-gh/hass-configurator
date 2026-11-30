@@ -278,3 +278,11 @@ component. Original official-bundle and third-party rights are assessed
 separately. See docs/ACE_TEXTMATE_FAMILY_RESEARCH.md; unresolved original
 rights and manual iPlastic port remain open. No additional license
 asserted by color similarity or collection membership.
+
+Clouds and Clouds Midnight: based on Clouds by Fred LeBlanc
+(https://github.com/fredleblanc/Clouds). Author issue #2 (2014) suggests
+this credit and link in response to a particular Atom port request;
+conservative credit here is not an assertion that the scoped consent
+extends to our distribution or that the original has MIT/BSD licensing.
+idleFingers original theme by Damien Timewell (https://github.com/idlefingers/idlefingers_textmate_theme);
+original grant remains review-open. See docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md.

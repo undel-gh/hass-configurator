@@ -90,7 +90,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Exact Fred LeBlanc author snapshot and pre-import July 2010 collection; no explicit original grant located. Retained palette correspondence; focused author clarification candidate."
+      "remaining_review": "R5.6e.2a: exact Fred LeBlanc author/collection/2010 Ace/current input; author issue #2 (2014) permits particular Atom port with suggested author credit/link; actual Atom port declares MIT. Strong contextual evidence, not general grant for Ace. Attribution added, scope review open."
     },
     {
       "theme": "clouds_midnight",
@@ -99,7 +99,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Exact Fred LeBlanc author snapshot and pre-import July 2010 collection; no explicit original grant located. Shared source family with Clouds; focused author clarification candidate."
+      "remaining_review": "R5.6e.2a: exact Fred LeBlanc author/collection/2010 Ace/current input; related Clouds issue #2 Atom-port permission positive but explicit Midnight scope not established. Attribution added, scope review open."
     },
     {
       "theme": "cobalt",
@@ -243,7 +243,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Damien Timewell 2008 source, same UUID and all 26 RGB prefixes as 2010 Ace input; exact 2010 collection, no author grant located. Focused clarification candidate."
+      "remaining_review": "R5.6e.2a: Damien Timewell July 2008 author input differs from first Ace only XML DOCTYPE; current input appends collab.user1 only. 2011 official TextMate organization bundle preserves later author version but no own license found. Historical ports not original grant. Elevated, original rights open."
     },
     {
       "theme": "iplastic",

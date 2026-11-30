@@ -353,6 +353,73 @@ HISTORIC_THEME_LICENSES = (
 )
 
 
+# R5.6e.2a: reproduce the exact historical input relationships, not just
+# common colors. These comparisons establish provenance, not permissions.
+def idlefingers_input_relation(initial, july, imported, current):
+    scope = b"<string>constant</string>"
+    doctype = b"-//Apple Computer//DTD"
+    if (initial.count(scope) != 1
+            or initial.replace(scope, b"<string>constant, support.constant</string>", 1) != july):
+        raise ValueError("Unexpected idleFingers July 2008 scope change")
+    if (july.count(doctype) != 1
+            or july.replace(doctype, b"-//Apple//DTD", 1) != imported):
+        raise ValueError("Unexpected idleFingers DOCTYPE-only import relation")
+    comparison = compare_plist(july, imported)
+    if comparison["raw_equal"] or not comparison["parsed_equal"]:
+        raise ValueError("idleFingers import plist relation differs")
+    before = plistlib.loads(imported)
+    if len(before["settings"]) != 31:
+        raise ValueError("Unexpected idleFingers historical settings count")
+    before["settings"].append({"name": "User1", "scope": "collab.user1",
+                               "settings": {"background": "#FFF980", "foreground": "#323232"}})
+    if not compare_plist(plistlib.dumps(before), current)["parsed_equal"]:
+        raise ValueError("Unexpected idleFingers later input change")
+    return {"july_change": "constant-scope-only",
+            "initial_ace_import": "doctype-only",
+            "july_import_comparison": comparison,
+            "current_change": "append-collab-user1-only",
+            "license_status": "review-open"}
+
+
+def clouds_idlefingers_research(source, fetch, source_file):
+    author_rev = "5483d693b4501a8ea637ed3076d758905ba13ecb"
+    collection_rev = "5f55dce00d448310305538795424ad352258ef47"
+    ace_rev = "cba64d86be96864665b26e109603f021e1141e67"
+    clouds = []
+    for name, filename, blob in (
+            ("clouds", "Clouds.tmTheme", "821476be783ba004772b44d5de72b66ae0b62efc"),
+            ("clouds_midnight", "Clouds Midnight.tmTheme", "1859deba9fb48277dd2527d32db121591cc33a72")):
+        author, a = reference("fredleblanc/clouds", author_rev, "Themes/" + filename, blob, fetch)
+        collection, c = reference("filmgirl/TextMate-Themes", collection_rev, filename, blob, fetch)
+        initial, i = reference("ajaxorg/ace", ace_rev, "tool/tmthemes/" + filename, blob, fetch)
+        current, actual = source_file(source, "tool/tmthemes/" + filename)
+        if actual != blob or not (author == collection == initial == current):
+            raise ValueError("Clouds source/input identity mismatch: " + name)
+        clouds.append({"theme": name, "author": a, "collection": c, "initial_ace": i,
+                       "current_ace": verify_blob(current, blob),
+                       "raw_equal": True, "license_status": "review-open"})
+    original_repo = "idlefingers/idlefingers_textmate_theme"
+    filename = "idleFingers.tmTheme"
+    original, a = reference(original_repo, "094d026fccf9639991ee3f04084da0710852c2f9",
+                            filename, "6f1797caac6c3680fe14839d127a627c821be067", fetch)
+    july, j = reference(original_repo, "2cb6e798486acd547ab08103bb8bee20c95b1cd3",
+                        filename, "0c517a203ecf65153c8f9bf49e536956eb9ace4d", fetch)
+    initial, i = reference("ajaxorg/ace", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+                           "tool/tmthemes/" + filename, "51666df3fc100fd15ed9156ee4224bcff5c31958", fetch)
+    collection, c = reference("filmgirl/TextMate-Themes", collection_rev, filename,
+                              "51666df3fc100fd15ed9156ee4224bcff5c31958", fetch)
+    current, actual = source_file(source, "tool/tmthemes/" + filename)
+    if actual != "d86a0edd29a73726bb317cc86b57120133642067" or initial != collection:
+        raise ValueError("idleFingers collection/current identity mismatch")
+    relation = idlefingers_input_relation(original, july, initial, current)
+    return {"clouds": clouds,
+            "idle_fingers": {"original": a, "july": j, "initial_ace": i, "collection": c,
+                             "current_ace": verify_blob(current, actual), "relation": relation},
+            "limitations": ["Author/source identity does not establish a general license or direct copy path.",
+                            "Clouds issue #2 is separately documented contextual permission for an Atom port.",
+                            "No original idleFingers grant established."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -714,6 +781,7 @@ def research(source, work, fetch, source_file):
     return {"licenses": licenses, "themes": rows,
             "historical_textmate": historical_textmate(source, fetch, source_file),
             "grouped_textmate": grouped_textmate(source, fetch, source_file),
+            "clouds_idlefingers": clouds_idlefingers_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),

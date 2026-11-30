@@ -1,7 +1,7 @@
 """External theme evidence must not hide changes or imply license clearance."""
 import plistlib
 import unittest
-from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions
+from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions, idlefingers_input_relation
 from scripts.audit_supply_chain import git_blob_sha1
 
 
@@ -70,6 +70,30 @@ class ExternalThemeTests(unittest.TestCase):
             verify_expected_comparison(raw, changed, True)
         with self.assertRaisesRegex(ValueError, "Unexpected external port byte relation"):
             verify_expected_comparison(raw, raw, False)
+
+    def test_idlefingers_historical_relation_fails_closed(self):
+        value = {"name": "idleFingers", "uuid": "example",
+                 "settings": [{"scope": "constant", "settings": {"foreground": "#6C99BB"}}]
+                             + [{"name": str(i)} for i in range(30)]}
+        initial = plistlib.dumps(value).replace(b"-//Apple//DTD", b"-//Apple Computer//DTD")
+        self.assertIn(b"-//Apple Computer//DTD", initial)
+        july = initial.replace(b"<string>constant</string>",
+                               b"<string>constant, support.constant</string>")
+        imported = july.replace(b"-//Apple Computer//DTD", b"-//Apple//DTD")
+        current_value = plistlib.loads(imported)
+        current_value["settings"].append({"name": "User1", "scope": "collab.user1",
+                                          "settings": {"background": "#FFF980", "foreground": "#323232"}})
+        current = plistlib.dumps(current_value)
+        result = idlefingers_input_relation(initial, july, imported, current)
+        self.assertEqual(result["license_status"], "review-open")
+        self.assertTrue(result["july_import_comparison"]["parsed_equal"])
+        self.assertFalse(result["july_import_comparison"]["raw_equal"])
+        for bad in ((initial, july.replace(b"#6C99BB", b"#6C99BA"), imported, current),
+                    (initial, july, imported + b"\n", current),
+                    (initial, july, imported, current.replace(b"#FFF980", b"#FFF981"))):
+            with self.subTest(bad=bad):
+                with self.assertRaises(ValueError):
+                    idlefingers_input_relation(*bad)
 
     def test_grouped_input_indicators_do_not_clear_license(self):
         raw = plistlib.dumps({"author": "Example", "comment": "All rights reserved",
