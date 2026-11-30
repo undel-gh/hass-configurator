@@ -6,7 +6,7 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 |---|---|---|---|---|---|
 | ambiance | mit-labelled-bsd | ace-theme-gozalishvili-wrappers | standard | retained-review-open | MIT wrapper notice retained; CSS origin and external rights review. |
 | chaos | mit-labelled-bsd | ace-theme-gozalishvili-wrappers | standard | retained-review-open | MIT wrapper notice retained; CSS origin and external rights review. |
-| chrome | ajax-bsd | — | elevated | retained-review-open | Austin Cummings exact imported input; original grant and CSS lineage open. |
+| chrome | ajax-bsd | — | standard | retained-review-open | R5.6a: Cummings-generated CSS introduced f1e5e6f, restored to pre-import palette at 520c0b8 and merge 994a0b3. None of nine import-only color values in current CSS; current 33 values subset of pre-import 35. Prefer retain, no separate Cummings outreach unless retained expression found; independent CSS lineage review remains open. |
 | cloud9_day | ajax-bsd | — | standard | retained-review-open | PR #4715 contributor grant; c9 branch CSS ancestry open. |
 | cloud9_night | ajax-bsd | — | standard | retained-review-open | PR #4715 contributor grant; c9 branch CSS ancestry open. |
 | cloud9_night_low_color | ajax-bsd | — | standard | retained-review-open | PR #4715 contributor grant; c9 branch CSS ancestry open. |
@@ -31,11 +31,11 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | iplastic | ajax-bsd | — | standard | retained-review-open | Exact historical TextMate input; Sublime rename and CSS lineage open. |
 | katzenmilch | ajax-bsd | — | standard | retained-review-open | BSD wrapper and converter input; original source and permission open. |
 | kr_theme | ajax-bsd | — | elevated | excluded-reassessment-open | Near-identical Reitz TextMate input (two color changes); All Rights Reserved. Sphinx license separate. No restoration without independent reassessment and explicit approval. |
-| kuroir | ajax-bsd | — | elevated | retained-review-open | Exact Mario Ricalde port input; Stanley Rost origin and separate permissions open. |
+| kuroir | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact 2012 port head/merge raw input; Kevin Yank markup.other addition not supported by 2013 converter and corresponding selectors/colors absent in initial/current CSS. Original Stanley Rost source and Ricalde adaptations remain open; contact Ricalde for ancestry and own grant first. |
 | merbivore | ajax-bsd | — | standard | retained-review-open | BSD wrapper and changed converter input; origin and terms open. |
 | merbivore_soft | ajax-bsd | — | standard | retained-review-open | BSD wrapper and changed converter input; origin and terms open. |
 | mono_industrial | ajax-bsd | — | standard | retained-review-open | Licensed inline CSS history; external input origin and terms open. |
-| monokai | ajax-bsd | — | elevated | retained-review-open | Licensed inline CSS history; external input revision and separate rights open. |
+| monokai | ajax-bsd | — | elevated | retained-review-open | R5.6a: licensed Ace inline CSS and 2006 original author history; no explicit original scheme grant found. High product relevance (dark UI and krTheme fallback); request narrowly scoped original Monokai permission via author channel, not Monokai Pro relicensing. |
 | nord_dark | ajax-bsd | ace-theme-nord | standard | retained-review-open | Original MIT notice and contribution grant; exact source/intermediate port open. |
 | one_dark | ajax-bsd | ace-theme-one-dark | standard | retained-review-open | Original MIT notice and contribution grant; exact source/intermediate port open. |
 | pastel_on_dark | ajax-bsd | — | standard | retained-review-open | Exact initial TextMate input and subsequent changes; directory terms and contribution review. |
@@ -51,4 +51,4 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | tomorrow_night_eighties | ajax-bsd | ace-theme-tomorrow | standard | retained-review-open | MIT notice and direct author contribution; exact version and promised CLA unverified. |
 | twilight | ajax-bsd | — | standard | retained-review-open | Exact initial TextMate input and later change; directory permission scope review. |
 | vibrant_ink | ajax-bsd | — | standard | retained-review-open | BSD wrapper and changed converter input; external origin and terms open. |
-| xcode | ajax-bsd | — | elevated | retained-review-open | Exact Carmine Paolino author input; separate grant and generated CSS lineage open. |
+| xcode | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. |

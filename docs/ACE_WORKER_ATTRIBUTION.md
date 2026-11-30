@@ -833,3 +833,7 @@ Two exact grammar body relations and JSONiq string delta pinned. New
 review-only eXide lineage record identifies shared historic editing methods
 in retained XQuery/JSONiq modes; original permission remains a release gate
 despite later Ace headers and Candillon CLA receipt. No runtime change.
+
+## R5.6a — targeted core theme research (2026-11-30)
+
+See [ACE_THEME_TARGETED_RESEARCH.md](ACE_THEME_TARGETED_RESEARCH.md). Chrome Cummings-derived CSS was replaced by the earlier palette in the 2012 Restore themes commit; current normalized colors are a subset of pre-import values, no import-only colors. Proposed standard priority, not complete CSS or rights clearance. Xcode and Kuroir exact source evidence expanded; Kevin Yank's added markup.other scope is not supported by the historical converter and is not evident in current CSS. Monokai remains high-value and review-open. Four matrix rows updated; no runtime, license notice, component or relation changes, no author outreach. Independent review pending.

@@ -30,9 +30,9 @@
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
-      "review_priority": "elevated",
+      "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "Austin Cummings exact imported input; original grant and CSS lineage open."
+      "remaining_review": "R5.6a: Cummings-generated CSS introduced f1e5e6f, restored to pre-import palette at 520c0b8 and merge 994a0b3. None of nine import-only color values in current CSS; current 33 values subset of pre-import 35. Prefer retain, no separate Cummings outreach unless retained expression found; independent CSS lineage review remains open."
     },
     {
       "theme": "cloud9_day",
@@ -270,7 +270,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact Mario Ricalde port input; Stanley Rost origin and separate permissions open."
+      "remaining_review": "R5.6a: exact 2012 port head/merge raw input; Kevin Yank markup.other addition not supported by 2013 converter and corresponding selectors/colors absent in initial/current CSS. Original Stanley Rost source and Ricalde adaptations remain open; contact Ricalde for ancestry and own grant first."
     },
     {
       "theme": "merbivore",
@@ -306,7 +306,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Licensed inline CSS history; external input revision and separate rights open."
+      "remaining_review": "R5.6a: licensed Ace inline CSS and 2006 original author history; no explicit original scheme grant found. High product relevance (dark UI and krTheme fallback); request narrowly scoped original Monokai permission via author channel, not Monokai Pro relicensing."
     },
     {
       "theme": "nord_dark",
@@ -468,7 +468,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "Exact Carmine Paolino author input; separate grant and generated CSS lineage open."
+      "remaining_review": "R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact."
     }
   ]
 }
