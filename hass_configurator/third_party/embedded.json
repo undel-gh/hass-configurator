@@ -4803,6 +4803,32 @@
         "marker": "exports.JSONiqTokenizer"
       },
       "relation": "xqlint-jsoniq-string-delta"
+    },
+    {
+      "upstream": {
+        "url": "https://github.com/ajaxorg/ace/blob/94ae1885e6bb514f0d30f6813c9963ac529897de/lib/ace/snippets/graphqlschema.snippets",
+        "git_blob": "32c6286c42d1b728bbd50840b177d8d9d7e73030",
+        "marker": "snippet type"
+      },
+      "container": {
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/snippets/graphqlschema.snippets.js",
+        "git_blob": "5fa4ce4f53dd90c0cd4c9f01cacc45cca1e91739",
+        "marker": "module.exports"
+      },
+      "relation": "ace-snippet-template-literal"
+    },
+    {
+      "upstream": {
+        "url": "https://github.com/ajaxorg/ace/blob/773c0c5d8b87fabb643d8c1e2053f536c53318e8/lib/ace/snippets/robot.snippets",
+        "git_blob": "2cb13946ec15c85866c414dcb9b53119d3a56ee9",
+        "marker": "snippet settingssection"
+      },
+      "container": {
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/snippets/robot.snippets.js",
+        "git_blob": "41d3316b49a64bbb812a5c63e5f0bb7b86bf8956",
+        "marker": "module.exports"
+      },
+      "relation": "ace-snippet-template-literal"
     }
   ],
   "worker_review": {

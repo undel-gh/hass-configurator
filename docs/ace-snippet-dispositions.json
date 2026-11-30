@@ -1091,7 +1091,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "proposed_disposition": "retain-review-open",
-      "remaining_review": "PR #3144 documents self-authored schema support and rename; 5/5 raw payload exact to current. Historical Ace BSD declaration; no explicit contribution grant/CLA receipt found. External input review remains bounded/open.",
+      "remaining_review": "R5.5a: PR #3144, same author, five triggers unchanged through merge/current; BSD in contributor fork, co-contributed mode headers, historical CLA policy and post-February-2017 GitHub default-license context. No public CLA receipt or separate grant found. Recommend retain unchanged under parent Ace BSD, pending independent rights review and maintainer disposition; no external input identified.",
       "exclusion_reason": null
     },
     {
@@ -2479,7 +2479,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "proposed_disposition": "retain-review-open",
-      "remaining_review": "PR #4614 includes explicit use/modify/copy/redistribute grant; same contributor added 5 then finalized 11 triggers. Final raw exact to current. Candidate retain with parent Ace BSD; external input/independent review remains open.",
+      "remaining_review": "R5.5a: PR #4614 explicit grant covers same-author 11-trigger final contribution; accepted merge raw exact to current. Old Ace CLA policy removed before merge. Recommend retain unchanged under parent Ace BSD; no external input identified; independent rights review and maintainer disposition pending.",
       "exclusion_reason": null
     },
     {
