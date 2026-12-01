@@ -566,6 +566,151 @@ def katzenmilch_research(source, fetch, source_file):
                             "PNG history establishes Ace addition, not independent graphic rights clearance."]}
 
 
+
+def merbivore_research(source, fetch, source_file):
+    """Pin original, derived and comparison witnesses, not a rights grant."""
+    collection = "5f55dce00d448310305538795424ad352258ef47"
+    author_rev = "d0bf68845043230e2e3623fd397b6393822ad03a"
+    rails, rails_pin = reference("ryanb/textmate-themes", author_rev, "railscasts.tmTheme",
+                                "1d21e5b0bdc028bb24719ab9901265bf1eb629be", fetch)
+    _, license_pin = reference("ryanb/textmate-themes", author_rev, "LICENSE",
+                               "6b518349cf25dad2dc9d4dc11df80988d6547d08", fetch)
+    mirror, mirror_pin = reference("filmgirl/TextMate-Themes", collection, "Railscasts.tmTheme",
+                                   "e5c92726f028162a2a8a953ca3739595bb54c9dd", fetch)
+    rows = {}
+    originals = {}
+    current_pngs = {}
+    pins = (
+        ("merbivore", "Merbivore.tmTheme", "ce8e56e3ad9d0906bbf9c1987140dc22dc66cf96",
+         "41afeb81f5d65e901ce3bfab8819e6e2649daa12", "0843474c72471d967bfecd78e4fd56226386d867",
+         "e0ab764b9e9bfa66e59dc7b374e53303a24a27e6", "7d25560322a31d655b61166d3919844effdcb3e6",
+         "e31a8b2f799907b9083ce6d28b71897bc96fbf2a", "4ee7fa731998150af1d3c0d2187100b9336439b1",
+         "0f9c89a79698f833af45ad5135aefa8c606291e6", "0178e9d61829deb7b19b9842a7a99d887aafb98b",
+         "2dba7da1391627c4a55f654bd4906851ad2f6ad3",
+         24, 21, "#161616", "#ad2ea4", "#fc6f09", "#58c554", "#8dff0a", "#990000", "#519f50", "#454545"),
+        ("merbivore_soft", "Merbivore Soft.tmTheme", "0a4c97cea018e77e834e22c4e749cb9126274038",
+         "60c4cc94d138e03dbdd26fe4efc78ef5da00e287", "672278bb260403d31989b02ff956f05ea8ea6669",
+         "c9e407f23cd202b02ea10ad69b4883cc0bb905c3", "6ab63324eb992ed873f8d48acd54401a80e693df",
+         "bd198362a301f471de6b4799c37b0b772321beff", "55e401b1d76c891a4de37734d2342835841965d8",
+         "038273cb824219b5eff1a9107eb1ff9c3b1feacf", "aaa93787310d60e225d530c1cb972d3d289f83dd",
+         "14acf11e779e9c90067206b5f2f6fb35d2b91345",
+         26, 22, "#1c1c1c", "#ac4bb8", "#fc803a", "#7fc578", "#8ec65f", "#fe3838", "#b3e5b4", "#494949"),
+    )
+    png = rb"data:image/png;base64,([A-Za-z0-9+/=]+)"
+    for (name, filename, original_blob, current_blob, inline_blob, presplit_blob, split_blob,
+         gmate_blob, first_png_blob, new_png_blob, active_png_blob, css_blob,
+         current_count, unchanged, background, comment, keyword, numeric, string,
+         invalid, escape, selection) in pins:
+        original, collection_pin = reference("filmgirl/TextMate-Themes", collection, filename,
+                                              original_blob, fetch)
+        imported, import_pin = reference("ajaxorg/ace", "2eea795ed9d70a8126c6527621b00040d32d32f4",
+                                         "lib/ace/theme/textmate/" + filename, original_blob, fetch)
+        moved, moved_pin = reference("ajaxorg/ace", "abd7a158583ae06fa95d14716977f119d8b89d15",
+                                     "tool/tmthemes/" + filename, original_blob, fetch)
+        updated, updated_pin = reference("ajaxorg/ace", "9ef05262f4d93cc37a0b27d1d1cbdd2324fb4eea",
+                                         "tool/tmthemes/" + filename, current_blob, fetch)
+        current, actual = source_file(source, "tool/tmthemes/" + filename)
+        if not (original == imported == moved) or actual != current_blob or updated != current:
+            raise ValueError("Merbivore exact input identity changed: " + name)
+        originals[name] = original
+        relation = compare_theme_scope_rows(original, current)
+        if (relation["target_rows"] != 23 or relation["predecessor_rows"] != current_count
+                or len(relation["common_scopes"]) != 23
+                or len(relation["equal_settings"]) != unchanged):
+            raise ValueError("Merbivore input evolution changed: " + name)
+        rails_relation = compare_theme_scope_rows(original, rails)
+        expected_equal = ["invalid", "constant.character.escaped, constant.character.escape, string source, string source.ruby",
+                          "markup.inserted", "markup.deleted",
+                          "meta.diff.header, meta.separator.diff, meta.diff.index, meta.diff.range"] if name == "merbivore" else []
+        if (rails_relation["predecessor_rows"] != 29 or len(rails_relation["common_scopes"]) != 20
+                or len(rails_relation["common_names_equal"]) != 20
+                or not rails_relation["common_order_equal"] or rails_relation["equal_settings"] != expected_equal):
+            raise ValueError("Merbivore Railscasts witness relation changed: " + name)
+        # 2009 generated GtkSourceView witness: seven specific attributes,
+        # not a grant for the TextMate originals or evidence Ace used this port.
+        gmate, gmate_pin = reference("gmate/gmate", "7800175a9f685f92ea9e6a834fb2293968b6863d",
+                                     "styles/" + filename.replace(".tmTheme", ".xml"), gmate_blob, fetch)
+        style_attrs = {}
+        for match in re.finditer(rb'<style\s+name="([^"]+)"([^>]*?)/>', gmate):
+            style_attrs[match[1].decode()] = dict(
+                (k.decode(), v.decode().lower()) for k, v in
+                re.findall(rb'(\w+)="([^"]*)"', match[2]))
+        witness = (("text", "background", background), ("text", "foreground", "#e6e1dc"),
+                   ("cursor", "foreground", "#ffffff"), ("current-line", "background", "#333435"),
+                   ("def:comment", "foreground", comment), ("def:keyword", "foreground", keyword),
+                   ("def:string", "foreground", string), ("def:decimal", "foreground", numeric))
+        for selector, attr, value in witness:
+            if style_attrs.get(selector, {}).get(attr) != value:
+                raise ValueError("Merbivore early GMate witness changed: " + name)
+        inline, inline_pin = reference("ajaxorg/ace", "1c6de6babe4b8e031feab04dbda818384b978d3d",
+                                        "lib/ace/theme/" + name + ".js", inline_blob, fetch)
+        header, _ = historic_header(inline, b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+        if b"Michael Schwartz" not in header:
+            raise ValueError("Merbivore original contributor missing: " + name)
+        pre, pre_pin = reference("ajaxorg/ace", "0e6bf2bd822015eeaa26d9133c2de199c59fbfdf",
+                                 "lib/ace/theme/" + name + ".js", presplit_blob, fetch)
+        pre_header, pre_body = historic_header(pre, b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+        split, split_pin = reference("ajaxorg/ace", "8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+                                     "lib/ace/theme/" + name + ".css", split_blob, fetch)
+        if b"Fabian Jakobs" not in pre_header or split_css_source(pre_body) != split:
+            raise ValueError("Merbivore historical CSS transfer changed: " + name)
+        first_png, first_png_pin = reference("ajaxorg/ace", "4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9",
+                                             "lib/ace/theme/" + name + ".css", first_png_blob, fetch)
+        new_png, new_png_pin = reference("ajaxorg/ace", "0c1a22b3db602536878724f2a66963192f248ec7",
+                                         "lib/ace/theme/" + name + ".css", new_png_blob, fetch)
+        active_png, active_png_pin = reference("ajaxorg/ace", "f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+                                               "src/theme/" + name + ".css.js", active_png_blob, fetch)
+        changed_active, changed_active_pin = reference("ajaxorg/ace", "7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a",
+                                                       "src/theme/" + name + ".css.js", css_blob, fetch)
+        css, css_actual = source_file(source, "src/theme/" + name + "-css.js")
+        if css_actual != css_blob or css != changed_active:
+            raise ValueError("Merbivore current CSS identity changed: " + name)
+        a, b, c, d = [re.findall(png, raw) for raw in (first_png, new_png, active_png, css)]
+        if (re.findall(png, inline) or re.findall(png, split)
+                or [len(x) for x in (a, b, c, d)] != [1, 1, 2, 2]
+                or a[0] == b[0] or b[0] != c[0] or c[0] != d[0] or c[1] == d[1]):
+            raise ValueError("Merbivore embedded PNG history changed: " + name)
+        current_pngs[name] = d
+        # Match specific current CSS selectors, not just free-floating colors.
+        css_lower = css.decode("utf-8").lower()
+        invalid_rule = re.search(r"\.ace_invalid(?:,\s*[^{}]+)?\s*\{([^}]+)\}", css_lower)
+        escape_rules = re.findall(r"\.ace_constant\.ace_character\.ace_escape\s*\{([^}]+)\}", css_lower)
+        if (not invalid_rule or "color: #ffffff" not in invalid_rule[1]
+                or "background-color: " + invalid not in invalid_rule[1]
+                or not any("color: " + escape in rule for rule in escape_rules)):
+            raise ValueError("Merbivore current retained rules changed: " + name)
+        for value in (background, comment, keyword, numeric, string, selection, "#e6e1dc",
+                      "#ffffff", "#404040", "#333435"):
+            if value not in css_lower:
+                raise ValueError("Merbivore retained palette value missing: " + name)
+        rows[name] = {"collection": collection_pin, "first_ace_input": import_pin, "moved_input": moved_pin,
+                      "updated_input": updated_pin, "current_input": verify_blob(current, current_blob),
+                      "input_evolution": relation, "railscasts_comparison": rails_relation,
+                      "collection_railscasts_comparison": compare_theme_scope_rows(original, mirror),
+                      "gmate_2009": gmate_pin, "gmate_matching_attributes": len(witness),
+                      "original_inline": inline_pin, "before_css_split": pre_pin,
+                      "split_css": split_pin, "css_source_transfer_exact": True,
+                      "first_indent_png": first_png_pin, "replacement_indent_png": new_png_pin,
+                      "active_indent_png": active_png_pin, "replacement_active_png": changed_active_pin,
+                      "current_css": verify_blob(css, css_blob), "png_count": len(d),
+                      "license_status": "review-open"}
+    family = compare_theme_scope_rows(originals["merbivore"], originals["merbivore_soft"])
+    if (family["target_rows"] != 23 or family["predecessor_rows"] != 23
+            or len(family["common_scopes"]) != 23 or len(family["common_names_equal"]) != 23
+            or not family["common_order_equal"] or len(family["equal_settings"]) != 6):
+        raise ValueError("Merbivore family relation changed")
+    if (current_pngs["merbivore"][0] == current_pngs["merbivore_soft"][0]
+            or current_pngs["merbivore"][1] != current_pngs["merbivore_soft"][1]):
+        raise ValueError("Merbivore family PNG relation changed")
+    return {"themes": rows, "family": family, "railscasts": rails_pin,
+            "railscasts_mit_reference": license_pin, "railscasts_collection": mirror_pin,
+            "railscasts_collection_relation": compare_theme_scope_rows(mirror, rails),
+            "limitations": ["Railscasts is a strongly related source-family witness, not established exact intermediate input.",
+                            "GMate port terms do not grant rights to original TextMate files.",
+                            "Historical Ace tri-license and BSD wrapper do not establish contributor authority or executed relicensing consent.",
+                            "Review-only MIT notice is not a new library or license assignment for Merbivore."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -929,6 +1074,7 @@ def research(source, work, fetch, source_file):
             "grouped_textmate": grouped_textmate(source, fetch, source_file),
             "clouds_idlefingers": clouds_idlefingers_research(source, fetch, source_file),
             "katzenmilch": katzenmilch_research(source, fetch, source_file),
+            "merbivore": merbivore_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),

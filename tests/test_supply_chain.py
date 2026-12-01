@@ -809,6 +809,27 @@ class SupplyChainTests(unittest.TestCase):
                              for q in scan_queries(inv, [])))
 
 
+
+    def test_merbivore_railscasts_review_reference_is_not_a_library(self):
+        inv, vendor = source_inventory()
+        record = next(c for c in inv["embedded"]["components"]
+                      if c["id"] == "ace-merbivore-railscasts-lineage-review")
+        path = "third_party/licenses/embedded/railscasts-mit-reference.txt"
+        self.assertEqual((record["kind"], record["status"], record["license"],
+                          record["version"], record["ecosystem"]),
+                         ("review", "partial", None, None, None))
+        self.assertEqual(record["notices"], [path])
+        self.assertEqual(record["locations"], [
+            {"file": "vendor/ace/theme-merbivore.js", "marker": "ace/theme/merbivore"},
+            {"file": "vendor/ace/theme-merbivore_soft.js", "marker": "ace/theme/merbivore_soft"}])
+        raw = read_file(PACKAGE, path)
+        self.assertEqual(git_blob_sha1(raw), "6b518349cf25dad2dc9d4dc11df80988d6547d08")
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         "88ace283fc2c29172e5d2b49b35a91e2194588cb0a0f7a6c985a9640896004bc")
+        self.assertEqual(inv["embedded"]["notices"][path]["kind"], "whole-file")
+        self.assertFalse(any(c["bom-ref"] == "embedded:" + record["id"]
+                             for c in sbom(inv, vendor)["components"]))
+
     def test_historical_textmate_family_review_only_locations(self):
         embedded = json.loads(read_file(PACKAGE, EMBEDDED))
         record = next(c for c in embedded["components"]

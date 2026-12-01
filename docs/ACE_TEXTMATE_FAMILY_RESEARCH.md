@@ -306,3 +306,7 @@ new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
 ## R5.6e.2c — Katzenmilch
 
 [Detailed research](ACE_KATZENMILCH_RESEARCH.md): exact author/2014 Ace/current input; all 27 Bubububububad and all 23 Coal Graal scope identifiers and names retain relative order, but only the invalid settings dictionary matches fully. The invalid palette pair and selection RGB survive in Ace CSS. Text Ex Machina and two historical Monokai witnesses have no identical complete settings dictionary. Two indent guide PNGs added separately by Ace in 2022. Original author and predecessor grants remain open; retained/elevated, no new outreach or exclusion.
+
+## R5.6e.2d — Merbivore family
+
+[Detailed research](ACE_MERBIVORE_RESEARCH.md): both themes existed by March 2009 (GMate generated ports); Schwartz added both Ace implementations on 2011-03-02 and exact original plist on 2011-03-03. Historic tri-license and exact 2012 CSS extraction; later BSD wrapper. Strong ordered scope and retained-value relation to Ryan Bates original 2008 MIT Railscasts; preserve exact MIT text as review-only reference, not a library or new license assignment. Both retained/elevated; original author/grants, individual relicensing scope and independent review remain open.

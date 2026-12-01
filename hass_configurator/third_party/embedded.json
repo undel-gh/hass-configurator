@@ -4582,6 +4582,62 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "6b518349cf25dad2dc9d4dc11df80988d6547d08",
+          "marker": "Copyright (c) 2008 Ryan Bates",
+          "url": "https://github.com/ryanb/textmate-themes/blob/d0bf68845043230e2e3623fd397b6393822ad03a/LICENSE"
+        },
+        {
+          "git_blob": "1d21e5b0bdc028bb24719ab9901265bf1eb629be",
+          "marker": "FC05BACA-10E3-4636-82C5-758C2334DA9D",
+          "url": "https://github.com/ryanb/textmate-themes/blob/d0bf68845043230e2e3623fd397b6393822ad03a/railscasts.tmTheme"
+        },
+        {
+          "git_blob": "0843474c72471d967bfecd78e4fd56226386d867",
+          "marker": "Michael Schwartz",
+          "url": "https://github.com/ajaxorg/ace/blob/1c6de6babe4b8e031feab04dbda818384b978d3d/lib/ace/theme/merbivore.js"
+        },
+        {
+          "git_blob": "672278bb260403d31989b02ff956f05ea8ea6669",
+          "marker": "Michael Schwartz",
+          "url": "https://github.com/ajaxorg/ace/blob/1c6de6babe4b8e031feab04dbda818384b978d3d/lib/ace/theme/merbivore_soft.js"
+        },
+        {
+          "git_blob": "2dba7da1391627c4a55f654bd4906851ad2f6ad3",
+          "marker": "#519F50",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/merbivore-css.js"
+        },
+        {
+          "git_blob": "14acf11e779e9c90067206b5f2f6fb35d2b91345",
+          "marker": "#B3E5B4",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/merbivore_soft-css.js"
+        }
+      ],
+      "id": "ace-merbivore-railscasts-lineage-review",
+      "kind": "review",
+      "license": null,
+      "locations": [
+        {
+          "file": "vendor/ace/theme-merbivore.js",
+          "marker": "ace/theme/merbivore"
+        },
+        {
+          "file": "vendor/ace/theme-merbivore_soft.js",
+          "marker": "ace/theme/merbivore_soft"
+        }
+      ],
+      "name": "Railscasts historical source-family reference for Merbivore themes",
+      "note": "R5.6e.2d: original Ryan Bates 2008 MIT repository is strong structural comparison evidence (20 ordered common scope/name rows; five equal complete settings in historical Merbivore, zero in Soft). Retained invalid/escape and global palette relations documented. Exact intermediate input, original Merbivore/Soft author and grant, individual Ace port relicensing scope remain open. Preserve original MIT text as conservative source-family review reference only; not a new SBOM library, version, PURL or assignment of MIT to either complete theme. GMate 2009 generated ports establish earlier existence, not original grant. See docs/ACE_MERBIVORE_RESEARCH.md.",
+      "notices": [
+        "third_party/licenses/embedded/railscasts-mit-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -4988,6 +5044,12 @@
       "sha256": "b25f57aba6579ba5ad2b8df4f6a80530aaca3a398345c610124653ece346cd16",
       "source": "https://github.com/ngryman/raf.js/blob/369d243b8c93c9f60e03929d34d535b337233108/LICENSE-MIT",
       "source_blob": "a0f33ef42f7b8a6615e57b2b04c0a75329362e57"
+    },
+    "third_party/licenses/embedded/railscasts-mit-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "88ace283fc2c29172e5d2b49b35a91e2194588cb0a0f7a6c985a9640896004bc",
+      "source": "https://github.com/ryanb/textmate-themes/blob/d0bf68845043230e2e3623fd397b6393822ad03a/LICENSE",
+      "source_blob": "6b518349cf25dad2dc9d4dc11df80988d6547d08"
     },
     "third_party/licenses/embedded/redcar-vala-bundle-license.txt": {
       "kind": "whole-file",
