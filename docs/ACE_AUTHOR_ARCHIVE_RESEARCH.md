@@ -446,3 +446,57 @@ Ace input. No explicit grant in archive; original HTTP capture
 metadata not supplied. Separate syntax-addon consent does not
 cover color scheme. No raw files committed, no new component or
 license assignment; keep elevated review-open.
+
+## Creative Commons Deed custody addendum and independent replay (2026-12-01)
+
+Additional maintainer-supplied original (review-only; not distributed):
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Creative Commons Deed.mhtml | 157139 | 6162b145febee2c0464ce246b9c18b924f8519f0bc791d820182969580056f4d |
+
+[Deed capture](https://web.archive.org/web/20070701001228/http://creativecommons.org/licenses/by-nc-sa/1.0/nl/).
+Snapshot-Content-Location and primary text/html Content-Location both
+identify 20070701001228; MHTML Date 2026-12-01 19:16:06 UTC.
+Primary transfer-decoded HTML: 24645 bytes, SHA-256
+0358be93ce9196af321c69c16109b080688376e451a348721b75c622659b8e8a.
+Original bytes hashed and MIME parsed locally without active execution.
+Dutch deed identifies Naamsvermelding-NietCommercieel-GelijkDelen 1.0
+Nederland; attribution, noncommercial and same-license distribution of
+adaptations are stated. The deed is a human-readable summary, not the
+full legal code; it does not identify Monokai or the downloadable plist
+as a licensed work. It corroborates the nature of the previously
+recorded license signal, not its applicability, author authority or
+an alternative permissive grant. No license assignment to Monokai.
+Keep original MHTML privately; no archived payload or new license
+notice shipped.
+
+Additional supplied independent report on exact
+`5405dffa531693d9588f1e298717b0667870bd70` (R14): reviewer reports
+19/19 received files verified against archive metadata, 18/18
+previously documented SHA-256 pins matched, 155/155 content checks
+and 45/45 consistency checks passed. Reviewer independently replayed
+Monokai lineage and footer/deed evidence, Vibrant Ink ZIP/CRC and
+exact initial Ace input, Dawn, Slate/Cobalt and other archive
+comparisons. 26/27 external blob checks passed; the exception was
+a moved cobalt.css path on current master, retained color roles
+checked in vendor bytes. Do not equate this with a full replay of
+every external endpoint. Reviewer reports 253 pytest +1657 subtests
+with pinned npm archive and no skips. Scoped PASS, no P1–P3, one P4
+(unpinned deed), no merge or license clearance. This addendum
+addresses that P4 by pinning both original and decoded HTML; new
+exact-HEAD CI/review pending.
+
+The previously pinned Merb homepage image.webp (130878 bytes,
+SHA-256 0d7b117f2598f74fd6fd3161263df20ff08f001fe301f50c013b5bb4b90e956b)
+was not included in the reviewer transfer. Its independent content
+verification remains open; it is a homepage visual witness, not
+evidence of the old Wiki syntax scheme. Archive replay substantially
+addresses earlier custody gaps for the 19 received files, but the
+other reviewer's independent replay and screenshot remain outstanding.
+The report corroborates the deed target and historical article
+findings; it does not explicitly report a separate extraction of the
+article's exact href, so do not mark that specific check complete
+solely on this summary. No public archive URL, private contact data,
+raw originals, new outreach, exclusion or runtime change. All
+dispositions and release gates unchanged.
