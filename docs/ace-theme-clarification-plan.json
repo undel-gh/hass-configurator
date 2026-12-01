@@ -2,7 +2,7 @@
   "schema": 1,
   "baseline_commit": "b4e59c9d6acb091716fd9685fc49556f8484be21",
   "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
-  "status": "round-1-priority-outreach-started-review-open",
+  "status": "round-1-outreach-in-progress-review-open",
   "groups": [
     {
       "id": "standard-retain-review",
@@ -876,8 +876,8 @@
         "clouds_midnight"
       ],
       "route": "https://github.com/fredleblanc/Clouds/issues/2",
-      "status": "not-sent",
-      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link."
+      "status": "not-sent-alternative-channel-pending",
+      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. Maintainer reports low GitHub activity; existing 2014 issue remains a valid historical route, but no new request posted as of 2026-12-02. Alternative current contact not verified."
     },
     {
       "id": "idlefingers",
@@ -885,8 +885,8 @@
       "themes": [
         "idle_fingers"
       ],
-      "route": "https://github.com/idlefingers/idlefingers_textmate_theme",
-      "status": "not-sent",
+      "route": "https://github.com/idlefingers/idlefingers_textmate_theme/issues/1",
+      "status": "open-no-reply-2026-12-02",
       "question": "Damien Timewell: original 2008 input grant, Ace DOCTYPE-only import/added collab row, required attribution; repository issue route available, verify suitable channel."
     },
     {
@@ -916,8 +916,8 @@
       "themes": [
         "katzenmilch"
       ],
-      "route": "https://github.com/eibbors/Bubububububad",
-      "status": "not-sent",
+      "route": "https://github.com/eibbors/Bubububububad/issues/4",
+      "status": "open-no-reply-2026-12-02",
       "question": "Own Katzenmilch/Bubububububad contribution and inherited Coal Graal material, actual source/terms and attribution; distinguish inspiration from copying."
     },
     {
@@ -926,8 +926,8 @@
       "themes": [
         "iplastic"
       ],
-      "route": "https://github.com/ajaxorg/ace/pull/2421",
-      "status": "not-sent",
+      "route": "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
+      "status": "posted-no-new-reply-2026-12-02",
       "question": "2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC."
     },
     {
