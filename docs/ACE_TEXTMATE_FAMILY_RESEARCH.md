@@ -314,3 +314,7 @@ new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
 ## R5.6e.2e — Mono Industrial
 
 [Detailed research](ACE_MONO_INDUSTRIAL_RESEARCH.md): exact July 2010 collection and unchanged Ace input except one DOCTYPE identifier, 34 settings. Earliest dated witness GMate 2009-03-31; Notepad++ 2009 release preserves Nagao's 2008 MIT port header, not original grant. Fabian Jakobs Ace port 2010-10-25; four alpha roles survive, 17/21 RGB prefixes including RGB/RGBA triples, PNG history traced. Retain/elevated/review-open; original author and grant not established.
+
+## R5.6e.2f — Vibrant Ink
+
+[Detailed research](ACE_VIBRANT_INK_RESEARCH.md): original Justin Palmer attribution corroborated; 2006 Dupont consent pertains to JS syntax addon, not theme rights. Exact 2009 mirror except selection and 2010 collection except DOCTYPE; 34/37 original settings remain equal, Schwartz 2011 Ace port, exact CSS split and historical PNG transitions. Original publication bytes/terms and individual relicensing consent remain open; retained/elevated, no new outreach or port license assignment.

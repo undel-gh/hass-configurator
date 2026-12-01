@@ -1,0 +1,154 @@
+# R5.6e.2f — Vibrant Ink historical lineage and licensing research
+
+Baseline `2ff94e06bb06578009ad0488274a010387c4fc16`, 2026-12-01.
+Previous Mono Industrial workflows 46669269592 / 46669269526 /
+46669269573 all SUCCESS (metadata, not new ZIP inspection).
+Research and scoped credit only; no runtime, vendor, lock, manifest,
+exclusion, new license assignment or external contact.
+
+## Original publication and scope of contemporary permission
+
+Original author Justin Palmer independently credited by historical
+Vim and Notepad++ ports, and contemporary [Andrew Dupont TextMate
+discussion, 2006-05-12](https://lists.macromates.com/hyperkitty/list/textmate@lists.macromates.com/thread/SIGCB4DLT6PO3VT4U3FFZQ63RABYZPJW/?sort=date).
+The original article path encodes 2006-01-03:
+http://encytemedia.com/blog/articles/2006/01/03/textmate-vibrant-ink-theme-and-prototype-bundle
+and http://alternateidea.com/blog/articles/2006/01/03/textmate-vibrant-ink-theme-and-prototype-bundle.
+Both article URLs unavailable in this session. Wayback CDX queries for
+both returned access errors, not proof of no archive. No original
+article bytes, download, or original license retrieved.
+Dupont says Palmer gave his blessing to planned integration of part of
+the JavaScript syntax addon into the main JavaScript bundle. Positive
+contemporary, scope-specific consent evidence, not a permission from
+Palmer to redistribute the color scheme or derived CSS under BSD.
+Do not conflate bundle syntax rules with theme settings.
+
+[Jo Vermeulen Vim port](https://www.vim.org/scripts/script.php?script_id=1794)
+initial release 2007-02-05, based on John Lam's 2006 Vim port; version
+1.2 2007-07-30 added license information. Later 1.3 header declares
+public domain for that port, credits Palmer and Lam. It does not show
+Palmer dedicated the original to the public domain.
+[Yehuda Katz's 2007-05-26 mirror announcement](https://yehudakatz.com/2007/05/26/vibrant-ink-theme-for-textmate/)
+explains that the EncyteMedia restructuring made the original harder
+to find. Linked wp-content/uploads/VibrantInk.tmTheme returned HTTP 404;
+not recovered or compared. It corroborates contemporary distribution
+but is not a grant. Historical [2007 John Resig blog discussion](https://johnresig.com/blog/beautiful-programming-books/)
+also credits Palmer (comment by Eivind Uggedal).
+[Notepad++ 5.6.3, 2009-12-17](https://github.com/notepad-plus-plus/notepad-plus-plus/blob/56a236af40108b0c736797e4631ad513fb182110/PowerEditor/installer/themes/Vibrant%20Ink.xml)
+contains Tyler's port, dated 2007.11.16 in header, explicitly credits
+Palmer and links AlternateIdea. Declares the ambiguous wording "GNU
+Free License"; no specific SPDX identifier inferred. Its date is a
+header date, not independent proof of 2007 publication of this exact
+file. [GMate 2009-03-31](https://github.com/gmate/gmate/blob/7800175a9f685f92ea9e6a834fb2293968b6863d/styles/Vibrant%20Ink.xml)
+conversion by Alexandre da Silva declares GNU Library GPL v2 or later.
+Seven exact named attributes match original palette: editor background
+and foreground, cursor, comment, string, decimal (same value as
+original constant), keyword. Port-specific licenses not original
+authority or evidence of use of their converted implementations in Ace.
+Later MIT Pulsar/Atom and other ports likewise do not establish original
+terms. No new license notice for these separate ports.
+
+## Exact historical input relation
+
+All four plist variants have UUID 4B7A9AA6-C472-4460-BA48-199E2624956B.
+The [2009-07-31 mirror](https://github.com/pluton1/vibrant-ink-textmate/blob/0ef01203b304de02afdc610d16a8d3c964aa5965/VibrantInk.tmTheme)
+has one commit and no LICENSE in that tree. Its only difference from
+2011 Ace initial input is one selection value #3833E3E0 -> #35493CE0.
+[2010 collection](https://github.com/filmgirl/TextMate-Themes/blob/5f55dce00d448310305538795424ad352258ef47/Vibrant%20Ink.tmTheme)
+is identical to initial Ace input except one DOCTYPE public identifier
+(Apple vs Apple Computer). No other bytes differ in either comparison.
+These are independent witnesses, not proof of the exact acquisition path
+or recovery of the original 2006 author release. Neither grants original
+rights. Automatic exact one-edit checks reject additional changes.
+
+## Ace port and subsequent settings
+
+[2011-03-02 1c6de6ba](https://github.com/ajaxorg/ace/commit/1c6de6babe4b8e031feab04dbda818384b978d3d)
+adds Vibrant Ink, Merbivore and Merbivore Soft; header credits Michael
+Schwartz (mjschwart) under historic MPL 1.1/GPL 2.0+/LGPL 2.1+.
+[2011-03-03 2eea795e](https://github.com/ajaxorg/ace/commit/2eea795ed9d70a8126c6527621b00040d32d32f4)
+adds original TextMate files; 2011-03-07 abd7a158 moves identical input
+to tool/tmthemes. Existing directory permission (08f1380...) and
+later root BSD are positive upstream declarations, not proof of
+Palmer's grant or individual Schwartz relicensing consent.
+[2011-12-13 9ef05262](https://github.com/ajaxorg/ace/commit/9ef05262f4d93cc37a0b27d1d1cbdd2324fb4eea)
+updates input to exact current blob. 37 initial settings rows, 38
+current, 35 common scope identifiers, 34 equal complete settings.
+Global changes: background #000000 -> #0F0F0F; lineHighlight #333300 ->
+#333333; selection #35493CE0 -> #6699CC. Original Ruby Number
+constant.numeric.ruby and ActiveRecord Function
+support.function.activerecord.rails removed; invalid/invalid.deprecated,
+constant.numeric, support.function added. Three revised globals
+already in Schwartz's initial CSS, before input update. Initial
+invalid #CCFF33/#000000, numeric #99CC99, support function #FFCC00
+likewise present in initial port; later plist includes them explicitly.
+Thus input update is not evidence that the earlier port used the
+unmodified original settings in every role.
+
+Six named roles survive from 2011 input to current CSS: keyword
+#FF6600, comment #9933CC, string #66FF00, constant #339999, regexp
+#44B4CC, attribute #99CC99. Function-name #FFCC00 also retained in
+current grouped selector. Current CSS is not independent of original
+palette, but no full converter replay, claim of copyrightability,
+or quantified protected expression.
+At 2012-05-03 pre-split JS (0e6bf2bd), historical header credits
+Fabian Jakobs rather than Schwartz; exact physical CSS extraction
+matches 2012-05-11 split at 8a3e7b0f. Existing BSD wrapper audit pins
+2012-09-06 28bd0496a30b9adbb47f1c8a68959623204e7b56.
+Header changes not proof of assignment or individual consent. No
+historical tri-license carried forward as a new active designation.
+
+## Historical and delivered pins
+
+| Evidence | Git blob |
+| --- | --- |
+| 2009 mirror | 1bc1b5fcd817144dcbf2b3e467101585d31db2d8 |
+| 2010 collection | c81a56f3f3aff7040bfbdbc6822c8df10e5a05bb |
+| 2011 initial/moved input | 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1 |
+| 2011 modified/current input | a1e5cf288b8fb82ef8a6d2182feef521d886aa4b |
+| GMate 2009 XML | 6bb203a6bd847e5736e0a1896dbff544433152bd |
+| Notepad++ 2009 XML | 610901d5ae23ffd81f9cd1e8aca99a324e91db32 |
+| Ace initial inline JS | a6bf79215c9d0036848680076f07ea4ea3066d73 |
+| Ace pre-split inline | 18c3ce2468789b206e61ed97ada4720dd7bb330d |
+| Ace split CSS | 9144a27568cc8d95d8d26e9f86ba4705710b6508 |
+| 2012 first indent CSS | 7aebc35c0ee20517cf250bf077e2c9bfe514e060 |
+| 2013 normal indent replacement | d0cd2582b8cfc4693bd63a58ba67497b61894874 |
+| 2022 active indent addition | da8c51af50ee7d9619898bf8122289c0140cc0d0 |
+| 2023 active indent replacement / current CSS | 87b296cb71029cb8ec6a134d2ad14fb76e0c8b96 |
+| Current delivered minified JS | 0930e2718f1e2f7025b7d70bf4907582058e68df |
+
+Initial 2011 inline and May 2012 split CSS contain zero PNGs.
+[4a8ead5c](https://github.com/ajaxorg/ace/commit/4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9)
+2012-07-15 adds normal indent; [0c1a22b3](https://github.com/ajaxorg/ace/commit/0c1a22b3db602536878724f2a66963192f248ec7)
+2013-05-28 replaces it with the current normal image.
+[f1f6517a](https://github.com/ajaxorg/ace/commit/f1f6517a30d6819d1c8ca045744cdeb2925ccf0a)
+2022-08-09 adds active indent; [7f0ed13e](https://github.com/ajaxorg/ace/commit/7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a)
+2023-03-02 replaces active indent with the same image as current
+Merbivore and Mono Industrial. Resulting CSS equals current source.
+No PNGs from original plist. Existing delivered ICC audit has zero ICC
+hits; no new remediation or independent graphics rights clearance.
+
+## Disposition and consolidated clarification
+
+Retain/elevated/retained-review-open. Conservative NOTICE credits
+original author Palmer and Ace port contributor Schwartz. No new
+component, license ID, version, PURL, OSV query or port license notice.
+Original Palmer historical contact route is corroborated by his
+[2007 Mephisto comment](https://mephistoblog.com/2007/3/22/is-mephisto-dead)
+and historical rubyosa AUTHORS; current ownership/deliverability not
+verified. Verify a current public professional contact before any
+outreach. Ask Palmer for original theme-specific permission and any
+required notice, including modifications and downstream redistribution
+of Ace CSS; distinguish from unrelated JS addon consent.
+Combine Schwartz questions with Merbivore family original acquisition
+and Ace port relicensing; if necessary ask Dupont/Katz about historical
+source/terms, not permission on Palmer's behalf. No contact sent.
+
+Research gate uses existing reference() quoting, no validator
+allowlist expansion. Pinned exact early inputs, scope evolution,
+port witnesses, CSS extraction, named retained roles and PNG boundaries.
+Negative test rejects extra changes to either historic witness.
+Full local suite not run; new CI and independent review pending.
+Original web archives and forks not exhaustively examined; historical
+author publication inaccessible. PR #36/#32 Draft/HOLD,
+issues #9/#24/#33/#34/#35/#37 remain open.

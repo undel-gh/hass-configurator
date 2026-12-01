@@ -846,6 +846,149 @@ def mono_industrial_research(source, fetch, source_file):
                             "Historical source identity and later Ace licensing are not original-rights clearance."]}
 
 
+
+def vibrant_ink_input_relation(initial, mirror, collection):
+    """The two independent early witnesses differ by exactly one edit each."""
+    old_selection, new_selection = b"#3833E3E0", b"#35493CE0"
+    old_doctype = b"-//Apple//DTD PLIST 1.0//EN"
+    new_doctype = b"-//Apple Computer//DTD PLIST 1.0//EN"
+    if (mirror.count(old_selection) != 1
+            or mirror.replace(old_selection, new_selection, 1) != initial):
+        raise ValueError("Vibrant Ink mirror differs beyond selection")
+    if (collection.count(old_doctype) != 1
+            or collection.replace(old_doctype, new_doctype, 1) != initial):
+        raise ValueError("Vibrant Ink collection differs beyond DOCTYPE")
+    return {"mirror_exact_except": "selection", "collection_exact_except": "DOCTYPE",
+            "mirror_plist": compare_plist(mirror, initial),
+            "collection_plist": compare_plist(collection, initial)}
+
+
+def vibrant_ink_research(source, fetch, source_file):
+    filename = "Vibrant Ink.tmTheme"
+    original_blob = "67d774a6bf8369d6810a2fcdd7543568e5a5f0f1"
+    initial, initial_pin = reference("ajaxorg/ace", "2eea795ed9d70a8126c6527621b00040d32d32f4",
+                                    "lib/ace/theme/textmate/" + filename, original_blob, fetch)
+    moved, moved_pin = reference("ajaxorg/ace", "abd7a158583ae06fa95d14716977f119d8b89d15",
+                                "tool/tmthemes/" + filename, original_blob, fetch)
+    mirror, mirror_pin = reference("pluton1/vibrant-ink-textmate", "0ef01203b304de02afdc610d16a8d3c964aa5965",
+                                  "VibrantInk.tmTheme", "1bc1b5fcd817144dcbf2b3e467101585d31db2d8", fetch)
+    collection, collection_pin = reference("filmgirl/TextMate-Themes", "5f55dce00d448310305538795424ad352258ef47",
+                                          filename, "c81a56f3f3aff7040bfbdbc6822c8df10e5a05bb", fetch)
+    current_blob = "a1e5cf288b8fb82ef8a6d2182feef521d886aa4b"
+    updated, updated_pin = reference("ajaxorg/ace", "9ef05262f4d93cc37a0b27d1d1cbdd2324fb4eea",
+                                     "tool/tmthemes/" + filename, current_blob, fetch)
+    current, actual = source_file(source, "tool/tmthemes/" + filename)
+    if initial != moved or updated != current or actual != current_blob:
+        raise ValueError("Vibrant Ink input identity changed")
+    for raw in (initial, mirror, collection, current):
+        if plistlib.loads(raw)["uuid"] != "4B7A9AA6-C472-4460-BA48-199E2624956B":
+            raise ValueError("Vibrant Ink UUID changed")
+    relation = vibrant_ink_input_relation(initial, mirror, collection)
+    evolution = compare_theme_scope_rows(initial, current)
+    old, new = theme_scope_rows(initial), theme_scope_rows(current)
+    removed = sorted(old.keys() - new.keys())
+    added = sorted(new.keys() - old.keys())
+    if (evolution["target_rows"] != 37 or evolution["predecessor_rows"] != 38
+            or len(evolution["common_scopes"]) != 35 or len(evolution["equal_settings"]) != 34
+            or removed != ["constant.numeric.ruby", "support.function.activerecord.rails"]
+            or added != ["constant.numeric", "invalid, invalid.deprecated", "support.function"]):
+        raise ValueError("Vibrant Ink scope evolution changed")
+    old_global, new_global = old["<global>"]["settings"], new["<global>"]["settings"]
+    global_changes = {key: [old_global[key], new_global[key]] for key in old_global
+                      if old_global[key] != new_global.get(key)}
+    if global_changes != {"background": ["#000000", "#0f0f0f"],
+                          "selection": ["#35493ce0", "#6699cc"],
+                          "lineHighlight": ["#333300", "#333333"]}:
+        raise ValueError("Vibrant Ink global palette changes differ")
+    # Earlier independently converted ports are corroboration, not Ace inputs.
+    gmate, gmate_pin = reference("gmate/gmate", "7800175a9f685f92ea9e6a834fb2293968b6863d",
+                                 "styles/Vibrant Ink.xml", "6bb203a6bd847e5736e0a1896dbff544433152bd", fetch)
+    npp, npp_pin = reference("notepad-plus-plus/notepad-plus-plus", "56a236af40108b0c736797e4631ad513fb182110",
+                             "PowerEditor/installer/themes/Vibrant Ink.xml",
+                             "610901d5ae23ffd81f9cd1e8aca99a324e91db32", fetch)
+    if (b"tm2gtksw2(Alexandre da Silva)" not in gmate or b"GNU Library General Public" not in gmate
+            or b"by Justin Palmer" not in npp or b"2007.11.16" not in npp
+            or b"GNU Free License" not in npp):
+        raise ValueError("Vibrant Ink historical port notice changed")
+    styles = {}
+    for match in re.finditer(rb'<style\s+name="([^"]+)"([^>]*?)/>', gmate):
+        styles[match[1].decode()] = {k.decode(): v.decode().lower()
+                                     for k, v in re.findall(rb'(\w+)="([^"]*)"', match[2])}
+    witnesses = (("text", "background", "#000000"), ("text", "foreground", "#ffffff"),
+                 ("cursor", "foreground", "#ffffff"), ("def:comment", "foreground", "#9933cc"),
+                 ("def:keyword", "foreground", "#ff6600"), ("def:string", "foreground", "#66ff00"),
+                 ("def:decimal", "foreground", "#339999"))
+    for selector, attr, value in witnesses:
+        if styles.get(selector, {}).get(attr) != value:
+            raise ValueError("Vibrant Ink GMate witness changed")
+    def ace_pin(rev, path, blob):
+        return reference("ajaxorg/ace", rev, path, blob, fetch)
+    inline, inline_pin = ace_pin("1c6de6babe4b8e031feab04dbda818384b978d3d",
+                                "lib/ace/theme/vibrant_ink.js", "a6bf79215c9d0036848680076f07ea4ea3066d73")
+    header, _ = historic_header(inline, b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+    if b"Michael Schwartz" not in header:
+        raise ValueError("Vibrant Ink original contributor missing")
+    pre, pre_pin = ace_pin("0e6bf2bd822015eeaa26d9133c2de199c59fbfdf",
+                           "lib/ace/theme/vibrant_ink.js", "18c3ce2468789b206e61ed97ada4720dd7bb330d")
+    pre_header, pre_body = historic_header(pre, b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+    split, split_pin = ace_pin("8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+                              "lib/ace/theme/vibrant_ink.css", "9144a27568cc8d95d8d26e9f86ba4705710b6508")
+    if b"Fabian Jakobs" not in pre_header or split_css_source(pre_body) != split:
+        raise ValueError("Vibrant Ink historical CSS transfer changed")
+    first, first_pin = ace_pin("4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9",
+                              "lib/ace/theme/vibrant_ink.css", "7aebc35c0ee20517cf250bf077e2c9bfe514e060")
+    normal, normal_pin = ace_pin("0c1a22b3db602536878724f2a66963192f248ec7",
+                                "lib/ace/theme/vibrant_ink.css", "d0cd2582b8cfc4693bd63a58ba67497b61894874")
+    active, active_pin = ace_pin("f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+                                "src/theme/vibrant_ink.css.js", "da8c51af50ee7d9619898bf8122289c0140cc0d0")
+    changed, changed_pin = ace_pin("7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a",
+                                  "src/theme/vibrant_ink.css.js", "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96")
+    css, css_blob = source_file(source, "src/theme/vibrant_ink-css.js")
+    if css != changed or css_blob != changed_pin["git_blob"]:
+        raise ValueError("Vibrant Ink current CSS identity changed")
+    png = rb"data:image/png;base64,([A-Za-z0-9+/=]+)"
+    a, b, c, d = [re.findall(png, raw) for raw in (first, normal, active, css)]
+    if (re.findall(png, inline) or re.findall(png, split)
+            or [len(x) for x in (a, b, c, d)] != [1, 1, 2, 2]
+            or a[0] == b[0] or b[0] != c[0] or c[0] != d[0] or c[1] == d[1]):
+        raise ValueError("Vibrant Ink embedded PNG history changed")
+    # Retained named roles, not just free-floating palette values.
+    retained = (("keyword", "#ff6600", "ace_keyword"),
+                ("comment", "#9933cc", "ace_comment"),
+                ("string", "#66ff00", "ace_string"),
+                ("constant", "#339999", "ace_constant"),
+                ("string.regexp", "#44b4cc", "ace_string.ace_regexp"),
+                ("entity.other.attribute-name", "#99cc99", "ace_entity.ace_other.ace_attribute-name"))
+    for scope, value, selector in retained:
+        if old[scope]["settings"].get("foreground") != value:
+            raise ValueError("Vibrant Ink original retained value changed: " + scope)
+        rules = re.findall(rb"([^{}]+)\{([^{}]+)\}", css.lower())
+        if not any(("." + selector).encode() in selectors
+                   and re.search(rb"(?<![\w-])color:\s*" + value.encode() + rb"(?:\s|;|$)", body)
+                   for selectors, body in rules):
+            raise ValueError("Vibrant Ink CSS retained role changed: " + selector)
+    # Ace port used the revised globals before the plist was updated.
+    for raw in (inline, css):
+        for value in (b"#0f0f0f", b"#6699cc", b"#333333"):
+            if value not in raw.lower():
+                raise ValueError("Vibrant Ink revised global palette missing")
+    return {"initial_input": initial_pin, "moved_input": moved_pin, "mirror_2009": mirror_pin,
+            "collection_2010": collection_pin, "input_relation": relation, "updated_input": updated_pin,
+            "current_input": verify_blob(current, current_blob), "input_evolution": evolution,
+            "removed_scopes": removed, "added_scopes": added, "global_changes": global_changes,
+            "gmate_2009": gmate_pin, "gmate_matching_attributes": len(witnesses), "notepadpp_2009": npp_pin,
+            "original_inline": inline_pin, "before_css_split": pre_pin, "split_css": split_pin,
+            "css_source_transfer_exact": True, "first_indent_png": first_pin,
+            "replacement_indent_png": normal_pin, "first_active_png": active_pin,
+            "replacement_active_png": changed_pin, "current_css": verify_blob(css, css_blob),
+            "png_count": len(d), "retained_color_roles": [r[0] for r in retained],
+            "license_status": "review-open",
+            "limitations": ["Original author-attributed publication bytes and theme grant not recovered.",
+                            "Historical consent for a JavaScript syntax addon does not cover the color theme.",
+                            "Early port declarations are not original-source grants or evidence of Ace importing port code.",
+                            "Pinned source and palette relations are not legal clearance."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -1211,6 +1354,7 @@ def research(source, work, fetch, source_file):
             "katzenmilch": katzenmilch_research(source, fetch, source_file),
             "merbivore": merbivore_research(source, fetch, source_file),
             "mono_industrial": mono_industrial_research(source, fetch, source_file),
+            "vibrant_ink": vibrant_ink_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),

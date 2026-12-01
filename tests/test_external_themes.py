@@ -3,7 +3,7 @@ import plistlib
 import unittest
 from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions, idlefingers_input_relation
 from scripts.audit_supply_chain import git_blob_sha1
-from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows, mono_industrial_input_relation
+from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows, mono_industrial_input_relation, vibrant_ink_input_relation
 
 
 class ExternalThemeTests(unittest.TestCase):
@@ -236,3 +236,19 @@ class ExternalThemeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "parsed input"):
             mono_industrial_input_relation(
                 short.replace(b"-//Apple//DTD", b"-//Apple Computer//DTD"), short)
+
+
+    def test_vibrant_ink_exact_mirror_relations_reject_other_changes(self):
+        collection = plistlib.dumps({"settings": [{"settings": {"selection": "#35493CE0"}}]})
+        initial = collection.replace(b"-//Apple//DTD", b"-//Apple Computer//DTD")
+        mirror = initial.replace(b"#35493CE0", b"#3833E3E0")
+        result = vibrant_ink_input_relation(initial, mirror, collection)
+        self.assertFalse(result["mirror_plist"]["parsed_equal"])
+        self.assertTrue(result["collection_plist"]["parsed_equal"])
+        self.assertFalse(result["collection_plist"]["raw_equal"])
+        for changed in (mirror + b"\n", initial, mirror.replace(b"#3833E3E0", b"#3833E3E1")):
+            with self.assertRaisesRegex(ValueError, "beyond selection"):
+                vibrant_ink_input_relation(initial, changed, collection)
+        for changed in (collection + b"\n", initial, collection.replace(b"#35493CE0", b"#35493CE1")):
+            with self.assertRaisesRegex(ValueError, "beyond DOCTYPE"):
+                vibrant_ink_input_relation(initial, mirror, changed)

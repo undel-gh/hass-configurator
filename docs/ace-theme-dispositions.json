@@ -468,7 +468,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Justin Palmer attribution corroborated by historical ports, 2009/2010 mirrors same UUID, original grant not established; downstream port terms not original permission."
+      "remaining_review": "R5.6e.2f: Justin Palmer original 2006 attribution; contemporary Dupont consent refers to JS syntax addon only. 2009 mirror exact except selection, 2010 collection exact except DOCTYPE; 2011 Schwartz Ace port/import, 34/37 original settings unchanged in current input, exact CSS split and PNG history. Original theme grant and individual Ace relicensing open; no downstream port license assigned."
     },
     {
       "theme": "xcode",
