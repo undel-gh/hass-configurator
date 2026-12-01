@@ -420,6 +420,152 @@ def clouds_idlefingers_research(source, fetch, source_file):
                             "No original idleFingers grant established."]}
 
 
+
+def theme_scope_rows(raw):
+    """Bounded comparison of unique scope rows, preserving order and names.
+
+    Normalize hex letter case only; no color blending or scope splitting.
+    A scope label is not a copyright or license conclusion.
+    """
+    parsed = plistlib.loads(raw)
+    if not isinstance(parsed, dict) or not isinstance(parsed.get("settings"), list):
+        raise ValueError("Expected theme settings list")
+    result = {}
+    for index, row in enumerate(parsed["settings"]):
+        if not isinstance(row, dict) or not isinstance(row.get("settings"), dict):
+            raise ValueError("Expected theme scope settings")
+        scope = row.get("scope")
+        if index == 0 and scope is None:
+            scope = "<global>"
+        if not isinstance(scope, str) or not scope.strip():
+            raise ValueError("Expected nonempty theme scope")
+        scope = " ".join(scope.split())
+        if scope in result:
+            raise ValueError("Duplicate theme scope: " + scope)
+        settings = {key: value.lower() if isinstance(value, str)
+                    and re.fullmatch(r"#[0-9A-Fa-f]+", value) else value
+                    for key, value in row["settings"].items()}
+        result[scope] = {"name": row.get("name"), "settings": settings}
+    return result
+
+
+def compare_theme_scope_rows(target, predecessor):
+    a, b = theme_scope_rows(target), theme_scope_rows(predecessor)
+    common = [scope for scope in a if scope in b]
+    return {"target_rows": len(a), "predecessor_rows": len(b),
+            "common_scopes": common,
+            "common_order_equal": common == [scope for scope in b if scope in a],
+            "common_names_equal": [scope for scope in common
+                                   if a[scope]["name"] == b[scope]["name"]],
+            "equal_settings": [scope for scope in common
+                               if a[scope]["settings"] == b[scope]["settings"]],
+            "equal_hex_settings": [
+                {"scope": scope, "key": key, "value": value}
+                for scope in common for key, value in a[scope]["settings"].items()
+                if isinstance(value, str) and re.fullmatch(r"#[0-9a-f]+", value)
+                and value == b[scope]["settings"].get(key)]}
+
+
+def katzenmilch_research(source, fetch, source_file):
+    author_repo = "eibbors/Bubububububad"
+    author_rev = "20ba138d01d179f8ee1bfa97e9a4fe8b328d1a75"
+    blob = "3878ffe9c3b7911bc27d6cca60e24661bc496b03"
+    original, author = reference(author_repo, author_rev, "Katzenmilch.tmTheme", blob, fetch)
+    first, first_pin = reference(author_repo, "9eaa8a2459c8a90658f9640193b7a22d936b862a",
+                                "Katzenmilch.tmTheme", blob, fetch)
+    imported, import_pin = reference("ajaxorg/ace", "ab6aa3be5c59b2202a737f90b78c488b419a241d",
+                                    "tool/tmthemes/Katzenmilch.tmTheme", blob, fetch)
+    current, actual = source_file(source, "tool/tmthemes/Katzenmilch.tmTheme")
+    if actual != blob or not (original == first == imported == current):
+        raise ValueError("Katzenmilch exact input relation changed")
+    readme, readme_pin = reference(author_repo, author_rev, "README.md",
+                                  "859fd09f1358b7a9e90b8e6c8dc1aef04a2709f0", fetch)
+    for marker in (b"Text Ex Machina", b"Coal Graal", b"Monokai", b"Katzen-Milch"):
+        if marker not in readme:
+            raise ValueError("Katzenmilch README lineage marker missing")
+    pins = (
+        ("bubububububad", author_repo, author_rev, "Bubububububad.tmTheme",
+         "45572b337d1c35bf8b651b598dd9093b899a56da", 27, 27, ["invalid"]),
+        ("boneyfied", author_repo, author_rev, "Boneyfied.tmTheme",
+         "d5ed6036e9a516b64f54353dbc1be0d11329025c", 29, 27, ["invalid"]),
+        ("coal_graal", "baskerville/Coal-Graal.tmTheme", "4acaa1b729b83badadb74111bbf1af1d3d9a53cc",
+         "Coal Graal.tmTheme", "599f2e9aa4d62eb2f0f99aed493aef953f104ea5", 23, 23, ["invalid"]),
+        ("text_ex_machina", "filmgirl/TextMate-Themes", "5f55dce00d448310305538795424ad352258ef47",
+         "Text Ex Machina.tmTheme", "cf83e83a7c23877f62f4174e8b9f7bef3987dcd9", 22, 15, []),
+        ("monokai_2010", "ajaxorg/ace", "cba64d86be96864665b26e109603f021e1141e67",
+         "tool/tmthemes/Monokai.tmTheme", "fb01ff36d194c6d24a9d68ba6c32ea06e01c109e", 22, 15, []),
+        ("monokai_2013", "ajaxorg/ace", "4d88770435f1700b8de66630d97fef8b3d82b890",
+         "tool/tmthemes/Monokai.tmTheme", "c179cbe2f97509d5f1d96132641e50707c7b223f", 29, 15, []),
+    )
+    comparisons = {}
+    settings = {}
+    for name, repo, rev, path, digest, count, common, equal in pins:
+        raw, pin = reference(repo, rev, path, digest, fetch)
+        result = compare_theme_scope_rows(original, raw)
+        if (result["target_rows"] != 27 or result["predecessor_rows"] != count
+                or len(result["common_scopes"]) != common or result["equal_settings"] != equal):
+            raise ValueError("Katzenmilch comparison drift: " + name)
+        if name in {"bubububububad", "coal_graal"} and (
+                not result["common_order_equal"] or len(result["common_names_equal"]) != common):
+            raise ValueError("Katzenmilch ordered scope/name relation changed: " + name)
+        comparisons[name] = {"reference": pin, **result}
+        settings[name] = theme_scope_rows(raw)
+    target = theme_scope_rows(original)
+    expected_invalid = {"foreground": "#dfdfd5", "background": "#cc1b27"}
+    for rows in (target, settings["bubububububad"], settings["coal_graal"]):
+        if not all(rows["invalid"]["settings"].get(k) == v for k, v in expected_invalid.items()):
+            raise ValueError("Katzenmilch invalid palette relation changed")
+    selections = {name: rows["<global>"]["settings"]["selection"]
+                  for name, rows in (("katzenmilch", target),
+                                     ("bubububububad", settings["bubububububad"]),
+                                     ("coal_graal", settings["coal_graal"]))}
+    if selections != {"katzenmilch": "#6405d044", "bubububububad": "#6405d069",
+                      "coal_graal": "#6405d0"}:
+        raise ValueError("Katzenmilch selection relation changed")
+
+    rev = "4d88770435f1700b8de66630d97fef8b3d82b890"
+    initial_css, css_pin = reference("ajaxorg/ace", rev, "lib/ace/theme/katzenmilch.css",
+                                   "e2526b93e20ea1bcd9d8673928d62951a9bdb33c", fetch)
+    _, converter_pin = reference("ajaxorg/ace", rev, "tool/tmtheme.js",
+                                 "003748a36cf0b043f58fbc83f9e3a5f0ee68580c", fetch)
+    _, license_pin = reference("ajaxorg/ace", rev, "tool/tmthemes/LICENSE",
+                               "08f1380f3a9bce3135253bc69f5861dec3dcae17", fetch)
+    _, policy_pin = reference("ajaxorg/ace", rev, "CONTRIBUTING.md",
+                              "c44edcb03f4dad8762678dab9332749558798da3", fetch)
+    before, before_pin = reference("ajaxorg/ace", "17cce9b9f6b4d3dc7a99003e9a72f09e72ffe612",
+                                   "src/theme/katzenmilch.css.js",
+                                   "9f6660a878f57f6bc0cf429925d3ccfa61a59cae", fetch)
+    after, after_pin = reference("ajaxorg/ace", "f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+                                 "src/theme/katzenmilch.css.js",
+                                 "83322ad4dcd62c621613096595473e29ccf27963", fetch)
+    css, css_blob = source_file(source, "src/theme/katzenmilch-css.js")
+    if css_blob != after_pin["git_blob"] or css != after:
+        raise ValueError("Katzenmilch current CSS identity changed")
+    for raw in (initial_css, css):
+        match = re.search(rb"\.ace-katzenmilch \.ace_invalid\s*\{([^}]+)\}", raw)
+        if not match or not all(v in match[1] for v in
+                                (b"color: #DFDFD5", b"rbackground-color: #CC1B27")):
+            raise ValueError("Katzenmilch retained invalid selector changed")
+        if b"rgba(100, 5, 208, 0.27)" not in raw:
+            raise ValueError("Katzenmilch retained selection value changed")
+    png = rb"data:image/png;base64,([A-Za-z0-9+/=]+)"
+    if re.findall(png, initial_css) or re.findall(png, before) or len(re.findall(png, after)) != 2:
+        raise ValueError("Katzenmilch PNG lineage changed")
+    return {"original": author, "first_author": first_pin, "author_readme": readme_pin,
+            "imported": import_pin, "current_input": verify_blob(current, blob),
+            "comparisons": comparisons, "selection_colors": selections,
+            "retained_invalid_values": expected_invalid,
+            "initial_css": css_pin, "converter": converter_pin,
+            "directory_terms": license_pin, "contribution_policy": policy_pin,
+            "before_indent_guides": before_pin, "after_indent_guides": after_pin,
+            "current_css": verify_blob(css, css_blob), "png_occurrences_before": 0,
+            "png_occurrences_after": 2, "license_status": "review-open",
+            "limitations": ["Scope/name identity is structural evidence, not full settings identity or rights clearance.",
+                            "Monokai snapshots and Text Ex Machina collection are comparison witnesses, not established exact inputs.",
+                            "Ace directory terms and contribution policy do not prove upstream authority or signed CLA.",
+                            "PNG history establishes Ace addition, not independent graphic rights clearance."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -782,6 +928,7 @@ def research(source, work, fetch, source_file):
             "historical_textmate": historical_textmate(source, fetch, source_file),
             "grouped_textmate": grouped_textmate(source, fetch, source_file),
             "clouds_idlefingers": clouds_idlefingers_research(source, fetch, source_file),
+            "katzenmilch": katzenmilch_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),

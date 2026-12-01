@@ -296,3 +296,5 @@ Hewlett-Packard Company. The curated source removes only that iCCP chunk;
 exact historical identity and deterministic overlay are documented in
 docs/ACE_IPLASTIC_ICC_RESEARCH.md. Remaining theme and graphics rights,
 artifact verification and independent review remain open; no grant inferred.
+
+Katzenmilch: original theme by Eibbor Srednuas (https://github.com/eibbors/Bubububububad), a light adaptation of Bubububububad. Coal Graal by Bastien Dejean (https://github.com/baskerville/Coal-Graal.tmTheme) is a documented structural and palette predecessor; Text Ex Machina and Monokai are named influences. The retained invalid color pair and selection RGB are mapped in docs/ACE_KATZENMILCH_RESEARCH.md. This credit is not an assertion of a license grant, exact original editing sequence or rights clearance. Ace indent-guide PNGs were added separately in 2022; theme remains elevated review-open.

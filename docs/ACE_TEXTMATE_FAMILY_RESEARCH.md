@@ -302,3 +302,7 @@ new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
 ## R5.6e.2a — Follow-up on Clouds and idleFingers
 
 [Detailed research](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) supersedes the earlier lack of author permission evidence for Clouds: issue #2 records contextual consent for an Atom port, with suggested credit/link; no general grant or explicit Midnight scope. idleFingers July 2008 author input is identical to first Ace except XML DOCTYPE; current input adds only collab.user1. Reproducible checks added; all three retained/elevated. No new contact.
+
+## R5.6e.2c — Katzenmilch
+
+[Detailed research](ACE_KATZENMILCH_RESEARCH.md): exact author/2014 Ace/current input; all 27 Bubububububad and all 23 Coal Graal scope identifiers and names retain relative order, but only the invalid settings dictionary matches fully. The invalid palette pair and selection RGB survive in Ace CSS. Text Ex Machina and two historical Monokai witnesses have no identical complete settings dictionary. Two indent guide PNGs added separately by Ace in 2022. Original author and predecessor grants remain open; retained/elevated, no new outreach or exclusion.

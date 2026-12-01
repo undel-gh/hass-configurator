@@ -3,6 +3,7 @@ import plistlib
 import unittest
 from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions, idlefingers_input_relation
 from scripts.audit_supply_chain import git_blob_sha1
+from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows
 
 
 class ExternalThemeTests(unittest.TestCase):
@@ -194,3 +195,25 @@ class ExternalThemeTests(unittest.TestCase):
         matrix["rows"][2]["disposition"] = "cleared"
         with self.assertRaisesRegex(ValueError, "Unexpected theme disposition"):
             verify_theme_dispositions(matrix, inventory, history)
+
+
+    def test_theme_scope_comparison_distinguishes_order_names_and_settings(self):
+        def raw(rows):
+            return plistlib.dumps({"settings": rows})
+        global_row = {"settings": {"selection": "#6405D044"}}
+        a = {"scope": "x", "name": "X", "settings": {"foreground": "#aabbcc"}}
+        b = {"scope": "y", "name": "Y", "settings": {"foreground": "#123456"}}
+        target = raw([global_row, a, b])
+        peer = raw([{"settings": {"selection": "#6405d0"}},
+                    {"scope": "y", "name": "Different", "settings": {"foreground": "#123456"}},
+                    {"scope": "x", "name": "X", "settings": {"foreground": "#AABBCC"}}])
+        relation = compare_theme_scope_rows(target, peer)
+        self.assertEqual(relation["common_scopes"], ["<global>", "x", "y"])
+        self.assertFalse(relation["common_order_equal"])
+        self.assertEqual(relation["common_names_equal"], ["<global>", "x"])
+        self.assertEqual(relation["equal_settings"], ["x", "y"])
+        self.assertEqual(len(relation["equal_hex_settings"]), 2)
+        with self.assertRaisesRegex(ValueError, "Duplicate theme scope"):
+            theme_scope_rows(raw([global_row, a, a]))
+        with self.assertRaisesRegex(ValueError, "Expected theme scope settings"):
+            theme_scope_rows(raw([global_row, {"scope": "x"}]))
