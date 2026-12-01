@@ -875,9 +875,9 @@
         "clouds",
         "clouds_midnight"
       ],
-      "route": "https://github.com/fredleblanc/Clouds/issues/2",
+      "route": "https://dribbble.com/fred ; https://www.linkedin.com/in/fredleblanc ; fallback https://github.com/fredleblanc/Clouds/issues/2",
       "status": "not-sent-alternative-channel-pending",
-      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. Maintainer reports low GitHub activity; existing 2014 issue remains a valid historical route, but no new request posted as of 2026-12-02. Alternative current contact not verified."
+      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. Maintainer reports low GitHub activity; existing 2014 issue remains a valid historical route, but no new request posted as of 2026-12-02. Alternative current contact not verified. Public project-linked Dribbble and professional LinkedIn candidates found R5.6e.4a; actual access/delivery unverified. Keep alternate-channel-pending status until route selected. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
     },
     {
       "id": "idlefingers",
@@ -896,9 +896,9 @@
         "merbivore",
         "merbivore_soft"
       ],
-      "route": "https://github.com/mig/gedit-themes (identity witness; use appropriate verified public contact, not unrelated issue)",
-      "status": "not-sent",
-      "question": "Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient."
+      "route": "https://keybase.io/mswasey (Start a chat; reciprocal mig proof); https://twitter.com/mrswasey (linked profile)",
+      "status": "not-sent-public-channel-found",
+      "question": "Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient. R5.6e.4a: public Keybase account linked from mig gist and back; no cryptographic replay or current delivery proof. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
     },
     {
       "id": "justin-palmer",
@@ -906,9 +906,9 @@
       "themes": [
         "vibrant_ink"
       ],
-      "route": "Current professional/public contact not verified; historical Mephisto/rubyosa evidence in report",
-      "status": "not-sent-channel-unverified",
-      "question": "Own 2006 original exact theme file and Ace adaptation, permission and credit; expressly separate Prototype/Scriptaculous JS syntax addon."
+      "route": "https://www.scalerotate.com/about (author-published email contact link); https://github.com/caged",
+      "status": "not-sent-public-channel-found",
+      "question": "Own 2006 original exact theme file and Ace adaptation, permission and credit; expressly separate Prototype/Scriptaculous JS syntax addon. R5.6e.4a: 2009 Cocoa-dev self-reference connects alternateidea.com and Caged; GitHub links ScaleRotate, contact affordance observed. No delivery verification. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
     },
     {
       "id": "eibbors",
@@ -936,9 +936,9 @@
       "themes": [
         "mono_industrial"
       ],
-      "route": "Historical Wiki rbrtrx/yeahnah.org; current identity/contact needs verification",
+      "route": "https://icfp22.sigplan.org/profile/robrix ; https://github.com/robrix (candidate only; rbrtrx linkage and appropriate current channel unresolved)",
       "status": "not-sent-channel-unverified",
-      "question": "Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work."
+      "question": "Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work. R5.6e.4a: historical TextMate community and modern professional name/handle corroboration, no direct rbrtrx/yeahnah.org identity bridge. Verification-only inquiry if suitable channel available. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
     },
     {
       "id": "textmate-maintainers",
