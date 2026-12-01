@@ -252,7 +252,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Jeroen van der Ham original TextMate; PR #2421 manual Sublime-derived port (CLA requested, execution unverified). Exact 2015 renamed CSS retained except added selector; intermediate input and two historical/current unique image sources open."
+      "remaining_review": "R5.6e.2b/.1: original TextMate equals official Sublime legacy input; personal modified input and executed CLA open. Three PNGs traced to 2015/2022; exact HP sRGB ICC in indent guide is a separate open remediation candidate. Original graphics rights and independent review remain open; runtime unchanged."
     },
     {
       "theme": "katzenmilch",

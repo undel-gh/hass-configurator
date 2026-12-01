@@ -92,6 +92,8 @@ jobs:
             --linters /tmp/ace-legacy-linters-1.0.2.tgz --registry /tmp/ace-linters-registry.json \
             --source-lock /tmp/ace-linters-source-lock.json \
             --output e2e/artifacts/supply-chain/ace-worker-attribution.json
+      - name: Inventory embedded image profiles (research baseline)
+        run: python scripts/audit_embedded_image_profiles.py --check-iplastic-baseline --output e2e/artifacts/supply-chain/embedded-image-profiles.json
       - name: Inventory retained runtime markers and upstream counterparts
         run: python scripts/scan_retained_ace.py --ace /tmp/ace-builds-1.45.2.tgz --output e2e/artifacts/supply-chain/ace-retained-markers.json
       - name: Bounded regression probes against shipped js-yaml

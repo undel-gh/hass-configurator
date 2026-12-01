@@ -145,3 +145,7 @@ See [ACE_TEXTMATE_FAMILY_RESEARCH.md](ACE_TEXTMATE_FAMILY_RESEARCH.md). Twelve e
 ## R5.6e.2a — Clouds / idleFingers historical publications
 
 See [ACE_CLOUDS_IDLEFINGERS_RESEARCH.md](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md). Direct 2014 Fred LeBlanc contextual permission for Atom port and requested credit recovered; actual MIT-declared port verified, not a general grant. Exact idleFingers author input evolution reproduced; original grant unresolved. No new outreach/exclusion or clearance.
+
+## R5.6e.2b / R5.6e.2b.1 — iPlastic and ICC inventory
+
+See [ACE_IPLASTIC_ICC_RESEARCH.md](ACE_IPLASTIC_ICC_RESEARCH.md). Official Sublime legacy input equals historical TextMate input; historical CLA policy pinned, executed agreement and exact personal modification open. Three PNGs traced to 2015/2022. Exact HP sRGB profile identified and inventoried as a review record; 46 themes inspected, one iCCP occurrence. Local candidate strips only iCCP; no runtime change. Source scan CI and remediation gates pending.

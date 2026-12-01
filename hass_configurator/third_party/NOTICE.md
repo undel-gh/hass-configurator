@@ -286,3 +286,10 @@ conservative credit here is not an assertion that the scoped consent
 extends to our distribution or that the original has MIT/BSD licensing.
 idleFingers original theme by Damien Timewell (https://github.com/idlefingers/idlefingers_textmate_theme);
 original grant remains review-open. See docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md.
+
+R5.6e.2b/.1: iPlastic original theme by Jeroen van der Ham; official
+Sublime legacy input matches the historical TextMate source. The shipped
+indent-guide PNG contains an sRGB IEC61966-2.1 profile, Copyright (c) 1998
+Hewlett-Packard Company. Exact binary identity and proposed physical
+removal documented in docs/ACE_IPLASTIC_ICC_RESEARCH.md. This attribution
+is not an inferred license grant; the original payload remains present.

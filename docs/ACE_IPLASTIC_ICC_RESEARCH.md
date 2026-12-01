@@ -1,0 +1,134 @@
+# R5.6e.2b / R5.6e.2b.1 — iPlastic and embedded ICC profile inventory
+
+Baseline a101e6e89ceb3221067d1b5405521f91f543f196; 2026-12-01. Research only; no runtime
+change, new author contact, license clearance, or approval of merge.
+PR #36/#32 Draft/HOLD and existing release gates remain.
+
+## Historical iPlastic input and contribution
+
+Original author Jeroen van der Ham; see ACE_TEXTMATE_FAMILY_RESEARCH.md
+and upstream [PR #2421](https://github.com/ajaxorg/ace/pull/2421).
+The official SublimeText/LegacyColorSchemes 1.0.1 commit
+49e791bf9a76d32b8c354d6c2a7a57ea99faffb2 contains iPlastic.tmTheme,
+blob 7253df6a7516986b50acb280acb6d8d2959d8b7b, exactly equal to the
+historical TextMate and Ace converter input. Its README says these
+schemes were part of Sublime Text 2 and older Sublime Text 3 builds.
+The 2017 snapshot is not the contributor's exact personal 2015 input.
+PR author explicitly described copying styles from a personally modified
+Sublime theme and identified iPlastic as its predecessor. Official
+distribution, file equality, and historical TextMate directory terms
+are positive provenance evidence, not proof of all downstream grants.
+
+CONTRIBUTING.md is identical on PR base 6070fe96 and final contributor
+commit fb5f272f (blob 062af59c3df8d04d2dc3f4a7e1bb470d474d7d85).
+Requires CLA before acceptance and links Individual/Corporate forms.
+This verifies contemporaneous policy, not executed CLA or exact signed
+terms. The PR contains a request and subsequent merge, no public signed
+agreement. BSD wrapper alone does not clear third-party input/assets.
+
+Initial CSS 22f802a9 has the fold-widget PNG (148 base64 characters)
+and a 100-character Monokai indent-guide replaced before merge.
+Renamed CSS fb5f272f has the same fold-widget and 3732-character
+indent-guide. Commit f1f6517a (2022-08-09, PR #4895) adds the
+196-character active indent-guide; CSS blob b34f955f is identical to
+current source. All three current base64 payloads match that 2022
+snapshot. Exact current source and build were retrieved; the shipped
+theme blob is 3acd29655a2e7fcede83d6e42c72e4747d63f171. Origin and
+rights of original fold/indent graphic expression remain open.
+
+## Current inventory, bounded manual pass
+
+All 46 retained theme files at baseline were fetched and blob IDs
+matched against the non-truncated recursive tree. Literal PNG URIs
+were base64-decoded and chunk boundaries inspected; 83 occurrences,
+82 without iCCP, one with iCCP (iPlastic), 5 themes with no embedded PNG.
+No other image URI MIME types found in these theme files. This is
+occurrence count, not unique-image count; the manual first pass did
+not validate all CRCs.
+
+All six standalone repository PNGs (hass-poc-configurator.png and
+screenshots/{exec,filebrowser,lint,main,network}.png) were fetched
+as base64, size/blob matched, and chunk boundaries inspected: no iCCP.
+They are outside MANIFEST.in's explicit application resource scope
+and Dockerfile's copied package tree; separate source distribution
+contents still require artifact inspection.
+
+Additional bounded pass: ace.js contains 16 literal PNGs (no iCCP
+among parsed chunk sequences; one has one byte after IEND) and 8 SVG
+URIs. materialize.min.js has one GIF URI. No image URI in dev.html,
+style.css, material-icons.fallback.css, materialize/MDI CSS, jQuery,
+js-yaml, ui-handlers.js, ace-bootstrap.js, configurator.py, or checked
+Ace ext-themelist/modelist/settings_menu/language_tools. SVG/GIF and
+unread source files are not exhaustively cleared. Full recursive
+package report, artifact/installed/image inspections and independent
+review remain pending.
+
+## Exact ICC identity and experiment
+
+Original 1x2 RGBA PNG: 2798 bytes, SHA-256
+57e684600581437dffbfd4e56dad91b9ab9ee9092e4b0bd3e8bfe6040230003b.
+Chunk data lengths IHDR 13, pHYs 9, iCCP 2639, cHRM 32, IDAT 25,
+IEND 0. CRC of each chunk verified locally on the copied upstream
+base64. iCCP name Photoshop ICC profile; decompressed 3144 bytes,
+description sRGB IEC61966-2.1, profile version 2.1, RGB,
+Copyright (c) 1998 Hewlett-Packard Company. SHA-256:
+3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301.
+Exact hash matches the Debian Lintian
+[non-free-files entry](https://sources.debian.org/src/lintian/2.143.0/data/cruft/non-free-files);
+see also [historical Debian discussion](https://lists.debian.org/debian-devel/2014/05/msg00312.html).
+These are risk/provenance evidence, not a judgment of infringement or
+proof that every same-description profile is identical.
+[libuv #2670](https://github.com/libuv/libuv/issues/2670) is a related
+removal precedent, not a grant. Different HP/ICC profile versions or
+conditional terms do not establish this exact binary's license.
+
+Experimental removal of ONLY the full iCCP chunk (2651 bytes) leaves
+147 bytes, SHA-256
+04c89454e9be7b06913724f78b478b88b1362d6ebe246f55bcc9bf2346e7eba6.
+All other chunks, including IDAT, remain byte-identical.
+Pillow RGBA decode before/after and LittleCMS conversion from original
+ICC to generated sRGB both yielded [(255,255,255,0),(130,130,130,255)].
+No re-encoding or candidate runtime file committed. Pixel equality
+does not by itself prove browser color-management equivalence.
+
+## Reproducible research checks
+
+scripts/audit_embedded_image_profiles.py scans the application package
+tree, records literal base64 image occurrences, parses PNG chunk
+framing/CRC and bounded zlib ICC header/hash, reports a hypothetical
+strip digest without writing any payload. Reports standalone profile
+candidates, SVG/GIF markers, unsupported image encodings/formats and
+opaque files; not a comprehensive media/rights validator. It does not
+execute JS, decode arbitrary font/archive containers, perform complete
+image decoding or test rendered browser colors. The CI gate pins the
+46-theme/83-PNG/one-profile baseline and exact candidate digest; findings
+outside theme scope remain review evidence, not an absence guarantee.
+Four local synthetic tests passed in isolated environment and the
+original PNG profile/strip hashes were locally verified. Full checkout
+and new CI report not yet inspected. A separate review record with
+exact location/markers is added; no fictitious library, license ID,
+PURL, notice file or version. Theme count/priority unchanged.
+
+## Proposed removal gate (not implemented)
+
+1. Review full source scan; bound additional candidates and opaque formats.
+2. Keep the upstream npm lock and archive verification immutable. Apply
+   an explicit, deterministic, narrowly scoped overlay only after
+   validating the original archive/file and unique original PNG hash.
+   Require exact candidate hash, all other chunks and JS bytes unchanged;
+   reject unexpected changes, duplicate/missing matches or malformed data.
+3. Maintain separate original and delivered hashes; adapt curated profile,
+   vendor manifest verification, rebuild and artifact checks consistently.
+   Do not silently replace the upstream hash or refresh npm dependencies.
+4. Verify source/wheel/sdist/installed/Docker layer absence of the removed
+   profile by parsing nested image payloads (not just filenames or raw
+   ICC bytes); inspect distributable layers and negative controls.
+5. Exercise iPlastic fold and indent guide behavior in browser direct
+   and Ingress tests, worker/theme restore and warm-cache/upgrade paths;
+   document rollback and retained graphics rights separately.
+6. Move removed material to historical provenance, not active inventory
+   or VEX; retain immutable evidence and removal rationale. Update NOTICE
+   and review state only after verified physical absence.
+
+Disposition remains retained-review-open/elevated. No blanket legal
+clearance, no exclusion, no remediation signoff.
