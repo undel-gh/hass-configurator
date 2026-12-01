@@ -157,3 +157,16 @@ identified wiki source. Seven other archived repository file views
 are not Merbivore source; original pair bytes and grant unrecovered.
 Existing Railscasts MIT review-only reference and elevated status
 unchanged. No blanket license from blog or collection.
+
+### Homepage and Collective archive follow-up (R5.6e.2f.2)
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) records
+September 2008 homepage capture, distinct wiki.merbivore.com link,
+and MIT framework footer (not theme grant). Historical Collective
+extracted Wiki styling and Chili Ruby CSS are now pinned negative
+palette witnesses (1/19 and 0/19 matches respectively for each
+historical plist). Old DokuWiki content archive lacks CSS paths.
+Exact old Wiki syntax palette remains unresolved; maintainer found
+no captures for the two historical Mig commit URLs, themes.pggbee.com
+or solace.homeip.net. Keep review-open; no repeated archive requests
+without new leads.

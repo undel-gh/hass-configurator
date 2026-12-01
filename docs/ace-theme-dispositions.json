@@ -126,7 +126,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open."
+      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open."
     },
     {
       "theme": "dracula",
@@ -288,7 +288,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open. R5.6e.2f.2: 2008 development commits and 2009 Swasey post explicitly credit old Merbivore wiki color inspiration; exact wiki source and theme grant open."
+      "remaining_review": "R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open. R5.6e.2f.2: 2008 development commits and 2009 Swasey post explicitly credit old Merbivore wiki color inspiration; exact wiki source and theme grant open. R5.6e.2f.2 addendum: Merb homepage and Collective extracted Wiki CSS do not establish original syntax palette; framework MIT not theme grant."
     },
     {
       "theme": "merbivore_soft",
@@ -297,7 +297,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open. R5.6e.2f.2: 2008 muted-version commit and 2009 author post; old wiki color inspiration distinct from inferred Railscasts scope ancestry, grant open."
+      "remaining_review": "R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open. R5.6e.2f.2: 2008 muted-version commit and 2009 author post; old wiki color inspiration distinct from inferred Railscasts scope ancestry, grant open. R5.6e.2f.2 addendum: Merb homepage and Collective CSS are bounded negative palette witnesses; old Wiki source remains open."
     },
     {
       "theme": "mono_industrial",

@@ -341,3 +341,13 @@ Merbivore development and 2009 author post explicitly credits old
 wiki colors. Slate 35-row raw source comparison and Text Ex Machina
 exact historical ZIP input strengthen Cobalt/Katzenmilch research.
 All dispositions remain open; no new outreach or runtime changes.
+
+### Dawn supplied historical source addendum (R5.6e.2f.2)
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) pins
+supplied Dawn raw blob 5c9d0c5955c77c003466576ec9bb8ea46c0e61b8.
+Exact one string-scope substitution reconstructs official August 13
+2006 blob 6f84d88977e02432b69696db17227c6638125053. Current Ace
+input retains 29/31 complete settings. No explicit grant in raw
+file; standard review-open unchanged, Twilight and license scope
+remain for R5.6e.2g.

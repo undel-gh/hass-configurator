@@ -256,3 +256,110 @@ must be retained for independent review. Previous CI success is not
 validation of this new commit. No full local suite run or new artifact
 content inspection. PR #36/#32 Draft/HOLD; issues #9/#24/#33/#34/#35/#37
 remain open.
+
+## Additional Dawn and Merb homepage evidence (2026-12-01)
+
+Baseline `4db1e8dff1c86e80aef69915d209aae3c9dd41f0`: workflows 46686098925 / 46686098388 /
+46686098512 all SUCCESS (metadata only). Maintainer reports no
+Wayback captures found for themes.pggbee.com, solace.homeip.net,
+Merbivore commit 71325dcb and Soft commit 9a0aa6af. This is a bounded
+negative search result, not proof no archives exist. Do not repeat
+these requests absent new leads. Two additional supplied originals:
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Dawn.tmTheme | 9386 | 5623500a2aa6d8442369e0a44e7de9099fb737dea8392de5ca93072135f86113 |
+| Merb _ Looking for a hacker's framework_.mhtml | 113283 | 5672537d046983b6f3fcddd76455b055fc0813e2554ff6e175e347b63526ed38 |
+
+### Dawn
+
+Raw supplied plist, Git blob 5c9d0c5955c77c003466576ec9bb8ea46c0e61b8,
+UUID E7E82498-F9EA-49A6-A0D8-12327EA46B01, 31 settings, no author
+or explicit license field. Historical Wiki points to grayskies.net;
+raw file has no independent HTTP timestamp or acquisition metadata.
+Compared against all 13 path-history blob identities in official
+textmate/themes.tmbundle; no exact blob match.
+Replacing the single literal XML element
+`<string>string | punctuation.definition.string</string>` with
+`<string>string</string>` produces 9354 bytes and exact historical
+Git blob 6f84d88977e02432b69696db17227c6638125053:
+[David Powers, 2006-08-13](https://github.com/textmate/themes.tmbundle/blob/4de4cd67024105ce3ce7381d461f6fd4f82a0a8d/Themes/Dawn.tmTheme).
+No other bytes change. Reproduce in Python using bytes.replace once
+after verifying occurrence count; git blob SHA-1 hashes header
+"blob " + decimal byte length + NUL + payload.
+The wider string scope appears in official
+[2006-09-11 commit](https://github.com/textmate/themes.tmbundle/commit/3350bbb44b912682b2401577f4c57322375bee30),
+which also has an extra punctuation row from September 10.
+This is strong evidence of the early family, not a proven date
+of a standalone author release.
+
+Bounded settings comparison (normalized scope whitespace and hex case):
+| Official revision | Rows | Common scopes | Equal complete settings |
+| --- | ---: | ---: | ---: |
+| 2051f9e0 (2006-08-05) | 33 | 30 | 22 |
+| 4de4cd67 (2006-08-13) | 31 | 30 | 30 |
+| 657689b1 (2006-09-10) | 32 | 30 | 30 |
+| 3350bbb4 (2006-09-11) | 32 | 31 | 31 |
+| 0ea11287 (2006-09-12) | 33 | 31 | 31 |
+| 8ade77c2 (2007-01-04) | 32 | 31 | 31 |
+| 2746dd84 (2008-02-28; exact Ace input) | 32 | 31 | 29 |
+
+Current official/Ace input 12cff9b6e2e9d6e1255678e7af2a685116c5ac32
+changes background #F5F5F5 -> #F9F9F9, lineHighlight #5C6C7D12 ->
+#2463B41F, selection #7496CF4D -> #275FFF4D, markup.deleted
+#B52A1D -> #59140E, and adds punctuation.separator. Same UUID.
+29/31 supplied settings unchanged. Preserve Dawn standard review-open;
+official contribution and directory permission evidence favorable,
+but timing, scope and Twilight lineage remain for R5.6e.2g.
+No theme-specific grant inferred from recovered raw file.
+
+### Merb homepage is distinct from Wiki
+
+[Homepage snapshot 2008-09-06 03:53:23 UTC](https://web.archive.org/web/20080906035323/http://merbivore.com/)
+browser-saved 2026-12-01 16:09:39 UTC.
+Main HTML 16964 decoded bytes, SHA-256
+5fc7a3c6f320f91cd33f0b43a1648457a5a6f37159f24968baa3168995532663.
+Saved CSS MIME part merb.css?1194280873, 7219 bytes, SHA-256
+61feef05298080815743937e5f39cbca997ebf795317003f0f055b62971c8e37.
+Browser serialization uses rgb() and archive-rewritten URLs, not
+raw upstream CSS. Generic pre rule #222222 background/#FFFFFF
+foreground; no token-specific scheme. Footer copyright Ezra
+Zygmuntowicz 2008 states Merb released under MIT, not an explicit
+grant of website/wiki presentation or Swasey's themes. Crucially
+navigation links to the separate http://wiki.merbivore.com/.
+The page follows previously examined May 2008 site layout/colors,
+not evidence of the old Wiki syntax scheme.
+
+Additional research found [kad3nce/collective](https://github.com/kad3nce/collective),
+created April 1 2008, described as extracted from wiki.merbivore.com.
+[April 15 README](https://github.com/kad3nce/collective/blob/3d7a85b932247df4ca5ce352f066259866dc34da/README.markdown)
+blob 7f4afaa7000001500f1c675d298ba0d732296ace says markup/styling
+still resembles that wiki. [April 7 styling](https://github.com/kad3nce/collective/blob/93957529b20acdaa6c2a686aaf7a41066ded53c1/public/stylesheets/merbivore.css)
+blob 18be303a5f0adf513c93442fd23950a59e0a8913. Its 13 literal hex RGB
+values (expand 3-digit colors, ignore alpha) exactly match May 4
+merbivore.com CSS's set; only #FFFFFF overlaps either 19-value
+historical Merbivore plist palette. [April 22 Chili Ruby CSS](https://github.com/kad3nce/collective/blob/8f9eaec9de6363c74701cba4719c1afc56595d3e/public/stylesheets/chili/styles/ruby.css)
+blob 4c9bb731f978ddf8a46e9b7a9d9e0d4ec884968a contains 9 hex RGB
+values, zero overlap with either plist; April 18 change
+4e8768c4de81a1cbc67dee8a71c7275e2e6c explicitly approximates
+Vibrant Ink, not the recovered Merbivore pair. MIT root
+[license added May 9](https://github.com/kad3nce/collective/blob/a8c9e078310d4ac46fac4fd13b57aa82eeead4a0/LICENSE)
+blob f88901d9c1dbefa547cfe0ded001a45ad5e84948, Jed Hurt.
+No evidence this is the specific old Wiki palette used by Swasey;
+do not assign Collective or Chili license to Ace themes.
+
+[merb/old-wiki](https://github.com/merb/old-wiki/tree/22b634a78c7e015c607c9efe0003d63e17eaff6c)
+2011-07-19 sole commit: README identifies DokuWiki content archive;
+no CSS paths found in inspected tree. pages/about/license.txt
+blob a76c5d9ab6d573531df1f8cf8d7b0135446ff0c3 states framework
+MIT, copyright Engine Yard 2008. Not proof of old Wiki stylesheet
+rights or source. 2008-12-18 [Matt Aimonetti interview](https://rubylearning.github.io/blog/2008/12/18/matt-aimonetti-why-on-earth-would-you-ignore-merb/)
+states Wiki was rewritten for Merb 1.0; later captures may not
+represent the pre-August-2008 Wiki. Direct pre-2008-08-29
+wiki.merbivore.com capture and token CSS remain the precise lead.
+Exact Swasey source and license still open. No new outreach,
+license designation, vendor changes, or release approval.
+
+These two originals are retained privately; no archived payloads
+committed. Documentary addendum only, no full local suite or
+new artifact content inspection. PR #36/#32 remain Draft/HOLD.
