@@ -2,7 +2,7 @@
   "schema": 1,
   "baseline_commit": "b4e59c9d6acb091716fd9685fc49556f8484be21",
   "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
-  "status": "proposed-independent-review-pending-no-outreach-authorized",
+  "status": "round-1-priority-outreach-started-review-open",
   "groups": [
     {
       "id": "standard-retain-review",
@@ -794,8 +794,8 @@
       "themes": [
         "monokai"
       ],
-      "route": "https://github.com/Monokai/monokai/issues/2",
-      "status": "open-no-reply-2026-12-01",
+      "route": "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
+      "status": "supplement-posted-no-new-reply-2026-12-01",
       "question": "Add recovered 2006 article footer CC BY-NC-SA 1.0 NL and exact original download identity; does it cover the plist, and is there a separate permissive grant for original material retained in Ace, including commercial downstream distribution and modifications? Preferred attribution? No Monokai Pro rights requested."
     },
     {
@@ -864,9 +864,9 @@
         "mono_industrial",
         "vibrant_ink"
       ],
-      "route": "https://github.com/ajaxorg/ace/issues",
-      "status": "not-sent",
-      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate. Include early Eclipse CSS grant and coordinated official TextMate chronology/authority review (Dawn, Pastel on Dark, Twilight and inherited Gob CSS); no individual outreach automatically authorized."
+      "route": "https://github.com/ajaxorg/ace/issues/6038",
+      "status": "open-no-reply-2026-12-01",
+      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate. Include early Eclipse CSS grant and coordinated official TextMate chronology/authority review (Dawn, Pastel on Dark, Twilight and inherited Gob CSS); no individual outreach automatically authorized. Published request also explicitly asks about Gruvbox revert/reintroduction and limits Cloud9 Day to inherited TextMate-related CSS; no separate Cloud9-origin grant requested."
     },
     {
       "id": "fredleblanc",
