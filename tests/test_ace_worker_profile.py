@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 import tempfile
 
-from scripts.ace_worker_profile import LOCK, read_profile, selected_family, validate_manifest, verify_vendor_tree
+from scripts.ace_worker_profile import LOCK, read_profile, selected_family, delivered_family, validate_manifest, verify_vendor_tree
 
 
 class AceWorkerProfileTests(unittest.TestCase):
@@ -63,8 +63,11 @@ class AceWorkerProfileTests(unittest.TestCase):
             selected_family(profile, self.lock)
 
     def test_manifest_rejects_reintroduced_worker_and_drift(self):
-        expected = {"vendor/ace/" + n: h for n, h in selected_family(self.profile, self.lock).items()}
+        expected = {"vendor/ace/" + n: h for n, h in delivered_family(self.profile, self.lock).items()}
         validate_manifest(self.profile, self.lock, {"resources": expected})
+        original = {"vendor/ace/" + n: h for n, h in selected_family(self.profile, self.lock).items()}
+        with self.assertRaises(ValueError):
+            validate_manifest(self.profile, self.lock, {"resources": original})
         for change in ({**expected, "vendor/ace/worker-xml.js": self.lock["files_sha256"]["worker-xml.js"]},
                        {**expected, "vendor/ace/theme-kr_theme.js": self.lock["files_sha256"]["theme-kr_theme.js"]},
                        {**expected, "vendor/ace/theme-kuroir.js": self.lock["files_sha256"]["theme-kuroir.js"]},

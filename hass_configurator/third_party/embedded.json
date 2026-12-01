@@ -4582,41 +4582,6 @@
       "parent": "ace",
       "status": "partial",
       "version": null
-    },
-    {
-      "ecosystem": null,
-      "evidence": [
-        {
-          "git_blob": "b07dc8f926c47006c1e8d16eb11493170f3dcdff",
-          "marker": "AAALEwEAmpwYAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHja",
-          "url": "https://github.com/ajaxorg/ace/blob/fb5f272f815d4ea44eb0e1279cf858137624f37a/lib/ace/theme/iplastic.css"
-        },
-        {
-          "git_blob": "b34f955fadfcbb3bc4013b7bfc04f5204b0c8515",
-          "marker": "AAALEwEAmpwYAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHja",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/iplastic-css.js"
-        },
-        {
-          "git_blob": "3acd29655a2e7fcede83d6e42c72e4747d63f171",
-          "marker": "AAALEwEAmpwYAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHja",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-iplastic.js"
-        }
-      ],
-      "id": "ace-iplastic-embedded-icc-review",
-      "kind": "review",
-      "license": null,
-      "locations": [
-        {
-          "file": "vendor/ace/theme-iplastic.js",
-          "marker": "AAALEwEAmpwYAAAKT2lDQ1BQaG90b3Nob3AgSUNDIHByb2ZpbGUAAHja"
-        }
-      ],
-      "name": "iPlastic embedded Hewlett-Packard sRGB ICC profile",
-      "note": "OPEN: exact 3144-byte sRGB IEC61966-2.1 profile, Copyright (c) 1998 Hewlett-Packard Company, SHA-256 3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301, in 2798-byte indent-guide PNG. Debian Lintian non-free-files exact hash reference. Proposed removal of complete iCCP chunk preserves remaining PNG bytes; no grant, infringement finding, versioned software package, VEX, or clearance asserted. Active payload unchanged. See docs/ACE_IPLASTIC_ICC_RESEARCH.md.",
-      "notices": [],
-      "parent": "ace",
-      "status": "partial",
-      "version": null
     }
   ],
   "font_provenance": {

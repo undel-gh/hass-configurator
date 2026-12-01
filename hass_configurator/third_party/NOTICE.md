@@ -7,7 +7,7 @@ immutable license-source references. Existing vendor manifest covers the
 510 resources on the #37 curated branch; this separate inventory covers inherited JS/font
 assets and notices without making notice files web routes.
 
-- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated subset of exact upstream build family.
+- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with one pinned iPlastic ICC-removal overlay.
 - Materialize 0.100.2: Copyright 2014-2017 Materialize, MIT.
 - Material Design Icons 3.4.93: Austin Andrews, reserved font name Material
   Design Icons (OFL-1.1); upstream notice also credits Google material icons
@@ -287,9 +287,10 @@ extends to our distribution or that the original has MIT/BSD licensing.
 idleFingers original theme by Damien Timewell (https://github.com/idlefingers/idlefingers_textmate_theme);
 original grant remains review-open. See docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md.
 
-R5.6e.2b/.1: iPlastic original theme by Jeroen van der Ham; official
-Sublime legacy input matches the historical TextMate source. The shipped
-indent-guide PNG contains an sRGB IEC61966-2.1 profile, Copyright (c) 1998
-Hewlett-Packard Company. Exact binary identity and proposed physical
-removal documented in docs/ACE_IPLASTIC_ICC_RESEARCH.md. This attribution
-is not an inferred license grant; the original payload remains present.
+R5.6e.2b/.1/.2: iPlastic original theme by Jeroen van der Ham; official
+Sublime legacy input matches the historical TextMate source. The upstream
+indent-guide PNG contained an sRGB IEC61966-2.1 profile, Copyright (c) 1998
+Hewlett-Packard Company. The curated source removes only that iCCP chunk;
+exact historical identity and deterministic overlay are documented in
+docs/ACE_IPLASTIC_ICC_RESEARCH.md. Remaining theme and graphics rights,
+artifact verification and independent review remain open; no grant inferred.

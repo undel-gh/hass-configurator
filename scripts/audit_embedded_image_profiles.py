@@ -177,17 +177,41 @@ def check_iplastic_baseline(report):
             "license_status": "review-open"}
 
 
+def check_iplastic_delivered(report):
+    """Pin delivered theme coverage and reject parsed ICCs in the package."""
+    themes = report["theme_files"]
+    images = [row for row in report["images"] if THEME.fullmatch(row["path"])]
+    if (len(themes) != 46 or len(images) != 83 or any(row["format"] != "png" for row in images)
+            or any(THEME.fullmatch(row["path"]) for row in report["issues"])
+            or any(row["trailing_bytes"] for row in images)):
+        raise ValueError("Retained theme image coverage drift")
+    if any(row.get("profiles") or row["sha256"] == ORIGINAL_SHA for row in report["images"]):
+        raise ValueError("Unexpected ICC-bearing or original iPlastic PNG")
+    if any(row["reason"] == "Standalone ICC candidate" for row in report["issues"]):
+        raise ValueError("Unexpected standalone ICC profile")
+    target = [row for row in images if row["path"] == "vendor/ace/theme-iplastic.js"]
+    if len(target) != 3 or sum(row["sha256"] == STRIPPED_SHA for row in target) != 1:
+        raise ValueError("Delivered iPlastic PNG identity drift")
+    return {"themes": len(themes), "png_occurrences": len(images),
+            "profile_occurrences": 0, "license_status": "review-open"}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1] / "hass_configurator")
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--check-iplastic-baseline", action="store_true")
+    checks = parser.add_mutually_exclusive_group()
+    checks.add_argument("--check-iplastic-baseline", action="store_true")
+    checks.add_argument("--check-iplastic-delivered", action="store_true")
     args = parser.parse_args()
     report = scan_tree(args.root)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     if args.check_iplastic_baseline:
         report["iplastic_baseline"] = check_iplastic_baseline(report)
+        args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    if args.check_iplastic_delivered:
+        report["iplastic_delivered"] = check_iplastic_delivered(report)
         args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print("Image inventory:", len(report["images"]), "images;", len(report["issues"]), "review candidates")
 

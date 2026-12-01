@@ -9,7 +9,7 @@
       "notices": [
         "vendor/licenses/ace.txt"
       ],
-      "provenance": "Exact reviewed npm/Git family subset selected by #37 profile; retained bytes unchanged, nested closure partial.",
+      "provenance": "Reviewed npm/Git family subset selected by #37 profile; one pinned iPlastic ICC-removal overlay, all other retained bytes unchanged; nested closure partial.",
       "vendor_prefixes": [
         "vendor/ace/"
       ],
@@ -205,5 +205,5 @@
     "smmap": "BSD-3-Clause"
   },
   "schema": 1,
-  "vendor_manifest_sha256": "dae4413bd19b3b63221db8da711e9f52dbbd693d4007f39bd9fa71b1f1af4e88"
+  "vendor_manifest_sha256": "cf46143b1377e89089acb14dfbbbf866fa3839e1c4878de9036171a92535e85f"
 }

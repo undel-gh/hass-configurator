@@ -1,5 +1,7 @@
 """Exact pinned source/target and fail-closed overlay checks."""
 import base64
+import os
+import tarfile
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -15,7 +17,12 @@ SOURCE = ROOT / "hass_configurator/vendor/ace/theme-iplastic.js"
 
 class AceAssetOverlayTests(unittest.TestCase):
     def setUp(self):
-        self.raw = SOURCE.read_bytes()
+        archive = os.environ.get("HC_ACE_UPSTREAM_ARCHIVE")
+        if not archive:
+            self.skipTest("Set HC_ACE_UPSTREAM_ARCHIVE to the pinned npm archive")
+        with tarfile.open(archive, "r:gz") as tar:
+            member = tar.getmember("package/src-min-noconflict/theme-iplastic.js")
+            self.raw = tar.extractfile(member).read()
         self.matches = list(DATA_BASE64.finditer(self.raw))
         self.png = base64.b64decode(self.matches[1][2], validate=True)
 
@@ -23,6 +30,7 @@ class AceAssetOverlayTests(unittest.TestCase):
         self.assertEqual(digest(self.raw), overlay.UPSTREAM_SHA)
         target = overlay.transform_iplastic(self.raw)
         self.assertEqual(digest(target), overlay.DELIVERED_SHA)
+        self.assertEqual(target, SOURCE.read_bytes())
         match = self.matches[1]
         stripped = overlay.strip_iplastic_png(self.png)
         self.assertEqual(target, self.raw[:match.start(2)] +
@@ -69,3 +77,16 @@ class AceAssetOverlayTests(unittest.TestCase):
         with patch.object(overlay, "UPSTREAM_SHA", digest(duplicate)):
             with self.assertRaisesRegex(ValueError, "image inventory"):
                 overlay.transform_iplastic(duplicate)
+
+
+class DeliveredAssetTests(unittest.TestCase):
+    def test_committed_theme_has_exact_delivered_hash_and_no_icc(self):
+        raw = SOURCE.read_bytes()
+        self.assertEqual(digest(raw), overlay.DELIVERED_SHA)
+        matches = list(DATA_BASE64.finditer(raw))
+        self.assertEqual(len(matches), 3)
+        images = [inspect_png(base64.b64decode(m[2], validate=True)) for m in matches]
+        self.assertTrue(all(not row["profiles"] for row in images))
+        self.assertEqual(images[1]["sha256"], overlay.STRIPPED_SHA)
+        with self.assertRaises(ValueError):
+            overlay.transform_iplastic(raw)

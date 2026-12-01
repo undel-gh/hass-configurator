@@ -63,3 +63,8 @@ def transform_iplastic(raw):
     if digest(delivered) != DELIVERED_SHA:
         raise ValueError("Unexpected delivered iPlastic JS")
     return delivered
+
+
+def apply_overlay(name, raw):
+    """Transform the one approved upstream member; all others are exact."""
+    return transform_iplastic(raw) if name == THEME else raw

@@ -109,7 +109,7 @@ and new CI report not yet inspected. A separate review record with
 exact location/markers is added; no fictitious library, license ID,
 PURL, notice file or version. Theme count/priority unchanged.
 
-## Proposed removal gate (not implemented)
+## Original proposed removal gate (historical)
 
 1. Review full source scan; bound additional candidates and opaque formats.
 2. Keep the upstream npm lock and archive verification immutable. Apply
@@ -132,3 +132,16 @@ PURL, notice file or version. Theme count/priority unchanged.
 
 Disposition remains retained-review-open/elevated. No blanket legal
 clearance, no exclusion, no remediation signoff.
+
+## R5.6e.2b.2 — curated source integration
+
+The approved overlay is implemented in scripts/ace_asset_overlay.py. The
+immutable npm lock still pins the original theme JS (8c98884b6bd39df240807826d4691b8614b92ec196b7e01cd30148406c89a4de);
+the delivered theme JS is pinned independently (7efb1f02234af4fa71dda3ecddbda80a476dd3e4bcbf0ef4974e6c973c2e5f0f).
+Only the target base64 payload changes. Main vendoring and migration rehearsal
+share the transform and the delivered-family validation. The source image
+inventory now checks delivered coverage and parsed ICC absence. The removed
+review record is preserved in docs/history/ace-1.45.2-iplastic-removed-icc.json,
+not the active component inventory or SBOM. Full CI, artifact/layer inspection,
+browser equivalence, real HAOS and independent review remain pending. No license
+clearance or merge authorization is implied.

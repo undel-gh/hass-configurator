@@ -36,8 +36,8 @@ class VendoredAssetsTests(unittest.TestCase):
         self.assertEqual(ace["version"], "1.45.2")
         self.assertEqual(ace["npm_integrity"], original["npm_integrity"])
         self.assertEqual(ace["sha256"], original["sha256"])
-        from scripts.ace_worker_profile import read_profile, selected_family
-        selected = selected_family(read_profile(), original)
+        from scripts.ace_worker_profile import read_profile, delivered_family
+        selected = delivered_family(read_profile(), original)
         self.assertEqual({n: h for n, h in MANIFEST["resources"].items() if n.startswith("vendor/ace/")},
                          {"vendor/ace/" + n: h for n, h in selected.items()})
 

@@ -6,6 +6,11 @@ import json
 from pathlib import Path
 import re
 
+try:
+    from .ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA
+except ImportError:
+    from ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA
+
 ROOT = Path(__file__).resolve().parents[1]
 BOOTSTRAP = ROOT / "hass_configurator/ace-bootstrap.js"
 LOCK = ROOT / "docs/ace-builds-1.45.2-lock.json"
@@ -67,13 +72,23 @@ def selected_family(profile, lock):
             if name not in removed}
 
 
+def delivered_family(profile, lock):
+    """Selected upstream family with the separately pinned delivered identity."""
+    selected = selected_family(profile, lock)
+    if THEME in selected:
+        if selected[THEME] != UPSTREAM_SHA:
+            raise ValueError("Unexpected iPlastic upstream lock digest")
+        selected[THEME] = DELIVERED_SHA
+    return selected
+
+
 def validate_manifest(profile, lock, manifest):
     expected = {"vendor/ace/" + name: digest
-                for name, digest in selected_family(profile, lock).items()}
+                for name, digest in delivered_family(profile, lock).items()}
     actual = {name: digest for name, digest in manifest["resources"].items()
               if name.startswith("vendor/ace/")}
     if actual != expected:
-        raise ValueError("Curated Ace manifest differs from selected upstream subset")
+        raise ValueError("Curated Ace manifest differs from delivered subset")
     return expected
 
 

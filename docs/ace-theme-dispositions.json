@@ -252,7 +252,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2b/.1: original TextMate equals official Sublime legacy input; personal modified input and executed CLA open. Three PNGs traced to 2015/2022; exact HP sRGB ICC in indent guide is a separate open remediation candidate. Original graphics rights and independent review remain open; runtime unchanged."
+      "remaining_review": "R5.6e.2b/.1/.2: original TextMate equals official Sublime legacy input; personal modified input and executed CLA open. Three PNGs traced to 2015/2022; pinned HP sRGB ICC removed from curated source only. Original graphics rights, artifact/browser acceptance and independent review remain open."
     },
     {
       "theme": "katzenmilch",

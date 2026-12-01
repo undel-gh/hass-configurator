@@ -155,6 +155,7 @@ class SupplyChainTests(unittest.TestCase):
         self.assertEqual(next(c for c in bom["components"] if c["bom-ref"] == "asset:js-yaml")["version"], "4.3.2")
         embedded = [c for c in bom["components"] if c["bom-ref"].startswith("embedded:")]
         self.assertNotIn("embedded:ace-jshint", {c["bom-ref"] for c in embedded})
+        self.assertNotIn("embedded:ace-iplastic-embedded-icc-review", {c["bom-ref"] for c in embedded})
         self.assertIn("embedded:ace-legacy-linters", next(d for d in bom["dependencies"]
                       if d["ref"] == "asset:ace")["dependsOn"])
         yaml = next(c for c in embedded if c["bom-ref"] == "embedded:ace-yaml-parser")

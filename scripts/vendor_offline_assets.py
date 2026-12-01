@@ -19,9 +19,11 @@ import tarfile
 from urllib.parse import urlsplit
 
 try:
-    from .ace_worker_profile import read_profile, selected_family, verify_vendor_tree
+    from .ace_worker_profile import read_profile, selected_family, delivered_family, verify_vendor_tree
+    from .ace_asset_overlay import apply_overlay
 except ImportError:
-    from ace_worker_profile import read_profile, selected_family, verify_vendor_tree
+    from ace_worker_profile import read_profile, selected_family, delivered_family, verify_vendor_tree
+    from ace_asset_overlay import apply_overlay
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "hass_configurator" / "vendor"
@@ -116,7 +118,9 @@ def package_license(archive, name, output_map):
 def build(archives, integrity_values, verify_only=False):
     resources = {}
     provenance = {}
-    selected = selected_family(read_profile(), ACE_LOCK)
+    profile = read_profile()
+    selected = selected_family(profile, ACE_LOCK)
+    delivered = delivered_family(profile, ACE_LOCK)
     for alias, (package, version, archive_prefix) in SOURCES.items():
         filename = archives[alias]
         tarbytes = filename.read_bytes()
@@ -134,7 +138,10 @@ def build(archives, integrity_values, verify_only=False):
                     if digest(raw) != expected:
                         raise RuntimeError("Ace file hash mismatch: " + rel)
                     if rel in selected:
-                        add_file(resources, "ace/" + rel, raw)
+                        output = apply_overlay(rel, raw)
+                        if digest(output) != delivered[rel]:
+                            raise RuntimeError("Ace delivered file hash mismatch: " + rel)
+                        add_file(resources, "ace/" + rel, output)
                 if any(x.startswith(archive_prefix) and x[len(archive_prefix):]
                        not in ACE_LOCK["files_sha256"] for x in index):
                     raise RuntimeError("Untracked Ace file in upstream archive")
@@ -186,9 +193,9 @@ def build(archives, integrity_values, verify_only=False):
         for name, data in resources.items():
             target = OUTPUT / name
             if not target.is_file() or target.read_bytes() != data:
-                raise RuntimeError("Committed vendor resource differs from archive: " + name)
+                raise RuntimeError("Committed vendor resource differs from verified delivered bytes: " + name)
         verify_vendor_tree(OUTPUT.parent, manifest["resources"])
-        print("Verified all %d vendored files against pinned upstream archives." %
+        print("Verified all %d vendored files against pinned upstream archives and approved overlay." %
               len(resources))
         return manifest
     # Reject stale extras instead of silently leaving or deleting arbitrary files.
