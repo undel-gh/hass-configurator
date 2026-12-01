@@ -108,7 +108,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient."
+      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open."
     },
     {
       "theme": "crimson_editor",
@@ -261,7 +261,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2c: Exact Eibbor input; 27 ordered Bubububububad and 23 Coal Graal scope/name matches, only invalid settings equal; retained invalid pair and selection RGB in Ace CSS. Text Ex Machina/Monokai comparison witnesses have zero equal settings. Ace indent PNGs added 2022. Eibbor/Dejean original grants and source authority open; no new outreach. R5.6e.2f.1: Wiki credits Text Ex Machina to Matthew Ratzloff; original download/grant not recovered."
+      "remaining_review": "R5.6e.2c: Exact Eibbor input; 27 ordered Bubububububad and 23 Coal Graal scope/name matches, only invalid settings equal; retained invalid pair and selection RGB in Ace CSS. Text Ex Machina/Monokai comparison witnesses have zero equal settings. Ace indent PNGs added 2022. Eibbor/Dejean original grants and source authority open; no new outreach. R5.6e.2f.1: Wiki credits Text Ex Machina to Matthew Ratzloff; original download/grant not recovered. R5.6e.2f.2: supplied Text Ex Machina ZIP plist exactly matches earlier witness, no license file; earlier comparison unchanged."
     },
     {
       "theme": "kr_theme",
@@ -288,7 +288,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open."
+      "remaining_review": "R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open. R5.6e.2f.2: 2008 development commits and 2009 Swasey post explicitly credit old Merbivore wiki color inspiration; exact wiki source and theme grant open."
     },
     {
       "theme": "merbivore_soft",
@@ -297,7 +297,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open."
+      "remaining_review": "R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open. R5.6e.2f.2: 2008 muted-version commit and 2009 author post; old wiki color inspiration distinct from inferred Railscasts scope ancestry, grant open."
     },
     {
       "theme": "mono_industrial",
@@ -315,7 +315,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6a: licensed Ace inline CSS and 2006 original author history; no explicit original scheme grant found. High product relevance (dark UI and krTheme fallback); request narrowly scoped original Monokai permission via author channel, not Monokai Pro relicensing."
+      "remaining_review": "R5.6a: licensed Ace inline CSS and 2006 original author history; no explicit original scheme grant found. High product relevance (dark UI and krTheme fallback); request narrowly scoped original Monokai permission via author channel, not Monokai Pro relicensing. R5.6e.2f.2: 2007 author-download XML matches LF-normalized 2009 mirror, 21/22 settings equal in initial/current Ace inputs. Author blog links CC BY-NC-SA 1.0 NL; applicability to download and alternative permissive grant unresolved, priority release gate."
     },
     {
       "theme": "nord_dark",

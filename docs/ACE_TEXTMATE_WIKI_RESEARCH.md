@@ -134,3 +134,13 @@ Ratzloff clarification only if retained influence warrants; do not
 infer legal obligation from author attribution. Preserve earlier
 requests/decisions. Original permissions remain open; no priority
 downgrade or release approval. PR #36/#32 Draft/HOLD.
+
+## R5.6e.2f.2 — Author archive follow-up
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) records
+13 newly supplied originals, source hashes and bounded comparisons.
+Monokai author download and historical CC BY-NC-SA footer recovered;
+Merbivore 2008 repository metadata and 2009 author explanation of
+old wiki inspiration; Slate plist and Text Ex Machina ZIP recovered.
+Historical Mono Industrial original host and Dawn download remain
+open. No raw archives committed or new license assignment.

@@ -157,3 +157,14 @@ Original download not recovered; no grant or exact input identity
 established. Coal Graal/Bastien Dejean attribution independently
 corroborated. The earlier bounded settings comparison remains valid.
 No new license assignment or claim of clearance.
+
+## R5.6e.2f.2 — Text Ex Machina source archive recovered
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) verifies
+supplied ZIP CRC and exact 6401-byte plist blob
+cf83e83a7c23877f62f4174e8b9f7bef3987dcd9 matching earlier comparison
+witnesses. The remaining entry is AppleDouble metadata, not license
+text. No explicit grant, raw HTTP provenance unavailable. Prior
+15 common scopes/zero equal settings remains valid on exact same
+bytes. Attribution to Matthew Ratzloff supported by historical Wiki;
+no new component/notice or priority change.

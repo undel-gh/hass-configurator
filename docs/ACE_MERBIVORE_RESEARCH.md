@@ -142,3 +142,18 @@ the separate Gtk port's LGPL applies. The original theme repository returns
 404; original bytes/license not recovered. Ask Swasey first in consolidated
 clarification; Schwartz remains relevant for the Ace port. Conservative
 review-only MIT reference and elevated status unchanged.
+
+## R5.6e.2f.2 — Author archive and development history
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) recovers
+August 29 2008 repository HEAD 71325dcb (theme based on merbivore.com
+syntax highlighting), September 19 2008 9a0aa6af (muted version), and
+Matthew Swasey's January 14 2009 first-person blog post explaining
+that colors are based on the old Merbivore wiki. These establish
+earlier development and explicit palette inspiration; the Railscasts
+scope/settings relation remains strong but a different, inferred
+ancestry question. Separate surviving website/blog CSS is not the
+identified wiki source. Seven other archived repository file views
+are not Merbivore source; original pair bytes and grant unrecovered.
+Existing Railscasts MIT review-only reference and elevated status
+unchanged. No blanket license from blog or collection.

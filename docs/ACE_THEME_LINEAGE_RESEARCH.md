@@ -149,3 +149,14 @@ See [ACE_CLOUDS_IDLEFINGERS_RESEARCH.md](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md). Di
 ## R5.6e.2b / R5.6e.2b.1 — iPlastic and ICC inventory
 
 See [ACE_IPLASTIC_ICC_RESEARCH.md](ACE_IPLASTIC_ICC_RESEARCH.md). Official Sublime legacy input equals historical TextMate input; historical CLA policy pinned, executed agreement and exact personal modification open. Three PNGs traced to 2015/2022. Exact HP sRGB profile identified and inventoried as a review record; 46 themes inspected, one iCCP occurrence. Local candidate strips only iCCP; no runtime change. Source scan CI and remediation gates pending.
+
+## R5.6e.2f.2 — Slate historical source recovered
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) pins supplied
+raw Slate (a659888c42b451f36e981bdea7e815894397ec37), 35 settings,
+no explicit grant. The 2006 Cobalt input shares 32 scope identifiers
+and 14 equal full settings; current input shares 28/10. Current CSS
+retains #EB939A support.constant and #9EFFFF meta.tag corresponding
+to Slate, with renamed tag scope. No exact original attachment
+date or scope-specific permission proven. Retain/elevated/review-open;
+earlier correspondence remains open, no new outreach.

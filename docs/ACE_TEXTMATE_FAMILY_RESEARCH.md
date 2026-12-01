@@ -330,3 +330,14 @@ to Matthew Ratzloff; additional Dawn, Slate, Monokai, Clouds, idleFingers,
 Tomorrow and Coal Graal links/attributions recorded. No blanket license
 in supplied page; original downloads unrecovered. Earlier unknown-author
 findings updated without changing license dispositions.
+
+## R5.6e.2f.2 — Historical author archives
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md): Monokai
+author download (22 settings) exactly matches LF-normalized 2009
+mirror; CC BY-NC-SA 1.0 NL site footer is a priority unresolved
+license-scope gate. Mig repository metadata documents 2008
+Merbivore development and 2009 author post explicitly credits old
+wiki colors. Slate 35-row raw source comparison and Text Ex Machina
+exact historical ZIP input strengthen Cobalt/Katzenmilch research.
+All dispositions remain open; no new outreach or runtime changes.

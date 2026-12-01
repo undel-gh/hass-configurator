@@ -1,0 +1,258 @@
+# R5.6e.2f.2 — Historical author archives and original theme recovery
+
+Baseline `5fb07b7c0a977abd7b96193717b15456ef112a29`, 2026-12-01.
+Previous Wiki addendum workflows 46677905092 / 46677904858 / 46677904856
+all SUCCESS (workflow metadata, not content inspection of new artifacts).
+Maintainer supplied 13 archive files. All read; MIME and HTML parsed as
+data, not executed. This is documentary source/rights evidence; no
+vendor/runtime, lock, manifest, license assignment, new exclusion,
+release approval or author outreach.
+
+## Monokai: original publication, possible restrictive license
+
+[Author's article dated 2006-07-15, captured 2007-03-05](https://web.archive.org/web/20070305070728/http://www.monokai.nl/blog/2006/07/15/textmate-color-theme/)
+offers the theme for download and invites contributions to improve
+Rails support. Footer reads "Some rights reserved 2006 Wimer Hazenberg";
+the "Some rights reserved" link points to the Dutch jurisdiction
+[Creative Commons Attribution-NonCommercial-ShareAlike 1.0 Netherlands](https://creativecommons.org/licenses/by-nc-sa/1.0/nl/deed.en).
+This is a material new restrictive-terms signal. The footer is a site-wide
+declaration; it does not explicitly identify the downloadable plist as
+the licensed work. The separate plist contains no express grant. Do not
+classify the theme as definitively CC BY-NC-SA, do not infer a BSD grant
+from the invitation to contribute, and do not infer that the footer
+excludes the download. If applicable, NC and SA are not equivalent to
+permissive BSD redistribution. Free-of-charge distribution alone does
+not resolve either condition. Original scope or alternative grant must
+be clarified before permissive public-release signoff.
+
+[Author download captured 2007-03-06](https://web.archive.org/web/20070306172117/http://www.monokai.nl/blog/wp-content/asdev/Monokai.tmTheme).
+The outer saved Wayback HTML is a toolbar/frame. A separate nested
+text/html MIME part (Content-Location uses 20070306172117if_) contains
+a single pre with HTML-escaped XML. Decode the main MIME part and
+the nested MIME part separately; extract pre text as UTF-8 preserving
+CRLF, then normalize CRLF to LF for comparison (not an assertion of
+raw HTTP byte identity).
+- Nested HTML: 9631 bytes, SHA-256 9083f1438eba27f72c64e8cf4079966259443771d9d7e1bda195e313b6884331.
+- Extracted XML: 6514 bytes, SHA-256 2e6ccbf1a890d850e326d70223b02595dd5442307a32fd602ddf8a525e7a92be,
+  Git blob 37631747292c39d24f0101d885528747a4b699cc.
+- LF-normalized XML: 6225 bytes, SHA-256 2412e8d5661e9552219bf954209e01bdc0ce8e83150413f7dd4c10aabf2076dd,
+  Git blob c7e77687990a26c389a6408783908fc47082fc30.
+- 22 settings rows, UUID D8D5E82E-3D5B-46B5-B38E-8C841C21347D.
+  Normalized blob equals [pluton1 2009 mirror](https://github.com/pluton1/vibrant-ink-textmate/blob/0ef01203b304de02afdc610d16a8d3c964aa5965/others/Monokai.tmTheme)
+  exactly. Hence earlier mirror content now has author-download
+  corroboration after explicit newline normalization.
+
+Compare the exact matching Git mirror with Ace (scope whitespace
+normalized and hex case folded; complete settings dictionaries,
+not just RGB prefixes).
+| Pair | Rows | Common scopes | Equal settings |
+| --- | --- | ---: | ---: |
+| 2007 author download / [2010 Ace import](https://github.com/ajaxorg/ace/blob/cba64d86be96864665b26e109603f021e1141e67/tool/tmthemes/Monokai.tmTheme) | 22 / 22 | 22 | 21 |
+| 2007 author download / [current Ace input](https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/tool/tmthemes/Monokai.tmTheme) | 22 / 29 | 22 | 21 |
+
+2010 blob fb01ff36d194c6d24a9d68ba6c32ea06e01c109e changes only
+global invisibles #3B3A32 and lineHighlight #3E3D32 to #49483E
+in settings comparison. Current blob c179cbe2f97509d5f1d96132641e50707c7b223f
+restores all six original global values while adding other keys
+and seven additional scopes. Strong original lineage; no copyrightability
+determination or full converter replay. Earlier no-explicit-grant
+finding is updated with a specific unresolved license scope signal.
+
+Retained/elevated/review-open; explicitly treat as priority release
+gate. Monokai is application dark default and krTheme fallback.
+Existing [author request](https://github.com/Monokai/monokai/issues/2)
+should be supplemented, only when authorized, with archive footer
+link and a precise question about the original 2006 download and
+permission to redistribute/adapt retained Ace material under BSD.
+No outreach in this round; no assignment of CC license to whole theme,
+no new license file or new SBOM library. If clarification fails,
+assess alternative default/fallback and physical curation separately
+with maintainer approval. Current Monokai Pro is outside scope.
+
+## Merbivore / Merbivore Soft: 2008 development and author statement
+
+[2008-07-24 repository root](https://web.archive.org/web/20080724123730/http://github.com/mig/tm_themes)
+shows seven theme files and no LICENSE or README in the visible root
+list at 0fb7c92743cde2ec87770a99df6e250dc4db426f (2008-05-16);
+tree a834ed5176054462c5c0cf6f6565fcb14ca3b969, parent
+b24ee1e4579ff7a53578e8306dfb355b61f8fc15. Root history shows repository
+creation aec38164c82c212010591255c594de3e8c0ed9fe (2008-04-20),
+custom Tubster addition 2008-04-23, Bongzilla addition 2008-05-16.
+Homepage http://themes.pggbee.com, clone git://github.com/mig/tm_themes.git.
+The old HTML contains both public/private explanatory UI strings;
+do not infer access restrictions or a general redistribution license
+from those template strings.
+
+[Putty file capture 2008-09-08](https://web.archive.org/web/20080908100718/http://github.com/mig/tm_themes/tree/master/Putty.tmTheme)
+shows master commit 71325dcb6b10985734963ae5becaab208f52ca6c,
+tree 521371199ace11afcb2d4827f1d01890235e739d, parent
+476aa50ef6fd21eaf0ce0f956a79a53be86fdc3e; commit dated
+2008-08-29 17:27:20 -0700 and message "added theme based on sytax
+highlighting on merbivore.com" (sic).
+Six other file captures from September 22–23 show master
+9a0aa6afe16768309602ba2ba64f288f8f4963c3, tree
+b47fe84d27c8c0e92944386ff13df122d08e96b2, parent exactly
+71325dcb6b10985734963ae5becaab208f52ca6c, commit dated
+2008-09-19 12:10:06 -0700, "added a muted version of merbivore theme".
+These are repository HEAD metadata on other files, not recovered
+Merbivore plist bytes or a commit diff. Earlier bound on existence
+moves from March 2009 to August/September 2008.
+
+[pggbee author blog capture 2009-02-14](https://web.archive.org/web/20090214232053/http://blog.pggbee.com/)
+contains [2009-01-14 post](https://web.archive.org/web/20090214232053/http://blog.pggbee.com/post/70479771/merbivore-and-merbivore-soft).
+The author reports publishing both favorite themes in the TextMate
+Themes Gallery and explicitly says the colors are based on the old
+Merbivore wiki site. Links to http://merbivore.com and
+http://github.com/mig/color-theme-merbivore (Emacs work in progress).
+This is direct author-stated color inspiration, not a general grant.
+Combined with R5.6e.2f.1, author attribution strongly corroborated
+as Matthew Swasey. Original Railscasts structural relation remains
+strong; distinguish author-stated wiki color inspiration from
+hypothesized Railscasts scope/settings ancestry. Do not treat
+Merbivore as established direct Railscasts derivative only.
+
+Additional public Git research:
+- [ezmobius/merbivore](https://github.com/ezmobius/merbivore) metadata
+  names merbivore.com; [2008-05-04 initial site CSS](https://github.com/ezmobius/merbivore/blob/3a1678861f9e4668857af9b7e8d0abeebc1a39f5/website/stylesheets/merb.css)
+  blob e4f5531b83ee8beee06cc98255da48f89f8c1315 contains site/layout
+  and generic pre/code styles, not the identified old wiki scheme.
+  No root license identified in the inspected current tree/metadata.
+- [ivey/merbivore-blog syntax.css](https://github.com/ivey/merbivore-blog/blob/19632b010024424bd365b6e5cd66eb2548f838f4/public/stylesheets/syntax.css)
+  blob 301541aecfef5cdddbdae0b463b822c0a6273ea5 (2008-04-26)
+  credits James Wilford and All Hallow's Eve, not the old wiki.
+  Root [license.txt](https://github.com/ivey/merbivore-blog/blob/2f7bc7796125c7c43d7fa17b275f7c72fb64ccc7/license.txt)
+  blob bd11d3557f8682c2371fc8c285e5928250232641 is MIT for Michael
+  Leung and El Draper software. Separate blog application, no
+  established exact wiki palette source or permission over Swasey's
+  themes. No license import or attribution assignment.
+Old wiki source/terms remain open.
+
+All seven uploaded GitHub file views contain parseable XML text:
+join pre div.line[id^=LC] text in DOM order with LF, replace HTML
+nonbreaking spaces with ordinary spaces for parsing. Do not assert
+original Git blob identity because indentation/line endings were
+rendered by old GitHub. All are other themes, not Merbivore payloads.
+| File | Displayed lines | Settings | Author field |
+| --- | ---: | ---: | --- |
+| Blackboard Black | 351 | 27 | Domenico Carbotta |
+| Bongzilla | 224 | 16 | Domenico Carbotta |
+| Friendship Bracelet | 304 | 24 | David Heinemeier Hansson |
+| Pastie | 322 | 24 | absent |
+| Putty | 276 | 21 | absent |
+| Tubster | 281 | 21 | absent |
+| Vibrant Tango | 439 | 37 | absent |
+
+No license/copyright/public-domain markers in reconstructed XML.
+Repository collection contains works by other authors; no blanket
+license conclusion from collection publication or commit author.
+Original Merbivore files and original grant still unrecovered.
+Existing Railscasts review-only MIT reference remains; no newly
+assigned license. Ask Swasey about wiki inspiration, original plist
+and own contribution permission, and whether Railscasts settings
+were a starting point. Combine Schwartz port/relicensing request
+with Vibrant Ink as planned.
+
+## Slate / Cobalt: historical source recovered and compared
+
+Supplied raw Slate.tmtheme (historical author-file lead from R5.6e.2f.1,
+http://media.wilsonminer.com/share/textmate/slate/Slate.tmtheme).
+9880 bytes, SHA-256 38602475432ca00bee19e031f234b86e85d31dbd7cbe92702b4464524c9e9afb,
+Git blob a659888c42b451f36e981bdea7e815894397ec37, UUID
+5B697FF1-38A6-4B42-9BF6-84830E816A0D; 35 settings. No author or license
+field. Supplied raw bytes are pinned; original download timestamp/HTTP
+headers absent, so not proven exact attachment used by Rus in 2006.
+Positive original author/lineage evidence already exists in Rus's
+Cobalt author credit and earlier Wiki. Source-level comparison,
+normalizing scope whitespace and hex case only:
+
+| Comparison | Rows | Common scopes | Equal complete settings |
+| --- | --- | ---: | ---: |
+| Slate / [Rus original 2006 Cobalt](https://github.com/textmate/themes.tmbundle/blob/1460c67affd930b7ee5d75346719eca10f38e304/Themes/Cobalt.tmTheme) | 35 / 43 | 32 | 14 |
+| Slate / [current Ace Cobalt input](https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/tool/tmthemes/Cobalt.tmTheme) | 35 / 44 | 28 | 10 |
+
+Common scope order differs. The 14 initial equal settings comprise
+string variable, support.constant, two C/C++ preprocessor scopes,
+DOCTYPE/XML processing, Meta.tag.A and eight CSS scopes. Current
+10 equal are string variable, support.constant and the eight CSS
+scopes. Preprocessor/doctype/tag scope identifiers changed; scope
+comparison deliberately does not collapse renamed identifiers.
+Current literal CSS blob c03a84d41aec8e661a6729bd394e24366343267f
+retains #EB939A in support.constant, #9EFFFF in meta.tag (same value
+as historical Slate Meta.tag.A and CSS tag-name). Invalid foreground
+#F8F8F8 also persists but background changed. Slate global colors
+largely changed; current CSS does not encode the full 35-row plist.
+The two specifically corresponding retained color roles strengthen
+the prior documented derivative relationship, not an assessment of
+copyrightable expression or a full converter replay.
+Original terms remain open. No new outreach (Miner email already
+reported by maintainer and Rus request already filed). Retain/elevated
+review-open, supplement existing request only with approval.
+
+## Text Ex Machina / Katzenmilch
+
+Supplied ZIP from historical download lead in Wiki:
+http://matthew.ratzloff.name/textmate/TextExMachina.tmTheme.zip.
+CRC checks all entries clean. ZIP has one 6401-byte plist, a directory
+and 171-byte AppleDouble metadata file (TextEncoding UTF-8); no
+license text. ZIP timestamps 2008-03-16 are internal metadata, not
+independent proof of publication date. Plist SHA-256
+9fb36ff5f715a42139af9f716c1a1ac1f66001024df1397e59489e43352a7edb,
+Git blob cf83e83a7c23877f62f4174e8b9f7bef3987dcd9, UUID
+1D52A317-43FC-0001-7F76-169092E81006, 22 settings. Exact Git identity
+with previously pinned filmgirl 2010 and dmarkow 2010 witnesses.
+No author/license field. Wiki attribution to Matthew Ratzloff
+corroborates source lead; supplied ZIP has no HTTP capture metadata
+so exact original URL acquisition is not independently authenticated.
+Earlier Katzenmilch comparison (15 common scopes, zero equal complete
+settings) remains applicable without recalculation of the same bytes.
+No separate license assignment or claim of clearance. Ratzloff lead
+lower priority than Eibbor/Dejean pending retained-material evidence.
+
+## Supplied evidence custody
+
+Original browser MHTML files include third-party material. Keep
+originals separately; do not commit them, extracted full theme text,
+or repackage as runtime. SHA-256 identifies supplied capture, not
+server-authenticated WARC. Raw download files lack HTTP metadata.
+MIME extraction: first text/html part, transfer decoded; special
+Monokai frame handled separately above. All 13 originals:
+| File (abbreviated only for readability) | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Blackboard Black GitHub MHTML | 120000 | a9b27473d351ed66fca781b455cd6edb389b447182b3ee1b7c9a77ecc448db86 |
+| Bongzilla GitHub MHTML | 100500 | 4348e4d4b36bb1db27b65d1345f36d316bd2d3832068baeb806e13bbf430a74e |
+| Friendship Bracelet GitHub MHTML | 113126 | 7a32e00afb5caf35134fb37eb13eccb94a37c670a7fc61b379f0ab7950737d32 |
+| Pastie GitHub MHTML | 115690 | 52ae36e60f6c7e38e1aa84dd83772b154506196198b908ca3ce3a8370bd6d794 |
+| Putty GitHub MHTML | 108987 | 0404ed90da030d48b5d6396b46b93cfb650249e17ed14646d5c3737a1f0b5347 |
+| Tubster GitHub MHTML | 109381 | 4ebf0545e689b3f2393f3817841d3dde07e6b31eac331b1de0a2831349461f80 |
+| Vibrant Tango GitHub MHTML | 133773 | a9444d0bdcbb6606c97f0e459accd316c97bdaee0b8056f92288f2cc4d39182d |
+| mig tm_themes root MHTML | 69735 | 2af45c3edad13652baef1fc05b06d46fa65b8a316d4e6ea1bb0ef730f9acfa68 |
+| pggbee.mhtml | 162987 | 9563d001fbe584f7ae9237e3136a19be722c863ca1917d29c1a88a9fab7818a5 |
+| Monokai blog MHTML | 84834 | 04172f6eda5f6ab84aa25cd7dfe22c1761c172c8fb5c129098923f871dac61bb |
+| monokaiWayback Machine.mhtml | 48611 | 91584b22bb55c6149a2c369c7e2d096515e3214ee9336b7f2076a37de5e71a8c |
+| Slate.tmtheme | 9880 | 38602475432ca00bee19e031f234b86e85d31dbd7cbe92702b4464524c9e9afb |
+| TextExMachina.tmTheme.zip | 1450 | 093a177b83a7c8b964dac7a58d468706d65ecd834a48814f3eb2340b37c938d0 |
+
+Primary HTML pins (capture timestamps from Snapshot-Content-Location;
+not timestamps of author commits):
+| View | Snapshot UTC | Decoded bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| Blackboard Black | 20080922155454 | 72128 | fd1f0aabe2a2a303d1e0c2e948a61ee7924e69f83caf292b1d993f6dc6ac2f83 |
+| Bongzilla | 20080922155459 | 54229 | 15169bbf000bf7c932f8af5861d09854c7147467005a08ed6f798d51db4a9c66 |
+| Friendship Bracelet | 20080922155505 | 65816 | 9fadb392ccd169bb66056e05cc18a12529d34eb531001cd00b8c062c83094885 |
+| Pastie | 20080922155554 | 68245 | e68d8bef6c6ff81991f8c9f42adcd9840498f0adbbd4b910ab53f19b5771e6b7 |
+| Putty | 20080908100718 | 62082 | 85043a4131bb20668b0b33ec3050cbdbf8be326e3e73d001ae6c2db3acab8195 |
+| Tubster | 20080922155623 | 62431 | ff4a45754be73085018f4559be1517ef90d525ef9999b2f1e3854b43a0c5a8b4 |
+| Vibrant Tango | 20080923062627 | 84864 | 3eef8ce98b9a93d6f80e3a0d0eb7593031493a970f4d3ff0d0f7b616db49194b |
+| mig repository root | 20080724123730 | 27649 | c75498df6c5d7f6cf9928032a0eaf572c73562f229d619c46afa30230a706b03 |
+| pggbee blog | 20090214232053 | 25483 | a0646742df49bcc4d2dcd038bfb7b6d8436da87d3edb7a853538c0bc7a22bf38 |
+| Monokai blog | 20070305070728 | 17766 | ffdeee651163eca4ec64c3185a8e78a0f23aee9e2b61d59314e9d8ca113c2564 |
+| Monokai outer Wayback | 20070306172117 | 9549 | 9cbb336a3eed5c36c95b177de15eeba8bfa0fa8d920cb1ffea57c02491e9c476 |
+
+All evidence remains review-only; no new library/license ID or
+SBOM item. Reproduce comparisons with supplied originals and pinned
+Git inputs. Documentary addendum does not introduce an automated
+archive-fetch gate or extend URL allowlists; original browser captures
+must be retained for independent review. Previous CI success is not
+validation of this new commit. No full local suite run or new artifact
+content inspection. PR #36/#32 Draft/HOLD; issues #9/#24/#33/#34/#35/#37
+remain open.

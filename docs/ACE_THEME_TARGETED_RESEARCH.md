@@ -70,3 +70,16 @@ Actual source 56 SBOM, 48 records, 72 notices, 447 source-file records, 4 litera
 ## R5.6a CI correction (2026-11-30)
 
 Exact R5.6a HEAD `62987901581c5bb20ef319858d583dcf86342fb9`: Offline foundation [46423083889](https://github.com/undel-gh/hass-configurator/actions/runs/46423083889) failed in Python job 141862982513 step 7 and Chromium job 141862982518 step 12, both with Unsafe encoded embedded evidence URL for Kuroir%20Theme.tmTheme. Browser source suite itself reported 40 passed / 1 skipped before installed inventory failure. Other two Offline jobs and all rehearsal/research jobs succeeded (5/7 jobs overall). Author error: the five newly introduced external evidence URLs with spaces were not in the strict validator allowlist. Add only five exact owner/repo/commit/decoded-path tuples, retain canonical re-encoding and existing path checks, add positive and negative regression coverage against independent literal URL expectations and actual inventory. No evidence removed, no arbitrary percent-encoding allowed; Git blob and marker validation unchanged. Fresh exact-HEAD CI required; failed artifacts are not acceptance evidence. Maintainer reports low Ricalde GitHub activity since February/March; this lowers expected outreach yield, not proof of unavailability or lack of rights. Keep Kuroir retained/review-open; at most one bounded contact attempt if authorized, no release delay solely for optional theme, reassess exclusion if adequate evidence unavailable. No request or removal authorized by this correction.
+
+## R5.6e.2f.2 — Monokai author archive (supersedes earlier absence of concrete license evidence)
+
+[Author archive research](ACE_AUTHOR_ARCHIVE_RESEARCH.md) recovers Wimer
+Hazenberg's 2006 article (2007 capture) with site-wide CC BY-NC-SA
+1.0 NL footer link, and full 22-row original download from embedded
+MHTML frame. LF-normalized XML exactly matches 2009 mirror blob
+c7e77687990a26c389a6408783908fc47082fc30. 21/22 complete settings
+equal in initial and current Ace inputs. Footer applicability to
+download unresolved; potential restrictive original terms are a
+priority public-release gate, not a definitive CC license assignment.
+Existing author request needs scoped clarification, no new outreach.
+Dark default and krTheme fallback unchanged, retain/elevated/HOLD.
