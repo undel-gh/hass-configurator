@@ -126,7 +126,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open."
+      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open. R5.6e.2g: direct Powers contribution and Wiki reversal of Twilight; first pair 19 common/1 equal settings, current 19/0. 2006 open SVN policy witness and exact official bundle input support standard review; no separate grant inferred."
     },
     {
       "theme": "dracula",
@@ -346,7 +346,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review."
+      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review. R5.6e.2g: direct Persson July 2005 edit, scoped 2006 CodeStyler consent, Fiedler 2010 Ace port with 35 common/24 equal CSS blocks versus prior Twilight; 45/58 official settings unchanged, four Twilight globals adopted. Official bundle terms positive, standard review-open."
     },
     {
       "theme": "solarized_dark",
@@ -459,7 +459,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred."
+      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open."
     },
     {
       "theme": "vibrant_ink",

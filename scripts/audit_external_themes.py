@@ -989,6 +989,252 @@ def vibrant_ink_research(source, fetch, source_file):
                             "Pinned source and palette relations are not legal clearance."]}
 
 
+
+def ordered_theme_scope_rows(raw):
+    """Preserve duplicate scope occurrences and unscoped separators.
+
+    This is a bounded row comparison, not a scope-selector parser,
+    precedence calculation, or legal assessment. Keep the existing
+    strict unique-scope comparator unchanged for its original callers.
+    """
+    parsed = plistlib.loads(raw)
+    if not isinstance(parsed, dict) or not isinstance(parsed.get("settings"), list):
+        raise ValueError("Expected theme settings list")
+    result, counts = {}, {}
+    for index, row in enumerate(parsed["settings"]):
+        if not isinstance(row, dict) or not isinstance(row.get("settings"), dict):
+            raise ValueError("Expected theme scope settings")
+        scope = row.get("scope")
+        if scope is None:
+            scope = "<global>" if index == 0 else "<unscoped>"
+        elif (not isinstance(scope, str) or not scope.strip()
+              or scope.strip() in {"<global>", "<unscoped>"}):
+            raise ValueError("Invalid theme scope")
+        else:
+            scope = " ".join(scope.split())
+        occurrence = counts.get(scope, 0) + 1
+        counts[scope] = occurrence
+        settings = {key: value.lower() if isinstance(value, str)
+                    and re.fullmatch(r"#[0-9A-Fa-f]+", value) else value
+                    for key, value in row["settings"].items()}
+        result[(scope, occurrence)] = {"name": row.get("name"), "settings": settings}
+    return result
+
+
+def compare_ordered_theme_scope_rows(earlier, later):
+    a, b = ordered_theme_scope_rows(earlier), ordered_theme_scope_rows(later)
+    common = [key for key in a if key in b]
+
+    def label(key):
+        return {"scope": key[0], "occurrence": key[1]}
+
+    return {
+        "earlier_rows": len(a), "later_rows": len(b),
+        "common_rows": [label(key) for key in common],
+        "common_order_equal": common == [key for key in b if key in a],
+        "equal_names": [label(key) for key in common if a[key]["name"] == b[key]["name"]],
+        "equal_settings": [label(key) for key in common if a[key]["settings"] == b[key]["settings"]],
+        "removed": [label(key) for key in a if key not in b],
+        "added": [{**label(key), **b[key]} for key in b if key not in a],
+        "changed": [{**label(key), "earlier": a[key], "later": b[key]}
+                    for key in common if a[key] != b[key]],
+    }
+
+
+def official_textmate_family_research(source, fetch, source_file):
+    pins = {}
+    raw = {}
+
+    def pin(key, repo, rev, path, blob):
+        raw[key], pins[key] = reference(repo, rev, path, blob, fetch)
+
+    def tm(key, rev, filename, blob):
+        pin(key, TEXTMATE, rev, "Themes/" + filename, blob)
+
+    def ace(key, rev, path, blob):
+        pin(key, "ajaxorg/ace", rev, path, blob)
+
+    tm("pastels_early", "54c6aca1206e6b02a07d3259eabc683b0fafe33e",
+       "Pastels on Dark.plist", "470b474bdb28d0e271d9bf84b45b6ddae6de6759")
+    tm("pastels_author_edit", "2d56b38ff0676f8bbeab79ad794b72fcaa5c412c",
+       "Pastels on Dark.plist", "da229678260ce98d457134c3f31913f2b6a9b310")
+    tm("pastels_official", "c2fcd871773e33529fecd77fd484f8aa9b66fe8b",
+       "Pastels on Dark.tmTheme", "e3928606e60f437527a03eb5f96fda92cde95bf4")
+    tm("twilight_first", "0abc270ac68f7c87414e90298f9248424e860995",
+       "Twilight.plist", "0b7bd29fd577b6afe881e389ae63f1829a184af7")
+    tm("twilight_powers", "acc947b8798bc13886899931ba2a8bde0b66d5b8",
+       "Twilight.tmTheme", "14fe02115899ebb37a54553fc63d6c36f2397eef")
+    tm("twilight_before_dawn", "27d498b3089908b933746baed7ffc47042f23afd",
+       "Twilight.tmTheme", "7d5a406f415726b09598e2883a4b18e773875b76")
+    tm("twilight_official", "c2fcd871773e33529fecd77fd484f8aa9b66fe8b",
+       "Twilight.tmTheme", "a83f7ecbbe46792e321a1c823fb56d159bade152")
+    tm("dawn_first", "2051f9e0de00ba461cd6f64cac770bc6eb86f9ad",
+       "Dawn.tmTheme", "a6092b33d6800cbd8dac2f7b6ca9d26abfc286fc")
+    tm("dawn_august", "4de4cd67024105ce3ce7381d461f6fd4f82a0a8d",
+       "Dawn.tmTheme", "6f84d88977e02432b69696db17227c6638125053")
+    tm("dawn_official", "2746dd84db7e3ba0d6a40000c42278854cb73460",
+       "Dawn.tmTheme", "12cff9b6e2e9d6e1255678e7af2a685116c5ac32")
+    for key, filename, initial_rev, current_blob in (
+            ("dawn", "Dawn.tmTheme", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+             "12cff9b6e2e9d6e1255678e7af2a685116c5ac32"),
+            ("pastels", "Pastels on Dark.tmTheme", "cba64d86be96864665b26e109603f021e1141e67",
+             "47b836318087d53ac60db65b83c29ca07afa327f"),
+            ("twilight", "Twilight.tmTheme", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+             "a5984e82e22654f4df93363c23f882645e6df3b4")):
+        path = "tool/tmthemes/" + filename
+        ace(key + "_import", initial_rev, path, pins[key + "_official"]["git_blob"])
+        current, actual = source_file(source, path)
+        if raw[key + "_official"] != raw[key + "_import"] or actual != current_blob:
+            raise ValueError("Official TextMate family input identity changed: " + key)
+        raw[key + "_current"] = current
+        pins[key + "_current"] = {"path": path, **verify_blob(current, current_blob)}
+    ace("pastels_update", "9ef05262f4d93cc37a0b27d1d1cbdd2324fb4eea",
+        "tool/tmthemes/Pastels on Dark.tmTheme", "47b836318087d53ac60db65b83c29ca07afa327f")
+    ace("twilight_update", "f5a5e70507374ff9e5b8baa71deff9c904bab8d3",
+        "tool/tmthemes/Twilight.tmTheme", "a5984e82e22654f4df93363c23f882645e6df3b4")
+    if (raw["pastels_update"] != raw["pastels_current"]
+            or raw["twilight_update"] != raw["twilight_current"]
+            or raw["dawn_import"] != raw["dawn_current"]):
+        raise ValueError("Official TextMate family final input changed")
+
+    comparisons = {}
+    for label, earlier, later, expected in (
+            ("pastels_initial_to_author_edit", "pastels_early", "pastels_author_edit", (32, 58, 30, 13)),
+            ("pastels_author_edit_to_official", "pastels_author_edit", "pastels_official", (58, 58, 49, 49)),
+            ("pastels_official_to_ace", "pastels_official", "pastels_current", (58, 60, 57, 45)),
+            ("twilight_initial_to_official", "twilight_first", "twilight_official", (37, 42, 23, 20)),
+            ("twilight_official_to_ace", "twilight_official", "twilight_current", (42, 43, 42, 42)),
+            ("twilight_before_dawn_to_dawn_first", "twilight_before_dawn", "dawn_first", (42, 33, 19, 1)),
+            ("twilight_current_to_dawn_current", "twilight_current", "dawn_current", (43, 32, 19, 0)),
+            ("pastels_official_to_twilight_current", "pastels_official", "twilight_current", (58, 43, 9, 0)),
+            ("pastels_current_to_twilight_current", "pastels_current", "twilight_current", (60, 43, 10, 1))):
+        comparison = compare_ordered_theme_scope_rows(raw[earlier], raw[later])
+        counts = (comparison["earlier_rows"], comparison["later_rows"],
+                  len(comparison["common_rows"]), len(comparison["equal_settings"]))
+        if counts != expected:
+            raise ValueError("Official TextMate family scope relation changed: " + label)
+        comparisons[label] = comparison
+    tw = comparisons["twilight_official_to_ace"]
+    if (tw["removed"] or tw["changed"] or not tw["common_order_equal"]
+            or len(tw["added"]) != 1
+            or tw["added"][0]["scope"] != "entity.name.function, support.function.any-method"
+            or tw["added"][0]["settings"] != {"fontStyle": "bold", "foreground": "#ac885b"}):
+        raise ValueError("Twilight added function row changed")
+    p, t, p_old = [ordered_theme_scope_rows(raw[k]) for k in
+                   ("pastels_current", "twilight_current", "pastels_official")]
+    shared_globals = {key: value for key, value in p[("<global>", 1)]["settings"].items()
+                      if value == t[("<global>", 1)]["settings"].get(key)}
+    if shared_globals != {"caret": "#a7a7a7", "invisibles": "#ffffff40",
+                          "lineHighlight": "#ffffff08", "selection": "#ddf0ff33"}:
+        raise ValueError("Pastels/Twilight shared global settings changed")
+    if any(p_old[("<global>", 1)]["settings"].get(k) == v for k, v in shared_globals.items()):
+        raise ValueError("Pastels inherited global values were already present")
+    if (p[("keyword.markup.attribute-name", 1)]["settings"] ==
+            p[("keyword.markup.attribute-name", 2)]["settings"]
+            or t[("<unscoped>", 1)]["settings"] != {}):
+        raise ValueError("Duplicate or unscoped row evidence changed")
+
+    ace("dawn_first_css", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+        "src/ace/theme/Dawn.js", "d1167a67ac074639ee4d62cbc10f264b1bf4184a")
+    ace("twilight_first_css", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+        "src/ace/theme/Twilight.js", "05a94a13dd38ba1162a19cde2815b5a46730806c")
+    ace("initial_converter", "242cfb76eb3eb68d3ad8806c98b1e79428eac336",
+        "tool/tmtheme.js", "0540a3766b92c38f79c507c4b4d5e5cf69addd9a")
+    for marker in (b'"Dawn": "Dawn"', b'"Twilight": "Twilight"'):
+        if marker not in raw["initial_converter"]:
+            raise ValueError("Historical converter mapping changed")
+    ace("twilight_before_pastel_css", "832e4402d621b877514ce29adcf998149204eed3",
+        "lib/ace/theme/twilight.js", "ea5f0ecaaf47ab31f9a15ac06641a300a92834e4")
+    ace("pastel_first_css", "f6cae22c2c431692ee7a1160edb473170b8f2fe4",
+        "lib/ace/theme/pastel_on_dark.js", "c3fa64e89d0dae8fba580b77e64c82a709cd7b20")
+    header, _ = historic_header(raw["pastel_first_css"], b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+    if "André Fiedler".encode("utf-8") not in header:
+        raise ValueError("Pastel initial Ace author marker changed")
+
+    def blocks(body, theme):
+        if body.count(b'var cssText = "') != 1:
+            raise ValueError("Expected historical inline CSS")
+        css = split_css_source(body.replace(b'var cssText = "', b'exports.cssText = "', 1))
+        result = {}
+        for match in re.finditer(rb"([^{}]+)\{([^{}]*)\}", css):
+            for selector in match[1].strip().split(b","):
+                key = re.sub(rb"^\.ace-" + theme + rb"(?=\s|\.|$)",
+                             b".ace-theme", selector.strip())
+                value = re.sub(rb"\s*([:;,])\s*", rb"\1", match[2].strip())
+                value = re.sub(rb"\s+", b" ", value).removesuffix(b";")
+                if key in result:
+                    raise ValueError("Unexpected duplicate historic CSS selector")
+                result[key] = value
+        return result
+
+    a = blocks(raw["pastel_first_css"], b"pastel-on-dark")
+    b = blocks(raw["twilight_before_pastel_css"], b"twilight")
+    common = [key for key in a if key in b]
+    equal = [key for key in common if a[key] == b[key]]
+    nonempty = [key for key in equal if a[key]]
+    if (len(a), len(b), len(common), len(equal), len(nonempty)) != (35, 35, 35, 24, 17):
+        raise ValueError("Initial Pastel/Twilight CSS relation changed")
+    historical_css = {"pastel_selectors": len(a), "twilight_selectors": len(b),
+                      "common_selectors": len(common),
+                      "equal_blocks": [key.decode() for key in equal],
+                      "equal_nonempty_blocks": [key.decode() for key in nonempty]}
+
+    png = rb"data:image/png;base64,([A-Za-z0-9+/=]+)"
+    png_rows = {}
+    active_2022 = {}
+    active_current = {}
+    for name, split_blob, first_blob, normal_blob, active_blob, final_blob in (
+            ("dawn", "86fe47dd20cbef142fc2d6a7603e9935c837d963",
+             "d26edebfb8326307b97b0c89686bb626d0350a00",
+             "2857035d6b154c6e2075276e2a8f23aeaff4cbdf",
+             "a691c26bbbee1020423deb5a4fff20db667003bc", "a691c26bbbee1020423deb5a4fff20db667003bc"),
+            ("pastel_on_dark", "31460fb7a8922924296d951a8d500147982bac2b",
+             "104d516875841f4b975ae72f8e4b91d47206b7b3",
+             "729a7b65a4c24b4c7f991612a8450f849b5f2c7c",
+             "16b2a1fabba424a9abb7f62f7bd047d3443c55a5", "a7eb58a309b2202cbc619a47e615c40bd7055897"),
+            ("twilight", "a9637b09fc2aa8218e667dd9ddff743def863f11",
+             "6b7df599d76336327023fbd4afd0d9ac5128fe2f",
+             "5ee32e93ad0e53bc877cf65d644fb65d78fe92db",
+             "99d526f9fb35f6a6428612d63804ee30b8d2aa7b", "bf76dda502d36d459c63bc43989775f0c12c5062")):
+        keys = []
+        for label, rev, path, blob in (
+                ("split", "8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+                 "lib/ace/theme/" + name + ".css", split_blob),
+                ("first_normal", "4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9",
+                 "lib/ace/theme/" + name + ".css", first_blob),
+                ("replacement_normal", "0c1a22b3db602536878724f2a66963192f248ec7",
+                 "lib/ace/theme/" + name + ".css", normal_blob),
+                ("first_active", "f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+                 "src/theme/" + name + ".css.js", active_blob),
+                ("after_2023", "7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a",
+                 "src/theme/" + name + ".css.js", final_blob)):
+            key = name + "_" + label
+            ace(key, rev, path, blob)
+            keys.append(key)
+        current, actual = source_file(source, "src/theme/" + name + "-css.js")
+        if current != raw[keys[-1]] or actual != final_blob:
+            raise ValueError("Official family current CSS drift: " + name)
+        split, first, normal, active, final = [re.findall(png, raw[key]) for key in keys]
+        if (list(map(len, (split, first, normal, active, final))) != [0, 1, 1, 2, 2]
+                or first[0] == normal[0] or normal[0] != active[0] or active[0] != final[0]
+                or (active[1] == final[1]) != (name == "dawn")):
+            raise ValueError("Official family PNG lineage drift: " + name)
+        active_2022[name], active_current[name] = active[1], final[1]
+        png_rows[name] = {"history": keys, "current": verify_blob(current, final_blob),
+                          "active_replaced_in_2023": active[1] != final[1]}
+    if (len(set(active_2022.values())) != 1
+            or active_current["pastel_on_dark"] != active_current["twilight"]
+            or active_current["dawn"] == active_current["twilight"]):
+        raise ValueError("Official family shared PNG relations changed")
+    return {"pins": pins, "comparisons": comparisons,
+            "pastels_twilight_shared_globals": shared_globals,
+            "pastel_twilight_historical_css": historical_css, "png_history": png_rows,
+            "license_status": "review-open",
+            "limitations": ["Original SVN license bytes at 2005-2006 contributions not recovered.",
+                            "Official repository and direct author contributions are positive evidence, not automatic clearance.",
+                            "Duplicate-preserving row and CSS comparisons are not full converter replay."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -1355,6 +1601,7 @@ def research(source, work, fetch, source_file):
             "merbivore": merbivore_research(source, fetch, source_file),
             "mono_industrial": mono_industrial_research(source, fetch, source_file),
             "vibrant_ink": vibrant_ink_research(source, fetch, source_file),
+            "official_textmate_family": official_textmate_family_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),

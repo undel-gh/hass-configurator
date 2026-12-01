@@ -3,7 +3,7 @@ import plistlib
 import unittest
 from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions, idlefingers_input_relation
 from scripts.audit_supply_chain import git_blob_sha1
-from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows, mono_industrial_input_relation, vibrant_ink_input_relation
+from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows, mono_industrial_input_relation, vibrant_ink_input_relation, compare_ordered_theme_scope_rows, ordered_theme_scope_rows
 
 
 class ExternalThemeTests(unittest.TestCase):
@@ -252,3 +252,33 @@ class ExternalThemeTests(unittest.TestCase):
         for changed in (collection + b"\n", initial, collection.replace(b"#35493CE0", b"#35493CE1")):
             with self.assertRaisesRegex(ValueError, "beyond DOCTYPE"):
                 vibrant_ink_input_relation(initial, mirror, changed)
+
+
+    def test_ordered_scope_comparison_preserves_duplicate_and_unscoped_rows(self):
+        rows = [{"settings": {"background": "#ABCDEF"}},
+                {"name": "attribute", "scope": "keyword.markup.attribute-name",
+                 "settings": {"foreground": "#123456", "fontStyle": ""}},
+                {"name": "separator", "settings": {}},
+                {"name": "second attribute", "scope": "keyword.markup.attribute-name",
+                 "settings": {"foreground": "#123456"}}]
+        original = plistlib.dumps({"settings": rows})
+        changed_rows = [dict(row) for row in rows]
+        changed_rows[1] = {**rows[1], "settings": {"foreground": "#123456"}}
+        result = compare_ordered_theme_scope_rows(
+            original, plistlib.dumps({"settings": changed_rows}))
+        self.assertEqual(result["earlier_rows"], 4)
+        self.assertEqual(result["later_rows"], 4)
+        self.assertEqual(len(result["common_rows"]), 4)
+        self.assertEqual(len(result["equal_settings"]), 3)
+        self.assertEqual(result["changed"][0]["scope"], "keyword.markup.attribute-name")
+        self.assertEqual(result["changed"][0]["occurrence"], 1)
+        self.assertIn({"scope": "<unscoped>", "occurrence": 1}, result["equal_settings"])
+        self.assertIn({"scope": "keyword.markup.attribute-name", "occurrence": 2},
+                      result["equal_settings"])
+        self.assertTrue(result["common_order_equal"])
+        # Dropping one occurrence must not be hidden by a dictionary overwrite.
+        removed = compare_ordered_theme_scope_rows(
+            original, plistlib.dumps({"settings": rows[:3]}))
+        self.assertEqual(removed["removed"],
+                         [{"scope": "keyword.markup.attribute-name", "occurrence": 2}])
+        self.assertEqual(len(ordered_theme_scope_rows(original)), 4)

@@ -370,3 +370,17 @@ ZIP supplied by maintainer, clean CRC, exact 9942-byte theme blob
 No express grant in theme or two bundled syntax plists. Distinguish
 theme from separate JS addon permission; retain/elevated/review-open.
 Source provenance is not rights clearance.
+
+## R5.6e.2g — Official TextMate theme family
+
+[Detailed research](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md):
+first Twilight and Pastels .plist history recovered to 2005; direct
+Sheets/Persson/Powers contributions, 2006 open SVN policy witness
+and scoped Persson CodeStyler consent. Dawn reversal attribution
+corroborated with 19 common scope occurrences and substantial
+settings changes; Pastel Ace initial CSS shares 35 selectors/24
+equal blocks with immediate predecessor Twilight, four global
+settings later adopted in plist. Duplicate-preserving comparator
+keeps both Pastels attribute rows and Twilight unscoped separator.
+Exact input and PNG pins, no new license identity. All three standard
+retained-review-open; independent consolidated review before outreach.
