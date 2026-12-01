@@ -318,3 +318,15 @@ new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
 ## R5.6e.2f — Vibrant Ink
 
 [Detailed research](ACE_VIBRANT_INK_RESEARCH.md): original Justin Palmer attribution corroborated; 2006 Dupont consent pertains to JS syntax addon, not theme rights. Exact 2009 mirror except selection and 2010 collection except DOCTYPE; 34/37 original settings remain equal, Schwartz 2011 Ace port, exact CSS split and historical PNG transitions. Original publication bytes/terms and individual relicensing consent remain open; retained/elevated, no new outreach or port license assignment.
+
+## R5.6e.2f.1 — Historical TextMate Wiki
+
+[Documentary addendum](ACE_TEXTMATE_WIKI_RESEARCH.md) from maintainer-supplied
+2011-11-14 MHTML: Merbivore pair attributed to Mig, strongly corroborated
+as Matthew Swasey by public 2008–2009 history; earlier Railscasts clone
+strengthens source-family evidence. Rob Rix is Mono Industrial mirror
+publisher, original author-host lead recovered. Text Ex Machina credited
+to Matthew Ratzloff; additional Dawn, Slate, Monokai, Clouds, idleFingers,
+Tomorrow and Coal Graal links/attributions recorded. No blanket license
+in supplied page; original downloads unrecovered. Earlier unknown-author
+findings updated without changing license dispositions.

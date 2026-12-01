@@ -123,3 +123,13 @@ early ports, converter, directory terms, current and historical CSS,
 alpha roles, bounded RGB and PNG transitions. Local full tests not
 run; new CI and independent review pending. PR #36/#32 Draft/HOLD,
 issues #9/#24/#33/#34/#35/#37 remain open.
+
+## R5.6e.2f.1 — Historical wiki addendum
+
+[Wiki evidence](ACE_TEXTMATE_WIKI_RESEARCH.md) names Rob Rix (rbrtrx)
+in the heading but explicitly describes mirroring when the author's
+solace.homeip.net host was down. Do not equate mirror publisher with
+original author. Historical mirror http://yeahnah.org/files/monoindustrial.tmTheme;
+author-host lead http://solace.homeip.net/. Both remain unrecovered,
+no original grant found. Rix is now a priority source-history contact
+before unrelated converter authors. No license/priority change.

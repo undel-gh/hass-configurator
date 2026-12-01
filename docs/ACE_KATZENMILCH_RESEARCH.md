@@ -147,3 +147,13 @@ about Coal Graal and permitted derivative/distribution scope if still
 needed. No contact until maintainer-approved consolidated round.
 Optional-theme exclusion may be assessed separately; no authorization.
 PR #36/#32 Draft/HOLD; issues #9/#24/#33/#34/#35/#37 remain open.
+
+## R5.6e.2f.1 — Historical wiki addendum
+
+[Wiki evidence](ACE_TEXTMATE_WIKI_RESEARCH.md) attributes Text Ex Machina
+to Matthew Ratzloff and links builtfromsource.com and original archive
+http://matthew.ratzloff.name/textmate/TextExMachina.tmTheme.zip.
+Original download not recovered; no grant or exact input identity
+established. Coal Graal/Bastien Dejean attribution independently
+corroborated. The earlier bounded settings comparison remains valid.
+No new license assignment or claim of clearance.

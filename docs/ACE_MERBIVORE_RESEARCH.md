@@ -129,3 +129,16 @@ Review-only MIT reference and source-level NOTICE credit added without
 new library, SBOM entry, license ID, version or PURL. Independent review,
 new exact-HEAD CI/artifacts pending. Both PRs Draft/HOLD; issues
 #9/#24/#33/#34/#35/#37 remain open. No P1/AT-12/public-release signoff.
+
+## R5.6e.2f.1 — Historical wiki addendum (supersedes earlier unknown-author finding)
+
+[Wiki evidence](ACE_TEXTMATE_WIKI_RESEARCH.md) attributes both themes to Mig,
+links pggbee.com, mig/tm_themes and Dropbox /u/127665/ (matches the 2012
+gist). Historical mig/gedit-themes commits and files strongly corroborate
+Mig as Matthew Swasey. His March 2008 Railscasts clone explicitly credits
+Ryan Bates and predates Bates' GitHub import. This independently strengthens
+the source-family connection, not proof of an exact intermediate or that
+the separate Gtk port's LGPL applies. The original theme repository returns
+404; original bytes/license not recovered. Ask Swasey first in consolidated
+clarification; Schwartz remains relevant for the Ace port. Conservative
+review-only MIT reference and elevated status unchanged.
