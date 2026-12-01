@@ -292,7 +292,7 @@ class ExternalThemeTests(unittest.TestCase):
         matrix = json.loads((docs / "ace-theme-dispositions.json").read_text(encoding="utf-8"))
         plan = json.loads((docs / "ace-theme-clarification-plan.json").read_text(encoding="utf-8"))
         self.assertEqual(plan["ace_source_commit"], matrix["ace_source_commit"])
-        self.assertEqual(plan["status"], "proposed-independent-review-pending-no-outreach-authorized")
+        self.assertEqual(plan["status"], "round-1-outreach-in-progress-review-open")
         canonical = {row["theme"]: row for row in matrix["rows"]}
         self.assertEqual(len(plan["rows"]), len(canonical))
         self.assertEqual({row["theme"] for row in plan["rows"]}, set(canonical))
@@ -321,8 +321,39 @@ class ExternalThemeTests(unittest.TestCase):
                     self.assertFalse(row["first_action_contacts"])
         for item in contacts.values():
             self.assertTrue(set(item["themes"]) <= set(canonical))
-            if item["phase"].startswith(("proposed", "conditional")):
+            if item["phase"].startswith("conditional"):
                 self.assertTrue(item["status"].startswith("not-sent"))
+
+        # The proposed-round phase records the original queue, not delivery.
+        # Pin the actual posted requests while keeping all other new contacts
+        # unsent; posting a request does not change any rights disposition.
+        sent = {
+            "monokai-existing": (
+                "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
+                "supplement-posted-no-new-reply-2026-12-01"),
+            "ace-maintainers": (
+                "https://github.com/ajaxorg/ace/issues/6038",
+                "open-no-reply-2026-12-01"),
+            "idlefingers": (
+                "https://github.com/idlefingers/idlefingers_textmate_theme/issues/1",
+                "open-no-reply-2026-12-02"),
+            "eibbors": (
+                "https://github.com/eibbors/Bubububububad/issues/4",
+                "open-no-reply-2026-12-02"),
+            "mortalis13": (
+                "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
+                "posted-no-new-reply-2026-12-02"),
+        }
+        for contact_id, expected in sent.items():
+            with self.subTest(contact=contact_id):
+                item = contacts[contact_id]
+                self.assertEqual((item["route"], item["status"]), expected)
+        for contact_id, item in contacts.items():
+            if item["phase"] == "proposed-round-1" and contact_id not in sent:
+                with self.subTest(contact=contact_id):
+                    self.assertTrue(item["status"].startswith("not-sent"))
+        self.assertEqual(contacts["fredleblanc"]["status"],
+                         "not-sent-alternative-channel-pending")
 
 
     def test_standard_css_multiset_does_not_hide_duplicates_or_declarations(self):
