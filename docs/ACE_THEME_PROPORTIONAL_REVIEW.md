@@ -254,3 +254,11 @@ historical queue counts in section 3: 31 standard, 15 elevated retained,
 retain candidates pending review, Monokai priority scope gate, two
 linked core themes, three existing-clarification themes, nine new
 clarification candidates. No change to policy or dispositions.
+
+### R5.6e.3a update (2026-12-01)
+
+[Remaining standard CSS provenance](ACE_REMAINING_STANDARD_THEME_RESEARCH.md)
+completed: all 31 standard themes are retain-review candidates, no
+remaining generic standard CSS work queue. 15 elevated and 2 excluded
+unchanged. Ambiance CodeMirror MIT review reference and Terminal
+Tomorrow attribution added; independent rights/notice review open.

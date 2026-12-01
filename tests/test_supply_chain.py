@@ -164,7 +164,7 @@ class SupplyChainTests(unittest.TestCase):
         self.assertEqual(yaml["purl"], "pkg:npm/yaml@2.8.3")
         self.assertEqual(inv["legacy_archive_locks"]["js-yaml.min.js"]["relation"], "exact")
         self.assertEqual(len(inv["embedded"]["worker_review"]), 6)
-        for theme, count in (("tomorrow", 8), ("solarized", 2), ("gruvbox-hard", 2)):
+        for theme, count in (("tomorrow", 9), ("solarized", 2), ("gruvbox-hard", 2)):
             record = next(c for c in inv["embedded"]["components"] if c["id"] == "ace-theme-" + theme)
             self.assertEqual(record["status"], "partial")
             self.assertEqual(len(record["locations"]), count)
@@ -174,7 +174,7 @@ class SupplyChainTests(unittest.TestCase):
             self.assertEqual(inv["embedded"]["notices"][record["notices"][0]]["kind"], "whole-file")
         tomorrow = next(c for c in inv["embedded"]["components"] if c["id"] == "ace-theme-tomorrow")
         self.assertIn({"file": "vendor/ace/theme-github_dark.js", "marker": "ace/theme/github_dark"}, tomorrow["locations"])
-        for name in ("cloud9_night", "cloud9_night_low_color"):
+        for name in ("cloud9_night", "cloud9_night_low_color", "terminal"):
             self.assertIn({"file": "vendor/ace/theme-" + name + ".js",
                            "marker": "ace/theme/" + name}, tomorrow["locations"])
         self.assertNotIn({"file": "vendor/ace/theme-cloud_editor_dark.js",
@@ -827,6 +827,24 @@ class SupplyChainTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(raw).hexdigest(),
                          "88ace283fc2c29172e5d2b49b35a91e2194588cb0a0f7a6c985a9640896004bc")
         self.assertEqual(inv["embedded"]["notices"][path]["kind"], "whole-file")
+        self.assertFalse(any(c["bom-ref"] == "embedded:" + record["id"]
+                             for c in sbom(inv, vendor)["components"]))
+
+    def test_ambiance_codemirror_review_reference_is_not_a_library(self):
+        inv, vendor = source_inventory()
+        record = next(c for c in inv["embedded"]["components"]
+                      if c["id"] == "ace-ambiance-codemirror-lineage-review")
+        path = "third_party/licenses/embedded/codemirror-ambiance-mit-reference.txt"
+        self.assertEqual((record["kind"], record["status"], record["license"],
+                          record["version"], record["ecosystem"]),
+                         ("review", "partial", None, None, None))
+        self.assertEqual(record["notices"], [path])
+        self.assertEqual(record["locations"], [
+            {"file": "vendor/ace/theme-ambiance.js", "marker": "ace/theme/ambiance"}])
+        raw = read_file(PACKAGE, path)
+        self.assertEqual(git_blob_sha1(raw), "3916e96b2dd2b96c863f9cd8e9709109f67512ed")
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         "ac8c2d7724613151f5874fb48365c6a29ad43e8f8efa12413499625955b6c8c5")
         self.assertFalse(any(c["bom-ref"] == "embedded:" + record["id"]
                              for c in sbom(inv, vendor)["components"]))
 

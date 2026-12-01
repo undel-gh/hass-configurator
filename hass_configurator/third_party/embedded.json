@@ -2523,6 +2523,21 @@
           "git_blob": "1d0b598958375323f2273d60f9648e9698e58001",
           "marker": "#E78C45",
           "url": "https://github.com/ajaxorg/ace/blob/95af5608b655259d12cdbc4ca28cf450f9e649c7/src/theme/tomorrow_night_bright-css.js"
+        },
+        {
+          "git_blob": "065e2f001529be4161c9e4044483a2cb058e8327",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/c17238765bc457e4940b259b0d5300e1cd577125/lib/ace/theme/tomorrow_night_bright.css"
+        },
+        {
+          "git_blob": "911ef755fcf881033c76b1e4f4954197809e5faf",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/1042f2a1060a6b3f791ac13a6a4d0270bbf59bc6/lib/ace/theme/terminal.css"
+        },
+        {
+          "git_blob": "ec889ae9034988e2668d7a4cb51bde485bc1866d",
+          "marker": "#E78C45",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/terminal-css.js"
         }
       ],
       "id": "ace-theme-tomorrow",
@@ -2560,10 +2575,14 @@
         {
           "file": "vendor/ace/theme-cloud9_night_low_color.js",
           "marker": "ace/theme/cloud9_night_low_color"
+        },
+        {
+          "file": "vendor/ace/theme-terminal.js",
+          "marker": "ace/theme/terminal"
         }
       ],
       "name": "Tomorrow theme family",
-      "note": "Direct author contribution PR #432; signed CLA promised, actual agreement not inspected. Current external reference differs from historical input; MIT notice retained for original theme contribution, not exhaustive historical clearance. GitHub Dark (Ace PR #5154) is a Tomorrow Night Blue-derived CSS payload; attribution extends to retained Tomorrow material only. Residual palette provenance remains open. R5.6e.1: historical 2016 Cloud9 Night/Low Color share 38/44 and 26/36 common normalized declarations with Tomorrow Night Bright; current 39/45 and 27/37. Extend original Tomorrow MIT attribution to retained derived material in both, not the complete themes. Earliest c9 author/branch and precise external revision remain open.",
+      "note": "Direct author contribution PR #432; signed CLA promised, actual agreement not inspected. Current external reference differs from historical input; MIT notice retained for original theme contribution, not exhaustive historical clearance. GitHub Dark (Ace PR #5154) is a Tomorrow Night Blue-derived CSS payload; attribution extends to retained Tomorrow material only. Residual palette provenance remains open. R5.6e.1: historical 2016 Cloud9 Night/Low Color share 38/44 and 26/36 common normalized declarations with Tomorrow Night Bright; current 39/45 and 27/37. Extend original Tomorrow MIT attribution to retained derived material in both, not the complete themes. Earliest c9 author/branch and precise external revision remain open. R5.6e.3a: Terminal original shares 45/45 selector occurrences and 29 equal blocks with immediate-parent Tomorrow Night Bright, current 40 common/24 equal, named retained palette roles. Extend original MIT attribution to Terminal only for retained Tomorrow material; no new external library or version.",
       "notices": [
         "third_party/licenses/embedded/tomorrow-theme-mit.txt"
       ],
@@ -2735,7 +2754,7 @@
         }
       ],
       "name": "Gozalishvili historical Ace theme wrappers",
-      "note": "Full 2017 historical scan: 36 wrappers, three Gozalishvili 2011 headers (Ambiance, Chaos, Gruvbox); substantive MIT permission text labelled BSD. Preserve original Gruvbox header verbatim; other two differ only in one whitespace line. Exact bounded AMD-to-CommonJS transformations; current Gruvbox CSS retains 2017 payload plus active indent guide. License attribution scoped to wrapper, not color schemes. Original Gruvbox MIT/X11 declaration now documented separately; exact original lineage, 2016 CLA revert and 2017 contribution independence remain OPEN.",
+      "note": "Full 2017 historical scan: 36 wrappers, three Gozalishvili 2011 headers (Ambiance, Chaos, Gruvbox); substantive MIT permission text labelled BSD. Preserve original Gruvbox header verbatim; other two differ only in one whitespace line. Exact bounded AMD-to-CommonJS transformations; current Gruvbox CSS retains 2017 payload plus active indent guide. License attribution scoped to wrapper, not color schemes. Original Gruvbox MIT/X11 declaration now documented separately; exact original lineage, 2016 CLA revert and 2017 contribution independence remain OPEN. R5.6e.3a: Ambiance own Sky Edit/CodeMirror source and exact noise texture separately mapped in ace-ambiance-codemirror-lineage-review. Chaos palette actually from Space Editor with explicit contextual permission in issue #9, documented in Ace PR #1156; wrapper notice is not original Chaos scheme authorship.",
       "notices": [
         "third_party/licenses/embedded/gozalishvili-theme-wrapper-reference.txt"
       ],
@@ -4638,6 +4657,58 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "f2b5117c61438ab2356ee250b3ac6f61d1272c00",
+          "marker": "\"type\" : \"MIT\"",
+          "url": "https://github.com/Gozala/sky-edit/blob/f30d568501478254e9533e7ff1c19d0e6b5a0e2f/package.json"
+        },
+        {
+          "git_blob": "e2db3a7fb4453e717ab8d00f7ffaa1640334cbc8",
+          "marker": "noise.png",
+          "url": "https://github.com/Gozala/sky-edit/blob/f30d568501478254e9533e7ff1c19d0e6b5a0e2f/data/theme.css"
+        },
+        {
+          "git_blob": "3916e96b2dd2b96c863f9cd8e9709109f67512ed",
+          "marker": "Copyright (C) 2012 by Marijn Haverbeke",
+          "url": "https://github.com/codemirror/codemirror5/blob/2151b96b3291496a6a2debffa2de188ccb2ae362/LICENSE"
+        },
+        {
+          "git_blob": "ce13212c754456cfc67ff08b6fd0fc8e2f1ae345",
+          "marker": ".cm-s-ambiance",
+          "url": "https://github.com/codemirror/codemirror5/blob/28a2d8f3c66914678be5b6ca8292fa657e97b724/theme/ambiance.css"
+        },
+        {
+          "git_blob": "fba5dcc35a08302984c7b43278d2099c51e7109c",
+          "marker": "data:image/png;base64,",
+          "url": "https://github.com/ajaxorg/ace/blob/df4816a769c0ddc5a8453b27054a550862a41f0e/lib/ace/theme/ambiance.css"
+        },
+        {
+          "git_blob": "90a803b6e0bb638735b827cc34bc17b2d275c925",
+          "marker": "data:image/png;base64,",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/ambiance-css.js"
+        }
+      ],
+      "id": "ace-ambiance-codemirror-lineage-review",
+      "kind": "review",
+      "license": null,
+      "locations": [
+        {
+          "file": "vendor/ace/theme-ambiance.js",
+          "marker": "ace/theme/ambiance"
+        }
+      ],
+      "name": "Sky Edit and CodeMirror historical Ambiance source-family reference",
+      "note": "R5.6e.3a: Gozalishvili own Sky Edit (package MIT declaration) and CodeMirror port, Ace PR #936 cites CodeMirror demo. Exact 17742-byte noise.png identical across Sky Edit, CodeMirror, initial/current Ace; no independent pre-Sky texture authorship established. Preserve 2012 CodeMirror whole-file MIT notice as conservative review-only reference, not new library, package identity, version, PURL or license assignment. Sky Edit CSS retained relation, no Glyphicons URL in current theme; see docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md.",
+      "notices": [
+        "third_party/licenses/embedded/codemirror-ambiance-mit-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -4714,6 +4785,12 @@
       "sha256": "6c3bfb01afb9198f783778ca94966a72bc32d1723e8fc4e464aa04eed50ba8cb",
       "source": "https://github.com/weareoutman/clockpicker/blob/d1bf8afdc29976c016215a3159c5dfee254e930b/LICENSE",
       "source_blob": "69040dfcbdfe84707250c6d0fb1587331e721469"
+    },
+    "third_party/licenses/embedded/codemirror-ambiance-mit-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "ac8c2d7724613151f5874fb48365c6a29ad43e8f8efa12413499625955b6c8c5",
+      "source": "https://github.com/codemirror/codemirror5/blob/2151b96b3291496a6a2debffa2de188ccb2ae362/LICENSE",
+      "source_blob": "3916e96b2dd2b96c863f9cd8e9709109f67512ed"
     },
     "third_party/licenses/embedded/coffee.txt": {
       "kind": "whole-file",

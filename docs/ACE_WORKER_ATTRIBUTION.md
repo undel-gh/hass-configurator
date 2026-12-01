@@ -841,3 +841,12 @@ See [ACE_THEME_TARGETED_RESEARCH.md](ACE_THEME_TARGETED_RESEARCH.md). Chrome Cum
 ## R5.6b — TextMate, Cobalt and Dreamweaver (2026-11-30)
 
 See [ACE_THEME_LINEAGE_RESEARCH.md](ACE_THEME_LINEAGE_RESEARCH.md). Mac Classic exact 2007 input imported 2010-11-05 and renamed 2012; Ace CSS already existed in September 2010 and was unchanged at rename. Dreamweaver initial Adam Jimenez contribution in 2011; Jim Isaacs reference plist added in 2012 without CSS changes. Both converter entries disabled in 2012 and current. Cobalt remains an active conversion source; original Slate rights unresolved. Dreamweaver priority standard proposed, all three retained-review-open; no removal, new grants, notices or runtime changes.
+
+## R5.6e.3a — Remaining standard CSS sources
+
+See [ACE_REMAINING_STANDARD_THEME_RESEARCH.md](ACE_REMAINING_STANDARD_THEME_RESEARCH.md).
+Terminal retains Tomorrow Night Bright material, existing MIT notice
+extended to nine locations. Ambiance exact Sky Edit/CodeMirror noise
+texture and historical MIT reference preserved as review-only (not a
+library); Chaos explicit Space Editor consent and original CSS pinned.
+All seven standard retain-review candidates. No runtime change or clearance.

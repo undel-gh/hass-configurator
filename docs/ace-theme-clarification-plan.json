@@ -1,16 +1,12 @@
 {
   "schema": 1,
-  "baseline_commit": "f245164ddf284f1a823840fca01f77e619843aa3",
+  "baseline_commit": "b4e59c9d6acb091716fd9685fc49556f8484be21",
   "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
   "status": "proposed-independent-review-pending-no-outreach-authorized",
   "groups": [
     {
       "id": "standard-retain-review",
-      "count": 24
-    },
-    {
-      "id": "standard-css-followup",
-      "count": 7
+      "count": 31
     },
     {
       "id": "priority-license-scope",
@@ -39,15 +35,15 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-ambiance.js"
       ],
       "additional_components": [
         "ace-theme-gozalishvili-wrappers"
       ],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "Historical Gozalishvili MIT-text/BSD-labelled wrapper preserved; first CSS pin df4816a7; inspect actual initial CSS ancestry (including possible Ubuntu/Ambiance inspiration) and retained graphics.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open.",
       "first_action_contacts": []
     },
     {
@@ -55,15 +51,15 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-chaos.js"
       ],
       "additional_components": [
         "ace-theme-gozalishvili-wrappers"
       ],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "Same wrapper notice; first CSS pin ba4c463b; establish initial CSS and graphics origin without assuming same rights as Ambiance.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default.",
       "first_action_contacts": []
     },
     {
@@ -212,13 +208,13 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-crimson_editor.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "2012 BSD wrapper pin, separate CSS; trace pre-split author/source and any retained external material.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import.",
       "first_action_contacts": []
     },
     {
@@ -270,13 +266,13 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-eclipse.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "Historical header/split/BSD verified; trace original separate CSS before inline conversion and assess editor-inspired versus copied material.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified.",
       "first_action_contacts": []
     },
     {
@@ -336,13 +332,13 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-gob.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "BSD wrapper and first separate CSS pin 75c00098; inspect initial contribution and CSS/graphics source.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established.",
       "first_action_contacts": []
     },
     {
@@ -621,13 +617,13 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-sqlserver.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "BSD wrapper, first separate CSS pin ede82e71; inspect actual theme origin; snippet/folding license evidence does not cover theme.",
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding.",
       "first_action_contacts": []
     },
     {
@@ -635,13 +631,15 @@
       "distribution": "retained",
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "standard-css-followup",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-terminal.js"
       ],
-      "additional_components": [],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "BSD wrapper and first separate CSS pin 6f6ec76f; verify original contribution and graphics.",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library.",
       "first_action_contacts": []
     },
     {
@@ -817,7 +815,7 @@
         "cobalt"
       ],
       "route": "Maintainer-reported email; not independently inspected",
-      "status": "maintainer-reported-sent-response-unknown",
+      "status": "maintainer-reported-sent-no-reply-2026-12-01",
       "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate."
     },
     {

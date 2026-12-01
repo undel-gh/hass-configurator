@@ -54,24 +54,20 @@ HAOS acceptance performed. Green CI does not determine legal rights.
 
 | ID | Count | Proposed next action |
 | --- | ---: | --- |
-| standard-retain-review | 24 | Independent evidence/notice review; no new author query by default |
-| standard-css-followup | 7 | R5.6e.3a bounded initial CSS/graphics lineage check, then review |
+| standard-retain-review | 31 | Independent evidence/notice review; no new author query by default |
 | priority-license-scope | 1 | Monokai existing-thread clarification, release gate |
 | core-linked-review | 2 | TextMate/Cloud9 Day joint review and scoped Ace request |
 | existing-clarification | 3 | Maintain existing Cobalt/Legacy GitHub/Xcode threads |
 | new-clarification-candidate | 9 | Grouped candidate source/rights inquiries |
 | excluded-no-restore | 2 | Preserve exclusions; no restoration or outreach by default |
 
-Seven generic standard CSS rows were not fully resolved by the family
-studies: Ambiance, Chaos, Crimson Editor, Eclipse, Gob, SQL Server and
-Terminal. Historical wrapper/CSS pins are real positive evidence, but
-do not represent full initial CSS origin research. Close R5.6e.3a
-before R5.6f, inspect initial contributor/commit/PR, source and
-any surviving graphics/third-party material, current payload and
-terms. No automatic new outreach; escalate only specific affirmative
-unresolved retained expression. Ambiance/Chaos wrapper MIT-like header
-not a scheme grant; SQL Server snippet/folding evidence is separate.
-This is a remaining research block, not a new elevated finding.
+R5.6e.3a completed the seven previously generic CSS provenance checks.
+See [remaining standard theme research](ACE_REMAINING_STANDARD_THEME_RESEARCH.md).
+All seven move to standard-retain-review, not clearance. New Ambiance
+Sky Edit/CodeMirror image evidence and Chaos scoped permission; Terminal
+Tomorrow MIT notice mapping extended. No new mandatory author request
+or elevated priority. Independent review of residual scope and actual
+new artifacts still required.
 
 ## Per-theme action register
 
@@ -83,8 +79,8 @@ delivery location.
 
 | Theme | Group | Existing library mapping | Basis / residual issue |
 | --- | --- | --- | --- |
-| ambiance | standard-css-followup | ace-theme-gozalishvili-wrappers | Historical Gozalishvili MIT-text/BSD-labelled wrapper preserved; first CSS pin df4816a7; inspect actual initial CSS ancestry (including possible Ubuntu/Ambiance inspiration) and retained graphics. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
-| chaos | standard-css-followup | ace-theme-gozalishvili-wrappers | Same wrapper notice; first CSS pin ba4c463b; establish initial CSS and graphics origin without assuming same rights as Ambiance. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| ambiance | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
+| chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | chrome | standard-retain-review | — | Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
 | cloud9_day | core-linked-review | — | 2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; evaluate actual core source rather than requesting separate Cloud9 author grant. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
 | cloud9_night | standard-retain-review | ace-theme-tomorrow | 2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
@@ -94,15 +90,15 @@ delivery location.
 | clouds | new-clarification-candidate | — | Exact author input, Atom-specific 2014 consent and author credit; clarify current redistribution and derivative scope. [Evidence](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) |
 | clouds_midnight | new-clarification-candidate | — | Exact author input; Clouds consent may not cover Midnight; ask both in one request. [Evidence](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) |
 | cobalt | existing-clarification | — | Official Rus contribution and exact Ace input; Slate raw source and retained CSS comparison; existing Rus/Miner queries. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
-| crimson_editor | standard-css-followup | — | 2012 BSD wrapper pin, separate CSS; trace pre-split author/source and any retained external material. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| crimson_editor | standard-retain-review | — | R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | dawn | standard-retain-review | — | Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
 | dracula | standard-retain-review | ace-theme-dracula | MIT notice actually present in payload; verify final mapping and notices. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | dreamweaver | standard-retain-review | — | Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
-| eclipse | standard-css-followup | — | Historical header/split/BSD verified; trace original separate CSS before inline conversion and assess editor-inspired versus copied material. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| eclipse | standard-retain-review | — | R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | github | existing-clarification | ace-theme-github-gollum, ace-theme-github-smeagol | Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_dark | standard-retain-review | ace-theme-tomorrow | Explicit PR grant and Tomorrow MIT; isolated #9fcef6 uncertainty not standalone blocker absent additional retained expression. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_light_default | standard-retain-review | ace-theme-github-light-default | Primer MIT and PR grant; exact variant unresolved, no unsupported version claim. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
-| gob | standard-css-followup | — | BSD wrapper and first separate CSS pin 75c00098; inspect initial contribution and CSS/graphics source. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| gob | standard-retain-review | — | R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | gruvbox | standard-retain-review | ace-theme-gozalishvili-wrappers, ace-theme-gruvbox-original | Pertsev MIT/X11 original, Gozalishvili header; re-addition after missing CLA revert, assess independence and obligations, not proof signed CLA. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | gruvbox_dark_hard | standard-retain-review | ace-theme-gruvbox-hard, ace-theme-gruvbox-original | Original and Briles MIT evidence and notices; exact port version unresolved. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | gruvbox_light_hard | standard-retain-review | ace-theme-gruvbox-hard, ace-theme-gruvbox-original | Same scoped original/port MIT evidence; exact port version unresolved. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -120,8 +116,8 @@ delivery location.
 | pastel_on_dark | standard-retain-review | — | Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
 | solarized_dark | standard-retain-review | ace-theme-solarized | Schoonover MIT and historical port credit; PR #917 BSD wrapper; exact revision/individual relicensing scope open. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | solarized_light | standard-retain-review | ace-theme-solarized | Same original/port evidence and notice. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
-| sqlserver | standard-css-followup | — | BSD wrapper, first separate CSS pin ede82e71; inspect actual theme origin; snippet/folding license evidence does not cover theme. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
-| terminal | standard-css-followup | — | BSD wrapper and first separate CSS pin 6f6ec76f; verify original contribution and graphics. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| sqlserver | standard-retain-review | — | R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
+| terminal | standard-retain-review | ace-theme-tomorrow | R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | textmate | core-linked-review | — | Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. Official bundle evidence favorable but not sufficient alone. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | tomorrow | standard-retain-review | ace-theme-tomorrow | Kempson direct contribution PR #432 and MIT notice; exact original version/CLA execution unresolved, not automatic blocker. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | tomorrow_night | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -138,14 +134,14 @@ Five public requests made 2026-11-30 checked through actual GitHub issue
 and comment API on 2026-12-01. Four issues open with zero comments;
 one comment on closed Ace PR #799, no later reply in inspected thread.
 No response does not establish refusal; only one day has passed.
-Private Miner email reported by maintainer, contents and response not
-independently accessible. Do not repost or duplicate these requests.
+Private Miner email reported sent and no reply as of 2026-12-01 by
+maintainer; correspondence not independently accessible. Do not repost or duplicate these requests.
 
 | Existing route | Status | Plan |
 | --- | --- | --- |
 | monokai-existing: https://github.com/Monokai/monokai/issues/2 | open-no-reply-2026-12-01 | Add recovered 2006 article footer CC BY-NC-SA 1.0 NL and exact original download identity; does it cover the plist, and is there a separate permissive grant for original material retained in Ace, including commercial downstream distribution and modifications? Preferred attribution? No Monokai Pro rights requested. |
 | cobalt-rus: https://github.com/textmate/themes.tmbundle/issues/16 | open-no-reply-2026-12-01 | Already asks Slate terms and Rus own contribution scope. Optional supplement with recovered Slate raw blob and actual retained roles if useful; no duplicate issue. |
-| slate-miner: Maintainer-reported email; not independently inspected | maintainer-reported-sent-response-unknown | Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. |
+| slate-miner: Maintainer-reported email; not independently inspected | maintainer-reported-sent-no-reply-2026-12-01 | Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. |
 | github-port: https://github.com/ajaxorg/ace/pull/799#issuecomment-7282129784 | posted-no-new-reply-2026-12-01 | Immediate Gollum/GitHub/other source and terms; parent PR closed, clarification unanswered. |
 | smeagol: https://github.com/rubyworks/smeagol/issues/55 | open-no-reply-2026-12-01 | Original pygment.css source, BSD-2-Clause coverage and upstream notices. |
 | xcode-existing: https://github.com/crmne/jekyll-vitepress-theme/issues/49 | open-no-reply-2026-12-01 | Paolino own historical theme grant, independent recreation or source file, attribution; do not contact Apple absent actual proprietary source evidence. |
@@ -233,7 +229,7 @@ decisions, not a waiver of missing necessary permissions.
 
 ## Decision procedure and release gates
 
-1. Complete R5.6e.3a; reviewers examine all 48 rows and this plan,
+1. Review completed R5.6e.3a evidence; reviewers examine all 48 rows and this plan,
    including official license timing and authority, known restrictive
    signal, standard residual gaps, iPlastic graphics rights, linked
    TextMate core CSS and actual retained material. Distinguish
@@ -264,3 +260,13 @@ decisions, not a waiver of missing necessary permissions.
 No author outreach, runtime changes, new license files, priority
 downgrades or new exclusions in this increment. This plan has
 no automatic legal decision function. New exact-head CI pending.
+
+## R5.6e.3a addendum (2026-12-01)
+
+[Remaining standard themes](ACE_REMAINING_STANDARD_THEME_RESEARCH.md)
+updates this current action register; baseline CI/artifact section above
+remains the historical R5.6e.3 evidence. 31 standard candidates, 15
+elevated, 2 excluded. All six existing contacts unanswered as of today
+(five public routes previously verified, Miner maintainer-reported).
+No outreach, exclusion or priority changes; new CI and independent
+review pending.

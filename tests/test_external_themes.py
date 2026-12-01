@@ -299,7 +299,7 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          Counter({group["id"]: group["count"] for group in plan["groups"]}))
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
-                         {"standard-retain-review": 24, "standard-css-followup": 7,
+                         {"standard-retain-review": 31,
                           "priority-license-scope": 1, "core-linked-review": 2,
                           "existing-clarification": 3, "new-clarification-candidate": 9,
                           "excluded-no-restore": 2})
@@ -323,3 +323,17 @@ class ExternalThemeTests(unittest.TestCase):
             self.assertTrue(set(item["themes"]) <= set(canonical))
             if item["phase"].startswith(("proposed", "conditional")):
                 self.assertTrue(item["status"].startswith("not-sent"))
+
+
+    def test_standard_css_multiset_does_not_hide_duplicates_or_declarations(self):
+        from scripts.audit_external_themes import compare_standard_theme_css
+        a = b'.ace-old .ace_keyword { color: red; } .ace-old .ace_keyword { color: blue; }'
+        b = b'module.exports = `.ace-new .ace-keyword {color: red;}`;'
+        self.assertEqual(compare_standard_theme_css(a, b), {
+            'earlier_rows': 2, 'later_rows': 1, 'common_rows': 1,
+            'equal_blocks': 1, 'equal_nonempty_blocks': 1})
+        self.assertEqual(compare_standard_theme_css(a, a)['equal_blocks'], 2)
+        changed = b.replace(b'red', b'green')
+        self.assertEqual(compare_standard_theme_css(a, changed)['equal_blocks'], 0)
+        with self.assertRaisesRegex(ValueError, 'Incomplete flat CSS'):
+            compare_standard_theme_css(a, b'.ace-new { color: red; } trailing')

@@ -1235,6 +1235,220 @@ def official_textmate_family_research(source, fetch, source_file):
                             "Duplicate-preserving row and CSS comparisons are not full converter replay."]}
 
 
+
+def standard_css_blocks(raw):
+    """Bounded flat-rule comparison; preserve multiplicities and declarations.
+
+    Accept the inspected separate CSS or its literal CommonJS wrapper.
+    Normalize only whitespace, old ace_ class spelling and theme prefix.
+    Not a general CSS parser, cascade evaluation or rights determination.
+    """
+    css = re.sub(rb"/\*[\s\S]*?\*/", b"", raw).strip()
+    if css.startswith(b"module.exports = \x60"):
+        if not css.endswith(b"\x60;"):
+            raise ValueError("Unexpected CSS module terminator")
+        css = css[len(b"module.exports = \x60"):-2]
+    result = []
+    end = 0
+    for match in re.finditer(rb"([^{}]+)\{([^{}]*)\}", css):
+        if css[end:match.start()].strip():
+            raise ValueError("Unexpected non-flat CSS")
+        end = match.end()
+        for selector in match[1].strip().split(b","):
+            key = re.sub(rb"^\.ace-[\w-]+", b".ace-theme", selector.strip())
+            key = re.sub(rb"\.ace_[\w-]+", lambda m: m[0].replace(b"_", b"-"), key)
+            key = re.sub(rb"\s+", b" ", key)
+            value = re.sub(rb"\s*([:;,])\s*", rb"\1", match[2].strip())
+            value = re.sub(rb"\s+", b" ", value).removesuffix(b";")
+            result.append((key, value))
+    if css[end:].strip() or not result:
+        raise ValueError("Incomplete flat CSS comparison")
+    return result
+
+
+def compare_standard_theme_css(earlier, later):
+    from collections import Counter
+    a, b = standard_css_blocks(earlier), standard_css_blocks(later)
+    common = Counter(k for k, _ in a) & Counter(k for k, _ in b)
+    equal = Counter(a) & Counter(b)
+    return {"earlier_rows": len(a), "later_rows": len(b),
+            "common_rows": sum(common.values()), "equal_blocks": sum(equal.values()),
+            "equal_nonempty_blocks": sum(n for (_, body), n in equal.items() if body)}
+
+
+def remaining_standard_theme_research(source, fetch, source_file):
+    import base64
+
+    pins, raw, comparisons, graphics = {}, {}, {}, {}
+    ace_repo = "ajaxorg/ace"
+
+    def pin(key, repo, rev, path, blob):
+        raw[key], pins[key] = reference(repo, rev, path, blob, fetch)
+
+    def ace(key, rev, path, blob):
+        pin(key, ace_repo, rev, path, blob)
+
+    def comparison(key, earlier, later, expected):
+        result = compare_standard_theme_css(earlier, later)
+        actual = tuple(result[k] for k in ("earlier_rows", "later_rows", "common_rows", "equal_blocks"))
+        if actual != expected:
+            raise ValueError("Standard theme CSS relation changed: " + key)
+        comparisons[key] = result
+
+    # Seven pinned initial (or separately extracted) CSS snapshots, later
+    # normal-indent boundaries, active-indent addition and current literal CSS.
+    rows = (
+        ("ambiance", "df4816a769c0ddc5a8453b27054a550862a41f0e",
+         "fba5dcc35a08302984c7b43278d2099c51e7109c",
+         "a6ce721d92867ac5791814076f9da79f642de287", "6468d9b4fe66325a8a7cf85fbf50314f67a2f9e2",
+         "49b32141bad534677926b7096fb4596cc0097a66", "90a803b6e0bb638735b827cc34bc17b2d275c925",
+         (51, 54, 42, 37), (1, 2, 3), True),
+        ("chaos", "ba4c463ba9f7190c53d7455cead138a4ddea6bff",
+         "a2b6c9eb8a3528188e3a7a6a97e540f6e14dc174",
+         "3d2e291c0c225c071635cee10ba0ec0f0859ce53", "e45c95c7b3ed1eecf0884a7fab8d6443490e0c9f",
+         "503669d5dc8e82e82ffbc3ed7c91a8c90ab28125", "503669d5dc8e82e82ffbc3ed7c91a8c90ab28125",
+         (34, 42, 31, 28), (0, 0, 0), False),
+        ("crimson_editor", "8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+         "e38910aae60a4389f9a5945ef80ac19677bb093b",
+         "4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9", "433ed071874831f85b192bb5e00539027a8a2d6c",
+         "c8a14e18b589fa4b34714e4413e67bd6ab660211", "c8a14e18b589fa4b34714e4413e67bd6ab660211",
+         (36, 36, 12, 10), (0, 1, 2), False),
+        ("eclipse", "8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+         "c39a8470aed38b147838717337b9f3e85b4fb33c",
+         "4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9", "55c34f899595b57d77127402cf14a9952361fe93",
+         "628885d08f0c891aca6f3471dfbcdc74953cd898", "628885d08f0c891aca6f3471dfbcdc74953cd898",
+         (27, 30, 8, 5), (0, 1, 2), False),
+        ("gob", "75c000988ba29a7ed447d7dc7ebf9857cb5a664b",
+         "2c2b50de80de07cebedca07767f313456782fa75",
+         "f27feef9b5af3122c28912c098e120f8f8268158", "b31f914586dc5f4514d3f9cadf0e02dc451f85f5",
+         "1e72cff638d49b3a3db00746ebee560d86460fd3", "56f17f37b9dadb1222db242de6e2d3f68efd1249",
+         (38, 39, 38, 38), (1, 1, 2), True),
+        ("sqlserver", "ede82e7137516dcc0f4e6afa155fa4e93f8d35c4",
+         "a752280d25d1e8953a0e3ad471baa83330e48d72",
+         "cd1c5a42c9d8a92e50d53f49146feb9ff85486aa", "ff6d1e1c10bd9de1079d3e9f4d343daba2d0e19c",
+         "e3aa79f48b96030387ba0613018437791933a786", "e3aa79f48b96030387ba0613018437791933a786",
+         (47, 43, 35, 25), (1, 1, 2), False),
+        ("terminal", "1042f2a1060a6b3f791ac13a6a4d0270bbf59bc6",
+         "911ef755fcf881033c76b1e4f4954197809e5faf",
+         "0c1a22b3db602536878724f2a66963192f248ec7", "e6a94acab2bb2d70c48c24bfd6a672a90056c6f7",
+         "8c38e6d7a986df01620a58714010ca8121f021f1", "ec889ae9034988e2668d7a4cb51bde485bc1866d",
+         (45, 45, 40, 36), (1, 1, 2), True),
+    )
+
+    def pngs(data):
+        return [base64.b64decode(value, validate=True) for value in
+                re.findall(rb"data:image/png;base64,([A-Za-z0-9+/=]+)", data)]
+
+    for name, rev, blob, normal_rev, normal_blob, active_blob, final_blob, expected, counts, replaced in rows:
+        path = "lib/ace/theme/" + name + ".css"
+        ace(name + "_initial", rev, path, blob)
+        ace(name + "_normal", normal_rev, path, normal_blob)
+        path = "src/theme/" + name + ".css.js"
+        ace(name + "_active_2022", "f1f6517a30d6819d1c8ca045744cdeb2925ccf0a", path, active_blob)
+        ace(name + "_after_2023", "7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a", path, final_blob)
+        current, current_blob = source_file(source, "src/theme/" + name + "-css.js")
+        if current_blob != final_blob or current != raw[name + "_after_2023"]:
+            raise ValueError("Standard theme current CSS drift: " + name)
+        raw[name + "_current"] = current
+        comparison(name + "_initial_current", raw[name + "_initial"], current, expected)
+        initial, normal, active, final = [pngs(raw[name + "_" + suffix]) for suffix in
+                                          ("initial", "normal", "active_2022", "after_2023")]
+        if (tuple(map(len, (initial, normal, active))) != counts or len(final) != counts[-1]
+                or active[:-1] != final[:-1] or bool(active and active[-1] != final[-1]) != replaced
+                or (normal and active[:len(normal)] != normal)):
+            raise ValueError("Standard theme PNG history changed: " + name)
+        if any(not url.strip(b" \t\"'").startswith(b"data:image/png;base64,")
+               for url in re.findall(rb"url\(([^)]*)\)", current)):
+            raise ValueError("Unexpected external current theme image URL")
+        graphics[name] = {"initial_count": len(initial), "normal_boundary_count": len(normal),
+                          "current_count": len(final), "active_replaced_2023": replaced,
+                          "current": [sha(image) for image in final]}
+
+    pin("sky_css", "Gozala/sky-edit", "f30d568501478254e9533e7ff1c19d0e6b5a0e2f",
+        "data/theme.css", "e2db3a7fb4453e717ab8d00f7ffaa1640334cbc8")
+    pin("sky_noise", "Gozala/sky-edit", "f30d568501478254e9533e7ff1c19d0e6b5a0e2f",
+        "data/noise.png", "432e05bfd1ad12acf98c5c9b7fc4bfca2f817e25")
+    pin("sky_noise_first", "Gozala/sky-edit", "88d24bb15e0a63e3629aa200896e8b05cb3e1889",
+        "data/noise.png", "432e05bfd1ad12acf98c5c9b7fc4bfca2f817e25")
+    pin("sky_package", "Gozala/sky-edit", "f30d568501478254e9533e7ff1c19d0e6b5a0e2f",
+        "package.json", "f2b5117c61438ab2356ee250b3ac6f61d1272c00")
+    pin("codemirror_first", "codemirror/codemirror5", "28a2d8f3c66914678be5b6ca8292fa657e97b724",
+        "theme/ambiance.css", "ce13212c754456cfc67ff08b6fd0fc8e2f1ae345")
+    pin("codemirror_before_ace", "codemirror/codemirror5", "2151b96b3291496a6a2debffa2de188ccb2ae362",
+        "theme/ambiance.css", "9902ecad7069d05cda5f10e05d8b64997ce3abe5")
+    pin("codemirror_license", "codemirror/codemirror5", "2151b96b3291496a6a2debffa2de188ccb2ae362",
+        "LICENSE", "3916e96b2dd2b96c863f9cd8e9709109f67512ed")
+    noise = raw["sky_noise"]
+    if (raw["sky_noise_first"] != noise or len(noise) != 17742
+            or noise[:24] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00\xc8\x00\x00\x00\xc8"
+            or any(pngs(raw[key]) != [noise] for key in
+                   ("codemirror_first", "codemirror_before_ace", "ambiance_initial"))
+            or pngs(raw["ambiance_current"])[0] != noise):
+        raise ValueError("Ambiance historical noise texture identity changed")
+    if (b'"type" : "MIT"' not in raw["sky_package"]
+            or b"Copyright (C) 2012 by Marijn Haverbeke" not in raw["codemirror_license"]
+            or b"glyphicons-halflings.png" not in raw["sky_css"]
+            or b"glyphicons" in raw["ambiance_current"]):
+        raise ValueError("Ambiance source or notice evidence changed")
+    comparison("sky_ace_initial", raw["sky_css"], raw["ambiance_initial"], (81, 51, 48, 43))
+    comparison("sky_ace_current", raw["sky_css"], raw["ambiance_current"], (81, 54, 41, 34))
+
+    pin("space_first", "chaoscollective/Space_Editor", "a3bfaa44505faf41c6f3f5f450138cb6be0035ac",
+        "public/js/theme-chaos.js", "b02f6604e8e7d7d76601694ff38644caa8c0f553")
+    pin("space_before_ace", "chaoscollective/Space_Editor", "c7a9a38cbac8cb7bc0bde19e78e7c78b78273b5f",
+        "public/js/theme-chaos.js", "5db6d481f0644ad98230ef47ef55161d80be8440")
+    match = re.search(rb'b\.cssText="([^"]*)",b\.cssClass', raw["space_before_ace"])
+    if match is None or b"\\" in match[1]:
+        raise ValueError("Unexpected Space Editor CSS literal")
+    comparison("space_ace_initial", match[1], raw["chaos_initial"], (55, 34, 33, 31))
+    comparison("space_ace_current", match[1], raw["chaos_current"], (55, 42, 30, 25))
+
+    ace("crimson_first", "3ce714ebd42c0bd0a887f4ec4a63fd6ad844cd59",
+        "lib/ace/theme/crimson_editor.js", "e48349ceb20ee7635797854db1d20ff568abc658")
+    ace("crimson_presplit", "0e6bf2bd822015eeaa26d9133c2de199c59fbfdf",
+        "lib/ace/theme/crimson_editor.js", "c098153754b2cad51ca54be3129dcf504d32d5f7")
+    _, body = historic_header(raw["crimson_presplit"], b"Version: MPL 1.1/GPL 2.0/LGPL 2.1")
+    if split_css_source(body) != raw["crimson_editor_initial"]:
+        raise ValueError("Crimson Editor exact CSS split changed")
+    ace("eclipse_early", "fe837c321a2c1fba90ca62cc77386ed6cd7532c5",
+        "css/eclipse.css", "5206e22a30f0a4647db7e8c09c3aab394a1d9e7d")
+    ace("eclipse_renamed", "140d80a15ea8bf28b605fed68d77acfa48a6acd9",
+        "src/ace/theme/eclipse.css", "91cb5ee599ca1e5815464438352dbe2c9101045f")
+    ace("eclipse_inline", "db7575829c87ccfa7407b2162220cd3d7d580d53",
+        "lib/ace/theme/eclipse.js", "c97ae0d0a09d67aaa283924fa964be257ffc8ec8")
+    for value in (b"127, 0, 85", b"42, 0, 255", b"63, 95, 191", b"104, 104, 91", b"181, 213, 255"):
+        if value not in raw["eclipse_early"] or value not in raw["eclipse_current"]:
+            raise ValueError("Eclipse retained RGB roles changed")
+
+    ace("terminal_tomorrow_parent", "c17238765bc457e4940b259b0d5300e1cd577125",
+        "lib/ace/theme/tomorrow_night_bright.css", "065e2f001529be4161c9e4044483a2cb058e8327")
+    ace("sqlserver_chrome_parent", "f0b3aa0a6f697898fb07a36a92019b0db5902b4e",
+        "lib/ace/theme/chrome.css", "c91e802afeb05d3d6f9e1c0d4af1bd4f8d4a2878")
+    ace("gob_twilight_parent", "9357d1f95277b105e3101e75d1f3c3c077b5f9c0",
+        "lib/ace/theme/twilight.css", "ae353dae6248a3cfd55c9596f893f5ade0e74e45")
+    comparison("tomorrow_terminal_initial", raw["terminal_tomorrow_parent"], raw["terminal_initial"], (45, 45, 45, 29))
+    comparison("tomorrow_terminal_current", raw["terminal_tomorrow_parent"], raw["terminal_current"], (45, 45, 40, 24))
+    comparison("chrome_sqlserver_initial", raw["sqlserver_chrome_parent"], raw["sqlserver_initial"], (39, 47, 38, 37))
+    comparison("chrome_sqlserver_current", raw["sqlserver_chrome_parent"], raw["sqlserver_current"], (39, 43, 33, 23))
+    comparison("twilight_gob_initial", raw["gob_twilight_parent"], raw["gob_initial"], (38, 38, 38, 5))
+    for value in (b"#E78C45", b"#7AA6DA", b"#E7C547", b"#B9CA4A", b"#D54E53"):
+        if value not in raw["terminal_tomorrow_parent"] or value not in raw["terminal_current"]:
+            raise ValueError("Terminal retained Tomorrow palette changed")
+    light = [pngs(raw[name + "_current"]) for name in ("crimson_editor", "eclipse", "sqlserver")]
+    if not light[0] == light[1] == light[2]:
+        raise ValueError("Shared light-theme PNG relation changed")
+    dark = [pngs(raw[name + "_current"])[-1] for name in ("ambiance", "gob", "terminal")]
+    if not dark[0] == dark[1] == dark[2]:
+        raise ValueError("Shared dark-theme active PNG relation changed")
+    return {"pins": pins, "comparisons": comparisons, "graphics": graphics,
+            "ambiance_noise_sha256": sha(noise), "ambiance_noise_git_blob": git_blob_sha1(noise),
+            "license_status": "review-open",
+            "limitations": ["Flat-rule multiset comparison, not cascade or complete converter replay.",
+                            "Space Editor permission is documented in issue #9, not a new automatic grant.",
+                            "Exact image lineage is not proof of original texture authorship.",
+                            "No inference of proprietary editor file import from names or visual inspiration."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -1602,6 +1816,7 @@ def research(source, work, fetch, source_file):
             "mono_industrial": mono_industrial_research(source, fetch, source_file),
             "vibrant_ink": vibrant_ink_research(source, fetch, source_file),
             "official_textmate_family": official_textmate_family_research(source, fetch, source_file),
+            "remaining_standard_themes": remaining_standard_theme_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),
