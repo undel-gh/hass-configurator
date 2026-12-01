@@ -52,3 +52,11 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | twilight | ajax-bsd | — | standard | retained-review-open | R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open. |
 | vibrant_ink | ajax-bsd | — | elevated | retained-review-open | R5.6e.2f: Justin Palmer original 2006 attribution; contemporary Dupont consent refers to JS syntax addon only. 2009 mirror exact except selection, 2010 collection exact except DOCTYPE; 2011 Schwartz Ace port/import, 34/37 original settings unchanged in current input, exact CSS split and PNG history. Original theme grant and individual Ace relicensing open; no downstream port license assigned. R5.6e.2f.2: contemporary December 2006 cosmix article identifies original EncyteMedia ZIP; supplied original-download ZIP recovered; exact theme blob equals 2011 initial Ace input, no express grant in three plists. Original HTTP provenance and theme-specific terms remain open. |
 | xcode | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. |
+
+## R5.6e.3 action plan
+
+The canonical matrix above is unchanged by the proposed
+[consolidated assessment](ACE_THEME_CONSOLIDATED_ASSESSMENT.md).
+The [machine-readable action plan](ace-theme-clarification-plan.json)
+covers all 48 IDs and distinguishes further research, review,
+existing and proposed contact routes, and excluded themes.

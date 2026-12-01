@@ -384,3 +384,11 @@ settings later adopted in plist. Duplicate-preserving comparator
 keeps both Pastels attribute rows and Twilight unscoped separator.
 Exact input and PNG pins, no new license identity. All three standard
 retained-review-open; independent consolidated review before outreach.
+
+## R5.6e.3 — Consolidated next actions
+
+[Consolidated assessment](ACE_THEME_CONSOLIDATED_ASSESSMENT.md) preserves
+all current dispositions and priorities; grouped author candidates and
+conditional common official-bundle clarification replace redundant
+individual inquiries. Seven standard CSS checks remain before R5.6f.
+No outreach authorized or sent.

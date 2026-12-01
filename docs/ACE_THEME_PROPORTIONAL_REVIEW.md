@@ -134,7 +134,7 @@ residual uncertainty, reason for stopping or escalation, and proposed
 disposition. Reopen if new rights evidence, source/asset/profile/version
 change, or reviewer challenge undermines the conclusion.
 
-## 3. R5.6e work queue (current canonical matrix)
+## 3. R5.6e work queue (historical 2026-11-30 snapshot; superseded by R5.6e.3)
 
 41 Standard retained: 17 with additional component mappings
 and 24 without. "Standard" is proposed review priority,
@@ -244,3 +244,13 @@ Example: supplied Vibrant Ink original-download ZIP exactly matches
 initial Ace plist; no license marker is present. The file is no
 longer an anonymous mirror, but recovered identity alone does not
 establish original permissions. See ACE_VIBRANT_INK_RESEARCH.md.
+
+## R5.6e.3 — Current consolidated action plan (2026-12-01)
+
+[Consolidated assessment](ACE_THEME_CONSOLIDATED_ASSESSMENT.md) and
+[per-theme action plan](ace-theme-clarification-plan.json) supersede the
+historical queue counts in section 3: 31 standard, 15 elevated retained,
+2 excluded. Seven standard CSS lineage checks remain; 24 standard
+retain candidates pending review, Monokai priority scope gate, two
+linked core themes, three existing-clarification themes, nine new
+clarification candidates. No change to policy or dispositions.

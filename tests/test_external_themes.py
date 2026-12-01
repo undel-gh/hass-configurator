@@ -282,3 +282,44 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(removed["removed"],
                          [{"scope": "keyword.markup.attribute-name", "occurrence": 2}])
         self.assertEqual(len(ordered_theme_scope_rows(original)), 4)
+
+
+    def test_consolidated_action_plan_covers_canonical_theme_matrix(self):
+        import json
+        from collections import Counter
+        from pathlib import Path
+        docs = Path(__file__).resolve().parents[1] / "docs"
+        matrix = json.loads((docs / "ace-theme-dispositions.json").read_text(encoding="utf-8"))
+        plan = json.loads((docs / "ace-theme-clarification-plan.json").read_text(encoding="utf-8"))
+        self.assertEqual(plan["ace_source_commit"], matrix["ace_source_commit"])
+        self.assertEqual(plan["status"], "proposed-independent-review-pending-no-outreach-authorized")
+        canonical = {row["theme"]: row for row in matrix["rows"]}
+        self.assertEqual(len(plan["rows"]), len(canonical))
+        self.assertEqual({row["theme"] for row in plan["rows"]}, set(canonical))
+        self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
+                         Counter({group["id"]: group["count"] for group in plan["groups"]}))
+        self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
+                         {"standard-retain-review": 24, "standard-css-followup": 7,
+                          "priority-license-scope": 1, "core-linked-review": 2,
+                          "existing-clarification": 3, "new-clarification-candidate": 9,
+                          "excluded-no-restore": 2})
+        contacts = {item["id"]: item for item in plan["contacts"]}
+        self.assertEqual(len(contacts), len(plan["contacts"]))
+        self.assertEqual(sum(item["phase"] == "proposed-round-1"
+                             for item in contacts.values()), 8)
+        for row in plan["rows"]:
+            theme = row["theme"]
+            with self.subTest(theme=theme):
+                for key in ("distribution", "review_priority", "disposition",
+                            "additional_components"):
+                    self.assertEqual(row[key], canonical[theme][key])
+                self.assertEqual(bool(row["locations"]), row["distribution"] == "retained")
+                self.assertTrue((docs.parent / row["evidence_document"]).is_file())
+                for contact_id in row["first_action_contacts"]:
+                    self.assertIn(theme, contacts[contact_id]["themes"])
+                if row["action_group"] == "excluded-no-restore":
+                    self.assertFalse(row["first_action_contacts"])
+        for item in contacts.values():
+            self.assertTrue(set(item["themes"]) <= set(canonical))
+            if item["phase"].startswith(("proposed", "conditional")):
+                self.assertTrue(item["status"].startswith("not-sent"))
