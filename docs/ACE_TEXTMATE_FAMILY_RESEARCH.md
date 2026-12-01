@@ -310,3 +310,7 @@ new independent review. PR #36/#32 Draft/HOLD; existing issue gates open.
 ## R5.6e.2d — Merbivore family
 
 [Detailed research](ACE_MERBIVORE_RESEARCH.md): both themes existed by March 2009 (GMate generated ports); Schwartz added both Ace implementations on 2011-03-02 and exact original plist on 2011-03-03. Historic tri-license and exact 2012 CSS extraction; later BSD wrapper. Strong ordered scope and retained-value relation to Ryan Bates original 2008 MIT Railscasts; preserve exact MIT text as review-only reference, not a library or new license assignment. Both retained/elevated; original author/grants, individual relicensing scope and independent review remain open.
+
+## R5.6e.2e — Mono Industrial
+
+[Detailed research](ACE_MONO_INDUSTRIAL_RESEARCH.md): exact July 2010 collection and unchanged Ace input except one DOCTYPE identifier, 34 settings. Earliest dated witness GMate 2009-03-31; Notepad++ 2009 release preserves Nagao's 2008 MIT port header, not original grant. Fabian Jakobs Ace port 2010-10-25; four alpha roles survive, 17/21 RGB prefixes including RGB/RGBA triples, PNG history traced. Retain/elevated/review-open; original author and grant not established.

@@ -3,7 +3,7 @@ import plistlib
 import unittest
 from scripts.audit_external_themes import compare_plist, verify_blob, reference, verify_historical_import, textmate_license_relation, verify_expected_comparison, input_rights_indicators, converter_input_status, historic_header, split_css_source, krtheme_input_relation, later_wrapper_declaration, verify_theme_history_coverage, verify_theme_dispositions, idlefingers_input_relation
 from scripts.audit_supply_chain import git_blob_sha1
-from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows
+from scripts.audit_external_themes import compare_theme_scope_rows, theme_scope_rows, mono_industrial_input_relation
 
 
 class ExternalThemeTests(unittest.TestCase):
@@ -217,3 +217,22 @@ class ExternalThemeTests(unittest.TestCase):
             theme_scope_rows(raw([global_row, a, a]))
         with self.assertRaisesRegex(ValueError, "Expected theme scope settings"):
             theme_scope_rows(raw([global_row, {"scope": "x"}]))
+
+
+    def test_mono_industrial_exact_doctype_only_relation(self):
+        value = {"settings": [{"settings": {"foreground": "#FFFFFF"}}] * 34}
+        apple = plistlib.dumps(value)
+        computer = apple.replace(b"-//Apple//DTD PLIST 1.0//EN",
+                                 b"-//Apple Computer//DTD PLIST 1.0//EN")
+        result = mono_industrial_input_relation(computer, apple)
+        self.assertTrue(result["parsed_equal"])
+        self.assertFalse(result["raw_equal"])
+        self.assertEqual(result["external_settings_count"], 34)
+        for changed in (apple.replace(b"#FFFFFF", b"#FFFFFE", 1),
+                        apple + b"\n", computer):
+            with self.assertRaisesRegex(ValueError, "beyond DOCTYPE"):
+                mono_industrial_input_relation(computer, changed)
+        short = plistlib.dumps({"settings": []})
+        with self.assertRaisesRegex(ValueError, "parsed input"):
+            mono_industrial_input_relation(
+                short.replace(b"-//Apple//DTD", b"-//Apple Computer//DTD"), short)

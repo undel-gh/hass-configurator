@@ -711,6 +711,141 @@ def merbivore_research(source, fetch, source_file):
                             "Review-only MIT notice is not a new library or license assignment for Merbivore."]}
 
 
+
+def mono_industrial_input_relation(ace, collection):
+    old = b"-//Apple Computer//DTD PLIST 1.0//EN"
+    new = b"-//Apple//DTD PLIST 1.0//EN"
+    if ace.count(old) != 1 or collection.count(new) != 1 or ace.replace(old, new, 1) != collection:
+        raise ValueError("Mono Industrial input differs beyond DOCTYPE")
+    result = compare_plist(ace, collection)
+    if not result["parsed_equal"] or result["external_settings_count"] != 34:
+        raise ValueError("Mono Industrial parsed input relation changed")
+    return {"exact_except": "DOCTYPE public identifier", **result}
+
+
+def mono_industrial_research(source, fetch, source_file):
+    name = "mono_industrial"
+    filename = "monoindustrial.tmTheme"
+    original_blob = "81f8eb701c1989e4e7257c3717a3deb05e5b6171"
+    imported, imported_pin = reference("ajaxorg/ace", "cba64d86be96864665b26e109603f021e1141e67",
+                                      "tool/tmthemes/" + filename, original_blob, fetch)
+    collection, collection_pin = reference("filmgirl/TextMate-Themes", "5f55dce00d448310305538795424ad352258ef47",
+                                          filename, "3596802a4ad5740fa2fd608ceddad35fba9d46f4", fetch)
+    current, actual = source_file(source, "tool/tmthemes/" + filename)
+    if actual != original_blob or current != imported:
+        raise ValueError("Mono Industrial current input changed")
+    relation = mono_industrial_input_relation(imported, collection)
+    parsed = plistlib.loads(imported)
+    if parsed["uuid"] != "EEA328BA-54E5-49DC-81F3-1F25BF8AF163":
+        raise ValueError("Mono Industrial UUID changed")
+    rows = theme_scope_rows(imported)
+    globals_ = rows["<global>"]["settings"]
+    expected = {"background": "#222c28", "foreground": "#ffffff", "caret": "#ffffff",
+                "invisibles": "#666c6880", "lineHighlight": "#0c0d0c40", "selection": "#91999466"}
+    if globals_ != expected or rows["invalid"]["settings"]["background"] != "#990000ad":
+        raise ValueError("Mono Industrial source palette changed")
+    early, early_pin = reference("ajaxorg/ace", "c654ffacd01e4dcdaf5d93cfeabdaa97087036ec",
+                                 "src/ace/theme/MonoIndustrial.js", "964c14651d06fb13ed4647e9f66479be70f791c0", fetch)
+    _, converter_pin = reference("ajaxorg/ace", "cba64d86be96864665b26e109603f021e1141e67",
+                                  "tool/tmtheme.js", "934c49977c8d5f64f4585a58c15d7ec941cff70c", fetch)
+    _, license_pin = reference("ajaxorg/ace", "cba64d86be96864665b26e109603f021e1141e67",
+                                "tool/tmthemes/LICENSE", "08f1380f3a9bce3135253bc69f5861dec3dcae17", fetch)
+    gmate, gmate_pin = reference("gmate/gmate", "7800175a9f685f92ea9e6a834fb2293968b6863d",
+                                 "styles/Mono Industrial.xml", "a0bf3df880340ac668af2d468400ab5ccd07ff8f", fetch)
+    npp, npp_pin = reference("notepad-plus-plus/notepad-plus-plus", "56a236af40108b0c736797e4631ad513fb182110",
+                             "PowerEditor/installer/themes/Mono Industrial.xml",
+                             "8063936338e1b6d7ebd9ff725038452c82a81f65", fetch)
+    if (b"tm2gtksw2(Alexandre da Silva)" not in gmate or b"GNU Library General Public" not in gmate
+            or b"Copyright (c) 2008 Fabio Zendhi Nagao" not in npp
+            or b"Thanks for the original Textmate theme author." not in npp
+            or b"Permission is hereby granted" not in npp):
+        raise ValueError("Mono Industrial port notice changed")
+    # Bounded exact named attribute witnesses, not a conversion replay.
+    styles = {}
+    for match in re.finditer(rb'<style\s+name="([^"]+)"([^>]*?)/>', gmate):
+        styles[match[1].decode()] = {k.decode(): v.decode().lower()
+                                     for k, v in re.findall(rb'(\w+)="([^"]*)"', match[2])}
+    gmate_values = (("text", "background", "#222c28"), ("text", "foreground", "#ffffff"),
+                    ("cursor", "foreground", "#ffffff"), ("def:comment", "foreground", "#666c68"),
+                    ("def:comment", "background", "#151c19"), ("def:decimal", "foreground", "#e98800"),
+                    ("def:keyword", "foreground", "#a39e64"))
+    for selector, attr, value in gmate_values:
+        if styles.get(selector, {}).get(attr) != value:
+            raise ValueError("Mono Industrial GMate witness changed")
+    c = re.search(rb'<LexerType name="c"[^>]*>(.*?)</LexerType>', npp, re.S)
+    if not c:
+        raise ValueError("Mono Industrial Notepad++ C lexer missing")
+    styles = {}
+    for match in re.finditer(rb'<WordsStyle\s+name="([^"]+)"([^>]*?)/>', c[1]):
+        styles[match[1].decode()] = {k.decode(): v.decode().lower()
+                                     for k, v in re.findall(rb'(\w+)="([^"]*)"', match[2])}
+    npp_values = (("DEFAULT", "fgColor", "ffffff"), ("DEFAULT", "bgColor", "222c28"),
+                  ("COMMENT", "fgColor", "666c68"), ("NUMBER", "fgColor", "e98800"),
+                  ("OPERATOR", "fgColor", "a8b3ab"), ("INSTRUCTION WORD", "fgColor", "c23b00"),
+                  ("STRING", "fgColor", "ffffff"))
+    for selector, attr, value in npp_values:
+        if styles.get(selector, {}).get(attr) != value:
+            raise ValueError("Mono Industrial Notepad++ witness changed")
+    def ace_pin(rev, path, blob):
+        return reference("ajaxorg/ace", rev, path, blob, fetch)
+    split, split_pin = ace_pin("8a3e7b0f00e7cf7e0f10e693f0502a3da6920576",
+                              "lib/ace/theme/mono_industrial.css", "3eaf1cae368bb0a6a02f2eaeef0ba09f7a556dd3")
+    first, first_pin = ace_pin("4a8ead5c7b021d4e5d226178761b3b1ff17ad2b9",
+                              "lib/ace/theme/mono_industrial.css", "8f9056bb4dfaa3a3cd1e7478c77aa6a5e13cf852")
+    normal, normal_pin = ace_pin("0c1a22b3db602536878724f2a66963192f248ec7",
+                                "lib/ace/theme/mono_industrial.css", "83e8bd7b3bba40d03f8e5c9a2299ca363eb48735")
+    active, active_pin = ace_pin("f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+                                "src/theme/mono_industrial.css.js", "6e1cdfc9e4423797ad4c424206d135552eeaeeca")
+    changed, changed_pin = ace_pin("7f0ed13e2be33f9a238c5fb985e6a7b6f60ff12a",
+                                  "src/theme/mono_industrial.css.js", "507facfd00bbcdfe11ae9021cff0bffd9906f2d8")
+    css, css_blob = source_file(source, "src/theme/mono_industrial-css.js")
+    if css != changed or css_blob != changed_pin["git_blob"]:
+        raise ValueError("Mono Industrial current CSS identity changed")
+    png = rb"data:image/png;base64,([A-Za-z0-9+/=]+)"
+    a, b, c, d = [re.findall(png, raw) for raw in (first, normal, active, css)]
+    if (re.findall(png, early) or re.findall(png, split)
+            or [len(x) for x in (a, b, c, d)] != [1, 1, 2, 2]
+            or a[0] == b[0] or b[0] != c[0] or c[0] != d[0] or c[1] == d[1]):
+        raise ValueError("Mono Industrial PNG history changed")
+    # Match the four alpha settings by specific selector/declaration roles.
+    # Initial names use underscores, later names use hyphens.
+    alpha_rules = (("ace_selection", "background", "rgba(145,153,148,0.40)"),
+                   ("ace_invisible", "color", "rgba(102,108,104,0.50)"),
+                   ("ace_active-line", "background", "rgba(12,13,12,0.25)"),
+                   ("ace_invalid", "background-color", "rgba(153,0,0,0.68)"))
+    for selector, prop, value in alpha_rules:
+        for raw in (early, css):
+            compact = re.sub(rb"\s+|\\\n", b"", raw.lower()).replace(b"ace_active_line", b"ace_active-line")
+            rule = re.search(rb"\." + selector.encode() + rb"\{([^}]+)\}", compact)
+            if not rule or (prop + ":" + value).encode() not in rule[1]:
+                raise ValueError("Mono Industrial retained alpha rule changed: " + selector)
+    def rgb_prefixes(raw):
+        return {match.lower().decode() for match in re.findall(rb"#([0-9a-fA-F]{6})(?:[0-9a-fA-F]{2})?\b", raw)}
+    input_rgb = rgb_prefixes(imported)
+    css_rgb = rgb_prefixes(css)
+    css_rgb.update("".join(f"{int(value):02x}" for value in m)
+                   for m in re.findall(rb"rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*[\d.]+)?\)", css))
+    if (len(input_rgb), len(css_rgb), len(input_rgb & css_rgb)) != (29, 21, 17):
+        raise ValueError("Mono Industrial RGB-prefix evidence changed")
+    return {"collection": collection_pin, "first_ace_input": imported_pin,
+            "current_input": verify_blob(current, original_blob), "input_relation": relation,
+            "earliest_ace_css": early_pin, "converter": converter_pin, "directory_terms": license_pin,
+            "gmate_2009": gmate_pin, "gmate_matching_attributes": len(gmate_values),
+            "notepadpp_2009": npp_pin, "notepadpp_matching_attributes": len(npp_values),
+            "split_css": split_pin, "first_indent_png": first_pin, "replacement_indent_png": normal_pin,
+            "first_active_png": active_pin, "replacement_active_png": changed_pin,
+            "current_css": verify_blob(css, css_blob), "png_count": len(d),
+            "retained_alpha_roles": [r[0] for r in alpha_rules],
+            "input_rgb_prefix_count": len(input_rgb), "css_rgb_prefix_count": len(css_rgb),
+            "common_rgb_prefixes": sorted(input_rgb & css_rgb), "css_only_rgb_prefixes": sorted(css_rgb - input_rgb),
+            "license_status": "review-open",
+            "limitations": ["Original author and original source grant not established.",
+                            "GMate and Notepad++ are independent port witnesses, not established Ace inputs.",
+                            "Copyright date 2008 is not a verified publication timestamp.",
+                            "RGB-prefix counts ignore alpha; four specific roles are checked separately.",
+                            "Historical source identity and later Ace licensing are not original-rights clearance."]}
+
+
 def historic_header(raw, marker):
     start = b"/* ***** BEGIN LICENSE BLOCK *****"
     end = b"***** END LICENSE BLOCK ***** */\n\n"
@@ -1075,6 +1210,7 @@ def research(source, work, fetch, source_file):
             "clouds_idlefingers": clouds_idlefingers_research(source, fetch, source_file),
             "katzenmilch": katzenmilch_research(source, fetch, source_file),
             "merbivore": merbivore_research(source, fetch, source_file),
+            "mono_industrial": mono_industrial_research(source, fetch, source_file),
             "historical_ace_theme_licenses": historic_license_research(fetch, source, source_file),
             "additional_bsd_theme_wrappers": additional_bsd_wrappers(fetch),
             "krtheme_reassessment": krtheme_reassessment(fetch, source, source_file),
