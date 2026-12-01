@@ -351,3 +351,13 @@ Exact one string-scope substitution reconstructs official August 13
 input retains 29/31 complete settings. No explicit grant in raw
 file; standard review-open unchanged, Twilight and license scope
 remain for R5.6e.2g.
+
+### Contemporary cosmix witness (R5.6e.2f.2)
+
+[Author archive addendum](ACE_AUTHOR_ARCHIVE_RESEARCH.md): December
+2006 article directly links original Vibrant Ink ZIP and Monokai
+author article, describes Twilight as distributed with TextMate,
+and preserves contemporaneous theme screenshots. Original Vibrant
+Ink ZIP not retrieved; bundled distribution and rendered pixels
+are not license clearance or exact source identity. Merb December
+2007 homepage screenshot does not establish old Wiki token palette.

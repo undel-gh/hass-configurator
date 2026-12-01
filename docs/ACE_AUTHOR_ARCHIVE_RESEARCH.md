@@ -363,3 +363,73 @@ license designation, vendor changes, or release approval.
 These two originals are retained privately; no archived payloads
 committed. Documentary addendum only, no full local suite or
 new artifact content inspection. PR #36/#32 remain Draft/HOLD.
+
+## Additional cosmix publication and Merb screenshot (2026-12-01)
+
+Baseline `63cedd9f6dbc646213d2b08ec2bbe9cbfb085eaa`: workflows 46690626665 / 46690626808 /
+46690626824 all SUCCESS (metadata, not artifact content inspection).
+Two additional maintainer-supplied originals:
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| cosmix.org _ My Favourite TextMate Themes..mhtml | 489735 | be269bec583ce75ddc2d3d30c52827fe0ba5022181f87ed4699f7001193bb6be |
+| image.webp (Merb homepage screenshot) | 130878 | 0d7b117f2598f74fd6fd3161263df20ff08f001fe301f50c013b5bb4b90e956b |
+
+### Contemporary TextMate themes publication
+
+[My Favourite TextMate Themes](https://web.archive.org/web/20070918070853/http://blog.cosmix.org/2006/12/19/my-favourite-textmate-themes/)
+article dated 2006-12-19, capture 2007-09-18 07:08:53 UTC,
+browser-saved 2026-12-01 16:30:37 UTC. Main decoded text/html
+47009 bytes, SHA-256
+d8c70546df9481a38e79953993fb8e5d99872d239b243dd6466235ab6000b08a.
+Parsed MIME and HTML without active execution. Lists Plastic Code
+Wrap (plasticstare.com), Vibrant Ink, Monokai and Twilight (described
+as distributed with TextMate). Monokai links to the original
+2006-07-15 article already recovered. New exact original download lead:
+http://encytemedia.com/blog/files/tm-vibrantink-theme-prototype-bundle.zip
+([Wayback target](https://web.archive.org/web/20070918070853/http://encytemedia.com/blog/files/tm-vibrantink-theme-prototype-bundle.zip)).
+No ZIP or plist MIME part in capture; archive URL unavailable via
+web retrieval, exact filename searches did not recover archive bytes.
+A historical link is not proof of target capture or permission.
+Any future recovery must distinguish Prototype bundle licensing
+from Vibrant Ink theme licensing. Contemporary Twilight bundled
+distribution is positive context, not independent downstream grant.
+Blog footer is cosmix.org copyright/Terms of Use, not theme terms.
+
+Three preserved screenshots, each 462 x 413 RGB after decoding
+with Pillow. SHA-256 of decoded MIME PNG bytes, and illustrative
+exact pixel counts (whole image including editor chrome):
+| PNG | Bytes | SHA-256 | Selected RGB pixel counts |
+| --- | ---: | --- | --- |
+| vibrantink.png | 57770 | 7bd2830b89f03902cdf0dffc6df97d94a2f5eea2d1f9021379678f12cb36c25f | #000000 128618; #323300 5267; #9933CC 753; #FFCC00 675 |
+| twilight.png | 66613 | 01ec5c2d482fc631adda0efad91d74a8c1632fc9cfd87669949e825c2680237a | #141414 127828; #1A1A1A 5480; #5F5A60 760; #9B703F 508 |
+| monokai.png | 59152 | a1e0391603dbed6ae15de96c5b46bf59abf6a0051e025769ee83430bcc79e3b2 | #262822 128139; #3E3D32 5272; #75715E 753; #A6E22E 490 |
+
+Count exact RGB triples after Image.open(...).convert("RGB"), no
+ICC conversion. These are historical rendered pixel witnesses, not
+complete theme settings or exact original XML. Vibrant Ink black
+background predates Ace #0F0F0F; #9933CC and #FFCC00 correspond to
+earlier inputs. Twilight #141414/#5F5A60/#9B703F occur in pinned
+current Ace input a5984e82e22654f4df93363c23f882645e6df3b4.
+Monokai rendered background #262822 differs from plist #272822;
+do not normalize the difference away or infer a new source variant
+from rendered pixels. No screenshot license inferred; not shipped.
+
+### Merb screenshot
+
+User-supplied WebP shows Wayback toolbar selecting 2007-12-12
+for http://merbivore.com/ and headline "Looking for a better
+framework?". Earlier visual witness of black/green homepage
+design, not wiki.merbivore.com, and visible page contains no
+syntax-highlighted example or license footer. Exact archive time,
+HTML, CSS and HTTP metadata are not available in screenshot.
+Do not infer old Wiki syntax scheme from homepage graphics.
+Prior bounded negative CSS comparisons stand. No new exact
+Merbivore source or grant found; no repeated checks of previously
+reported missing archive targets without new leads.
+
+Documentary evidence only. No raw screenshots, MHTML, downloaded
+theme payloads or new license files committed. No runtime changes,
+new tests, author contact, or changed disposition. Full local
+suite and new artifact-content review not performed.
+PR #36/#32 remain Draft/HOLD.

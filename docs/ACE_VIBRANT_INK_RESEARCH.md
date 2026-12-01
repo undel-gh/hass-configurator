@@ -152,3 +152,13 @@ Full local suite not run; new CI and independent review pending.
 Original web archives and forks not exhaustively examined; historical
 author publication inaccessible. PR #36/#32 Draft/HOLD,
 issues #9/#24/#33/#34/#35/#37 remain open.
+
+## R5.6e.2f.2 — Contemporary download-link witness
+
+[Author archive addendum](ACE_AUTHOR_ARCHIVE_RESEARCH.md) records
+the 2006-12-19 cosmix article (2007-09-18 capture), exact original
+download link http://encytemedia.com/blog/files/tm-vibrantink-theme-prototype-bundle.zip,
+and rendered PNG with black background and retained #9933CC/#FFCC00.
+Archive payload not recovered; no original grant inferred. Separate
+Prototype bundle terms from theme terms if recovered. Elevated
+review-open unchanged, no contact sent.
