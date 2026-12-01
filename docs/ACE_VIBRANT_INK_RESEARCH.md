@@ -162,3 +162,72 @@ and rendered PNG with black background and retained #9933CC/#FFCC00.
 Archive payload not recovered; no original grant inferred. Separate
 Prototype bundle terms from theme terms if recovered. Elevated
 review-open unchanged, no contact sent.
+
+## R5.6e.2f.2 — Recovered original-download archive
+
+Supersedes earlier original-download-unrecovered findings. Maintainer
+supplied `tm-vibrantink-theme-prototype-bundle.zip`, matching the
+filename linked by the December 2006 cosmix publication. Original
+historical URL:
+http://encytemedia.com/blog/files/tm-vibrantink-theme-prototype-bundle.zip.
+No independently retrieved HTTP headers/WARC accompany the supplied ZIP;
+do not infer the exact capture date or server authenticity from its name.
+Archive contents and byte identities were independently inspected.
+
+ZIP: 4380 bytes, SHA-256
+283b009d54ca286bd56a4be647e6f95ae47b951813cfb91f615ccce8849ede6b.
+Python zipfile.testzip() returned None, no archive comment.
+Six entries, three directories and three regular files. Read into
+memory without filesystem extraction or execution; all three
+regular files parse as plist dictionaries. Internal ZIP local
+timestamps (not independently established publication dates):
+
+| Entry (relative to Archive/) | Bytes | Internal timestamp | Git blob |
+| --- | ---: | --- | --- |
+| Vibrant Ink.tmTheme | 9942 | 2006-01-02 23:14:14 | 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1 |
+| Prototype and Scriptaculous.tmbundle/info.plist | 428 | 2005-12-31 17:19:50 | fe49627ace26c0fc36522616e4f80744584d0553 |
+| Prototype and Scriptaculous.tmbundle/Syntaxes/Prototype and Scriptaculous.plist | 3623 | 2005-12-31 19:30:54 | 50b8f459f524b61b61a7e63d2cb755e6c682ca7a |
+
+SHA-256 of exact theme payload:
+a45025e30fa0bfaae06456201f3243fb79cc66b05d97e0168a05486cb5e6f08a.
+Bundle info SHA-256:
+159738db294c6c180568e8704185c6708fce93add3755671552b03b6ad3ec6ee.
+Syntax SHA-256:
+d28620cb267be0225f6709f73850ed0d3310384766998f611588cc1b26b2685d.
+
+Theme contains name, settings, uuid only; 37 settings rows, UUID
+4B7A9AA6-C472-4460-BA48-199E2624956B. Global selection #35493CE0.
+Compute SHA-1 over b"blob " + decimal byte length + NUL + payload.
+Exact result equals the freshly fetched
+[2011-03-03 initial Ace input](https://github.com/ajaxorg/ace/blob/2eea795ed9d70a8126c6527621b00040d32d32f4/lib/ace/theme/textmate/Vibrant%20Ink.tmTheme)
+(9942 bytes, blob 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1).
+No normalization, no reconstruction. Earlier exact one-selection
+and DOCTYPE-only comparisons therefore also relate to this original
+download witness. The already-verified December 2011 input evolution
+(34/37 unchanged complete settings; current blob
+a1e5cf288b8fb82ef8a6d2182feef521d886aa4b) remains applicable.
+This does not prove which download location Schwartz actually used.
+
+The combined archive corroborates the historical publication
+of theme plus separate Prototype/Scriptaculous syntax addon.
+Bundle info UUID A5746EA0-27B5-4283-92E8-EEEEB302B988.
+Syntax UUID 286930C7-3A0B-4ECE-805A-DE45A4A1FA5D,
+scope source.prototype.js. No LICENSE, COPYING or README entry;
+no case-insensitive literal license, copyright, permission,
+public domain, author or Palmer marker in any of the three plists.
+No express license grant found in supplied archive. Absence of
+markers is not proof of no separate original publication terms.
+The contemporary Dupont evidence concerning JavaScript syntax addon
+must not be applied to theme distribution merely because both were
+in one ZIP. Neither syntax bundle file is being added to our delivery
+or assigned a license/component identity.
+
+Original source identity materially strengthened; original theme
+rights still open. Keep retained/elevated/review-open; ask Palmer
+about permission and any required attribution for this exact
+historical theme and its Ace adaptation. Schwartz question can
+focus on original grant/acquisition context and relicensing rather
+than recovery of missing original settings. No outreach sent.
+Preserve privately supplied ZIP for independent reproduction; do
+not commit raw archive, extracted files or new license text.
+Documentary update only, no new automated test or local full suite.

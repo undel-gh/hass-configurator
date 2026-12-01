@@ -178,3 +178,69 @@ PR #36/#32 Draft/HOLD; no P1/AT-12 or public-release signoff.
 Baseline CI at observation: 46446989855 retained rebuild SUCCESS,
 46446989803 rehearsal SUCCESS, 46446987800 Offline foundation in progress.
 No local test run or archive inspection in this documentation increment.
+
+## Historical TextMate licensing context — clarification, 2026-12-01
+
+Documentary clarification, not a change to the working policy or
+approval to lower review depth, assign a license or clear release.
+
+* User-submitted Wiki entries provide evidence of public sharing.
+  The supplied 2011 page lacks an express general grant; this
+  does not establish that no individual author had separate terms,
+  or that all uploads were subject to no agreement. A plist is an
+  extensible dictionary; `settings` is central, and `author`
+  metadata is actually present in official themes. The 2007
+  [author-key commit](https://github.com/textmate/themes.tmbundle/commit/c2fcd871773e33529fecd77fd484f8aa9b66fe8b)
+  explicitly describes tentative attribution based on SVN history.
+  Optional/absent metadata is not evidence of public domain.
+* TextMate 1.x commercial application/EULA, separate official
+  bundles, and third-party Wiki downloads require separate
+  license-scope analysis. Do not infer that every bundled theme
+  was initially EULA-only. TextMate 2 GPLv3 source announcement
+  in [2012](https://macromates.com/blog/2012/textmate-2-at-github/)
+  is distinct from official theme-bundle terms. Freshly checked
+  [2011-11-12 README](https://github.com/textmate/themes.tmbundle/blob/9af146748ca3f0d3935985b6c731ccc7781831d9/README.mdown),
+  blob 32d8f85a4c5f41b1fd636664c7a4ca776f511b9f, already grants
+  copying/use/modification/sale/distribution with file-specific
+  exceptions. Ace [2010-11-05 tool/tmthemes/LICENSE](https://github.com/ajaxorg/ace/blob/cba64d86be96864665b26e109603f021e1141e67/tool/tmthemes/LICENSE),
+  blob 08f1380f3a9bce3135253bc69f5861dec3dcae17, has analogous
+  directory-scoped terms. These dates are confirmed snapshots,
+  not proof of the first-ever grant or authority over every
+  third-party contribution. Do not import GPLv3 into themes solely
+  because the editor was GPL-licensed.
+* Later port-specific MIT/WTFPL/etc. notices support rights over
+  the port author's own authorized contributions, not automatically
+  underlying third-party material. Distinguish exact original bytes,
+  conversion, later changes, and later independent grants. No
+  prevalence claim about marketplace licenses is required.
+* Copyrightability is distinct from provenance and license.
+  Individual colors/HEX values, conventional scope selectors, ideas
+  and functional constraints do not automatically constitute
+  protected expression. Conversely original selection/arrangement,
+  detailed scope-to-style mapping, or visual configuration may
+  qualify if originality is met; XML/JSON/CSS syntax is not the
+  decisive criterion. See US Copyright Office Compendium ch. 300
+  (color in itself vs original arrangement,
+  https://www.copyright.gov/comp3/chap300/ch300-copyrightable-authorship.pdf)
+  and CJEU C-393/09, paras 44–51
+  (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62009CJ0393).
+  Neither authority determines copyrightability of any specific
+  Ace theme. Trademark issues (including possible unregistered
+  rights depending on jurisdiction) are separate, not contingent
+  on copyright or solely on registration. No trademark finding
+  about any named theme is made here.
+* Proportional review: provenance identity and bounded retained
+  expression comparisons inform evidence strength, not a
+  percentage-based legal threshold. Prefer official author grants,
+  source-specific terms and compatible notices; consider functional
+  constraints and limited retained material when assessing residual
+  risk. No blanket public-domain or noncopyrightability claim,
+  no new approval to remove themes or waive known restrictive
+  declarations. Monokai remains a priority unresolved license-scope
+  gate. All dispositions unchanged; independent review and public
+  release signoff remain open.
+
+Example: supplied Vibrant Ink original-download ZIP exactly matches
+initial Ace plist; no license marker is present. The file is no
+longer an anonymous mirror, but recovered identity alone does not
+establish original permissions. See ACE_VIBRANT_INK_RESEARCH.md.

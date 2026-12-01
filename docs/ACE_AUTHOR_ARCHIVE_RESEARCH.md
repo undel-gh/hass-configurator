@@ -433,3 +433,16 @@ theme payloads or new license files committed. No runtime changes,
 new tests, author contact, or changed disposition. Full local
 suite and new artifact-content review not performed.
 PR #36/#32 remain Draft/HOLD.
+
+## Vibrant Ink original-download archive recovered (2026-12-01)
+
+[Detailed archive analysis](ACE_VIBRANT_INK_RESEARCH.md) supersedes
+earlier missing-ZIP finding. Maintainer-supplied
+tm-vibrantink-theme-prototype-bundle.zip: 4380 bytes, SHA-256
+283b009d54ca286bd56a4be647e6f95ae47b951813cfb91f615ccce8849ede6b.
+CRC clean, three regular plist files; theme raw 9942 bytes, exact
+Git blob 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1 equals initial
+Ace input. No explicit grant in archive; original HTTP capture
+metadata not supplied. Separate syntax-addon consent does not
+cover color scheme. No raw files committed, no new component or
+license assignment; keep elevated review-open.

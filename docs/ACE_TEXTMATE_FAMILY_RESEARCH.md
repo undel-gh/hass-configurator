@@ -361,3 +361,12 @@ and preserves contemporaneous theme screenshots. Original Vibrant
 Ink ZIP not retrieved; bundled distribution and rendered pixels
 are not license clearance or exact source identity. Merb December
 2007 homepage screenshot does not establish old Wiki token palette.
+
+### Recovered Vibrant Ink archive (R5.6e.2f.2)
+
+[Detailed research](ACE_VIBRANT_INK_RESEARCH.md): original-download
+ZIP supplied by maintainer, clean CRC, exact 9942-byte theme blob
+67d774a6bf8369d6810a2fcdd7543568e5a5f0f1 equals first Ace import.
+No express grant in theme or two bundled syntax plists. Distinguish
+theme from separate JS addon permission; retain/elevated/review-open.
+Source provenance is not rights clearance.
