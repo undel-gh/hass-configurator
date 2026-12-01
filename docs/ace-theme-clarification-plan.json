@@ -43,7 +43,7 @@
         "ace-theme-gozalishvili-wrappers"
       ],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open.",
+      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights.",
       "first_action_contacts": []
     },
     {
@@ -59,7 +59,7 @@
         "ace-theme-gozalishvili-wrappers"
       ],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default.",
+      "basis_and_gap": "R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. Explicit release gate: establish identity/authority and downstream BSD redistribution scope of Space Editor #9 permission; author_association NONE and absent repository license do not establish contributor-wide rights.",
       "first_action_contacts": []
     },
     {
@@ -228,7 +228,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default.",
+      "basis_and_gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights.",
       "first_action_contacts": []
     },
     {
@@ -272,7 +272,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified.",
+      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient.",
       "first_action_contacts": []
     },
     {
@@ -338,7 +338,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established.",
+      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact.",
       "first_action_contacts": []
     },
     {
@@ -577,7 +577,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights.",
+      "basis_and_gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. Explicit release gate: establish applicable official bundle grant/authority for 2005 contribution and inherited Twilight expression.",
       "first_action_contacts": []
     },
     {
@@ -750,7 +750,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness.",
+      "basis_and_gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant.",
       "first_action_contacts": []
     },
     {
@@ -866,7 +866,7 @@
       ],
       "route": "https://github.com/ajaxorg/ace/issues",
       "status": "not-sent",
-      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate."
+      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate. Include early Eclipse CSS grant and coordinated official TextMate chronology/authority review (Dawn, Pastel on Dark, Twilight and inherited Gob CSS); no individual outreach automatically authorized."
     },
     {
       "id": "fredleblanc",
