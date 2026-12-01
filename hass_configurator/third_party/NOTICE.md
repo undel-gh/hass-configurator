@@ -4,7 +4,7 @@ This package includes offline third-party resources. Their upstream license
 texts are distributed unmodified in `../vendor/licenses/` and `licenses/`.
 See `inventory.json` for component-to-file ownership, checksums and
 immutable license-source references. Existing vendor manifest covers the
-510 resources on the #37 curated branch; this separate inventory covers inherited JS/font
+492 resources on the #37 curated branch; this separate inventory covers inherited JS/font
 assets and notices without making notice files web routes.
 
 - Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with one pinned iPlastic ICC-removal overlay.
@@ -50,8 +50,10 @@ adapter, raf.js (Nicolas Gryman, original polyfill Erik Möller) and
 Underscore fragments. Historical candidate notices do not establish exact
 versions of copied fragments or the full original shim license.
 
-Ace 1.45.2 retains 490 of the independently reviewed 495 upstream files.
-Five unnecessary workers are physically excluded; all retained bytes unchanged.
+Ace 1.45.2 retains 472 of the independently reviewed 495 upstream files.
+The 23 physical exclusions are five workers, krTheme, Kuroir and 16 snippet
+collections. All retained bytes are unchanged except for the pinned iPlastic
+ICC-removal overlay (R5.6e.2b.2); the original upstream lock is unchanged.
 Current embedded attribution is partial. Source evidence for ace-legacy-linters
 (1.0.2, five retained exact published worker pairs; MIT source notice retained), @babel/parser and yaml is recorded;
 remaining exact nested versions, worker dependencies, theme/snippet licenses

@@ -74,7 +74,7 @@ description sRGB IEC61966-2.1, profile version 2.1, RGB,
 Copyright (c) 1998 Hewlett-Packard Company. SHA-256:
 3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301.
 Exact hash matches the Debian Lintian
-[non-free-files entry](https://sources.debian.org/src/lintian/2.143.0/data/cruft/non-free-files);
+[non-free-files entry, 2.144.0](https://sources.debian.org/src/lintian/2.144.0/data/cruft/non-free-files) (reviewer 2 confirmed the same SHA-256 and HP claim on 2026-12-01; historical 2.143.0 entry was previously inspected and its indexed text still corroborates the hash, but the versioned URL is reported unavailable);
 see also [historical Debian discussion](https://lists.debian.org/debian-devel/2014/05/msg00312.html).
 These are risk/provenance evidence, not a judgment of infringement or
 proof that every same-description profile is identical.
@@ -209,3 +209,56 @@ archive rejection. No historical binary fixture is distributed.
 New controls require CI on their own HEAD; the results above apply
 only to the inspected implementation HEAD. iPlastic remains elevated /
 retained-review-open. No issue closure or merge authorization.
+
+### Reviewed distribution-control HEAD 23fdc1be (2026-12-01)
+
+Exact HEAD `23fdc1bed0e45d5945c6c4a3d285b88ec4225cae`: all seven jobs
+in [offline foundation](https://github.com/undel-gh/hass-configurator/actions/runs/46641039143),
+[migration rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46641039141), and
+[retained rebuild/native research](https://github.com/undel-gh/hass-configurator/actions/runs/46641039166)
+completed successfully. Actual ZIPs downloaded and checked locally; every
+published SHA-256 matches and all member CRCs pass:
+
+| Artifact | ID | SHA-256 |
+| --- | --- | --- |
+| Source supply chain | 15484338892 | 1e4cbd9f4c4e48188ffa3e48ec863343daf3b02b69cd56b1e61fde34bff7a3b7 |
+| Offline E2E / installed | 15484429315 | c18475e59ed4bb372c1c8166f0cef1cc6f910a255e2ab96553a6551ce305d23b |
+| Rehearsal | 15484677513 | 116b4ff2a4f01ca0852929db4f01cd34612d6409e4c8ebb54c994a68543eb9e2 |
+| Native payload research | 15484752308 | d6064193b1310438576e2d88703b21483efe06240c57601df2f6f3bb6e360fd2 |
+| Retained rebuild research | 15484423686 | f0e02af4e8a7b4d153efc50e01322afed8695573703f770bbb301c3b18d1986e |
+
+Actual reports reconfirm 590 package files, 111 image occurrences (100 PNG,
+10 SVG, 1 GIF), 46 themes / 83 theme PNGs, zero ICC hits and issue rows,
+15 opaque fonts; exact stripped PNG digest matches. Source SBOM 58 entries,
+no active ICC component. Docker report: 10 layers / 480 JS / 25836 regular
+members / one bounded scan / zero hits. Installed wheel, sdist and Docker
+reports each verify 579 application resources, five first-party resources
+and curated closure; only Docker is checked against the exact Python lock.
+Runtime-attempt report is empty. Rehearsal report records exact HEAD,
+472 Ace and 492 vendor resources plus two js-yaml files; native report
+records exact HEAD, nine native source relations, 46 static upstream theme
+comparisons and the separate pinned iPlastic delivery relation. Rebuild
+report records exact HEAD and exact-runtime-rebuild-match. Python job log:
+245 tests, OK without skips, all four new distribution controls and five
+upstream-dependent overlay tests executed successfully. Both wheel and
+sdist verified 492 vendor and nine first-party resources.
+
+Independent review 1 reports 245/245 unittest, 245 pytest and 1609 subtests
+without skips, independent exact transformation, independent wheel/sdist,
+Kuroir and iPlastic direct/Ingress checks; scoped REQUEST CHANGES solely
+for P4 provenance-documentation inconsistencies. Independent review 2
+reports 245 unittest cases (seven archive-dependent local skips, covered
+by CI), independent byte/pixel equality and scoped APPROVE with two P4
+link/text findings. Both report no P1-P3 findings. Their ZIP-content
+inspection is not asserted; the archive inspection above is author-side.
+The corrective documentation changes reconcile active counts and the
+one transformed resource, date the historical ICC record, update the
+Lintian link based on review 2's version-specific evidence and clarify
+four snippet link labels (malformed raw Markdown not reproduced at the
+reviewed SHA). The author could not independently fetch Lintian 2.144.0
+in this session; the reviewer-confirmed hash is not a new rights grant.
+
+No new runtime payload changes, exclusions or rights dispositions. Both
+PRs remain Draft/HOLD; issues #9/#24/#33/#34/#35/#37 remain open. New
+corrective HEAD requires its own CI and scoped re-review; actual Supervisor
+upgrade/rollback and remaining license clearance remain separate gates.

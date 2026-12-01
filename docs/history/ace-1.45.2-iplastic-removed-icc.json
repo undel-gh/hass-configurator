@@ -32,7 +32,7 @@
       }
     ],
     "name": "iPlastic embedded Hewlett-Packard sRGB ICC profile",
-    "note": "OPEN: exact 3144-byte sRGB IEC61966-2.1 profile, Copyright (c) 1998 Hewlett-Packard Company, SHA-256 3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301, in 2798-byte indent-guide PNG. Debian Lintian non-free-files exact hash reference. Proposed removal of complete iCCP chunk preserves remaining PNG bytes; no grant, infringement finding, versioned software package, VEX, or clearance asserted. Active payload unchanged. See docs/ACE_IPLASTIC_ICC_RESEARCH.md.",
+    "note": "HISTORICAL PRE-OVERLAY REVIEW (HEAD 1a189c16): exact 3144-byte sRGB IEC61966-2.1 profile, Copyright (c) 1998 Hewlett-Packard Company, SHA-256 3f6d674174f3804eb0dabdac90ae17486e898c5063a66f861c116ea033da8301, in 2798-byte indent-guide PNG. Debian Lintian non-free-files exact hash reference. Proposed removal of complete iCCP chunk preserves remaining PNG bytes; no grant, infringement finding, versioned software package, VEX, or clearance asserted. At that pre-overlay HEAD the active payload was unchanged. R5.6e.2b.2 subsequently removed this exact profile from the curated source; this historical record is not an active inventory entry or a current-payload assertion. See docs/ACE_IPLASTIC_ICC_RESEARCH.md.",
     "notices": [],
     "parent": "ace",
     "status": "partial",
