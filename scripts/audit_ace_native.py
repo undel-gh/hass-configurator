@@ -12,13 +12,15 @@ import tarfile
 from urllib.request import urlopen
 
 try:
-    from .ace_worker_profile import read_profile, selected_family
+    from .ace_worker_profile import read_profile, selected_family, delivered_family
+    from .ace_asset_overlay import apply_overlay, THEME
     from .audit_external_themes import research as external_theme_research, verify_theme_history_coverage, verify_theme_dispositions
     from .audit_supply_chain import read_file, sha, git_blob_sha1
     from .rebuild_retained_ace import materialize
     from .attribute_ace_workers import sri, require, exact_member
 except ImportError:
-    from ace_worker_profile import read_profile, selected_family
+    from ace_worker_profile import read_profile, selected_family, delivered_family
+    from ace_asset_overlay import apply_overlay, THEME
     from audit_external_themes import research as external_theme_research, verify_theme_history_coverage, verify_theme_dispositions
     from audit_supply_chain import read_file, sha, git_blob_sha1
     from rebuild_retained_ace import materialize
@@ -129,6 +131,7 @@ def main():
                               "evidence": source_rows.get(filename),
                               "relation": "converter-input-reference-not-license-clearance"}
     profile = read_profile()
+    delivered = delivered_family(profile, lock)
     selected = sorted(name for name in selected_family(profile, lock) if
                       name in {"worker-base.js", "ace.js"} or name.startswith(("theme-", "snippets/")))
     excluded_snippets = set(profile["excluded_snippets"])
@@ -143,15 +146,21 @@ def main():
             if removed:
                 require(not target.exists() and not target.is_symlink(), "Excluded snippet present: " + name)
             else:
-                require(mini == read_file(ROOT / "hass_configurator", "vendor/ace/" + name),
+                shipped = read_file(ROOT / "hass_configurator", "vendor/ace/" + name)
+                require(shipped == apply_overlay(name, mini) and sha(shipped) == delivered[name],
                         "Shipped resource mismatch: " + name)
             for folder, data in (("plain", plain), ("mini", mini)):
                 path = work / folder / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_bytes(data)
-            assets.append({"file": name, "published_unminified_sha256": sha(plain),
-                           "distribution": "excluded" if removed else "retained",
-                           ("upstream_minified_sha256" if removed else "shipped_minified_sha256"): sha(mini)})
+            row = {"file": name, "published_unminified_sha256": sha(plain),
+                   "distribution": "excluded" if removed else "retained",
+                   "upstream_minified_sha256": sha(mini)}
+            if not removed:
+                row["shipped_minified_sha256"] = sha(shipped)
+                row["distribution_relation"] = ("pinned-iplastic-iccp-removal"
+                                                if name == THEME else "exact")
+            assets.append(row)
     # Upstream builder pins this TypeScript version. Record the observed
     # registry integrity and archive hash; not a historical toolchain lock.
     package = json.loads(read_file(source, "package.json"))
@@ -180,7 +189,8 @@ def main():
         "limitations": [
             "Native source comparison uses upstream transpilation and AST printer without comments; not a raw rebuild of the native minified file.",
             "Theme/snippet static data comparison and marker scans do not establish historical authorship, licensing, or absence of additional terms.",
-            "No generated or transformed runtime files are promoted; no upstream JS is executed.",
+            "Static source payload comparisons use original upstream plain/mini files; delivered iPlastic has a separately verified pinned overlay.",
+            "No research outputs are promoted; no upstream JS is executed.",
         ],
     }
     historical = report["external_theme_research"]

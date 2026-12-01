@@ -145,3 +145,15 @@ review record is preserved in docs/history/ace-1.45.2-iplastic-removed-icc.json,
 not the active component inventory or SBOM. Full CI, artifact/layer inspection,
 browser equivalence, real HAOS and independent review remain pending. No license
 clearance or merge authorization is implied.
+
+### Distribution acceptance gates
+
+Native upstream evidence retains the original minified/unminified source comparison;
+its report records the delivered hash and explicit transformation relation separately.
+Wheel/sdist and docker-save regular members are inspected for the exact removed ICC,
+original PNG/JS and full pinned upstream archive, including literal PNG data URIs
+and renamed members. Large files use bounded overlapping scans; arbitrary nested
+archives and dynamic encodings are not cleared by these checks. Direct and simulated
+Ingress browser probes decode the three actual computed CSS image resources and
+compare the indent guide's visible sRGB pixel against the measured baseline.
+Passing gates and review of current evidence remain required.

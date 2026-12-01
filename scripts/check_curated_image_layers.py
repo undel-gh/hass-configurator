@@ -8,13 +8,17 @@ import tarfile
 
 try:
     from .ace_worker_profile import LOCK, read_profile
+    from .check_removed_icc import inspect_stream
 except ImportError:
     from ace_worker_profile import LOCK, read_profile
+    from check_removed_icc import inspect_stream
 
 
-def inspect(path, excluded_hashes):
+def inspect(path, excluded_hashes, archive_sha=None):
     hits = []
     count = 0
+    profile_members = 0
+    bounded_members = 0
     with tarfile.open(path, "r:") as outer:
         manifest = json.load(outer.extractfile("manifest.json"))
         if len(manifest) != 1:
@@ -26,17 +30,31 @@ def inspect(path, excluded_hashes):
                     if any(member_path.parts[-len(PurePosixPath(name).parts):] == PurePosixPath(name).parts
                            for name in excluded_hashes):
                         hits.append({"layer": index, "path": member.name, "reason": "excluded filename"})
-                    # Look for byte-identical renamed JS payloads by digest as
-                    # well. No raw content is emitted, and no extraction occurs.
-                    if member.isfile() and member.name.endswith(".js"):
+                    if not member.isfile():
+                        continue
+                    profile_members += 1
+                    # tar streaming members are read only once; hash the same
+                    # stream while inspecting literal PNG/ICC payloads.
+                    hasher = hashlib.sha256()
+                    class HashingReader:
+                        def read(self, size=-1):
+                            data = raw.read(size)
+                            hasher.update(data)
+                            return data
+                    raw = layer.extractfile(member)
+                    reasons, bounded = inspect_stream(HashingReader(), member.size, archive_sha)
+                    bounded_members += int(bounded)
+                    for reason in reasons:
+                        hits.append({"layer": index, "path": member.name, "reason": reason})
+                    if member.name.endswith(".js"):
                         count += 1
-                        digest = hashlib.sha256()
-                        raw = layer.extractfile(member)
-                        for chunk in iter(lambda: raw.read(1024 * 1024), b""):
-                            digest.update(chunk)
-                        if digest.hexdigest() in excluded_hashes.values():
-                            hits.append({"layer": index, "path": member.name, "reason": "excluded payload digest"})
-    return {"layers": len(manifest[0]["Layers"]), "js_members_hashed": count, "hits": hits}
+                    if hasher.hexdigest() in excluded_hashes.values():
+                        hits.append({"layer": index, "path": member.name, "reason": "excluded payload digest"})
+    return {"layers": len(manifest[0]["Layers"]), "js_members_hashed": count,
+            "regular_members_checked": profile_members,
+            "large_members_bounded": bounded_members, "hits": hits,
+            "limitations": ["Literal PNG data URIs, standalone PNG/ICC and exact upstream archive only; not arbitrary nested archives or dynamic encodings.",
+                            "Large members use bounded overlapping scans; oversized standalone PNGs are rejected."]}
 
 
 def main():
@@ -48,11 +66,11 @@ def main():
     profile = read_profile()
     excluded = {name: lock["files_sha256"][name]
                 for name in profile["excluded"] + profile["excluded_themes"] + profile["excluded_snippets"]}
-    report = inspect(args.image, excluded)
+    report = inspect(args.image, excluded, lock["sha256"])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     if report["hits"]:
-        raise ValueError("Excluded Ace payload present in a distributable layer")
+        raise ValueError("Excluded Ace payload or removed ICC present in a distributable layer")
     print("Excluded Ace layer check passed:", report)
 
 

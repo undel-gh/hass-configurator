@@ -1,12 +1,14 @@
 import base64
+import io
 from pathlib import Path
 import struct
 import tempfile
 import unittest
+from unittest.mock import patch
 import zlib
 
 from scripts.audit_embedded_image_profiles import (
-    PNG, PROFILE_SHA, ORIGINAL_SHA, STRIPPED_SHA, check_iplastic_baseline,
+    PNG, PROFILE_SHA, ORIGINAL_SHA, STRIPPED_SHA, check_iplastic_baseline, check_iplastic_delivered,
     digest, inspect_png, scan_tree,
 )
 
@@ -66,3 +68,39 @@ class EmbeddedImageProfileTests(unittest.TestCase):
         row["profiles"][0]["sha256"] = "wrong"
         with self.assertRaisesRegex(ValueError, "profile baseline drift"):
             check_iplastic_baseline(report)
+
+
+    def test_delivered_gate_rejects_reintroduction_and_coverage_drift(self):
+        clean = {"path": "vendor/ace/theme-iplastic.js", "format": "png",
+                 "sha256": STRIPPED_SHA, "trailing_bytes": 0, "profiles": []}
+        other = {**clean, "sha256": "0" * 64}
+        report = {"theme_files": [str(i) for i in range(46)],
+                  "images": [clean, other, other] +
+                            [{**other, "path": "vendor/ace/theme-other.js"}] * 80,
+                  "issues": []}
+        self.assertEqual(check_iplastic_delivered(report)["profile_occurrences"], 0)
+        report["images"].append({**other, "path": "renamed.bin",
+                                 "profiles": [{"sha256": PROFILE_SHA}]})
+        with self.assertRaisesRegex(ValueError, "Unexpected ICC"):
+            check_iplastic_delivered(report)
+        report["images"].pop()
+        report["images"][0] = other
+        with self.assertRaisesRegex(ValueError, "PNG identity drift"):
+            check_iplastic_delivered(report)
+
+    def test_artifact_scanner_detects_nested_png_and_renamed_profile(self):
+        from scripts import check_removed_icc as check
+        profile = bytearray(128)
+        struct.pack_into(">I", profile, 0, len(profile))
+        profile[36:40] = b"acsp"
+        raw = sample(profile)
+        uri = b'data:image/png;base64,' + base64.b64encode(raw)
+        with patch.object(check, "PROFILE_SHA", digest(profile)):
+            self.assertEqual(check.inspect_bytes(bytes(profile)), ["removed standalone ICC"])
+            self.assertEqual(check.inspect_bytes(raw), ["removed ICC in PNG"])
+            self.assertEqual(check.inspect_bytes(b"prefix " + uri + b'"'), ["removed ICC in PNG"])
+            self.assertEqual(check.inspect_bytes(sample()), [])
+            with patch.multiple(check, MAX_MEMBER=1, BLOCK=100, OVERLAP=512):
+                wrapped = b"x" * 90 + uri + b'"'
+                self.assertEqual(check.inspect_stream(io.BytesIO(wrapped), len(wrapped)),
+                                 (["removed ICC in PNG"], True))

@@ -11,11 +11,24 @@ import zipfile
 from hass_configurator.http_routing import PACKAGE_ASSETS
 from hass_configurator._version import VERSION
 
+try:
+    from .check_removed_icc import inspect_stream
+except ImportError:
+    from check_removed_icc import inspect_stream
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = json.loads((ROOT / "hass_configurator/vendor/manifest.json").read_text("utf8"))
 PACKAGE = ROOT / "hass_configurator"
+ACE_ARCHIVE_SHA = MANIFEST["provenance"]["ace"]["sha256"]
 NOTICE_FILES = {p.relative_to(PACKAGE).as_posix() for p in
                 (PACKAGE / "third_party").rglob("*") if p.is_file()}
+
+
+def verify_removed_icc(stream, size, name, label):
+    hits, _ = inspect_stream(stream, size, ACE_ARCHIVE_SHA)
+    if hits:
+        raise RuntimeError("%s contains removed ICC evidence: %s (%s)" %
+                           (label, name, ", ".join(hits)))
 
 
 def verify(files, label):
@@ -89,6 +102,9 @@ def main(wheel_dir, sdist_dir):
         for item in archive.infolist():
             if item.filename.startswith("hass_configurator/vendor/") and (item.external_attr >> 16) & 0o170000 == 0o120000:
                 raise RuntimeError("Unsafe vendor wheel symlink")
+            if not item.is_dir():
+                with archive.open(item) as stream:
+                    verify_removed_icc(stream, item.file_size, item.filename, "wheel")
         verify({n: archive.read(n) for n in names if
                 n.startswith(("hass_configurator/vendor/", "hass_configurator/third_party/")) or
                 n == "hass_configurator/_version.py" or
@@ -105,6 +121,9 @@ def main(wheel_dir, sdist_dir):
             raise RuntimeError("sdist missing unique root PKG-INFO")
         assert_metadata(archive.extractfile(top_metadata[0]).read(), "sdist")
         for member in archive.getmembers():
+            if member.isfile():
+                with archive.extractfile(member) as stream:
+                    verify_removed_icc(stream, member.size, member.name, "sdist")
             if "hass_configurator/" not in member.name:
                 continue
             path = member.name[member.name.index("hass_configurator/"):]

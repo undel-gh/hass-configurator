@@ -609,3 +609,71 @@ for (const variant of ['direct', 'ingress']) {
     expect(statuses).toEqual(names.map(() => 404));
   });
 }
+
+
+for (const variant of ['direct', 'ingress']) {
+  test('iPlastic delivered fold and indent assets decode offline via ' + variant, async ({ page }) => {
+    const external = [], errors = [], loaded = [];
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('response', response => {
+      if (new URL(response.url()).pathname.endsWith('/vendor/ace/theme-iplastic.js'))
+        loaded.push({url: response.url(), status: response.status()});
+    });
+    await page.route('**/*', async route => {
+      const url = new URL(route.request().url());
+      if (url.origin !== origin && url.protocol !== 'data:' && url.protocol !== 'blob:') {
+        external.push(url.href);
+        await route.abort('blockedbyclient');
+      } else {
+        await route.continue();
+      }
+    });
+    if (variant === 'ingress') {
+      await page.route('**/ingress/test/**', async route => {
+        const target = new URL(route.request().url());
+        target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
+        await route.fulfill({ response: await route.fetch({ url: target.toString() }) });
+      });
+    }
+    await page.goto(server + (variant === 'ingress' ? '/ingress/test/' : '/'), {waitUntil:'domcontentloaded'});
+    await expect.poll(() => page.evaluate(() => Boolean(window.editor))).toBe(true);
+    await page.evaluate(() => editor.setTheme('ace/theme/iplastic'));
+    await expect.poll(() => page.evaluate(() => editor.container.classList.contains('ace-iplastic'))).toBe(true);
+    const prefix = variant === 'ingress' ? '/ingress/test/assets/' : '/assets/';
+    await expect.poll(() => loaded.some(row => row.status === 200 &&
+      new URL(row.url).pathname.startsWith(prefix))).toBe(true);
+    const images = await page.evaluate(async () => {
+      const result = [];
+      for (const name of ['ace_fold-widget', 'ace_indent-guide', 'ace_indent-guide-active']) {
+        const element = document.createElement('span');
+        element.className = name;
+        editor.container.appendChild(element);
+        try {
+          const background = getComputedStyle(element).backgroundImage;
+          const uri = background.match(/data:image\/png;base64,[A-Za-z0-9+/]+={0,2}/)?.[0];
+          if (!uri) throw new Error('Missing computed iPlastic image: ' + name);
+          const image = new Image();
+          image.src = uri;
+          await image.decode();
+          const canvas = document.createElement('canvas');
+          canvas.width = image.naturalWidth;
+          canvas.height = image.naturalHeight;
+          const context = canvas.getContext('2d');
+          context.drawImage(image, 0, 0);
+          const rgba = [...context.getImageData(0, 0, canvas.width, canvas.height).data];
+          result.push({width: canvas.width, height: canvas.height, rgba});
+        } finally {
+          element.remove();
+        }
+      }
+      return result;
+    });
+    expect(images.map(({width,height}) => [width,height])).toEqual([[5,5],[1,2],[1,2]]);
+    // Canvas premultiplies transparent RGB; compare the observable alpha
+    // and opaque pixel against the independently measured sRGB baseline.
+    expect(images[1].rgba[3]).toBe(0);
+    expect(images[1].rgba.slice(4)).toEqual([130,130,130,255]);
+    expect(external).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+}
