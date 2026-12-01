@@ -157,3 +157,55 @@ archives and dynamic encodings are not cleared by these checks. Direct and simul
 Ingress browser probes decode the three actual computed CSS image resources and
 compare the indent guide's visible sRGB pixel against the measured baseline.
 Passing gates and review of current evidence remain required.
+
+### Inspected exact-HEAD evidence (2026-12-01)
+
+Implementation HEAD `a0fe528b5a3c1b6bf7d860ecf0b890cb615c3da4`.
+All seven jobs in runs 46638813715, 46638813749 and 46638813801
+completed successfully. Actual downloaded ZIPs checked locally against
+GitHub SHA-256 metadata, CRC clean:
+
+| Artifact | ID | SHA-256 |
+| --- | --- | --- |
+| Source supply chain | 15484735162 | 48cc6ec1628725676b8bf1f806dba5f333786a253eeedb57aab90dd2ee291888 |
+| Offline E2E / installed | 15485360319 | b754ce74d72be5722f3a9ae313c2997af15af0585f75602c004f6307518c73fd |
+| Rehearsal | 15482892644 | 69667ace545dfaf2fefb414eadc500801afe2cf55698dc183b3ae6cabee93fd8 |
+| Native payload research | 15481688767 | b7bda09e26f6ca200c278e9e7476caefceed0eaa56204895c5378e62322c8154 |
+| Retained rebuild research | 15482872272 | 4392034df85b63bf28e7b01a216a9976cb493c40e42ecc0a5923507361a9e523 |
+| Pre-overlay source baseline (run 46633195096, HEAD 1a189c16) | 15479777170 | c51e2fabdbb92d654c371fa860c3e0fecf5ec54d3c61d9955c724183a79c6a42 |
+
+Comparing the two source image reports by multiset of (path, SHA-256):
+111 occurrences on each side, 110 unchanged, exactly one original
+iPlastic PNG replaced by its pinned stripped digest. No other vendor
+payload or upstream lock change in the three-commit Git comparison;
+only theme-iplastic.js and vendor/manifest.json modified under vendor.
+Delivered scan: 590 package files, 100 PNG / 10 SVG / 1 GIF occurrences,
+46 themes / 83 theme PNGs, zero ICC hits and zero issue rows.
+15 opaque font resources remain outside ICC parsing; the one-byte
+trailer after IEND in ace.js is unchanged, not an ICC candidate.
+SBOM has 58 entries and unchanged component refs; the historical ICC
+was a review record, never a versioned active SBOM library.
+
+Actual Docker layer report: 10 layers, 480 JS members, 25836 regular
+members, one bounded large-member scan, zero hits. Installed wheel,
+sdist and Docker reports each verify 579 application resources, five
+first-party checks and curated vendor closure. Source CI logs confirm
+492 vendor resources and 9 first-party resources verified in both
+archives, 241 Python tests; browser logs: 44 passed / 1 skipped in
+full suite, 21 passed each installed wheel/sdist, 16 Docker, 28
+rehearsal. Both new iPlastic direct/simulated Ingress probes passed
+in full browser suite and rehearsal. Native report has 9/9 source
+relations, 46 static upstream theme comparisons and separate iPlastic
+delivered hash/relation; rebuild report exact-runtime-rebuild-match.
+Rehearsal report verifies 472 Ace and 492 vendor resources plus two
+js-yaml files. These are author-inspected evidence, not independent
+review or actual Supervisor warm-cache/upgrade acceptance.
+
+Additional distribution-boundary negative controls are added in
+tests/test_icc_distribution_gates.py: whiteout and overwritten lower
+layer, renamed literal resource in both packaging gates, exact
+historical profile with changed iCCP name/compression and full npm
+archive rejection. No historical binary fixture is distributed.
+New controls require CI on their own HEAD; the results above apply
+only to the inspected implementation HEAD. iPlastic remains elevated /
+retained-review-open. No issue closure or merge authorization.
