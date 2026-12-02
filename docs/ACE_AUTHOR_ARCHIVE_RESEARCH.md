@@ -500,3 +500,46 @@ article's exact href, so do not mark that specific check complete
 solely on this summary. No public archive URL, private contact data,
 raw originals, new outreach, exclusion or runtime change. All
 dispositions and release gates unchanged.
+
+## R5.6e.4 — Slate author response (2026-12-02)
+
+Maintainer supplied a one-page PDF export of the private email reply
+from Wilson Miner, displayed date 2026-12-02 02:52 (export does not
+state timezone). Original supplied PDF: 60504 bytes, SHA-256
+`f9c6361929572484f694b2c82b20f516ba9725339f4ebe69b0c368250fb9b641`.
+File read locally and text extracted directly. Private evidence retained
+outside repository; no email addresses, full message, raw PDF, or
+private download link published. This is a pin of the supplied export,
+not original RFC 5322 message bytes, independently authenticated
+sender headers or DKIM verification. Preserve originals privately for
+restricted independent review; do not infer authorization to publish
+the correspondence.
+
+Miner confirms that he did not attach a license when sharing Slate
+in 2005 and no longer holds a copy of the original file. He grants
+permission to use, modify and redistribute original Slate material
+under MIT to the extent he holds rights in that material. Preferred
+credit: **Slate theme by Wilson Miner**. This is a new express scoped
+grant, not evidence that the 2005 publication originally carried MIT.
+MIT permits commercial redistribution subject to its conditions.
+No assertion of rights over another person's material.
+
+The previously pinned supplied Slate file (9880 bytes, SHA-256
+38602475432ca00bee19e031f234b86e85d31dbd7cbe92702b4464524c9e9afb)
+and historical Cobalt comparisons remain the retained-material basis.
+Miner did not independently verify those specific recovered bytes.
+The grant covers original Slate material, not a blanket grant over
+Cobalt, Rus's additions, Ace wrappers or independently owned graphics.
+The original file custody limitation remains unchanged.
+
+Proposed disposition: resolve the Miner-owned original Slate permission
+question at author-side scope, pending independent review of evidence
+and attribution. Preserve Cobalt elevated/retained-review-open,
+including separate Rus/official TextMate grant scope and Ace history.
+[Existing Rus request](https://github.com/textmate/themes.tmbundle/issues/16)
+had no comments at verification. Final MIT notice text with requested
+credit, scoped source mapping and inventory/NOTICE reconciliation
+require independent review before implementation/acceptance; do not
+invent copyright year or assign MIT to entire Cobalt. No runtime,
+notice, SBOM, component or canonical disposition changes in this
+receipt checkpoint. No additional outreach sent.
