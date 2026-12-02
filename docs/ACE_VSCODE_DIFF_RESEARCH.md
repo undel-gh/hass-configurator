@@ -138,3 +138,30 @@ pending. Existing ace-vscode-diff-bundle partial MIT record retained without
 license/identity changes. No runtime, notice, inventory, SBOM, profile, lock,
 or audit code changes. No new external author contact. This checkpoint is
 not license clearance, independent approval or merge authorization.
+
+## R5.7d.3a — inert npm acquisition and nested payload evidence
+
+New research-only job in ace-retained-rebuild.yml. The script
+scripts/research_vscode_diff.py uses standard-library HTTP with explicit URLs,
+no redirects, bounded download and decompression, exact pinned Git source,
+sha512 SRI and sha1 shasum verification, archive member inventory without
+extraction, and exact published dist-to-Git bytes plus bounded Ace source
+prefix comparison. Archive license/notice candidates are recorded without
+equating missing filename candidates to a legal conclusion. The actual
+delivered ext-diff.js and existing Microsoft notice retain their exact pins.
+No npm install, lifecycle scripts, or evaluation of package code.
+
+Nested census scans tracked TypeScript files under src/vs, verifies each
+Git blob and records rights/provenance lines, shared top-level declaration
+names and exact 16-token window intersections against dist. The method is
+lexical and not a source map or AST/rebuild proof; matches and nonmatches
+need manual review. Inlined/transformed material is not ruled out.
+No new license disposition from report generation. Only JSON evidence
+is uploaded; no raw third-party archive or source added to distribution.
+Registry failures or mismatches fail the research job and preserve any
+report generated before failure; HTTP 404 is not a blanket absence finding.
+
+Baseline a440a6b65d4666bbc9e08677b78931d327519d56 passed all three
+workflows (46870625897, 46870625536, 46870625548); artifacts not inspected
+in this increment. New CI, report inspection, nested attribution, and
+any additional notice disposition remain pending. PR #36/#32 Draft/HOLD.

@@ -75,3 +75,35 @@ jobs:
           name: ace-native-payload-research
           path: /tmp/hc-native-evidence/
           if-no-files-found: warn
+
+  vscode-diff-research:
+    name: VS Code diff archive and nested evidence (research only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test inert archive inspection and bounded provider comparison
+        run: python -m unittest discover -s tests -p test_vscode_diff_research.py
+      - name: Obtain exact bundle source in disposable checkout
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/hc-diff-evidence
+          git init /tmp/hc-diff-source
+          git -C /tmp/hc-diff-source remote add origin https://github.com/mkslanc/vscode-diff-bundle.git
+          git -C /tmp/hc-diff-source fetch --depth=1 origin e73a15d96c77c9dde7fd242466b2b439845a6cf7
+          git -C /tmp/hc-diff-source checkout --detach FETCH_HEAD
+      - name: Inspect registry archive and nested source evidence without package execution
+        run: python scripts/research_vscode_diff.py --source /tmp/hc-diff-source --output /tmp/hc-diff-evidence/vscode-diff.json
+      - name: Retain archive and nested source report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ace-vscode-diff-research
+          path: /tmp/hc-diff-evidence/
+          if-no-files-found: warn
