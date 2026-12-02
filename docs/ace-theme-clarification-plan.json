@@ -197,7 +197,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
-      "basis_and_gap": "Official Rus contribution and exact Ace input; Slate raw source and retained CSS comparison; existing Rus/Miner queries.",
+      "basis_and_gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped grant received; independent custody/scope review and final MIT notice mapping pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
       "first_action_contacts": [
         "cobalt-rus",
         "slate-miner"
@@ -814,9 +814,9 @@
       "themes": [
         "cobalt"
       ],
-      "route": "Maintainer-reported email; not independently inspected",
-      "status": "maintainer-reported-sent-no-reply-2026-12-01",
-      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate."
+      "route": "Maintainer-supplied private email response, 2026-12-02; PDF custody pin in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "status": "mit-grant-received-scoped-independent-review-pending-2026-12-02",
+      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. Reply confirms no original license in 2005 and no surviving author copy; permission under MIT for original Slate material to extent Miner owns rights; preferred credit: Slate theme by Wilson Miner. Author-side review of supplied PDF, not independent email authentication or public grant link. Rus own contribution, final notice mapping and independent review remain open; no blanket Cobalt MIT assignment."
     },
     {
       "id": "github-port",
