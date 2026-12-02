@@ -380,6 +380,63 @@ class SupplyChainTests(unittest.TestCase):
             path.write_text(json.dumps(data))
         self.mutate(action, "Incomplete third-party ownership")
 
+    def test_xqlint_and_rex_scoped_author_grants(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        x = records["ace-xqlint"]
+        rex = records["ace-rex-generated-tokenizers"]
+        prefix = "third_party/licenses/embedded/"
+        self.assertEqual(x["notices"], [prefix + "xqlint-reference.txt"])
+        self.assertEqual(rex["notices"], [
+            prefix + "rex-2014-xquery-generator-notice.txt",
+            prefix + "rex-2014-jsoniq-generator-notice.txt",
+            prefix + "rex-current-license-reference.txt"])
+        self.assertIn("https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671", x["note"])
+        self.assertIn("https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132", rex["note"])
+        bom = sbom(inv, vendor)
+        dependencies = next(d["dependsOn"] for d in bom["dependencies"]
+                            if d["ref"] == "asset:ace")
+        for record in (x, rex):
+            self.assertEqual((record["parent"], record["kind"], record["status"],
+                              record["license"], record["version"], record["ecosystem"]),
+                             ("ace", "library", "partial", "Apache-2.0", None, None))
+            self.assertEqual([loc["file"] for loc in record["locations"]],
+                             ["vendor/ace/mode-xquery.js", "vendor/ace/mode-jsoniq.js"])
+            ref = "embedded:" + record["id"]
+            self.assertIn(ref, dependencies)
+            component = next(c for c in bom["components"] if c["bom-ref"] == ref)
+            self.assertEqual(component["licenses"], [{"expression": "Apache-2.0"}])
+            self.assertNotIn("version", component)
+            self.assertNotIn("purl", component)
+            self.assertFalse(any(q["package"]["name"] == record["name"]
+                                 for q in scan_queries(inv, [])))
+        for lang, tokenizer, blob in (
+                ("xquery", "XQueryTokenizer", "4d2b8f6870eab5e565d059a78c3758b97124f5c2"),
+                ("jsoniq", "JSONiqTokenizer", "afb8381588080c01ba4566cbaf7427075447bed8")):
+            path = "vendor/ace/mode-" + lang + ".js"
+            raw = read_file(PACKAGE, path)
+            module = "/node_modules/xqlint/lib/lexers/"
+            self.assertEqual(git_blob_sha1(raw), blob)
+            self.assertIn({"file": path, "marker": module + "lexer.js"}, x["locations"])
+            self.assertIn({"file": path, "marker": module + tokenizer + ".js"}, rex["locations"])
+            self.assertIn((module + lang + "_lexer.js").encode(), raw)
+            self.assertIn((module + tokenizer + ".js").encode(), raw)
+            header = read_file(PACKAGE, prefix + "rex-2014-" + lang + "-generator-notice.txt")
+            self.assertIn(b"REx v5.30", header)
+            self.assertIn(b"Gunther Rademacher", header)
+            self.assertIn((tokenizer + ".ebnf").encode(), header)
+        self.assertEqual(records["ace-browser-pack-prelude"]["license"], "MIT")
+        self.assertEqual(records["ace-zorba-jsoniq-grammar-material"]["status"], "partial")
+        exide = records["ace-exide-mode-lineage-review"]
+        self.assertEqual((exide["kind"], exide["status"], exide["license"]),
+                         ("review", "partial", None))
+        self.assertNotIn("embedded:ace-exide-mode-lineage-review",
+                         {c["bom-ref"] for c in bom["components"]})
+        notice = read_file(PACKAGE, "third_party/NOTICE.md")
+        self.assertIn(b"William Candillon, author of XQLint", notice)
+        self.assertIn(b"Apache-2.0 elected for these REx-generated portions", notice)
+        self.assertIn(b"no blanket Apache-2.0 assignment", notice)
+
     def test_bounded_xqlint_and_browser_pack_relations(self):
         original = b"var A = require('./a');\nvar B = require('./b');"
         renamed = original.replace(b"require(", b"_dereq_(")

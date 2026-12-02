@@ -371,11 +371,6 @@
           "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/JSONiqTokenizer.ebnf"
         },
         {
-          "git_blob": "6c2f2a1b8cc7db119aa38d02b1dd72efbb5b2464",
-          "marker": "REx is provided under the",
-          "url": "https://github.com/GuntherRademacher/rex-parser-generator/blob/52f3bcc355cbfab7692733d79c38c16441fc4eec/README.md"
-        },
-        {
           "git_blob": "d189eeeb83972c985d18c64791a5fbec520fce95",
           "marker": "NCName",
           "url": "https://github.com/wcandillon/xqlint/blob/900d74d9fda1c2758af045ae6e970af969a43ae4/lib/XQueryParser.ebnf"
@@ -419,6 +414,46 @@
           "git_blob": "f0a16cc174b875e5b7d77625b4c112123f487e98",
           "marker": "exports.JSONiqTokenizer",
           "url": "https://github.com/wcandillon/xqlint/blob/31da7b6be8b8c3245ff6fb23c94904f5b63287aa/lib/lexers/JSONiqTokenizer.ebnf"
+        },
+        {
+          "git_blob": "9ebe64fcd788ffa1af3f82f1cc36596d5968b350",
+          "marker": "REx v5.30",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/XQueryTokenizer.js"
+        },
+        {
+          "git_blob": "8fcd737b2ec86ccaccdecb4ba2306d18d3027016",
+          "marker": "REx v5.30",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/JSONiqTokenizer.js"
+        },
+        {
+          "git_blob": "a6b3cddc554ad740da9b19150881f701237b0b45",
+          "marker": "exports.Lexer",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/lexer.js"
+        },
+        {
+          "git_blob": "95ceb595b4c43591d4e8fdcd72b832300685c0e0",
+          "marker": "require('./lexer')",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/xquery_lexer.js"
+        },
+        {
+          "git_blob": "461cebd4695ecbdfa6f1f62907b1ad79f494aaf2",
+          "marker": "require('./lexer')",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/jsoniq_lexer.js"
+        },
+        {
+          "git_blob": "4d2b8f6870eab5e565d059a78c3758b97124f5c2",
+          "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xquery.js"
+        },
+        {
+          "git_blob": "afb8381588080c01ba4566cbaf7427075447bed8",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-jsoniq.js"
+        },
+        {
+          "git_blob": "e06d2081865a766a8668acc12878f98b27fc9ea0",
+          "marker": "Apache License",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/LICENSE"
         }
       ],
       "id": "ace-xqlint",
@@ -427,20 +462,17 @@
       "locations": [
         {
           "file": "vendor/ace/mode-xquery.js",
-          "marker": "ace/mode/xquery/xquery_lexer"
+          "marker": "/node_modules/xqlint/lib/lexers/lexer.js"
         },
         {
           "file": "vendor/ace/mode-jsoniq.js",
-          "marker": "ace/mode/xquery/jsoniq_lexer"
+          "marker": "/node_modules/xqlint/lib/lexers/lexer.js"
         }
       ],
-      "name": "XQLint and generated XQuery/JSONiq lexers",
-      "note": "Two retained lexer modes contain generated XQLint tokenizer code, not the removed xquery worker. Source relationships verify exact tokenizer bytes from XQLint 0.1.5 source commit; no full npm package identity asserted. Both exact 2014 REx v5.30 generator copyright/command headers now shipped as separate notices; modern REx Apache-2.0 license at 52f3bcc3 is a source reference only, not proof of 2014 output rights. XQLint source is Apache-2.0; grammar provenance remains open. All three XQLint modules per lexer have exact source relations (tokenizer and shared lexer literal; language wrapper two require renames). Browser-pack loader separately mapped with MIT notice and bounded standalone adaptation; exact package version remains unspecified. No risk acceptance. Historical 2013 BSD notice matches shipped Ace LICENSE after comment/whitespace normalization; REx author Gunther Rademacher confirms historical v5.30 output redistribution including modified/minified versions and Apache-2.0 for the two specific generated files, with no additional requirements (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132, checked 2026-11-27). Historical notices retained; no assertion about grammar ancestry. Full grammar ancestry remains open. R5.4a: 2013 BSD-era full tokenizer grammar bodies match the March 2014 reintroduction (XQuery also matches July); JSONiq March 23 string-rule delta reproduced exactly. Earlier parser/rule ancestry remains open. See docs/ACE_XQLINT_GRAMMAR_RESEARCH.md.",
+      "name": "XQLint lexer source and grammar material (Ace modes)",
+      "note": "Two retained lexer modes contain generated XQLint tokenizer code, not the removed xquery worker. Source relationships verify exact tokenizer bytes from XQLint 0.1.5 source commit; no full npm package identity asserted. Both exact 2014 REx v5.30 generator copyright/command headers now shipped as separate notices; modern REx Apache-2.0 license at 52f3bcc3 is a source reference only, not proof of 2014 output rights. XQLint source is Apache-2.0; grammar provenance remains open. All three XQLint modules per lexer have exact source relations (tokenizer and shared lexer literal; language wrapper two require renames). Browser-pack loader separately mapped with MIT notice and bounded standalone adaptation; exact package version remains unspecified. No risk acceptance. Historical 2013 BSD notice matches shipped Ace LICENSE after comment/whitespace normalization; REx author Gunther Rademacher confirms historical v5.30 output redistribution including modified/minified versions and Apache-2.0 for the two specific generated files, with no additional requirements (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132, checked 2026-11-27). Historical notices retained; no assertion about grammar ancestry. Full grammar ancestry remains open. R5.4a: 2013 BSD-era full tokenizer grammar bodies match the March 2014 reintroduction (XQuery also matches July); JSONiq March 23 string-rule delta reproduced exactly. Earlier parser/rule ancestry remains open. See docs/ACE_XQLINT_GRAMMAR_RESEARCH.md. R5.7a supersedes the earlier combined scope: William Candillon explicitly confirms use/modification/redistribution of his own grammar material and tokenizer code under Apache-2.0, including generated/minified forms (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671, rechecked 2026-12-02). He names W3C and Zorba inputs and knows of no further obligations; this is not a third-party grant. XQLint root Apache-2.0 LICENSE at exact source commit retained; tree has no separate NOTICE file. Original Ajax.org BSD historical header remains covered by vendor/licenses/ace.txt. Retained common lexer, two language wrappers and generated tokenizer source relationships rechecked (four literal inclusions, two exact require-to-_dereq_ renames); upstream Ace bundling/minification, no local runtime modifications. REx-generated portions now separately attributed under ace-rex-generated-tokenizers, with the three existing REx notices transferred, not removed; browser-pack/Zorba/eXide records unchanged. Scope covers XQLint material only, not the full generated tokenizers or modes. Historical 0.1.5 source metadata is not a full installed package version. Attribution integrated-review-pending, W3C/Zorba/eXide and independent review remain open.",
       "notices": [
-        "third_party/licenses/embedded/xqlint-reference.txt",
-        "third_party/licenses/embedded/rex-2014-xquery-generator-notice.txt",
-        "third_party/licenses/embedded/rex-2014-jsoniq-generator-notice.txt",
-        "third_party/licenses/embedded/rex-current-license-reference.txt"
+        "third_party/licenses/embedded/xqlint-reference.txt"
       ],
       "parent": "ace",
       "status": "partial",
@@ -4765,6 +4797,74 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "9ebe64fcd788ffa1af3f82f1cc36596d5968b350",
+          "marker": "REx v5.30",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/XQueryTokenizer.js"
+        },
+        {
+          "git_blob": "14413843c3ca84366c8c25c30b4d43eee4703572",
+          "marker": "XQueryTokenizer",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/lib/ace/mode/xquery/xquery_lexer.js"
+        },
+        {
+          "git_blob": "8fcd737b2ec86ccaccdecb4ba2306d18d3027016",
+          "marker": "REx v5.30",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/JSONiqTokenizer.js"
+        },
+        {
+          "git_blob": "f123f46fa7bbe78459e8be0861256cab076e0c43",
+          "marker": "JSONiqTokenizer",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/lib/ace/mode/xquery/jsoniq_lexer.js"
+        },
+        {
+          "git_blob": "4d2b8f6870eab5e565d059a78c3758b97124f5c2",
+          "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xquery.js"
+        },
+        {
+          "git_blob": "afb8381588080c01ba4566cbaf7427075447bed8",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-jsoniq.js"
+        },
+        {
+          "git_blob": "6c2f2a1b8cc7db119aa38d02b1dd72efbb5b2464",
+          "marker": "REx is provided under the",
+          "url": "https://github.com/GuntherRademacher/rex-parser-generator/blob/52f3bcc355cbfab7692733d79c38c16441fc4eec/README.md"
+        },
+        {
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "marker": "Apache License",
+          "url": "https://github.com/GuntherRademacher/rex-parser-generator/blob/52f3bcc355cbfab7692733d79c38c16441fc4eec/LICENSE"
+        }
+      ],
+      "id": "ace-rex-generated-tokenizers",
+      "kind": "library",
+      "license": "Apache-2.0",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-xquery.js",
+          "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js"
+        },
+        {
+          "file": "vendor/ace/mode-jsoniq.js",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js"
+        }
+      ],
+      "name": "REx v5.30 generated tokenizer material (Ace modes)",
+      "note": "R5.7a: Gunther Rademacher explicitly confirms historical generated JavaScript redistribution including modified/minified forms, Apache-2.0 or permissive terms for the REx-generated portions of the two named 2014-07-24 tokenizers, and no additional requirements (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132, rechecked 2026-12-02). Elect Apache-2.0 for those generated portions only. Preserve both exact 2014 generator copyright/command headers and full existing Apache-2.0 reference; modern REx license alone is not the historical grant. Exact generated tokenizer blobs embedded in pinned Ace lexer source, retained minified mode module markers. The marker locates a mixed-origin tokenizer, not a byte-level partition of generator versus grammar/user material. Input grammar and XQLint rights separate. v5.30 is generator version from source headers, not a shipped package version; generator executable/tool and npm identity not claimed. Attribution integrated-review-pending; partial scope, no blanket clearance.",
+      "notices": [
+        "third_party/licenses/embedded/rex-2014-xquery-generator-notice.txt",
+        "third_party/licenses/embedded/rex-2014-jsoniq-generator-notice.txt",
+        "third_party/licenses/embedded/rex-current-license-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -4810,7 +4910,8 @@
     "Maintainer-approved snippet-only exclusion: ABC, EDIFACT (product-only), Gobstones, LSL. 198 retained snippets (48 nonempty, 150 stubs); 35 active partial historical attribution locations. Prior EDIFACT and LSL records/relations moved to docs/history/ace-snippet-exclusions.json; historical counts above are not current distribution scope. Modes unchanged; no blanket license clearance.",
     "Vala original Redcar Bundles TextMate license preserved as a separate whole-file notice alongside later Butcher MIT notice. Historical source pins and reconstructed snippet tree identities cover the 14 inherited files, 17 additions, class/printf changes and 2011 filename-only rename; existing 31-dictionary comparison remains. Partial attribution only; independent review, mode/grammar rights and final clearance remain open.",
     "R5.4a: historical XQLint EBNF body continuity and JSONiq string delta pinned; earlier grammar sources and eXide-origin editing methods in retained XQuery/JSONiq modes remain review-open. CLA receipt is not evidence of original rightsholder grant. No runtime or scope change.",
-    "R5.6e.4b: original Slate material retained in Cobalt receives scoped MIT attribution per Miner private 2026-12-02 grant; existing SPDX MIT template reused with explicit holder-specific NOTICE. No historical grant inference, new package/version or clearance for full Cobalt. Accumulated independent evidence and attribution review pending."
+    "R5.6e.4b: original Slate material retained in Cobalt receives scoped MIT attribution per Miner private 2026-12-02 grant; existing SPDX MIT template reused with explicit holder-specific NOTICE. No historical grant inference, new package/version or clearance for full Cobalt. Accumulated independent evidence and attribution review pending.",
+    "R5.7a: XQLint author's own Apache-2.0 permission and REx author's historical output grant separately mapped to retained mode fragments. Existing four XQLint/REx notices redistributed between two scoped attribution records, not removed; no additional package identity/version/PURL/OSV query, no new notice file, no runtime changes. W3C/Zorba input rights and eXide remain separate review gates; independent cumulative review pending."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {

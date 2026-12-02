@@ -850,3 +850,7 @@ extended to nine locations. Ambiance exact Sky Edit/CodeMirror noise
 texture and historical MIT reference preserved as review-only (not a
 library); Chaos explicit Space Editor consent and original CSS pinned.
 All seven standard retain-review candidates. No runtime change or clearance.
+
+## R5.7a — scoped XQLint / REx attribution integrated (2026-12-02)
+
+See [R5.7a evidence and integration](ACE_XQLINT_GRAMMAR_RESEARCH.md#r57a--xqlint-and-rex-attribution-integration-2026-12-02). Both public author grants rechecked; existing ace-xqlint record now limited to XQLint material and new ace-rex-generated-tokenizers record to REx-generated portions. Both Apache-2.0 partial, no package identity/version/PURL/OSV assertion. Existing XQLint license and three REx notices preserved, scope and modifications described in NOTICE. Four literal and two bounded source relations rechecked; mode blobs unchanged. No generator or full XQLint package added. W3C/Zorba/eXide scope separate; both modes retained-review-open. Expected +1 embedded/BOM record, no new notices, no runtime or worker changes. Exact-HEAD CI and cumulative independent review pending; HOLD remains.
