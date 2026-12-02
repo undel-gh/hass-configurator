@@ -356,8 +356,12 @@ upstream generated source via mkslanc/vscode-diff-bundle, declared source
 version 1.1.1 and MIT. Preserve complete Microsoft MIT text at
 third_party/licenses/embedded/vscode-diff-mit.txt. Generated block matches pinned source dist/index.js after
 line whitespace normalization; Ace-specific provider wrapper follows it.
-Exact npm archive, original VS Code revision and full imported notice closure
-remain review-open. No full VS Code runtime or npm package identity asserted.
+Public npm metadata currently lists 1.0.1–1.0.3 only; both the version 1.1.1
+endpoint and tarball return HTTP 404. This is a source-derived bundle, not a
+verified published npm archive. Dated Microsoft source witness and nested
+payload census support scoped attribution; exact original revision and
+independent review remain open. No full VS Code runtime or npm package
+identity asserted.
 
 Emmet Sublime historical adapter review: Ace $updateTabstops references
 Sergey Chikuyonok's emmet-sublime pyPreprocessText. Later MIT text preserved

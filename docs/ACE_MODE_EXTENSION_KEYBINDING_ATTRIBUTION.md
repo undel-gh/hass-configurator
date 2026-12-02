@@ -128,3 +128,14 @@ Added scripts/audit_ace_residual.py and a native research step using the already
 ## R5.7d.2 — Vim historical and successor attribution (2026-12-02)
 
 [Import lineage and notice integration](ACE_CODEMIRROR_VIM_RESEARCH.md): first CodeMirror import October 2014, contemporaneous MIT, November rename; 2022 CodeMirror 5 cm5-vim split and December 2023 Replit / January 2024 Ace source-family witnesses. Retained parseLangmap maps by 31 lines/three exact changes, two full MIT notices added to existing partial record. No new BOM identity or runtime change. Corrected ext-diff evidence pin transcription error (see census correction), no check bypass. Expected 58/82/62, 4+50 relations; exact HEAD CI and independent Round 15 pending.
+
+## R5.7d.3 / R5.7d.3a — Diff source and registry reconciliation
+
+See [ACE_VSCODE_DIFF_RESEARCH.md](ACE_VSCODE_DIFF_RESEARCH.md). Dated
+Microsoft source witness, exact Git bundle and Ace relation, registry
+1.1.1 unlisted with both endpoints 404, nested lexical census and targeted
+manual triage. No archive verified; current source-derived attribution
+retained, no package identity or new nested notice asserted. Existing
+partial record and NOTICE updated; exact original source revision and
+independent review remain open. Exact 9b2cd716 CI and Diff artifact
+inspected, new documentation/inventory HEAD CI pending. No runtime change.
