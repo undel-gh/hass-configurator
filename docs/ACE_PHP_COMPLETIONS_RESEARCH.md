@@ -319,3 +319,102 @@ material, signature-only material, additional file-specific notices and
 independent review remain open. No election implemented yet.
 No local complete suite or runtime change. New CI pending.
 PR #36/#32 Draft/HOLD.
+
+## R5.7d.5c.1 — refined report inspection and scoped downstream disposition
+
+Exact report HEAD 9ce3ff89d11eb44c5d9b61021e83c55f9ff84bd9; PHP job
+143521051106 in run 46898420584 SUCCESS, eight targeted tests.
+Downloaded [artifact 15612382382](https://github.com/undel-gh/hass-configurator/actions/runs/46898420584/artifacts/15612382382),
+719354 bytes, ZIP SHA-256
+c0bb53963c180f70f1b15167c227958325ba773a1b2d16413b51499384deebdc,
+matches metadata, CRC clean. Single php-completions.json 25442949
+bytes SHA-256 3b9ebebe7bcb94d0333b7d994998cda05f51a8022557673493062768045413cf,
+source_checkout exact, corpus-matches-generated-review-open.
+Nine snapshots, 47926 file observations, 411278968 bytes, 50894
+candidates (including rendered variants), 43263 match relations.
+179 invalid UTF-8 observations unchanged; replacement decoding is a
+limitation. Actual result 2447/2478 (98.75%) nonempty descriptions with
+candidates, 31 unmatched, 86 empty/null. Not a percentage of licensed
+code. No raw third-party source or ZIP committed.
+
+| Current candidate combination | Rows |
+| --- | ---: |
+| PHP-3.01 | 1698 |
+| PHP-3.01 + Manual | 450 |
+| PHP-3.0 | 20 |
+| PHP-3.0 + Manual | 6 |
+| PHP-3.0 + PHP-3.01 | 1 |
+| Zend-2.0 | 38 |
+| Zend-2.0 + Manual | 12 |
+| Manual only | 221 |
+| Other (skeleton) | 1 |
+| Unmatched nonempty | 31 |
+| Empty/null | 86 |
+
+2149 rows PHP-3.01, 27 PHP-3.0 (one overlaps), 50 Zend, 689 Manual
+(sets overlap). 49 current rows have a docbook-inline-call witness;
+48 are newly matched 2022 rows, one strptime was previously matched.
+2022 cohort 227/232 nonempty with Manual candidate (216 Manual-only,
+11 also source), five unmatched. No blanket assignment by cohort.
+
+### Residual 31 (exact keys)
+
+Four directly mapped C-body strings (already established outside the
+normal description comparator): dom_document_relaxNG_validate_file,
+dom_document_relaxNG_validate_xml, dom_document_schema_validate,
+dom_document_schema_validate_file.
+
+Eleven edited 2014 rows have historical original-map candidates:
+create_function (Zend), debug_zval_dump, getKeywords, imagepsextendfont,
+join, locale_get_keywords, pg_delete, pg_insert, pg_select, pg_update,
+xmlwriter_write_element_ns (PHP-3.01). This is historical lineage
+evidence; current edited wording not automatically matched or cleared.
+
+Remaining 16 have no current/historical description match in this
+census: array_key_first, array_key_last, is_countable (2020);
+debug_print_backtrace, die, include, include_once, isset, require,
+require_once, ucfirst (2014); delete, imagecreatefrombmp,
+imagecreatefromwebp, mysql_xdevapi_expression, mysql_xdevapi_getsession
+(2022). Some are language constructs or short factual text; no
+automatic public-domain finding. In particular ucfirst wording is
+suspect and delete is not an actual PHP function (dated Manual
+delete.xml says so). Treat accuracy/remediation separately.
+Skeleton confirm_extname_compiled is matched but unclassified,
+additional to the 31. Signature-only material not covered by this
+description metric; 86 empty/null descriptions do not establish that
+their signatures are license-free.
+
+### Scoped election implemented, not whole-map clearance
+
+The prior recommendations above are superseded only for positively
+established covered expressions. Effective downstream choice in NOTICE:
+PHP License v4 (BSD-3-Clause) via section 5 of PHP-3.0/3.01 for
+positively established PHP-source expression in the manually examined
+pinned witnesses (array.c, string.c, math.c, php_zip.c, DOM document.c,
+Enchant and Fileinfo witnesses), and Zend Engine License v3
+(BSD-3-Clause) via section 4 of Zend 2.00 for positively established
+expression from the manually examined pinned zend_builtin_functions.c.
+Existing complete 2026 successor LICENSE, historical copyrights,
+historical acknowledgments and references retained. No relicense of
+independent contributors outside the upgrade clauses. The official
+https://www.php.net/license/ and accepted
+https://wiki.php.net/rfc/php_license_update explicitly support the
+upgrade route and separate file-specific terms. This is a bounded
+downstream election, not an assertion that all 2175 PHP or 50 Zend
+candidate rows are proved covered. Manual CC BY 3.0 is maintained
+separately for confirmed Manual-derived expression. Candidate-only,
+ambiguous, unknown, signature-only and independent third-party material
+remain open; inventory review records license:null/partial unchanged.
+No new component identity, notice file, OSV query, runtime change,
+or independent legal/release clearance.
+
+Recommended next bounded remediation decision: retain both PHP modes;
+remove four erroneous display descriptions and trailing signature
+delimiters, consider removal of invalid skeleton template entry and
+delete entry only after maintainer approval; preserve valid completion
+keys; no wholesale data removal. Need separate implementation with
+exact upstream/delivered identity and browser/source/wheel/sdist/all
+Docker layers verification. Remaining historical/alias/Manual/source
+provenance and W3C reference scope continue as targeted residuals.
+No author contact or full local suite. New documentation/inventory
+HEAD CI pending; PR #36/#32 Draft/HOLD.

@@ -192,3 +192,12 @@ Four malformed C descriptions directly mapped to PHP DOM source.
 Bounded 2022 Alias/inline display comparison added, pending rerun.
 Recommend scoped BSD successor election and separate Manual CC BY;
 runtime remediation and formal election not performed.
+
+R5.7d.5c.1 refined report 15612382382 actually inspected at 9ce3ff89:
+2447/2478 nonempty matches (98.75%), 31 residual, four directly
+mapped malformed C strings, eleven edited original-map witnesses.
+Scoped PHP v4/Zend v3 BSD election for positively established covered
+expressions in manually examined pinned files recorded in NOTICE;
+Manual CC BY 3.0 distinct, no blanket assignment to candidate corpus.
+No runtime or record/notice count changes; remediation decision and
+independent review remain open.

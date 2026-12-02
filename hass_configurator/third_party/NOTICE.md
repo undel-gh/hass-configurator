@@ -432,8 +432,9 @@ Historical license acknowledgments for these source-derived excerpts:
 http://www.zend.com".
 These are the prescribed historical acknowledgments, not assertions that
 the PHP interpreter or Zend Engine is bundled. The 2026 successor BSD
-text is preserved at third_party/licenses/embedded/php-zend-2026-bsd-reference.txt; downstream
-upgrade election and other source-file terms remain review-open.
+text is preserved at third_party/licenses/embedded/php-zend-2026-bsd-reference.txt.
+The scoped downstream election below governs positively established
+covered PHP/Zend expressions; additional source-file terms remain review-open.
 PHP Manual, copyright © 1997-2022 the PHP Documentation Group (dated
 2022 witness; see https://www.php.net/manual/en/copyright.php),
 CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
@@ -442,8 +443,9 @@ appendix at third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt.
 Manual source: https://www.php.net/manual/en/; exact dated witnesses
 and source-derived provenance in docs/ACE_PHP_COMPLETIONS_RESEARCH.md.
 These references cover the identified material, not the complete
-function map, PHP parser, PECL packages, or language modes. Full
-corpus analysis, license selection and independent review remain open.
+function map, PHP parser, PECL packages, or language modes. Residual
+corpus scope, additional file-specific notices and independent review
+remain open.
 
 R5.7d.5c.1 corpus refinement: ext/enchant/enchant.c and
 ext/fileinfo/fileinfo.c historical headers explicitly name PHP License
@@ -454,8 +456,20 @@ PHP License 3.0 section 5 also provides the upgrade route to version 4.
 The matching text is PHP extension metadata, not an assertion of
 distribution of Enchant, libmagic, Fileinfo or the generated data tables.
 The skeleton template and other unmatched entries remain unresolved.
-Recommended downstream disposition: BSD-3-Clause for positively
-established PHP/Zend covered material via their upgrade clauses,
-separate CC BY 3.0 for Manual-derived material, and no blanket
-license assignment to the map. Formal downstream election remains
-review-open pending bounded match reconciliation. No runtime changes.
+Scoped downstream license election (R5.7d.5c.1): for positively
+established expressions derived from the manually examined, pinned
+PHP source witnesses covered by PHP License 3.0 or 3.01, we elect PHP
+License version 4 (BSD-3-Clause) under section 5 of those licenses.
+For positively established expressions from the pinned Zend builtins
+witness covered by Zend Engine License 2.00, we elect Zend Engine
+License version 3 (BSD-3-Clause) under section 4.
+The full successor text is in the 2026 BSD reference above. Preserve
+historic copyright, author attribution and license references as
+provenance; the historical acknowledgments above are retained for
+conservative attribution. This election is confined to the positively
+established covered expression, not all corpus candidate matches.
+PHP Manual-derived expression remains CC BY 3.0 as credited above.
+No election or blanket assignment for unresolved/ambiguous material,
+unverified signature provenance, other third-party inputs or whole
+Ace modes. See exact witnesses and residual scope in the research
+document. No runtime changes or independent release clearance.

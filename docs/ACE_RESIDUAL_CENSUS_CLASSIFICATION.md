@@ -73,3 +73,10 @@ R5.7d.5c.1: successful nine-snapshot corpus artifact inspected;
 to PHP-3.0 Enchant/Fileinfo and one skeleton template. Four C-body
 strings mapped to PHP DOM source. Bounded Manual display transform
 pending rerun. W3C reference scope remains separate R5.7d.5e.
+
+Refined R5.7d.5c.1 report 15612382382 inspected: 2447/2478 nonempty
+candidate matches, 31 unmatched; four direct DOM C mappings and eleven
+historical edited-row candidates outside current matches. One matched
+skeleton template lacks explicit header. Scoped successor license
+election recorded for confirmed PHP/Zend expression; Manual remains
+CC BY 3.0. No automatic closure of candidate, signature or W3C leads.
