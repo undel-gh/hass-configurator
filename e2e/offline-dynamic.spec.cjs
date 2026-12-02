@@ -740,3 +740,38 @@ for (const variant of ['direct', 'ingress']) {
     expect(errors).toEqual([]);
   });
 }
+
+
+// Fresh browser context per container; module cache cannot mask a stale copy.
+for (const name of ['php', 'php_laravel_blade']) {
+  test('PHP completion remediation preserves keys: ' + name, async ({ page }) => {
+    const external = [];
+    const errors = [];
+    page.on('pageerror', err => errors.push(err.message));
+    await page.route('**/*', async route => {
+      if (new URL(route.request().url()).origin !== origin) {
+        external.push(route.request().url());
+        await route.abort('blockedbyclient');
+      } else {
+        await route.continue();
+      }
+    });
+    await page.goto(server + '/', { waitUntil: 'domcontentloaded' });
+    await expect.poll(() => page.evaluate(() => Boolean(window.editor))).toBe(true);
+    await page.evaluate(name => new Promise(resolve => editor.session.setMode('ace/mode/' + name, resolve)), name);
+    await expect.poll(() => page.evaluate(() => editor.session.getMode().$id)).toBe('ace/mode/' + name);
+    const rows = await page.evaluate(() => {
+      const PHP = ace.require('ace/mode/php_completions').PhpCompletions;
+      return new PHP().getFunctionCompletions().map(({ caption, snippet, docHTML }) =>
+        ({ caption, snippet, docHTML }));
+    });
+    expect(rows.length).toBe(2564);
+    for (const key of ['dom_document_schema_validate_file', 'dom_document_schema_validate',
+      'dom_document_relaxNG_validate_file', 'dom_document_relaxNG_validate_xml']) {
+      expect(rows.find(row => row.caption === key)).toEqual({caption: key, snippet: key + '($0)', docHTML: ''});
+    }
+    expect(rows.find(row => row.caption === 'abs').docHTML).toBeTruthy();
+    expect(external).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+}

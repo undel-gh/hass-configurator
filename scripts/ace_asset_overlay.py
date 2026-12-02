@@ -1,9 +1,10 @@
-"""Deterministic, fail-closed Ace 1.45.2 iPlastic asset overlay.
+"""Deterministic, fail-closed Ace 1.45.2 asset overlays.
 
-Only the pinned PNG iCCP chunk is removed. No image re-encoding, generic
-metadata sanitization, network access or changes to the upstream npm lock.
+Remove only the pinned PNG iCCP chunk and four malformed PHP completion
+rows\' display payloads. No generic sanitization or upstream lock change.
 """
 import base64
+import re
 
 try:
     from .audit_embedded_image_profiles import (
@@ -65,6 +66,55 @@ def transform_iplastic(raw):
     return delivered
 
 
+PHP_PINS = {
+    "mode-php.js": ("86f8ab514746c51ab83bc5eb7d7e51fb72d6f5743eec2c69de1ba635815ecd07",
+                    "093329320651ac0650335c7578f8c056d04c88f354daa5e6ca160eed8aea54fc"),
+    "mode-php_laravel_blade.js": ("ade0216ba1b8723bbf22b34193b4fff2dd55253c22032247a9d4039e6508098e",
+                                  "811e660d800527b656a905488d72e825da244a9fcbc4d90ddb55e937157c751d"),
+}
+PHP_ROW_PINS = {
+    b"dom_document_schema_validate_file": "b2597b18244d0684f00a1bbf2d7a41a5a1c2e94955c642996fa440dfe6985676",
+    b"dom_document_schema_validate": "f1dd432eed2472f994b0a7e78f2bcb1406c8d6b81dc6f769502de997be3f88c8",
+    b"dom_document_relaxNG_validate_file": "55b856396d726375f63fb62d83ea9fdb447f6903e7f9dcc5c4625136eace5c8e",
+    b"dom_document_relaxNG_validate_xml": "81f4ba17889ae89cbfcc894ecfe9e5b4d08d611c0383786a582fa8399c22ffb3",
+}
+# Exact minified JS row framing. No parsing or execution of arbitrary JS.
+PHP_STRING = rb'"(?:[^"\\]|\\.)*"'
+PHP_ROW = re.compile(
+    rb'(?<=[,{])(?P<key>' + b"|".join(PHP_ROW_PINS) +
+    rb'):\[(?P<sig>' + PHP_STRING + rb'),(?P<desc>' + PHP_STRING + rb')\]'
+)
+
+
+def removed_php_rows(raw):
+    """Return exact malformed row identities, including renamed carriers."""
+    if b"INTERNAL_FUNCTION_PARAM_PASSTHRU" not in raw:
+        return []
+    return [match["key"] for match in PHP_ROW.finditer(raw)
+            if digest(match[0]) == PHP_ROW_PINS[match["key"]]]
+
+
+def transform_php(name, raw):
+    """Change exactly four pinned rows, without removing completion keys."""
+    original, expected = PHP_PINS[name]
+    if digest(raw) != original:
+        raise ValueError("Unexpected PHP upstream JS: " + name)
+    matches = list(PHP_ROW.finditer(raw))
+    if (len(matches) != len(PHP_ROW_PINS)
+            or {m["key"] for m in matches} != set(PHP_ROW_PINS)
+            or any(digest(m[0]) != PHP_ROW_PINS[m["key"]]
+                   or not m["sig"].endswith(b' */"') for m in matches)):
+        raise ValueError("Unexpected malformed PHP row inventory")
+    delivered = PHP_ROW.sub(lambda m: m["key"] + b':[' + m["sig"][:-4] + b'",""]', raw)
+    if digest(delivered) != expected or removed_php_rows(delivered):
+        raise ValueError("Unexpected delivered PHP JS: " + name)
+    return delivered
+
+
 def apply_overlay(name, raw):
-    """Transform the one approved upstream member; all others are exact."""
-    return transform_iplastic(raw) if name == THEME else raw
+    """Transform only approved upstream members; all others are exact."""
+    if name == THEME:
+        return transform_iplastic(raw)
+    if name in PHP_PINS:
+        return transform_php(name, raw)
+    return raw

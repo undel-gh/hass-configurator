@@ -27,7 +27,7 @@ NOTICE_FILES = {p.relative_to(PACKAGE).as_posix() for p in
 def verify_removed_icc(stream, size, name, label):
     hits, _ = inspect_stream(stream, size, ACE_ARCHIVE_SHA)
     if hits:
-        raise RuntimeError("%s contains removed ICC evidence: %s (%s)" %
+        raise RuntimeError("%s contains removed payload evidence: %s (%s)" %
                            (label, name, ", ".join(hits)))
 
 

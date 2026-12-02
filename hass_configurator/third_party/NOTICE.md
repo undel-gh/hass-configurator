@@ -7,7 +7,7 @@ immutable license-source references. Existing vendor manifest covers the
 492 resources on the #37 curated branch; this separate inventory covers inherited JS/font
 assets and notices without making notice files web routes.
 
-- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with one pinned iPlastic ICC-removal overlay.
+- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with pinned iPlastic ICC-removal and PHP completion remediation overlays.
 - Materialize 0.100.2: Copyright 2014-2017 Materialize, MIT.
 - Material Design Icons 3.4.93: Austin Andrews, reserved font name Material
   Design Icons (OFL-1.1); upstream notice also credits Google material icons
@@ -53,7 +53,8 @@ versions of copied fragments or the full original shim license.
 Ace 1.45.2 retains 472 of the independently reviewed 495 upstream files.
 The 23 physical exclusions are five workers, krTheme, Kuroir and 16 snippet
 collections. All retained bytes are unchanged except for the pinned iPlastic
-ICC-removal overlay (R5.6e.2b.2); the original upstream lock is unchanged.
+ICC-removal overlay (R5.6e.2b.2) and the two PHP mode overlays (R5.7d.5c.2);
+the original upstream lock is unchanged.
 Current embedded attribution is partial. Source evidence for ace-legacy-linters
 (1.0.2, five retained exact published worker pairs; MIT source notice retained), @babel/parser and yaml is recorded;
 remaining exact nested versions, worker dependencies, theme/snippet licenses
@@ -473,3 +474,9 @@ No election or blanket assignment for unresolved/ambiguous material,
 unverified signature provenance, other third-party inputs or whole
 Ace modes. See exact witnesses and residual scope in the research
 document. No runtime changes or independent release clearance.
+
+R5.7d.5c.2: both PHP mode containers have four malformed DOM completion
+C-body display strings removed and stray signature comment delimiters
+stripped. Completion keys are preserved. No other PHP data changed;
+PHP/Zend/Manual historical notices and scoped election remain. See
+`docs/ACE_PHP_COMPLETIONS_RESEARCH.md`. This is not whole-map clearance.

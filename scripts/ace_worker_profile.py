@@ -7,9 +7,9 @@ from pathlib import Path
 import re
 
 try:
-    from .ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA
+    from .ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA, PHP_PINS
 except ImportError:
-    from ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA
+    from ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA, PHP_PINS
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOTSTRAP = ROOT / "hass_configurator/ace-bootstrap.js"
@@ -79,6 +79,10 @@ def delivered_family(profile, lock):
         if selected[THEME] != UPSTREAM_SHA:
             raise ValueError("Unexpected iPlastic upstream lock digest")
         selected[THEME] = DELIVERED_SHA
+    for name, (original, delivered) in PHP_PINS.items():
+        if selected.get(name) != original:
+            raise ValueError("Unexpected PHP upstream lock digest: " + name)
+        selected[name] = delivered
     return selected
 
 

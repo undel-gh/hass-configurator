@@ -13,10 +13,12 @@ try:
     from .ace_worker_profile import ROOT, LOCK, read_profile, selected_family, delivered_family, validate_manifest, verify_vendor_tree
     from .audit_supply_chain import read_file, git_blob_sha1
     from .scan_retained_ace import scan
+    from .ace_asset_overlay import apply_overlay, PHP_PINS
 except ImportError:
     from ace_worker_profile import ROOT, LOCK, read_profile, selected_family, delivered_family, validate_manifest, verify_vendor_tree
     from audit_supply_chain import read_file, git_blob_sha1
     from scan_retained_ace import scan
+    from ace_asset_overlay import apply_overlay, PHP_PINS
 
 PACKAGE = ROOT / "hass_configurator"
 PREFIXES = ("mode-", "ext-", "keybinding-")
@@ -135,7 +137,7 @@ def main():
     for name in names:
         plain, mini = members[plain_prefix + name], members[mini_prefix + name]
         shipped = read_file(PACKAGE, "vendor/ace/" + name)
-        if digest(mini) != lock["files_sha256"][name] or digest(shipped) != delivered[name] or shipped != mini:
+        if digest(mini) != lock["files_sha256"][name] or digest(shipped) != delivered[name] or shipped != apply_overlay(name, mini):
             raise ValueError("Target resource differs from pinned archive: " + name)
         a, b = bundle_row(plain), bundle_row(shipped)
         for module in set(a["modules"]) | set(b["modules"]):
@@ -143,6 +145,8 @@ def main():
                 module_map[module] = source_candidates(module, tracked)
             source_paths.update(module_map[module])
         assets.append({"file": name, "plain": a, "delivered": b,
+                       "upstream_minified_sha256": digest(mini),
+                       "distribution_relation": "pinned-php-completion-remediation" if name in PHP_PINS else "exact",
                        "module_lists_equal": a["modules"] == b["modules"]})
     linked = {p for candidates in module_map.values() for p in candidates}
     sources = {}

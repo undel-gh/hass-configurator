@@ -53,7 +53,7 @@ def inspect(path, excluded_hashes, archive_sha=None):
     return {"layers": len(manifest[0]["Layers"]), "js_members_hashed": count,
             "regular_members_checked": profile_members,
             "large_members_bounded": bounded_members, "hits": hits,
-            "limitations": ["Literal PNG data URIs, standalone PNG/ICC and exact upstream archive only; not arbitrary nested archives or dynamic encodings.",
+            "limitations": ["Literal PNG data URIs, standalone PNG/ICC, exact old PHP rows/JS and exact upstream archive; not arbitrary nested archives or dynamic encodings.",
                             "Large members use bounded overlapping scans; oversized standalone PNGs are rejected."]}
 
 
@@ -70,7 +70,7 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     if report["hits"]:
-        raise ValueError("Excluded Ace payload or removed ICC present in a distributable layer")
+        raise ValueError("Excluded Ace or removed payload present in a distributable layer")
     print("Excluded Ace layer check passed:", report)
 
 

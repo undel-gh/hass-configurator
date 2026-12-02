@@ -418,3 +418,49 @@ Docker layers verification. Remaining historical/alias/Manual/source
 provenance and W3C reference scope continue as targeted residuals.
 No author contact or full local suite. New documentation/inventory
 HEAD CI pending; PR #36/#32 Draft/HOLD.
+
+
+## R5.7d.5c.2 — bounded physical remediation checkpoint
+
+Baseline 75b29da3160c8add849bd3b3afc229245d571296; three exact-HEAD workflows successful
+(46899169198, 46899169164, 46899169178). Both delivered minified
+containers inspected; the four malformed rows have identical exact row
+hashes in both. The maintainer requested this remediation increment.
+Only their C-body descriptions are replaced by empty strings, and the
+literal trailing space and comment delimiter are removed from signatures.
+The preceding semicolon and completion keys remain. No other bytes
+change. The original npm lock is unchanged.
+
+| Member | Upstream SHA-256 | Delivered SHA-256 |
+| --- | --- | --- |
+| mode-php.js | 86f8ab514746c51ab83bc5eb7d7e51fb72d6f5743eec2c69de1ba635815ecd07 | 093329320651ac0650335c7578f8c056d04c88f354daa5e6ca160eed8aea54fc |
+| mode-php_laravel_blade.js | ade0216ba1b8723bbf22b34193b4fff2dd55253c22032247a9d4039e6508098e | 811e660d800527b656a905488d72e825da244a9fcbc4d90ddb55e937157c751d |
+
+Exact row digests (original minified key and array, no leading comma):
+
+- dom_document_schema_validate_file: b2597b18244d0684f00a1bbf2d7a41a5a1c2e94955c642996fa440dfe6985676
+- dom_document_schema_validate: f1dd432eed2472f994b0a7e78f2bcb1406c8d6b81dc6f769502de997be3f88c8
+- dom_document_relaxNG_validate_file: 55b856396d726375f63fb62d83ea9fdb447f6903e7f9dcc5c4625136eace5c8e
+- dom_document_relaxNG_validate_xml: 81f4ba17889ae89cbfcc894ecfe9e5b4d08d611c0383786a582fa8399c22ffb3
+
+The common overlay fails closed on upstream, row inventory and output
+hash mismatches. Manifest and residual census distinguish upstream
+from delivered. Wheel/sdist and all Docker layer negative checks
+recognize exact old full carriers and exact malformed rows (including
+renamed carriers and bounded overlapping windows); no arbitrary
+encoding/rewriting absence claim. No removed C-body test fixture
+checked in. Browser checks cover fresh PHP and Blade mode contexts,
+completion cardinality, unchanged snippets and empty descriptions.
+CI pending; full local suite unavailable (network/DNS).
+
+Residual observations from exact minified data: ucfirst describes
+lowercasing rather than uppercasing; getKeywords and locale_get_keywords
+also have malformed extraction markers in signatures/descriptions.
+confirm_extname_compiled is a skeleton template; delete is a
+documentation alias/pseudo-entry rather than actual function.
+Keep these additional rows unchanged pending separately scoped
+maintainer disposition; no automatic deletion or rewritten licensing.
+The other 27 unmatched descriptions and all independent signature
+provenance remain under review. Existing 63 embedded records, 87
+notices and partial review-only records are not promoted; no new
+identity or license clearance. PR #36/#32 Draft/HOLD.

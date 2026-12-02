@@ -9,7 +9,7 @@
       "notices": [
         "vendor/licenses/ace.txt"
       ],
-      "provenance": "Reviewed npm/Git family subset selected by #37 profile; one pinned iPlastic ICC-removal overlay, all other retained bytes unchanged; nested closure partial.",
+      "provenance": "Reviewed npm/Git family subset selected by #37 profile; pinned iPlastic ICC-removal and two PHP completion remediation overlays; all other retained bytes unchanged; nested closure partial.",
       "vendor_prefixes": [
         "vendor/ace/"
       ],
