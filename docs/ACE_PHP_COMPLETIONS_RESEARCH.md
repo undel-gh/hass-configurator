@@ -185,3 +185,137 @@ includes path/hash/size/total; sixth regression test checks wrong
 path/hash/length, aggregate bound and ordinary file negative.
 New CI and full corpus artifact pending. No license election,
 runtime or inventory changes. PR #36/#32 Draft/HOLD.
+
+## R5.7d.5c.1 — successful corpus artifact inspection
+
+Exact corrected HEAD fc9df0d0cb03a0704cd54f663feba9d999e354c9, PHP job
+143516772217 in run 46897213421 SUCCESS, six research tests passed.
+Actual [artifact 15612186677](https://github.com/undel-gh/hass-configurator/actions/runs/46897213421/artifacts/15612186677)
+704823 bytes, ZIP SHA-256
+227ca0f21330f21a3069ad68845149ed14c81af2e0fb244f4357d197951d498a,
+matches metadata; CRC clean, one php-completions.json, 23083541 bytes,
+SHA-256 6f0fe31c12b52cb957b392f10e51cb559b47121e248a9ac3eec7f52c14470428.
+Exact source_checkout, status corpus-matches-generated-review-open.
+All nine snapshots processed. Across snapshots (not unique files):
+47926 file observations, 411278968 bytes, 50677 candidates,
+43212 match relations across three maps, 179 invalid-UTF8 file
+observations (replacement decoding used; evidence limitation).
+No ZIP or raw prose copied into repository.
+
+| Current description candidate combination | Rows |
+| --- | ---: |
+| PHP-3.01 | 1699 |
+| PHP-3.01 + Manual | 449 |
+| Zend-2.0 | 38 |
+| Zend-2.0 + Manual | 12 |
+| Manual only | 173 |
+| Other only | 21 |
+| Manual + other | 6 |
+| PHP-3.01 + other | 1 |
+| None, nonempty | 79 |
+| Empty/null | 86 |
+
+2399/2478 nonempty matched (96.81%); not copyright coverage or proof of
+unique source. 2149 have PHP-3.01 candidates, 50 Zend-2.0, 640 Manual
+(sets overlap). Current witness relations include 10655 exact normalized
+signatures, 10 class-prefix-removal, 2270 different/transformed signatures
+and 1783 Manual refpurpose-only (not unique rows).
+
+| Cohort | Nonempty | Matched | Unmatched |
+| --- | ---: | ---: | ---: |
+| 2014 | 2243 | 2220 | 23 |
+| 2018–2020 additions | 3 | 0 | 3 |
+| 2022 additions | 232 | 179 | 53 |
+
+Cohort counts derived from rows; 2014 original map itself had 2254
+nonempty. In 2022 all 179 matched rows have Manual candidate;
+11 also PHP/Zend source. 2022 Manual-only 168.
+Do not assign ambiguous rows solely from chronology.
+
+### Resolve nonstandard file headers
+
+28 rows have other-or-unclassified-header candidates. Source paths
+are exactly ext/enchant/enchant.c, ext/fileinfo/fileinfo.c and
+ext/skeleton/skeleton.c. Reopened all seven distinct Enchant/Fileinfo
+blobs (three Enchant, four Fileinfo); explicitly PHP License 3.0,
+copyright The PHP Group 1997-2013/2014/2018. 21 Enchant and six
+Fileinfo rows (including mime_content_type which also matches PHP-3.01).
+Not external Enchant or libmagic implementation provenance.
+Official historical PHP-3.0 text pinned at
+https://github.com/php/web-php/blob/b24d3106d45cc39e34ae0055386a1ae387019a20/public/license/3_0.txt
+blob a567f335d3b3cb8c01460bfd82f7db7256fed754, section 5 upgrade clause.
+Its introductory description says old PHP versions, but explicit
+actual 2014/2020 file headers establish the witness terms. Root
+PHP-3.01 and historic 3.0 both provide upgrade; official current
+https://www.php.net/license/ confirms earlier-version election.
+Header classifier now recognizes exact PHP-3.0 marker separately;
+conflicting markers remain unclassified.
+One template confirm_extname_compiled remains (skeleton.c placeholder
+header __header_here__, no file-specific license established).
+Recommend removal as non-real API completion only after approval.
+
+### Unmatched 79 and bounded next-pass normalization
+
+44 of 53 unmatched 2022 rows start with Alias of and end in a call,
+one additional mysqli_execute says Alias for. Exact 2022
+language-defs.ent 2dc065058f83b8a97792a47b2a7609798d36f553 declares
+Alias as "Alias of". Opened chop, is_double, date_create_immutable and
+socket_setopt XML: refpurpose Alias entity plus function/methodname
+markup; direct transformed text corresponds to rendered Ace wording.
+SQLSRV commit/execute XML adds inline function parentheses in rendered
+Manual, not evidence that Microsoft SQLSRV binary is included.
+New candidate pass ONLY for pinned 2022 snapshot: verify exact
+language-defs.ent blob and declaration; replace literal Alias entity
+and render simple function/methodname as name(), preserving unknown
+entities. Existing literal-normalized candidates retained, additional
+display_relation explicitly recorded, no XML parser or arbitrary
+entity resolution. Two new regression tests. New full report pending;
+do not count the 44 as all verified.
+
+Other 2022 unmatched: delete, imagecreatefrombmp, imagecreatefromwebp,
+mysql_db_name, mysql_xdevapi_expression, mysql_xdevapi_getsession,
+mysqli_execute, sqlsrv_commit, sqlsrv_execute. SQLSRV two exact XML
+witnesses after bounded inline render; remaining require further review.
+Older unmatched include 2020 additions/edited wording, language
+constructs, aliases and malformed historical extraction. No complete
+disposition by date or blanket public-domain claim.
+
+### Four malformed C descriptions: direct origin established
+
+Reopened PHP 5.3.29 ext/dom/document.c
+ff3c8ed3cba29618b0bfaf743333d8ae0e238b76 (PHP-3.01, 1997-2013
+The PHP Group; Christian Stocker and Rob Richards credited as authors).
+Bounded comparison of four proto line + following function body +
+end comment:
+dom_document_schema_validate_file line 2044;
+dom_document_schema_validate line 2051;
+dom_document_relaxNG_validate_file line 2133;
+dom_document_relaxNG_validate_xml line 2140.
+All four current description strings equal the following C body
+and partial end comment after whitespace collapse, and all four
+signature strings equal proto line including stray */ after boolean
+to bool change. Confirms erroneous extraction rather than documentation.
+The PHP 5.2.17 witness b730c2841186ab97647bf2fd93ed07a3eb4d5395 also
+contains those four source blocks. Not executed C code; docHTML consumes
+description as display data. Recommend deterministic bounded overlay
+of the four rows (empty description and strip trailing */ from
+signature, retain completion keys), separately approved; update both
+runtime copies, exact upstream/delivered hashes, source/wheel/sdist/all
+Docker layers and browser tests as applicable. No runtime removal
+performed. Template removal considered separately; no blanket
+exclusion of PHP modes.
+
+### License disposition recommendation and limits
+
+Preserve current three review-only records, 87 notices, no additional
+BOM/PURL/OSV identity. Additional immutable source pins in existing
+records. Recommend explicit PHP v4 / Zend v3 BSD-3-Clause election
+for positively established covered expressions, not whole PHP map;
+historical PHP-3.0/3.01 and Zend-2.0 terms and source copyrights
+preserved as evidence. Manual CC BY 3.0 remains independently attributed.
+Do not convert header hints into blanket license claims; exact per-row
+scope, rendered alias results, remaining unmatched and ambiguous
+material, signature-only material, additional file-specific notices and
+independent review remain open. No election implemented yet.
+No local complete suite or runtime change. New CI pending.
+PR #36/#32 Draft/HOLD.

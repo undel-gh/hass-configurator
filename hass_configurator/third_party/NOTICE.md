@@ -444,3 +444,18 @@ and source-derived provenance in docs/ACE_PHP_COMPLETIONS_RESEARCH.md.
 These references cover the identified material, not the complete
 function map, PHP parser, PECL packages, or language modes. Full
 corpus analysis, license selection and independent review remain open.
+
+R5.7d.5c.1 corpus refinement: ext/enchant/enchant.c and
+ext/fileinfo/fileinfo.c historical headers explicitly name PHP License
+3.0 (The PHP Group, 1997-2013/2014/2018 as credited in dated witnesses).
+See the full historical 3.0 reference at
+https://www.php.net/license/3_0.txt and the successor BSD reference above.
+PHP License 3.0 section 5 also provides the upgrade route to version 4.
+The matching text is PHP extension metadata, not an assertion of
+distribution of Enchant, libmagic, Fileinfo or the generated data tables.
+The skeleton template and other unmatched entries remain unresolved.
+Recommended downstream disposition: BSD-3-Clause for positively
+established PHP/Zend covered material via their upgrade clauses,
+separate CC BY 3.0 for Manual-derived material, and no blanket
+license assignment to the map. Formal downstream election remains
+review-open pending bounded match reconciliation. No runtime changes.

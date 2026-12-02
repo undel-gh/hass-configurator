@@ -5517,9 +5517,59 @@
           "git_blob": "b1a1a3628c4ed0ad78fb0cc4a99b06a56aa281c4",
           "marker": "proto bool ZipArchive::addGlob",
           "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/zip/php_zip.c"
+        },
+        {
+          "git_blob": "c36987fc33e8b5385cee0e9f7bd179a859c30266",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/enchant/enchant.c"
+        },
+        {
+          "git_blob": "6de2feac8047059326b85565067ecdba8fb4f363",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/68e556fc008f46d43716a53bce58d62d0f8b8f5a/ext/enchant/enchant.c"
+        },
+        {
+          "git_blob": "a34859b28cd0a020632923a7093400c7aca51e97",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/f1a84334be96b4b440fa9726ae8bb116e509455a/ext/enchant/enchant.c"
+        },
+        {
+          "git_blob": "2b2f1a01b7d1620a2f4db45eca56130d2c664937",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/fileinfo/fileinfo.c"
+        },
+        {
+          "git_blob": "2d523ab49812dd43df92d26aadfc0f24e3363ac3",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/68e556fc008f46d43716a53bce58d62d0f8b8f5a/ext/fileinfo/fileinfo.c"
+        },
+        {
+          "git_blob": "2f61944ad764fe04cc1a33f84b00499b223e4f1e",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/f94c1df85fb004bb35091da5cebe730589a409b8/ext/fileinfo/fileinfo.c"
+        },
+        {
+          "git_blob": "5565964c20f15ccb89598d6d27035ab2d4d102ef",
+          "marker": "version 3.0 of the PHP license",
+          "url": "https://github.com/php/php-src/blob/f1a84334be96b4b440fa9726ae8bb116e509455a/ext/fileinfo/fileinfo.c"
+        },
+        {
+          "git_blob": "ff3c8ed3cba29618b0bfaf743333d8ae0e238b76",
+          "marker": "proto boolean dom_document_schema_validate_file",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/dom/document.c"
+        },
+        {
+          "git_blob": "920354a066021b92b0e0a45621ae967eb663f9fe",
+          "marker": "__header_here__",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/skeleton/skeleton.c"
+        },
+        {
+          "git_blob": "a567f335d3b3cb8c01460bfd82f7db7256fed754",
+          "marker": "The PHP License, version 3.0",
+          "url": "https://github.com/php/web-php/blob/b24d3106d45cc39e34ae0055386a1ae387019a20/public/license/3_0.txt"
         }
       ],
-      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open."
+      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open. R5.7d.5c.1 corpus 2399/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 manually confirmed PHP-3.0 Enchant/Fileinfo name+description candidates (one overlaps PHP-3.01). All seven distinct Enchant/Fileinfo blobs opened and header verified. Four exact normalized accidental C-body strings and signature with boolean-to-bool change mapped to ext/dom/document.c. Template confirm_extname_compiled has placeholder header, unresolved. Recommend scoped downstream PHP v4/BSD-3-Clause election ONLY for positively established covered expressions after final evidence reconciliation; historical text remains preserved, no blanket license or package identity. No runtime edits; explicit remediation proposal for malformed entries."
     },
     {
       "id": "ace-zend-proto-lineage-review",
@@ -5591,7 +5641,7 @@
           "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/zend_builtin_functions.c"
         }
       ],
-      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references."
+      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references. R5.7d.5c.1: 50 current rows have Zend-2.0-header candidate (12 also Manual). Recommend scoped Zend v3/BSD-3-Clause election for positively established covered expressions after final evidence reconciliation, not a blanket assignment; old reference retained. Header hints alone insufficient for each row."
     },
     {
       "id": "ace-php-manual-lineage-review",
@@ -5660,9 +5710,44 @@
           "git_blob": "cf2c3214ee7c137239a8ce64d2fd32cd91e2967a",
           "marker": "<refpurpose>Set an option for the cURL multi handle",
           "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/curl/functions/curl-multi-setopt.xml"
+        },
+        {
+          "git_blob": "2dc065058f83b8a97792a47b2a7609798d36f553",
+          "marker": "<!ENTITY Alias",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/language-defs.ent"
+        },
+        {
+          "git_blob": "9ba4a7728745998a1585e13451da9e5e3efcf451",
+          "marker": "&Alias;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/strings/functions/chop.xml"
+        },
+        {
+          "git_blob": "19b4ce180ed7b54d651cd8ab70770ec786898473",
+          "marker": "&Alias;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/var/functions/is-double.xml"
+        },
+        {
+          "git_blob": "06943fc405cd0ffa4852e932fe1b64ed2b47322a",
+          "marker": "&Alias;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/datetime/functions/date-create-immutable.xml"
+        },
+        {
+          "git_blob": "ebd34ea9eeb71d3300ea4d7c894c82f0711676e0",
+          "marker": "&Alias;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/sockets/functions/socket-setopt.xml"
+        },
+        {
+          "git_blob": "09e8eb38f2265cde235372fcb7a0549ff0f2a477",
+          "marker": "<refpurpose>Commits a transaction",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/sqlsrv/functions/sqlsrv-commit.xml"
+        },
+        {
+          "git_blob": "bc9b940806cca1dc26e82f39b7cea10e046a0e75",
+          "marker": "<refpurpose>Executes a statement",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/sqlsrv/functions/sqlsrv-execute.xml"
         }
       ],
-      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment."
+      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open."
     }
   ],
   "font_provenance": {

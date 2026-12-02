@@ -67,3 +67,9 @@ four residual C-like strings and 90 URL-bearing descriptions identified.
 See [ACE_PHP_COMPLETIONS_RESEARCH.md](ACE_PHP_COMPLETIONS_RESEARCH.md).
 Full name-bound corpus comparison and disposition pending; W3C reference
 leads also feed R5.7d.5e, not a blanket W3C license assertion.
+
+R5.7d.5c.1: successful nine-snapshot corpus artifact inspected;
+2399 nonempty matched, 79 unmatched. Other header candidates narrowed
+to PHP-3.0 Enchant/Fileinfo and one skeleton template. Four C-body
+strings mapped to PHP DOM source. Bounded Manual display transform
+pending rerun. W3C reference scope remains separate R5.7d.5e.

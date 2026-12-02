@@ -184,3 +184,11 @@ Three review-only records, four whole-file historical/successor license
 references, no package identity. 2026 upstream license upgrade route
 documented; no blanket downstream election. New inert corpus research
 job and tests, CI/artifact pending. No runtime/profile change.
+
+R5.7d.5c.1 corpus artifact inspected on fc9df0d0: 2399/2478 nonempty
+candidate matches, 79 unmatched, 86 empty/null. PHP-3.0 Enchant/Fileinfo
+headers separately verified (27 rows), skeleton template unresolved.
+Four malformed C descriptions directly mapped to PHP DOM source.
+Bounded 2022 Alias/inline display comparison added, pending rerun.
+Recommend scoped BSD successor election and separate Manual CC BY;
+runtime remediation and formal election not performed.

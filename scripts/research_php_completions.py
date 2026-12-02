@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 import hashlib
 import html
+from itertools import chain
 import json
 from pathlib import Path
 import re
@@ -144,12 +145,13 @@ def source_blobs(repo, ref, doc):
 
 def header_hint(text):
     header = text[:4096].lower()
-    php = "version 3.01 of the php license" in header
-    zend = "version 2.00 of the zend license" in header
-    if php and not zend:
-        return "PHP-3.01-header"
-    if zend and not php:
-        return "Zend-2.0-header"
+    hints = [label for marker, label in (
+        ("version 3.01 of the php license", "PHP-3.01-header"),
+        ("version 3.0 of the php license", "PHP-3.0-header"),
+        ("version 2.00 of the zend license", "Zend-2.0-header"),
+    ) if marker in header]
+    if len(hints) == 1:
+        return hints[0]
     return "other-or-unclassified-header"
 
 
@@ -172,6 +174,25 @@ def candidates(text, doc):
         name = NAME.search(sig)
         if name and desc:
             yield name[1], sig, desc, text.count("\n", 0, match.start()) + 1
+
+
+INLINE_CALL = re.compile(r"<(function|methodname)>([A-Za-z_][A-Za-z0-9_]*(?:::[A-Za-z_][A-Za-z0-9_]*)?)</\1>(?!\(\))")
+ALIAS_DECL = re.compile(rb'(?m)^<!ENTITY Alias[ \t]+"Alias of"[ \t]*>')
+
+
+def manual_rendered_candidates(text):
+    """One explicitly bounded DocBook display transform, no entity processor."""
+    for div in REFDIV.finditer(text):
+        descriptions = REFPURPOSE.findall(div[1])
+        if len(descriptions) != 1:
+            continue
+        raw = descriptions[0]
+        rendered = INLINE_CALL.sub(lambda m: m[2] + "()", raw.replace("&Alias;", "Alias of"))
+        desc = xml_text(rendered)
+        if not desc or desc == xml_text(raw):
+            continue
+        for name in REFNAME.findall(div[1]):
+            yield xml_text(name), None, desc, text.count("\n", 0, div.start()) + 1
 
 
 def base_name(name):
@@ -205,7 +226,7 @@ def build_index(maps):
 
 def run(ace, php, docs, output):
     report = {"schema": 1, "source_checkout": git(ROOT, "rev-parse", "HEAD").decode().strip(),
-              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped without entity resolution; source headers are hints only; no absence or legal clearance"}
+              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped; 2022 only pinned Alias and simple inline call display transform; no general entity resolution; source headers are hints only; no absence or legal clearance"}
     try:
         maps = {}
         for label, ref, path, expected, count in ACE_REFS:
@@ -223,6 +244,13 @@ def run(ace, php, docs, output):
         for repo, refs, doc in ((php, PHP_REFS, False), (docs, DOC_REFS, True)):
             for label, ref in refs.items():
                 files = total = candidate_count = matched_count = invalid_utf8 = 0
+                alias_evidence = None
+                if doc and label == "2022":
+                    entities = git(repo, "show", ref + ":language-defs.ent")
+                    if blob(entities) != "2dc065058f83b8a97792a47b2a7609798d36f553" or len(ALIAS_DECL.findall(entities)) != 1:
+                        raise ValueError("pinned Alias entity witness mismatch")
+                    alias_evidence = {"path": "language-defs.ent", "git_blob": blob(entities),
+                                      "transform": "Alias of and simple inline function/methodname calls"}
                 for path, expected, raw in source_blobs(repo, ref, doc):
                     files += 1
                     total += len(raw)
@@ -232,7 +260,11 @@ def run(ace, php, docs, output):
                         invalid_utf8 += 1
                         text = raw.decode("utf-8", errors="replace")
                     hint = "manual-refpurpose" if doc else header_hint(text)
-                    for name, sig, desc, line in candidates(text, doc):
+                    raw_candidates = ((name, sig, desc, line, "literal-normalized")
+                                      for name, sig, desc, line in candidates(text, doc))
+                    rendered_candidates = ((name, sig, desc, line, "docbook-inline-call")
+                                           for name, sig, desc, line in manual_rendered_candidates(text)) if alias_evidence else ()
+                    for name, sig, desc, line, display_relation in chain(raw_candidates, rendered_candidates):
                         candidate_count += 1
                         for cohort, key, transform in sorted(index.get((base_name(name), desc), ())):
                             # HTML entity comparison is limited to doc markup, not C prose.
@@ -242,6 +274,7 @@ def run(ace, php, docs, output):
                                 "family": "doc-en" if doc else "php-src", "snapshot": label,
                                 "revision": ref, "path": path, "git_blob": expected, "line": line,
                                 "source_name": name, "header_hint": hint, "description_relation": transform,
+                                "display_relation": display_relation,
                                 "signature_relation": signature_kind(sig, maps[cohort][key][0])})
                             matched_count += 1
                             count += 1
@@ -251,7 +284,8 @@ def run(ace, php, docs, output):
                     raise ValueError("empty corpus snapshot")
                 report["corpus"].append({"family": "doc-en" if doc else "php-src", "snapshot": label,
                                          "revision": ref, "files": files, "bytes": total, "candidates": candidate_count,
-                                         "matches": matched_count, "invalid_utf8_files": invalid_utf8})
+                                         "matches": matched_count, "invalid_utf8_files": invalid_utf8,
+                                         "alias_entity_evidence": alias_evidence})
         rows = []
         for key, (sig, desc) in current.items():
             cohort = "2014" if key in maps["original"] else ("2018-2020" if key in maps["pre2022"] else "2022")

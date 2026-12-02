@@ -66,3 +66,23 @@ class PhpCompletionResearchTests(unittest.TestCase):
             audit.validate_blob_size("ordinary.c", "0" * 40, audit.MAX_BLOB + 1, audit.MAX_BLOB + 1)
         with self.assertRaises(ValueError):
             audit.validate_blob_size("ordinary.c", "0" * 40, -1, 0)
+
+    def test_php_30_and_conflicting_headers(self):
+        self.assertEqual(audit.header_hint("version 3.0 of the PHP license"), "PHP-3.0-header")
+        self.assertEqual(audit.header_hint("version 3.01 of the PHP license"), "PHP-3.01-header")
+        self.assertEqual(audit.header_hint("version 3.0 of the PHP license; version 2.00 of the Zend license"),
+                         "other-or-unclassified-header")
+
+    def test_bounded_manual_display_variant(self):
+        raw = '<refnamediv><refname>chop</refname><refpurpose>&Alias; <function>rtrim</function></refpurpose></refnamediv>'
+        self.assertEqual(list(audit.candidates(raw, True)),
+                         [("chop", None, "&Alias; rtrim", 1)])
+        self.assertEqual(list(audit.manual_rendered_candidates(raw)),
+                         [("chop", None, "Alias of rtrim()", 1)])
+        raw = '<refnamediv><refname>date_create_immutable</refname><refpurpose>&Alias; <methodname>DateTimeImmutable::__construct</methodname></refpurpose></refnamediv>'
+        self.assertEqual(list(audit.manual_rendered_candidates(raw)),
+                         [("date_create_immutable", None, "Alias of DateTimeImmutable::__construct()", 1)])
+        self.assertEqual(list(audit.manual_rendered_candidates(raw.replace("&Alias;", "&unknown;"))),
+                         [("date_create_immutable", None, "&unknown; DateTimeImmutable::__construct()", 1)])
+        self.assertEqual(list(audit.manual_rendered_candidates('<refnamediv><refname>x</refname><refpurpose><function>x</function>()</refpurpose></refnamediv>')), [])
+        self.assertEqual(list(audit.manual_rendered_candidates('<refnamediv><refname>x</refname><refpurpose>plain text</refpurpose></refnamediv>')), [])
