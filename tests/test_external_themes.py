@@ -325,7 +325,7 @@ class ExternalThemeTests(unittest.TestCase):
                 self.assertTrue(item["status"].startswith("not-sent"))
 
         # The proposed-round phase records the original queue, not delivery.
-        # Pin the actual posted requests while keeping all other new contacts
+        # Pin posted requests and maintainer-reported email while keeping other contacts
         # unsent; posting a request does not change any rights disposition.
         sent = {
             "monokai-existing": (
@@ -343,6 +343,10 @@ class ExternalThemeTests(unittest.TestCase):
             "mortalis13": (
                 "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
                 "posted-no-new-reply-2026-12-02"),
+            "justin-palmer": (
+                "Maintainer-reported email sent; https://www.scalerotate.com/about "
+                "(public contact lead); https://github.com/caged",
+                "maintainer-reported-email-sent-2026-12-02"),
         }
         for contact_id, expected in sent.items():
             with self.subTest(contact=contact_id):
