@@ -333,3 +333,22 @@ Prior exact HEAD `db52702fe9542708b12a460a8ae3cce88c28b08c` CI metadata: [Ace re
 ## R5.6e.4a — remaining author contact verification (2026-12-02)
 
 [Public-channel research](ACE_AUTHOR_CONTACT_VERIFICATION.md): Fred LeBlanc project-linked Dribbble and professional LinkedIn candidates, Matthew Swasey reciprocal GitHub/Keybase identity proof, Justin Palmer historical Caged/alternateidea.com bridge and author-published ScaleRotate contact link. Rob Rix remains a plausible historical TextMate contributor but direct rbrtrx/yeahnah.org linkage and appropriate current channel unresolved. No delivery or current account control verified; no external messages sent. Five of nine communications remain sent, four pending. Canonical dispositions, contact phases, conditional queue, notices, SBOM and runtime unchanged. CI and independent review of new HEAD pending; PR #36/#32 Draft/HOLD.
+
+## R5.6e.4 — Slate scoped MIT grant received (2026-12-02)
+
+[Private evidence custody and scope assessment](ACE_AUTHOR_ARCHIVE_RESEARCH.md#r56e4--slate-author-response-2026-12-02).
+Wilson Miner confirms original 2005 publication had no attached license
+and grants MIT permission for his original Slate material, to extent
+of his rights; requested attribution Slate theme by Wilson Miner.
+Supplied PDF export pinned and read author-side, not independently
+authenticated mail. No raw correspondence or addresses published.
+Cobalt remains elevated/retained-review-open: independent evidence
+review, scoped MIT notice/attribution reconciliation, Rus contribution
+and official TextMate/Ace scope remain. No whole-Cobalt license
+assignment, new runtime component or risk acceptance. This existing
+contact reply does not change the five-of-nine new-round outreach count.
+Prior exact HEAD `53a76fe87c4b37d884e615e8e9a0f75f63b18832`: [offline](https://github.com/undel-gh/hass-configurator/actions/runs/46745408245),
+[native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46745407915),
+[rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46745407998)
+all SUCCESS (metadata only, ZIP contents not inspected). New HEAD CI and
+independent review pending. PR #36/#32 Draft/HOLD.
