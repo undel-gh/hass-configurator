@@ -59,3 +59,11 @@ Native/rebuild 46864298215 and migration rehearsal 46864298179 SUCCESS; Offline 
 ## R5.7d.2 correction — Diff evidence pin (2026-12-02)
 
 Exact HEAD c420c366 diagnostic, Offline run 46865851266, Routing/inventory job 143406900335: expected `5f80e4a9b4251a8dbe322e2d85e211fa41df4ac2`, actual `5f80e4a9b4251a8dbe322e2d85e211fa81df4ac2`, 95455 bytes, SHA-256 b973805f4f2037a856a0aefb4fb3fa0089e240cc1da7d26e18cff4e3cee819fa. The actual blob matches both upstream/project Git trees and successful native archive census. The prior assertion that the expected pin matched the trees was incorrect: the integration introduced a one-character transcription error (4 instead of 8). Not a raw network mismatch. Correct the pin and test constant, and cross-check minified evidence pins against actual delivered Git blobs in regression tests. No validation bypass, raw/manifest/runtime change, or new license decision. New exact-HEAD CI required; earlier failed runs remain failed.
+
+R5.7d.5c initial assessment: PHP completion descriptions are mixed
+PHP source/Zend source/Manual material, not a single documentation
+license. Exact samples and current corpus cardinality established,
+four residual C-like strings and 90 URL-bearing descriptions identified.
+See [ACE_PHP_COMPLETIONS_RESEARCH.md](ACE_PHP_COMPLETIONS_RESEARCH.md).
+Full name-bound corpus comparison and disposition pending; W3C reference
+leads also feed R5.7d.5e, not a blanket W3C license assertion.

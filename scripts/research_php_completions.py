@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""Inert, bounded PHP completion provenance census; no PHP/JS/XML execution."""
+import argparse
+from collections import Counter, defaultdict
+import hashlib
+import html
+import json
+from pathlib import Path
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+ACE_REFS = (
+    ("original", "daaa34d3150f8160a6fde04ce94c32a621260c8c", "lib/ace/mode/php_completions.js", "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2", 2306),
+    ("pre2022", "f2698895d6617f1c7ebeed14b7ecbb1c5d71bb51", "lib/ace/mode/php_completions.js", "195c6a488d0da973cbd9a96ae54e39909a68dea9", 2311),
+    ("current", "68d7fd1c0f5ac50cdb610bf06b86074eab3be652", "src/mode/php_completions.js", "675f0d079ca3a86f289442fbb2ec173bd4f1411f", 2564),
+)
+PHP_REFS = {"5.2.17":"dabfd7727f5496ebd913488f6a996117f8597686","5.3.29":"babeca356b657f2fe14a8be21d31eadadc5a971a","5.4.34":"68e556fc008f46d43716a53bce58d62d0f8b8f5a","5.5.18":"a856d8cc4f18ebd63c112a55f3de20602e7d12a3","5.6.2":"f94c1df85fb004bb35091da5cebe730589a409b8","7.3.20":"f1a84334be96b4b440fa9726ae8bb116e509455a"}
+DOC_REFS = {"2014":"d7a244ba75f1e8c7a5be8ec229b02190c4c68f58","2020":"087a636933ab1797a0f3ef2955b5f01fc7afdaab","2022":"9fc8bcc0836f56a98cf432c8f933e0d96c8d680a"}
+MAX_BLOB = 8 * 1024 * 1024
+MAX_TOTAL = 512 * 1024 * 1024
+MAX_FILES = 40000
+MAX_MATCHES = 250000
+
+PROTO = re.compile(r"/\*\s*(?:\{\{\{\s*)?proto\s+(.*?)\*/", re.S)
+NAME = re.compile(r"([A-Za-z_][A-Za-z0-9_:]*)\s*\(")
+REFDIV = re.compile(r"<refnamediv(?:\s[^>]*)?>(.*?)</refnamediv>", re.S)
+REFNAME = re.compile(r"<refname(?:\s[^>]*)?>(.*?)</refname>", re.S)
+REFPURPOSE = re.compile(r"<refpurpose(?:\s[^>]*)?>(.*?)</refpurpose>", re.S)
+CODE = re.compile(r"\b(?:ZEND_FUNCTION|PHP_FUNCTION|TSRMLS_CC|zend_parse_parameters|INTERNAL_FUNCTION_PARAM_PASSTHRU)\b")
+
+
+def blob(raw):
+    return hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def norm(text):
+    return " ".join(text.split())
+
+
+def xml_text(text):
+    # No XML parser, DTD, external entities or network entity resolution.
+    # Preserve unknown DocBook entities; simple markup removal only.
+    return norm(html.unescape(re.sub(r"<[^>]*>", "", text)))
+
+
+def unique_pairs(items):
+    result = {}
+    for key, value in items:
+        if key in result:
+            raise ValueError(f"duplicate map key: {key}")
+        result[key] = value
+    return result
+
+
+def parse_map(raw):
+    text = raw.decode("utf-8")
+    marker = "var functionMap = "
+    if text.count(marker) != 1:
+        raise ValueError("unexpected functionMap boundary")
+    payload = text.split(marker, 1)[1]
+    result, end = json.JSONDecoder(object_pairs_hook=unique_pairs).raw_decode(payload)
+    if not payload[end:].startswith(";") or not isinstance(result, dict):
+        raise ValueError("unexpected map terminator")
+    for key, row in result.items():
+        if (not key or not isinstance(row, list) or len(row) != 2
+                or not isinstance(row[0], str) or not (row[1] is None or isinstance(row[1], str))):
+            raise ValueError(f"unexpected completion entry: {key}")
+    return result
+
+
+def git(repo, *args):
+    return subprocess.check_output(["git", "-C", str(repo), *args])
+
+
+def require_ref(repo, ref):
+    if git(repo, "rev-parse", "--verify", ref + "^{commit}").decode().strip() != ref:
+        raise ValueError("wrong source revision")
+
+
+def source_blobs(repo, ref, doc):
+    """Read tracked regular blobs only via Git objects, never checkout/execute."""
+    require_ref(repo, ref)
+    tree = git(repo, "ls-tree", "-rz", "--full-tree", ref)
+    rows = []
+    for item in tree.split(b"\0"):
+        if not item:
+            continue
+        meta, raw_path = item.split(b"\t", 1)
+        mode, kind, expected = meta.decode().split()
+        path = raw_path.decode("utf-8")
+        selected = path.endswith(".xml") if doc else path.endswith((".c", ".h", ".cpp", ".cc", ".cxx", ".re"))
+        if selected and mode in ("100644", "100755") and kind == "blob":
+            rows.append((path, expected))
+    if len(rows) > MAX_FILES:
+        raise ValueError("corpus file count exceeds bound")
+    total = 0
+    with subprocess.Popen(["git", "-C", str(repo), "cat-file", "--batch"],
+                          stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        try:
+            for path, expected in rows:
+                proc.stdin.write(expected.encode() + b"\n")
+                proc.stdin.flush()
+                parts = proc.stdout.readline(256).decode().split()
+                if len(parts) != 3 or parts[:2] != [expected, "blob"]:
+                    raise ValueError("unexpected Git batch header")
+                size = int(parts[2])
+                total += size
+                if size < 0 or size > MAX_BLOB or total > MAX_TOTAL:
+                    raise ValueError("corpus byte bound exceeded")
+                raw = proc.stdout.read(size)
+                if len(raw) != size or proc.stdout.read(1) != b"\n" or blob(raw) != expected:
+                    raise ValueError("Git corpus blob mismatch")
+                yield path, expected, raw
+        finally:
+            proc.stdin.close()
+            # If consumer aborts, terminate a possibly blocked child.
+            if proc.poll() is None:
+                proc.terminate()
+            proc.wait()
+
+
+def header_hint(text):
+    header = text[:4096].lower()
+    php = "version 3.01 of the php license" in header
+    zend = "version 2.00 of the zend license" in header
+    if php and not zend:
+        return "PHP-3.01-header"
+    if zend and not php:
+        return "Zend-2.0-header"
+    return "other-or-unclassified-header"
+
+
+def candidates(text, doc):
+    if doc:
+        for div in REFDIV.finditer(text):
+            descriptions = REFPURPOSE.findall(div[1])
+            if len(descriptions) != 1:
+                continue
+            desc = xml_text(descriptions[0])
+            for name in REFNAME.findall(div[1]):
+                if desc:
+                    yield xml_text(name), None, desc, text.count("\n", 0, div.start()) + 1
+        return
+    for match in PROTO.finditer(text):
+        lines = match[1].strip().splitlines()
+        if len(lines) < 2:
+            continue
+        sig, desc = lines[0].strip(), norm(" ".join(lines[1:]))
+        name = NAME.search(sig)
+        if name and desc:
+            yield name[1], sig, desc, text.count("\n", 0, match.start()) + 1
+
+
+def base_name(name):
+    # Class qualification may be removed by original extraction; report it.
+    return name.rsplit("::", 1)[-1].casefold()
+
+
+def signature_kind(candidate, delivered):
+    if candidate is None:
+        return "not-compared-manual-refpurpose"
+    if norm(candidate) == norm(delivered):
+        return "normalized-exact"
+    m = NAME.search(candidate)
+    if m and "::" in m[1]:
+        shortened = candidate[:m.start(1)] + m[1].rsplit("::", 1)[-1] + candidate[m.end(1):]
+        if norm(shortened) == norm(delivered):
+            return "class-prefix-removed"
+    return "different-or-transformed"
+
+
+def build_index(maps):
+    index = defaultdict(set)
+    for cohort, entries in maps.items():
+        for key, (sig, desc) in entries.items():
+            if desc:
+                index[(base_name(key), norm(desc))].add((cohort, key, "whitespace"))
+                if html.unescape(desc) != desc:
+                    index[(base_name(key), norm(html.unescape(desc)))].add((cohort, key, "html-entity"))
+    return index
+
+
+def run(ace, php, docs, output):
+    report = {"schema": 1, "source_checkout": git(ROOT, "rev-parse", "HEAD").decode().strip(),
+              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped without entity resolution; source headers are hints only; no absence or legal clearance"}
+    try:
+        maps = {}
+        for label, ref, path, expected, count in ACE_REFS:
+            require_ref(ace, ref)
+            raw = git(ace, "show", ref + ":" + path)
+            if blob(raw) != expected:
+                raise ValueError("Ace map pin mismatch")
+            maps[label] = parse_map(raw)
+            if len(maps[label]) != count:
+                raise ValueError("Ace map cardinality drift")
+        current = maps["current"]
+        index = build_index(maps)
+        matches = defaultdict(list)
+        count = 0
+        for repo, refs, doc in ((php, PHP_REFS, False), (docs, DOC_REFS, True)):
+            for label, ref in refs.items():
+                files = total = candidate_count = matched_count = invalid_utf8 = 0
+                for path, expected, raw in source_blobs(repo, ref, doc):
+                    files += 1
+                    total += len(raw)
+                    try:
+                        text = raw.decode("utf-8")
+                    except UnicodeDecodeError:
+                        invalid_utf8 += 1
+                        text = raw.decode("utf-8", errors="replace")
+                    hint = "manual-refpurpose" if doc else header_hint(text)
+                    for name, sig, desc, line in candidates(text, doc):
+                        candidate_count += 1
+                        for cohort, key, transform in sorted(index.get((base_name(name), desc), ())):
+                            # HTML entity comparison is limited to doc markup, not C prose.
+                            if transform == "html-entity" and not doc:
+                                continue
+                            matches[(cohort, key)].append({
+                                "family": "doc-en" if doc else "php-src", "snapshot": label,
+                                "revision": ref, "path": path, "git_blob": expected, "line": line,
+                                "source_name": name, "header_hint": hint, "description_relation": transform,
+                                "signature_relation": signature_kind(sig, maps[cohort][key][0])})
+                            matched_count += 1
+                            count += 1
+                            if count > MAX_MATCHES:
+                                raise ValueError("too many corpus matches")
+                if not files or not candidate_count:
+                    raise ValueError("empty corpus snapshot")
+                report["corpus"].append({"family": "doc-en" if doc else "php-src", "snapshot": label,
+                                         "revision": ref, "files": files, "bytes": total, "candidates": candidate_count,
+                                         "matches": matched_count, "invalid_utf8_files": invalid_utf8})
+        rows = []
+        for key, (sig, desc) in current.items():
+            cohort = "2014" if key in maps["original"] else ("2018-2020" if key in maps["pre2022"] else "2022")
+            historical = {label: matches.get((label, key), []) for label in maps if key in maps[label]}
+            hits = historical["current"]
+            rows.append({"key": key, "cohort": cohort, "signature_sha256": sha(sig.encode()),
+                         "description_sha256": None if desc is None else sha(desc.encode()),
+                         "description_length": len(desc or ""), "description_null": desc is None,
+                         "code_marker": bool(CODE.search(desc or "")),
+                         "url_marker": bool(re.search(r"https?://", desc or "")),
+                         "changed_from_original": key in maps["original"] and current[key] != maps["original"][key],
+                         "current_header_hints": sorted({x["header_hint"] for x in hits}),
+                         "witnesses_by_map": historical})
+        report["rows"] = rows
+        report["summary"] = {
+            "map_counts": {k: len(v) for k, v in maps.items()},
+            "nonempty": {k: sum(bool(x[1]) for x in v.values()) for k, v in maps.items()},
+            "cohorts": dict(Counter(r["cohort"] for r in rows)),
+            "current_matched_nonempty": sum(bool(r["description_length"] and r["current_header_hints"]) for r in rows),
+            "current_unmatched_nonempty": sum(bool(r["description_length"] and not r["current_header_hints"]) for r in rows),
+            "header_hint_combinations": dict(Counter("+".join(r["current_header_hints"]) or "none" for r in rows)),
+            "code_marker_keys": [r["key"] for r in rows if r["code_marker"]],
+            "url_marker_keys": [r["key"] for r in rows if r["url_marker"]],
+        }
+        report["status"] = "corpus-matches-generated-review-open"
+    except Exception as error:
+        report["error"] = {"type": type(error).__name__, "message": str(error)}
+        raise
+    finally:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ace", type=Path, required=True)
+    parser.add_argument("--php", type=Path, required=True)
+    parser.add_argument("--docs", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    run(args.ace, args.php, args.docs, args.output)

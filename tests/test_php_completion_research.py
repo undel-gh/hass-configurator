@@ -1,0 +1,52 @@
+import tempfile
+from pathlib import Path
+import subprocess
+import unittest
+
+from scripts import research_php_completions as audit
+
+
+class PhpCompletionResearchTests(unittest.TestCase):
+    def test_strict_map_and_null(self):
+        raw = b'var functionMap = {"f":["f()",null],"g":["g()","text"]};'
+        self.assertEqual(audit.parse_map(raw)["f"], ["f()", None])
+        for bad in (b'var functionMap = {"f":["a","b"],"f":["c","d"]};',
+                    b'var functionMap = {"f":["a",123]};',
+                    b'var functionMap = {"f":["a","b"]} + sideEffect();',
+                    b'var functionMap = call();'):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                audit.parse_map(bad)
+
+    def test_proto_scope_and_class_prefix(self):
+        raw = "/* {{{ proto bool ZipArchive::addGlob(string pattern)\n   Add files. */\nint x;"
+        result = list(audit.candidates(raw, False))
+        self.assertEqual(result, [("ZipArchive::addGlob", "bool ZipArchive::addGlob(string pattern)", "Add files.", 1)])
+        self.assertEqual(audit.signature_kind(result[0][1], "bool addGlob(string pattern)"), "class-prefix-removed")
+        self.assertEqual(audit.signature_kind(result[0][1], "int addGlob(string pattern)"), "different-or-transformed")
+        self.assertEqual(list(audit.candidates("/* unrelated comment */", False)), [])
+
+    def test_manual_markup_without_entity_execution(self):
+        raw = '<refnamediv><refname>f</refname><refpurpose>Use <function>g</function> &amp; &unknown;</refpurpose></refnamediv>'
+        self.assertEqual(list(audit.candidates(raw, True)), [("f", None, "Use g & &unknown;", 1)])
+        self.assertEqual(list(audit.candidates('<refnamediv><refname>f</refname></refnamediv>', True)), [])
+
+    def test_name_bound_match_and_header_hints(self):
+        index = audit.build_index({"current": {"f": ["f()", "A &amp; B"], "g": ["g()", "A & B"]}})
+        self.assertEqual(index[("f", "A & B")], {("current", "f", "html-entity")})
+        self.assertNotIn(("h", "A & B"), index)
+        self.assertEqual(audit.header_hint("version 3.01 of the PHP license"), "PHP-3.01-header")
+        self.assertEqual(audit.header_hint("version 2.00 of the Zend license"), "Zend-2.0-header")
+        self.assertEqual(audit.header_hint("unknown"), "other-or-unclassified-header")
+
+    def test_git_regular_blob_reader(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            subprocess.run(["git", "init", "-q", directory], check=True)
+            (root / "x.c").write_bytes(b"/* proto int f()\nexample */")
+            (root / "other.txt").write_text("not selected")
+            subprocess.run(["git", "-C", directory, "add", "."], check=True)
+            subprocess.run(["git", "-C", directory, "-c", "user.name=Test", "-c",
+                            "user.email=test@example.invalid", "commit", "-qm", "test"], check=True)
+            ref = audit.git(root, "rev-parse", "HEAD").decode().strip()
+            rows = list(audit.source_blobs(root, ref, False))
+            self.assertEqual(rows, [("x.c", audit.blob((root / "x.c").read_bytes()), (root / "x.c").read_bytes())])

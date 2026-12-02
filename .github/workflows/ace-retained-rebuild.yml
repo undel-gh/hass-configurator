@@ -107,3 +107,40 @@ jobs:
           name: ace-vscode-diff-research
           path: /tmp/hc-diff-evidence/
           if-no-files-found: warn
+
+  php-completion-research:
+    name: PHP completion source and manual census (research only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test inert completion census
+        run: python -m unittest discover -s tests -p test_php_completion_research.py
+      - name: Obtain exact historical Git objects without checkout
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/hc-php-evidence
+          git init /tmp/hc-php-ace
+          git -C /tmp/hc-php-ace remote add origin https://github.com/ajaxorg/ace.git
+          git -C /tmp/hc-php-ace fetch --no-tags --depth=1 origin daaa34d3150f8160a6fde04ce94c32a621260c8c f2698895d6617f1c7ebeed14b7ecbb1c5d71bb51 68d7fd1c0f5ac50cdb610bf06b86074eab3be652
+          git init /tmp/hc-php-src
+          git -C /tmp/hc-php-src remote add origin https://github.com/php/php-src.git
+          git -C /tmp/hc-php-src fetch --no-tags --depth=1 origin dabfd7727f5496ebd913488f6a996117f8597686 babeca356b657f2fe14a8be21d31eadadc5a971a 68e556fc008f46d43716a53bce58d62d0f8b8f5a a856d8cc4f18ebd63c112a55f3de20602e7d12a3 f94c1df85fb004bb35091da5cebe730589a409b8 f1a84334be96b4b440fa9726ae8bb116e509455a
+          git init /tmp/hc-php-doc
+          git -C /tmp/hc-php-doc remote add origin https://github.com/php/doc-en.git
+          git -C /tmp/hc-php-doc fetch --no-tags --depth=1 origin d7a244ba75f1e8c7a5be8ec229b02190c4c68f58 087a636933ab1797a0f3ef2955b5f01fc7afdaab 9fc8bcc0836f56a98cf432c8f933e0d96c8d680a
+      - name: Compare name-bound descriptions and historical header hints
+        run: python scripts/research_php_completions.py --ace /tmp/hc-php-ace --php /tmp/hc-php-src --docs /tmp/hc-php-doc --output /tmp/hc-php-evidence/php-completions.json
+      - name: Retain structured research evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ace-php-completion-research
+          path: /tmp/hc-php-evidence/
+          if-no-files-found: warn

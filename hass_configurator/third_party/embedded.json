@@ -5433,6 +5433,236 @@
         }
       ],
       "note": "R5.7d.5b: Explicit Indent Finder algorithm credit in first March 2013 Ace source and current source. Author archive names Philippe Fremy, BSD and versions 1.0–1.4; 2002 Vim release mirror, imported 2010 source history and 2013 fork independently preserve two-condition BSD text (historical FREEBSD PROJECT OR CONTRIBUTORS wording unchanged). Exact historical download not retrieved. Original Python v1.0 modulo-based counts, continuation filtering and tab/space decision are related algorithmic principles; v1.4 uses typed successive-line transitions, mixed indentation counters and different decision heuristic. Ace has its own JavaScript scoring, limits and result shape; no literal code copy or exact Python version established. Preserve complete historical BSD text and author credit conservatively; review-only license:null does not claim the entire Ace extension is BSD-2-Clause or that a Python dependency is shipped. Exact built/delivered container pin, same module in unminified build. Original author archive describes encouragement of editor reuse. No source reconstruction, historical archive verification or independent legal clearance. See docs/ACE_INDENT_FINDER_RESEARCH.md."
+    },
+    {
+      "id": "ace-php-proto-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "PHP source-derived completion metadata",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/php_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/php_completions"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/php-source-3.01-reference.txt",
+        "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/daaa34d3150f8160a6fde04ce94c32a621260c8c/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "195c6a488d0da973cbd9a96ae54e39909a68dea9",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/f2698895d6617f1c7ebeed14b7ecbb1c5d71bb51/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "675f0d079ca3a86f289442fbb2ec173bd4f1411f",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/php_completions.js"
+        },
+        {
+          "git_blob": "033aecf9179c1c55cca9fbc5d4883ed54792f4ce",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php.js"
+        },
+        {
+          "git_blob": "e0c1cdee806abd82bf280fdd034f398931b27591",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php_laravel_blade.js"
+        },
+        {
+          "git_blob": "3cc8b777b77259046155b82f23e189d4c5c56d6e",
+          "marker": "The PHP License, version 3.01",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/LICENSE"
+        },
+        {
+          "git_blob": "ee42a57fffbbbbb7c7dcfa81dbf6981ec9a00770",
+          "marker": "The PHP Group and Contributors.",
+          "url": "https://github.com/php/php-src/blob/e4394946c2feeab74e79ae5c289a4c0120967dd1/LICENSE"
+        },
+        {
+          "git_blob": "57c38af70bdbf4ceb9ae21439a8fa3e0853f80e0",
+          "marker": "On April 4, 2026",
+          "url": "https://github.com/php/policies/blob/67fbca9739e3de9823c297cdb9a938e3b532be93/php-license.rst"
+        },
+        {
+          "git_blob": "d1397a5f0f06b0086d8b104c63596b5774f20d7f",
+          "marker": "Retuns an array with all string keys lowercased",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/standard/array.c"
+        },
+        {
+          "git_blob": "907301dfdfd2b81fd07bc0c0dedf16845c58acc2",
+          "marker": "Escapes all chars mentioned in charlist",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/standard/string.c"
+        },
+        {
+          "git_blob": "ab9d4e4bc3f521e20ef3190cf86646204dbc5058",
+          "marker": "proto int abs(int number)",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/standard/math.c"
+        },
+        {
+          "git_blob": "b1a1a3628c4ed0ad78fb0cc4a99b06a56aa281c4",
+          "marker": "proto bool ZipArchive::addGlob",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/ext/zip/php_zip.c"
+        }
+      ],
+      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open."
+    },
+    {
+      "id": "ace-zend-proto-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "Zend source-derived completion metadata",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/php_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/php_completions"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/zend-engine-2.00-reference.txt",
+        "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/daaa34d3150f8160a6fde04ce94c32a621260c8c/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "195c6a488d0da973cbd9a96ae54e39909a68dea9",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/f2698895d6617f1c7ebeed14b7ecbb1c5d71bb51/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "675f0d079ca3a86f289442fbb2ec173bd4f1411f",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/php_completions.js"
+        },
+        {
+          "git_blob": "033aecf9179c1c55cca9fbc5d4883ed54792f4ce",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php.js"
+        },
+        {
+          "git_blob": "e0c1cdee806abd82bf280fdd034f398931b27591",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php_laravel_blade.js"
+        },
+        {
+          "git_blob": "8acb9af4f8a589076f305c31501565a2cfe0f6ff",
+          "marker": "The Zend Engine License, Version 2.00",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/LICENSE"
+        },
+        {
+          "git_blob": "ee42a57fffbbbbb7c7dcfa81dbf6981ec9a00770",
+          "marker": "The PHP Group and Contributors.",
+          "url": "https://github.com/php/php-src/blob/e4394946c2feeab74e79ae5c289a4c0120967dd1/LICENSE"
+        },
+        {
+          "git_blob": "57c38af70bdbf4ceb9ae21439a8fa3e0853f80e0",
+          "marker": "On April 4, 2026",
+          "url": "https://github.com/php/policies/blob/67fbca9739e3de9823c297cdb9a938e3b532be93/php-license.rst"
+        },
+        {
+          "git_blob": "c60cff522c24da2c706f60c99b0f9c25acdd946e",
+          "marker": "proto array func_get_args()",
+          "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/zend_builtin_functions.c"
+        }
+      ],
+      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references."
+    },
+    {
+      "id": "ace-php-manual-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "PHP Manual-derived completion descriptions",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/php_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/php_completions"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/daaa34d3150f8160a6fde04ce94c32a621260c8c/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "195c6a488d0da973cbd9a96ae54e39909a68dea9",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/f2698895d6617f1c7ebeed14b7ecbb1c5d71bb51/lib/ace/mode/php_completions.js"
+        },
+        {
+          "git_blob": "675f0d079ca3a86f289442fbb2ec173bd4f1411f",
+          "marker": "var functionMap",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/php_completions.js"
+        },
+        {
+          "git_blob": "033aecf9179c1c55cca9fbc5d4883ed54792f4ce",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php.js"
+        },
+        {
+          "git_blob": "e0c1cdee806abd82bf280fdd034f398931b27591",
+          "marker": "ace/mode/php_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-php_laravel_blade.js"
+        },
+        {
+          "git_blob": "6800d01adfce9dfb797c0b8a6047f297a55415fa",
+          "marker": "Creative Commons Attribution 3.0",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/appendices/license.xml"
+        },
+        {
+          "git_blob": "d673cdb42f205e98bacbdb8d685bb740268900e0",
+          "marker": "the PHP Documentation Group",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/bookinfo.xml"
+        },
+        {
+          "git_blob": "efe17ae346cd1151a3248743665e7c68396be4df",
+          "marker": "<refpurpose>Return the values from a single column",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/array/functions/array-column.xml"
+        },
+        {
+          "git_blob": "cf2c3214ee7c137239a8ce64d2fd32cd91e2967a",
+          "marker": "<refpurpose>Set an option for the cURL multi handle",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/curl/functions/curl-multi-setopt.xml"
+        }
+      ],
+      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment."
     }
   ],
   "font_provenance": {
@@ -6042,6 +6272,30 @@
       "sha256": "20d8460b036ea3e23c581efd2c42202036910894d4edb6760dda8b278a6626ad",
       "source": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/doc/LICENSE.txt",
       "source_blob": "0343095b2492f59091f2d645c0f02a98b242be61"
+    },
+    "third_party/licenses/embedded/php-source-3.01-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "24e8e3a9529204ead9422fa17cf3ddd75d292a8763b87fdb20591964f2e6ebe0",
+      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/LICENSE",
+      "source_blob": "3cc8b777b77259046155b82f23e189d4c5c56d6e"
+    },
+    "third_party/licenses/embedded/zend-engine-2.00-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "8d286e86ef7c19b210050eac33c97e0a43db161b06bdd1fc4f5afefd859cdbb2",
+      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/LICENSE",
+      "source_blob": "8acb9af4f8a589076f305c31501565a2cfe0f6ff"
+    },
+    "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt": {
+      "kind": "whole-file",
+      "sha256": "dd097c0a268e9ecacaa5607c5dfb6b74b4ff198d259f0ca2fd2ee3188138dfe1",
+      "source": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/appendices/license.xml",
+      "source_blob": "6800d01adfce9dfb797c0b8a6047f297a55415fa"
+    },
+    "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "76000691f0de039d3080fe8226131f5c4bb29e8996c1de96b94823fad0499fbd",
+      "source": "https://github.com/php/php-src/blob/e4394946c2feeab74e79ae5c289a4c0120967dd1/LICENSE",
+      "source_blob": "ee42a57fffbbbbb7c7dcfa81dbf6981ec9a00770"
     }
   },
   "schema": 1,

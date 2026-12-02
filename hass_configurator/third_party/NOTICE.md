@@ -415,3 +415,32 @@ exact original version and copied expression are not established.
 This reference is not a blanket license assignment for ext-whitespace.js,
 a Python package identity or an independent clearance. See
  docs/ACE_INDENT_FINDER_RESEARCH.md.
+
+R5.7d.5c — PHP completion metadata (source and documentation review).
+The retained Ace PHP and PHP Laravel Blade modes contain a function map
+with source-derived prose and later PHP Manual-derived descriptions.
+Historical PHP 5.3.29 source comments: The PHP Group, Copyright (c)
+1997-2013 in the sampled source files; full PHP License 3.01 (1999-2010
+root copyright) at third_party/licenses/embedded/php-source-3.01-reference.txt.
+Historical Zend source comments: Zend Technologies Ltd., Copyright (c)
+1998-2013 in the sampled builtins; full Zend Engine License 2.00
+(1999-2006 root copyright) at third_party/licenses/embedded/zend-engine-2.00-reference.txt.
+Historical license acknowledgments for these source-derived excerpts:
+"This product includes PHP software, freely available from
+<http://www.php.net/software/>".
+"This product includes the Zend Engine, freely available at
+http://www.zend.com".
+These are the prescribed historical acknowledgments, not assertions that
+the PHP interpreter or Zend Engine is bundled. The 2026 successor BSD
+text is preserved at third_party/licenses/embedded/php-zend-2026-bsd-reference.txt; downstream
+upgrade election and other source-file terms remain review-open.
+PHP Manual, copyright © 1997-2022 the PHP Documentation Group (dated
+2022 witness; see https://www.php.net/manual/en/copyright.php),
+CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Descriptions extracted/reformatted in Ace; full original DocBook legal
+appendix at third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt.
+Manual source: https://www.php.net/manual/en/; exact dated witnesses
+and source-derived provenance in docs/ACE_PHP_COMPLETIONS_RESEARCH.md.
+These references cover the identified material, not the complete
+function map, PHP parser, PECL packages, or language modes. Full
+corpus analysis, license selection and independent review remain open.

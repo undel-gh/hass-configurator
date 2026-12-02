@@ -174,3 +174,13 @@ preserved as review reference. Algorithm-level relation supported;
 no exact copied version or Python runtime component established. New
 partial review-only record, no PURL/OSV identity, no runtime changes.
 CI and independent review pending.
+
+## R5.7d.5c — PHP completion metadata provenance
+
+[Historical and corpus assessment](ACE_PHP_COMPLETIONS_RESEARCH.md).
+2014 source-derived proto comments, separately licensed Zend source
+comments and 2022 Manual refpurpose prose confirmed by exact witnesses.
+Three review-only records, four whole-file historical/successor license
+references, no package identity. 2026 upstream license upgrade route
+documented; no blanket downstream election. New inert corpus research
+job and tests, CI/artifact pending. No runtime/profile change.
