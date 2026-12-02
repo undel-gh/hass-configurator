@@ -677,3 +677,66 @@ for (const variant of ['direct', 'ingress']) {
     expect(errors).toEqual([]);
   });
 }
+
+// Emmet is retained as an optional Ace adapter, not a configured product feature.
+for (const variant of ['direct', 'ingress']) {
+  test('Emmet core remains unconfigured during normal editing and adapter probe (' + variant + ')', async ({page}) => {
+    const external = [], requests = [], errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.on('request', req => {
+      const url = new URL(req.url());
+      requests.push(url.pathname);
+    });
+    await page.route('**/*', async route => {
+      const url = new URL(route.request().url());
+      if (url.protocol === 'blob:' || url.protocol === 'data:') return route.continue();
+      if (url.origin !== origin) {
+        external.push(url.href);
+        return route.abort('blockedbyclient');
+      }
+      if (variant === 'ingress' && url.pathname.startsWith('/ingress/test/')) {
+        url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
+        return route.fulfill({response: await route.fetch({url: url.href})});
+      }
+      return route.continue();
+    });
+    await page.goto(server + (variant === 'ingress' ? '/ingress/test/' : '/'), {waitUntil:'domcontentloaded'});
+    await expect.poll(() => page.evaluate(() => Boolean(window.editor && window.ace))).toBe(true);
+    for (const [mode, sample] of [['html','<div>example</div>'], ['css','div { color: red; }']]) {
+      await page.evaluate(({mode,sample}) => {
+        editor.session.setUseWorker(false);
+        editor.session.setMode('ace/mode/' + mode);
+        editor.setValue(sample, -1);
+      }, {mode,sample});
+      await expect.poll(() => page.evaluate(() => editor.session.$mode.$id)).toBe('ace/mode/' + mode);
+      expect(await page.evaluate(() => editor.getValue())).toBe(sample);
+    }
+    expect(requests.some(p => p.endsWith('/ext-emmet.js'))).toBe(false);
+    expect(await page.evaluate(() => typeof window.emmet)).toBe('undefined');
+    const before = requests.length;
+    const probe = await page.evaluate(async () => {
+      const adapter = await new Promise(resolve => ace.config.loadModule('ace/ext/emmet', resolve));
+      if (!adapter || typeof adapter.setCore !== 'function') throw new Error('Emmet adapter unavailable');
+      const calls = [];
+      const original = ace.config.loadModule;
+      ace.config.loadModule = function(name, callback) {
+        calls.push(name);
+        return original.apply(this, arguments);
+      };
+      try {
+        let called = false;
+        const result = adapter.load(() => {called = true;});
+        const coreCalls = calls.slice();
+        return {result, called, coreCalls, globalCore: typeof window.emmet,
+                supported: adapter.isSupportedMode(editor.session.$mode)};
+      } finally {
+        ace.config.loadModule = original;
+      }
+    });
+    expect(probe).toEqual({result:false, called:false, coreCalls:[], globalCore:'undefined', supported:true});
+    expect(requests.slice(before).some(p => p.endsWith('/ext-emmet.js'))).toBe(true);
+    expect(requests.filter(p => /emmet/i.test(p)).every(p => p.endsWith('/ext-emmet.js'))).toBe(true);
+    expect(external).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+}

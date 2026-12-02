@@ -5109,9 +5109,34 @@
           "git_blob": "794aa6e6c87f42a81c152cb51461450aeaea452e",
           "marker": "$updateTabstops",
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/ext-emmet.js"
+        },
+        {
+          "git_blob": "b8a3c681b0fa733087149f3e4d715d5a9cb970e6",
+          "marker": "function pyPreprocessText(value)",
+          "url": "https://github.com/sergeche/emmet-sublime/blob/24f00143b92394a45090bfa6ddd9331f9d6f067f/editor.js"
+        },
+        {
+          "git_blob": "7f844cb44945d33ab64d162eb7c4849ee2eba366",
+          "marker": "function pyPreprocessText(value)",
+          "url": "https://github.com/sergeche/emmet-sublime/blob/aa197292949324bd81ebe5d7605a8cf4981b0982/editor.js"
+        },
+        {
+          "git_blob": "71a13072795b0e8d9b58816d5622f96208e40c65",
+          "marker": "function pyPreprocessText(value)",
+          "url": "https://github.com/sergeche/emmet-sublime/blob/dd44035ac7c789cf5da46544d080aab1ceed2ddd/editor.js"
+        },
+        {
+          "git_blob": "e94c2b4932850938b9d011bc8ab566ca6f63c2ab",
+          "marker": "Copyright (c) 2012 Sergey Chikuyonok",
+          "url": "https://github.com/sergeche/emmet-sublime/blob/dd44035ac7c789cf5da46544d080aab1ceed2ddd/LICENSE"
+        },
+        {
+          "git_blob": "a88dcab5cbc759efc5cb8c142fb5e190c8e8af2d",
+          "marker": "exports.setCore = function(e)",
+          "url": "https://github.com/ajaxorg/ace/blob/55af92676f387a55bcc0351b50395396952b165d/lib/ace/ext/emmet.js"
         }
       ],
-      "note": "R5.7d: Current Ace credits emmet-sublime; July 2013 Ace tabstop method and April 2013 pyPreprocessText share distinctive ordered logic. April tree lacks LICENSE, README no explicit license; root MIT introduced December 22 2013 dd44035ac7c789cf5da46544d080aab1ceed2ddd. Later related source and complete MIT text preserved as review reference, not historical grant or whole-adapter conclusion. External Emmet core loading separate; no package identity. Historical scope and independent review remain open."
+      "note": "R5.7d: Current Ace credits emmet-sublime; July 2013 Ace tabstop method and April 2013 pyPreprocessText share distinctive ordered logic. April tree lacks LICENSE, README no explicit license; root MIT introduced December 22 2013 dd44035ac7c789cf5da46544d080aab1ceed2ddd. Later related source and complete MIT text preserved as review reference, not historical grant or whole-adapter conclusion. External Emmet core loading separate; no package identity. Historical scope and independent review remain open. R5.7d.4: Sergey Chikuyonok (sergeche) authored Oct 2 and Nov 18 2012 tabstop changes and Dec 22 2013 LICENSE addition; exact license-addition tree retains related pyPreprocessText and identical full MIT text. This supports prospective reuse of the surviving source expression, not a contemporaneous July 2013 grant or authority over every contributor. Ordered function comparison and historic March Ace adapter / July adaptation documented. Exact native census maps ext-emmet to Ace adapter and snippets only; historical Emmet core/Underscore not established as delivered. Normal application startup does not configure core; explicit setCore/window.emmet remain library capabilities, not a supported product feature. Browser and static evidence checks pending. Keep review-only scope, no new package identity or whole-adapter clearance."
     }
   ],
   "font_provenance": {

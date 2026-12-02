@@ -139,3 +139,16 @@ retained, no package identity or new nested notice asserted. Existing
 partial record and NOTICE updated; exact original source revision and
 independent review remain open. Exact 9b2cd716 CI and Diff artifact
 inspected, new documentation/inventory HEAD CI pending. No runtime change.
+
+## R5.7d.4 — Emmet historical licensing and core loading
+
+[Historical and runtime assessment](ACE_EMMET_RESEARCH.md). Author-side
+October/November 2012 function history, March/July 2013 Ace import sequence,
+same-author December 2013 MIT addition with surviving related function and
+identical shipped notice. Prospective grant evidence strengthened, historical
+chronology and independent review remain open; keep review-only disposition.
+Exact d65b4dc0 residual artifact inspected: only Ace adapter/snippets modules
+in ext-emmet, no established separate Emmet core identity. App does not
+configure core; API/CSP boundaries documented. Static marker and direct/
+simulated Ingress browser regression probes added, CI pending. No runtime
+or profile change, no removal or external author request.

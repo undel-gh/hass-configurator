@@ -366,8 +366,12 @@ identity asserted.
 Emmet Sublime historical adapter review: Ace $updateTabstops references
 Sergey Chikuyonok's emmet-sublime pyPreprocessText. Later MIT text preserved
 at third_party/licenses/embedded/emmet-sublime-mit-reference.txt as review evidence; April 2013 source predates the
-December 2013 LICENSE addition, so historical scope remains open. This is
-not a blanket grant for the adapter or evidence of shipping the Emmet core.
+December 2013 LICENSE addition by the same author; that exact tree still
+contains the related tabstop expression and the preserved MIT text. This
+supports prospective reuse, but does not establish a contemporaneous import
+grant or blanket clearance of the adapter. The shipped Ace extension is
+an adapter, not an established distribution of Emmet core; normal product
+startup does not configure that core. Review scope remains open.
 See docs/ACE_MODE_EXTENSION_KEYBINDING_ATTRIBUTION.md.
 
 R5.7d.2 — CodeMirror Vim historical and successor attribution.
