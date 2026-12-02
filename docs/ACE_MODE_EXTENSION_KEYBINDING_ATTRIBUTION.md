@@ -152,3 +152,15 @@ in ext-emmet, no established separate Emmet core identity. App does not
 configure core; API/CSP boundaries documented. Static marker and direct/
 simulated Ingress browser regression probes added, CI pending. No runtime
 or profile change, no removal or external author request.
+
+## R5.7d.5a — RStudio attribution
+
+[Historical contribution and BSD assessment](ACE_RSTUDIO_RESEARCH.md).
+Eight RStudio source witnesses, 2012 import PR #1117, submission-specific
+BSD permission and direct four-file confirmation in PR #1622; both
+relicensing commits introduced truncated disclaimers. Existing complete
+Ace LICENSE byte-identical to dated root license; RStudio copyright
+preserved in NOTICE, new scoped source-derived BSD record (no npm identity).
+Eight bounded header relations and regression tests; four runtime
+containers mapped from actual residual artifact. No runtime/profile or
+new notice file. CI and independent review pending.

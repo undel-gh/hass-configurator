@@ -386,3 +386,20 @@ source family in keybinding-vim.js; not three separate installed packages,
 not the entire CodeMirror or Replit editor, and not a grant for unrelated
 Ace code. Ace modifications remain separately covered by its own terms.
 Exact synchronization revisions and complete attribution review remain open.
+
+R5.7d.5a — RStudio contributions to R, RDoc, RHTML and TeX modes.
+Copyright (C) 2009-11 by RStudio, Inc. (as credited in all eight Ace
+source headers; the dated RStudio source witness credits 2009-12).
+The Initial Developer of the Original Code is Ajax.org B.V.; portions
+created by the Initial Developer are Copyright (C) 2010 the Initial
+Developer. All Rights Reserved. Ajax.org BSD copyright and all three
+conditions plus the complete disclaimer are in vendor/licenses/ace.txt,
+the exact full Ace LICENSE from the relicensing period. The source headers
+are truncated; this combined attribution preserves the complete applicable
+BSD text without modifying upstream JavaScript or duplicating the license.
+Original AGPLv3 submission specifically relicensed to BSD (Ace PR #1622,
+2013-09-25 permission, 2014-01-29 direct confirmation of the four missed
+highlight-rule files); not a relicensing of RStudio as a whole.
+Retained material occurs in mode-r.js, mode-rdoc.js, mode-rhtml.js and
+mode-tex.js. See docs/ACE_RSTUDIO_RESEARCH.md. Scoped attribution integrated,
+independent review pending.

@@ -207,6 +207,51 @@ class SupplyChainTests(unittest.TestCase):
                     f"{title} ({uri}).")
                 self.assertEqual(block.count(expected), 1)
 
+    def test_rstudio_scoped_bsd_attribution(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        record = records["ace-rstudio-mode-contributions"]
+        self.assertEqual((record["license"], record["status"], record["version"], record["ecosystem"]),
+                         ("BSD-3-Clause", "partial", None, None))
+        self.assertEqual(record["notices"], ["vendor/licenses/ace.txt"])
+        self.assertEqual(len(record["locations"]), 4)
+        self.assertEqual(len(record["evidence"]), 37)
+        self.assertFalse(any(q["package"]["name"] == record["name"] for q in scan_queries(inv, [])))
+        root = read_file(PACKAGE, record["notices"][0])
+        self.assertEqual(git_blob_sha1(root), "4760be2a6220cf545129b233e20574f2a7bb630e")
+        self.assertIn(b"Copyright (C) 2009-11 by RStudio, Inc.",
+                      read_file(PACKAGE, "third_party/NOTICE.md"))
+        relations = [r for r in inv["embedded"]["source_relationships"]
+                     if r["relation"] == "ace-rstudio-bsd-truncated-header"]
+        self.assertEqual(len(relations), 8)
+        self.assertEqual(len({r["container"]["url"] for r in relations}), 8)
+        built = {p["url"].rsplit("/", 1)[-1]: p["git_blob"] for p in record["evidence"]
+                 if "/src-min-noconflict/" in p["url"]}
+        self.assertEqual(set(built), {"mode-r.js", "mode-rdoc.js", "mode-rhtml.js", "mode-tex.js"})
+        for name, blob in built.items():
+            self.assertEqual(git_blob_sha1(read_file(PACKAGE, "vendor/ace/" + name)), blob)
+
+    def test_rstudio_bsd_header_relation_is_bounded(self):
+        root = read_file(PACKAGE, "vendor/licenses/ace.txt")
+        suffix = b"THIS\nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+        self.assertTrue(root.endswith(suffix))
+        prefix = root[:-len(suffix)].rstrip()
+        # The root wraps the final word THIS differently from the source header.
+        header = (b"/*\n * Copyright (C) 2009-11 by RStudio, Inc.\n"
+                  b" * Distributed under the BSD license:\n *\n"
+                  + b"\n".join(b" * " + line for line in prefix.splitlines())
+                  + b"\n */\nvar unrelated = 1;\n")
+        relation = "ace-rstudio-bsd-truncated-header"
+        self.assertTrue(embedded_source_relation(root, header, relation))
+        for bad in (header.replace(b"2009-11", b"2009-12"),
+                    header.replace(b"without", b"with", 1),
+                    header.replace(b"USE OF", b"USE"),
+                    b"var unrelated = 0;\n" + header,
+                    header.replace(b" */", b" * THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n */")):
+            with self.subTest(bad=bad[:100]):
+                self.assertFalse(embedded_source_relation(root, bad, relation))
+        self.assertFalse(embedded_source_relation(root.replace(b"SUCH DAMAGE", b"DAMAGE"), header, relation))
+
     def test_residual_scoped_attribution(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

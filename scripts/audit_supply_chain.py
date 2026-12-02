@@ -297,7 +297,8 @@ SOURCE_RELATIONS = {"literal-full-source-substring", "xqlint-two-require-renames
                     "ace-edifact-java-two-triggers", "ace-liquid-html-prefix",
                     "ace-wollok-java-retained-blocks", "ace-lsl-identical-raw",
                     "ace-sqlserver-ms-procedure-shared", "ace-sqlserver-ms-function-shared",
-                    "ace-vscode-diff-generated-prefix", "ace-vim-parse-langmap-three-lines"}
+                    "ace-vscode-diff-generated-prefix", "ace-vim-parse-langmap-three-lines",
+                    "ace-rstudio-bsd-truncated-header"}
 
 
 SQLSERVER_SHARED_BLOCKS = {
@@ -359,6 +360,27 @@ def embedded_source_relation(upstream, container, relation):
     """Apply only named, bounded source transformations to immutable blobs."""
     if not upstream or relation not in SOURCE_RELATIONS:
         raise ValueError("Invalid embedded source relation")
+    if relation == "ace-rstudio-bsd-truncated-header":
+        # A narrowly scoped license-text comparison, not code equivalence.
+        # Only the historical Ace root license and leading comment participate.
+        copyright_line = b"Copyright (c) 2010, Ajax.org B.V."
+        rst = b"Copyright (C) 2009-11 by RStudio, Inc."
+        suffix = b"THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+        if not upstream.startswith(copyright_line) or not container.startswith(b"/*"):
+            return False
+        header, delimiter, _ = container.partition(b"*/")
+        if not delimiter:
+            return False
+        lines = [line.strip().lstrip(b"*").strip() for line in header.splitlines()[1:]]
+        if lines.count(rst) != 1 or lines.count(copyright_line) != 1:
+            return False
+        if b"Distributed under the BSD license:" not in lines:
+            return False
+        terms = b" ".join(b" ".join(lines[lines.index(copyright_line):]).split())
+        full = b" ".join(upstream.split())
+        return (full.endswith(b" " + suffix)
+                and terms.endswith(b"ARISING IN ANY WAY OUT OF THE USE OF")
+                and full == terms + b" " + suffix)
     if relation == "ace-vim-parse-langmap-three-lines":
         # One named, 31-line function in two pinned sources. Preserve all
         # internal text except the three observed parameter/state changes.

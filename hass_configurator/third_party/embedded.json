@@ -5137,6 +5137,225 @@
         }
       ],
       "note": "R5.7d: Current Ace credits emmet-sublime; July 2013 Ace tabstop method and April 2013 pyPreprocessText share distinctive ordered logic. April tree lacks LICENSE, README no explicit license; root MIT introduced December 22 2013 dd44035ac7c789cf5da46544d080aab1ceed2ddd. Later related source and complete MIT text preserved as review reference, not historical grant or whole-adapter conclusion. External Emmet core loading separate; no package identity. Historical scope and independent review remain open. R5.7d.4: Sergey Chikuyonok (sergeche) authored Oct 2 and Nov 18 2012 tabstop changes and Dec 22 2013 LICENSE addition; exact license-addition tree retains related pyPreprocessText and identical full MIT text. This supports prospective reuse of the surviving source expression, not a contemporaneous July 2013 grant or authority over every contributor. Ordered function comparison and historic March Ace adapter / July adaptation documented. Exact native census maps ext-emmet to Ace adapter and snippets only; historical Emmet core/Underscore not established as delivered. Normal application startup does not configure core; explicit setCore/window.emmet remain library capabilities, not a supported product feature. Browser and static evidence checks pending. Keep review-only scope, no new package identity or whole-adapter clearance."
+    },
+    {
+      "id": "ace-rstudio-mode-contributions",
+      "parent": "ace",
+      "kind": "library",
+      "status": "partial",
+      "name": "RStudio-derived Ace R, RDoc, RHTML and TeX modes",
+      "license": "BSD-3-Clause",
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-r.js",
+          "marker": "ace/mode/r"
+        },
+        {
+          "file": "vendor/ace/mode-rdoc.js",
+          "marker": "ace/mode/rdoc"
+        },
+        {
+          "file": "vendor/ace/mode-rhtml.js",
+          "marker": "ace/mode/rhtml"
+        },
+        {
+          "file": "vendor/ace/mode-tex.js",
+          "marker": "ace/mode/tex"
+        }
+      ],
+      "notices": [
+        "vendor/licenses/ace.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+          "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+        },
+        {
+          "git_blob": "50828b2cd7658f57c6cbc722229bc2f3cebe4e8c",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/r.js"
+        },
+        {
+          "git_blob": "11cfe79c23e3e3318514d66eb691bda49c72bac1",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/r.js"
+        },
+        {
+          "git_blob": "abfabd03c0d30c0d139375a5a5dacc9d80a9da08",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/lib/ace/mode/r.js"
+        },
+        {
+          "git_blob": "bf6e9ead9603fa021159f1cb0b9ef92f0fd26b28",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/r_highlight_rules.js"
+        },
+        {
+          "git_blob": "f59be4e9a3f43b7a253aa5c11707961c29dc6ab8",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/r_highlight_rules.js"
+        },
+        {
+          "git_blob": "27eaaf5d6fae1eca40b45cf9e74270978aa9693a",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/b4418d2ffd44737faef49c01812d529a966c9004/lib/ace/mode/r_highlight_rules.js"
+        },
+        {
+          "git_blob": "7502569931b872814fa31d35e4603716ad25e102",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/rdoc.js"
+        },
+        {
+          "git_blob": "e095be081a49857bb28d10951c2e74fe982334a2",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/rdoc.js"
+        },
+        {
+          "git_blob": "bc580668a9f71df8ec769accb33bfa171619a509",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/lib/ace/mode/rdoc.js"
+        },
+        {
+          "git_blob": "dfd8409852687ce11773dc7661c2ecf8353feda0",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/rdoc_highlight_rules.js"
+        },
+        {
+          "git_blob": "c5bbe145812548c7f669df568bc18108fe13ecf1",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/rdoc_highlight_rules.js"
+        },
+        {
+          "git_blob": "070332134be8cbf43edec595eadb8151271d0ea4",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/b4418d2ffd44737faef49c01812d529a966c9004/lib/ace/mode/rdoc_highlight_rules.js"
+        },
+        {
+          "git_blob": "e55272a0f064d017f211a3ec82fa7a2263b1b752",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/rhtml.js"
+        },
+        {
+          "git_blob": "c999cf222fc054968fd2983b58e772c7f0d3bcc5",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/rhtml.js"
+        },
+        {
+          "git_blob": "74aa843b9653b4775a4ba778fd970a8a4eb361f7",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/lib/ace/mode/rhtml.js"
+        },
+        {
+          "git_blob": "5ae04ffcae7cac9ec5dd589285b1cea9c61395d0",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/rhtml_highlight_rules.js"
+        },
+        {
+          "git_blob": "08d8a720a1e333e26ada9517bcae25e382b964c8",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/rhtml_highlight_rules.js"
+        },
+        {
+          "git_blob": "6dc2fc9004ed477b104e46b87aa6696c96a0a619",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/b4418d2ffd44737faef49c01812d529a966c9004/lib/ace/mode/rhtml_highlight_rules.js"
+        },
+        {
+          "git_blob": "914046d00d8fae3d1f2fc6234ccb60b403a08f9e",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/tex.js"
+        },
+        {
+          "git_blob": "580f17e2c167a46eaf34fac9a8a588ff6d30f03a",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/tex.js"
+        },
+        {
+          "git_blob": "f01be1d513f2ca31df48a452b3f4c59cdd74b54d",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/lib/ace/mode/tex.js"
+        },
+        {
+          "git_blob": "6bd5c6565442efb0d77761511646b564b07061d4",
+          "marker": "Copyright (C) 2009-12 by RStudio, Inc.",
+          "url": "https://github.com/rstudio/rstudio/blob/e5745713e2c01980141e321f990a4bfeb2e75b20/src/gwt/acesupport/acemode/tex_highlight_rules.js"
+        },
+        {
+          "git_blob": "6c5e34a9d33184a2a1c2abd5dea13969e15766ad",
+          "marker": "GNU Affero General Public License",
+          "url": "https://github.com/ajaxorg/ace/blob/af70013668c265b03dba91ce3dc158649abe118c/lib/ace/mode/tex_highlight_rules.js"
+        },
+        {
+          "git_blob": "6ee3977bca6c66f802672fe46222845018757aa4",
+          "marker": "Distributed under the BSD license:",
+          "url": "https://github.com/ajaxorg/ace/blob/b4418d2ffd44737faef49c01812d529a966c9004/lib/ace/mode/tex_highlight_rules.js"
+        },
+        {
+          "git_blob": "63e1b71f933835d3550e4faa98a81a5275313174",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r.js"
+        },
+        {
+          "git_blob": "f4c6df854095001939a45e5d57595584600c6855",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r_highlight_rules.js"
+        },
+        {
+          "git_blob": "f1b082a4018f9cf1d997f23970644560e80914bb",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc.js"
+        },
+        {
+          "git_blob": "0236e734d53495c1dd0d32398186bf28bcc0b850",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc_highlight_rules.js"
+        },
+        {
+          "git_blob": "e9f788af458c75398cdd50a81808c7f794f07df7",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml.js"
+        },
+        {
+          "git_blob": "f85220ebdfd9b7f62c99e24daf3a915eb66e75a2",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml_highlight_rules.js"
+        },
+        {
+          "git_blob": "768f1d4a5718ce2f52216958b6879b0a7d1a99c4",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex.js"
+        },
+        {
+          "git_blob": "008bb7ac925729dfc3981cbd89e85c8b6a70f825",
+          "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex_highlight_rules.js"
+        },
+        {
+          "git_blob": "2802f4f9793932f0b91736c926cf697f4f5db956",
+          "marker": "ace/mode/r",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-r.js"
+        },
+        {
+          "git_blob": "ba4852eb638c4d236e3b4646aff706f204546b88",
+          "marker": "ace/mode/rdoc",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-rdoc.js"
+        },
+        {
+          "git_blob": "1ec2b1cedbe3f28c086691a37394c40ce785542d",
+          "marker": "ace/mode/rhtml",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-rhtml.js"
+        },
+        {
+          "git_blob": "50f84df7933b0234a41ffb992cbe860c27feeb4c",
+          "marker": "ace/mode/tex",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-tex.js"
+        }
+      ],
+      "note": "R5.7d.5a: Eight RStudio mode/rules files imported via Ace PR #1117 (corporate CLA stated by jjallaire); all original headers AGPLv3. Explicit submission-specific BSD permission reported in PR #1622 comment 25126340; direct jjallaire comment 33615974 confirms four missed highlight-rule files. Relicensing commits 18ae7215 and b4418d2f cover all eight, but truncate the same disclaimer. Full historical Ace root BSD text equals existing vendor/licenses/ace.txt (Git blob 4760be2a); NOTICE preserves RStudio 2009-11 and original-source witness 2009-12 plus Ajax.org attribution. Eight bounded header-prefix relationships verify exact normalized terms and missing suffix against the full root LICENSE, not a recreated upstream file. RStudio source snapshot e5745713 supports all eight lineages, not exact original copy revision. Native residual census identifies these modules in four delivered containers only (within 233 inspected mode/extension/keybinding assets). Scoped source-derived BSD contribution, not RStudio product or npm package; no version/PURL/OSV identity. Independent review, current exact source revision and other nested code gates remain open."
     }
   ],
   "font_provenance": {
@@ -6444,6 +6663,110 @@
         "git_blob": "b0c829fd3164ebdfb075333b7b53793ee6ac47f2",
         "marker": "function parseLangmap(langmapString)",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/keyboard/vim.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "63e1b71f933835d3550e4faa98a81a5275313174",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "f4c6df854095001939a45e5d57595584600c6855",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r_highlight_rules.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "f1b082a4018f9cf1d997f23970644560e80914bb",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "0236e734d53495c1dd0d32398186bf28bcc0b850",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc_highlight_rules.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "e9f788af458c75398cdd50a81808c7f794f07df7",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "f85220ebdfd9b7f62c99e24daf3a915eb66e75a2",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml_highlight_rules.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "768f1d4a5718ce2f52216958b6879b0a7d1a99c4",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex.js"
+      }
+    },
+    {
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
+      },
+      "container": {
+        "git_blob": "008bb7ac925729dfc3981cbd89e85c8b6a70f825",
+        "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex_highlight_rules.js"
       }
     }
   ],
