@@ -85,3 +85,7 @@ Independently confirm bounded provenance and license scope, relative merits of r
 ## R5.5c.2 update (2026-11-30)
 
 See [Zorba and W3C grammar attribution](ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md). New Candillon evidence, Zorba corroboration and W3C 2015 announcement strengthen the retain option. Both-mode exclusion remains a fallback pending independent review and maintainer decision; do not implement it now. All gates remain open.
+
+## R5.7c addendum — revised preferred proposal (2026-12-02)
+
+See [ACE_EXIDE_REMEDIATION_ASSESSMENT.md](ACE_EXIDE_REMEDIATION_ASSESSMENT.md). Subsequent scoped XQLint/REx grants and Zorba/W3C attribution materially change the engineering tradeoff in section 4. Prefer retaining both language modes through scoped Meier permission or an explicitly approved physical removal/replacement of the four editing overrides, using separately established Ace APIs where sufficient. Full two-mode exclusion remains a fallback, not the current preferred proposal. This addendum does not authorize implementation, establish legal clearance, change existing retention, or remove any earlier evidence. The historical proposal's counts are not current. Exact W3C sources/notice capture, eXide rights and independent cumulative review remain gates.
