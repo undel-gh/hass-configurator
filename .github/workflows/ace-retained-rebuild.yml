@@ -68,6 +68,10 @@ jobs:
       - name: Scan residual modes, extensions and keybindings (research only)
         run: |
           python scripts/audit_ace_residual.py --source /tmp/hc-native-source --ace /tmp/ace-builds-1.45.2.tgz --output /tmp/hc-native-evidence/residual-attribution.json
+      - name: Test bounded historical ABAP comparisons
+        run: python -m unittest discover -s tests -p test_vim_abap_research.py
+      - name: Compare retained ABAP rules to historical Vim sources
+        run: python scripts/research_vim_abap.py --ace /tmp/ace-builds-1.45.2.tgz --output /tmp/hc-native-evidence/vim-abap.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

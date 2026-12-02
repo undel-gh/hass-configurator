@@ -5788,6 +5788,73 @@
         }
       ],
       "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open. R5.7d.5c.1 final checkpoint: actual artifact 15612382382 inspected, 689 rows have Manual candidate (overlap with source), 227 of 232 nonempty 2022 additions have Manual candidate. Bounded display transform contributed 48 new 2022 rows and one additional witness on an already matched original row. Maintain CC BY 3.0 on positively established Manual-derived material, including extracted/reformatted descriptions; no conversion to BSD, no blanket assignment by date/name, record remains review-only/partial. R5.7d.5c.3: exact 2022 X DevAPI namespaced methodsynopsis/refpurpose witnesses and both GD entity-based descriptions established. These additional Manual-derived descriptions are covered by existing CC BY attribution; no MySQL or GD component asserted. The non-function delete completion removed, ucfirst description rewritten independently to correct false lowercase claim. Manual signature census remains bounded and review-open."
+    },
+    {
+      "id": "ace-vim-abap-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "Vim ABAP syntax-derived rules in Ace",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-abap.js",
+          "marker": "ace/mode/abap_highlight_rules"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/vim-abap-2012-license-reference.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "fd4b48003455ac7454c29b3040a04bb8ebd81d83",
+          "marker": "Last Change: 2012 Oct 23",
+          "url": "https://github.com/vim/vim/blob/7c5f1204101683f90214582f71e8c7ce54000487/runtime/syntax/abap.vim"
+        },
+        {
+          "git_blob": "82481dc27bb8b9ba5f8390fd2b931133efc8abdd",
+          "marker": "VIM LICENSE",
+          "url": "https://github.com/vim/vim/blob/7c5f1204101683f90214582f71e8c7ce54000487/runtime/doc/uganda.txt"
+        },
+        {
+          "git_blob": "cf462db1ca5fe123eadb51b8a2b55ba29843c267",
+          "marker": "Parts of Vim may also be distributed",
+          "url": "https://github.com/vim/vim/blob/7c5f1204101683f90214582f71e8c7ce54000487/README.txt"
+        },
+        {
+          "git_blob": "7f7a6660dab1ac2b9ea4a64e87243d72e8c5085c",
+          "marker": "different license",
+          "url": "https://github.com/vim/vim/blob/69c3493adc4db162447893ca5b7f224f9432a19a/runtime/doc/uganda.txt"
+        },
+        {
+          "git_blob": "a74d5541dac961147fcb848822a3b45cef75130a",
+          "marker": "Last Change: 2012 Oct 23",
+          "url": "https://github.com/ajaxorg/ace/blob/4a095c2b7e449cbda6375c7532ef92b901c2b5db/lib/ace/mode/abap_highlight_rules.js"
+        },
+        {
+          "git_blob": "26a40aa72abdaaebae2f158dab0549604cf9352c",
+          "marker": "Marius Piedallu van Wyk",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/abap_highlight_rules.js"
+        },
+        {
+          "git_blob": "3318daf3bb48b9bda3449397ae79fdff15ca7019",
+          "marker": "Marius Piedallu van Wyk",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-abap.js"
+        },
+        {
+          "git_blob": "8dcd2c2a57d0b6137c9e145b9727bade6f85d6cf",
+          "marker": "ace/mode/abap_highlight_rules",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-abap.js"
+        },
+        {
+          "git_blob": "80b8f245096a6ad19abd13015fc04e42f583df01",
+          "marker": "Vim ABAP syntax file Ver: 0.6",
+          "url": "https://github.com/vim-scripts/abap.vim--Piedallu-van-Wyk/blob/8d921f03df56997fa56c3fff278cbd05ee7e085b/syntax/abap.vim"
+        }
+      ],
+      "note": "R5.7d.5d: Ace first import dated 2012-11-24 credits Vim ABAP syntax revision 2.1, Marius Piedallu van Wyk, 2012-10-23. Contemporaneous Vim 7.3.720 (2012-11-20) exact file and Vim License / runtime README inspected; standalone vim.org script download not acquired. Historical 0.6 mirror is distinct, not asserted as exact input. Current source and published plain build carry identical static keyword/compound expressions; 255/266 mapper positions occur in historical Vim vocabulary, 45/55 compound alternatives match after bounded regex syntax normalization; compound string unchanged since first import. Retained minified carrier has same Git blob as build; dedicated CI validates npm and source closure. Preserve author credit and complete historical Vim License excerpt as conservative reference; original Ace BSD header does not prove a separate grant from Vim rightsholders. 2025 Vim documentation clarification corroborates general license with file-specific exceptions, not retroactive separate grant. Modified-port obligations and rightsholder scope remain unresolved; no election of Vim II(c)/GPL or assertion that minified-only package meets them. No Vim editor/package/PURL/OSV identity. No runtime change; recommend scoped permission or separately approved physical exclusion before public release. See docs/ACE_VIM_ABAP_RESEARCH.md."
     }
   ],
   "font_provenance": {
@@ -5876,6 +5943,24 @@
       "source": "https://github.com/codemirror/codemirror5/blob/2151b96b3291496a6a2debffa2de188ccb2ae362/LICENSE",
       "source_blob": "3916e96b2dd2b96c863f9cd8e9709109f67512ed"
     },
+    "third_party/licenses/embedded/codemirror-vim-2014-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "c7bae4ff453a099c61e5906014d3644319181834a47db839696dca0a85a76378",
+      "source": "https://github.com/codemirror/codemirror5/blob/6d0422678dc856b6d1319de6004691d050ef90da/LICENSE",
+      "source_blob": "d21bbea5a6338dde8895b5293d8bc125ac2fb6c4"
+    },
+    "third_party/licenses/embedded/codemirror-vim-mit-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "a3f2fe2ac6b471aa80c737c5d283dd049bdc903a73835ee6d4d2cac02fdd53bf",
+      "source": "https://github.com/codemirror/codemirror5/blob/475069f8f7fbe6bb21f54eed51e52ff6741335ce/LICENSE",
+      "source_blob": "ff7db4b99f55438e7ce496f8909912b60ad9bf95"
+    },
+    "third_party/licenses/embedded/codemirror-vim-replit-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "aa8f65819a471c1a25fb3c0816c5a75e45f009b7899d292ee3cc70d9dbdd8f7e",
+      "source": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE",
+      "source_blob": "3af12e62d9b6de4259803e6afabae22ccd35ad7c"
+    },
     "third_party/licenses/embedded/coffee.txt": {
       "kind": "whole-file",
       "sha256": "9bad517ace6e36cf17d7fec7dadb4ccf24600447b19b47f439331e61c2ea736f",
@@ -5893,6 +5978,12 @@
       "sha256": "fa954228e5772fd56b7de83e168982929b19a68efe6868ba7efde99b5235c465",
       "source": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/dracula-css.js",
       "source_blob": "ff467e926e173a3be791988a081dc27a0d3da9ce"
+    },
+    "third_party/licenses/embedded/emmet-sublime-mit-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "ad57422ce09de35452197c8c38238859ec83106df5b7e89e91dbb43b137c30b2",
+      "source": "https://github.com/sergeche/emmet-sublime/blob/6741431234947a7f35d9ef5f2b0ebb424ef86648/LICENSE",
+      "source_blob": "e94c2b4932850938b9d011bc8ab566ca6f63c2ab"
     },
     "third_party/licenses/embedded/esrecurse-4.3.0.txt": {
       "kind": "source-excerpt",
@@ -5953,6 +6044,12 @@
       "sha256": "a8c81a5ee4e687ab52b210eeefc9ccc157073ea7b02ba3cf9270c955bf920a02",
       "source": "https://github.com/aredridel/html5/blob/8e64c248da4028452f0a69c58130cbadbc4e3fc6/COPYING",
       "source_blob": "16e65189257877f5ab15bfb4456a95851e508b2f"
+    },
+    "third_party/licenses/embedded/indent-finder-bsd-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "20d8460b036ea3e23c581efd2c42202036910894d4edb6760dda8b278a6626ad",
+      "source": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/doc/LICENSE.txt",
+      "source_blob": "0343095b2492f59091f2d645c0f02a98b242be61"
     },
     "third_party/licenses/embedded/jquery-easing.txt": {
       "kind": "whole-file",
@@ -6188,6 +6285,24 @@
       "source": "https://github.com/ajaxorg/ace/blob/238b88ed1773005fd2b81eccacf6cf4ef5e7334d/lib/ace/mode/css/csslint.js",
       "source_blob": "fed22bd86237118a56113412fdab77732dca583f"
     },
+    "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt": {
+      "kind": "whole-file",
+      "sha256": "dd097c0a268e9ecacaa5607c5dfb6b74b4ff198d259f0ca2fd2ee3188138dfe1",
+      "source": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/appendices/license.xml",
+      "source_blob": "6800d01adfce9dfb797c0b8a6047f297a55415fa"
+    },
+    "third_party/licenses/embedded/php-source-3.01-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "24e8e3a9529204ead9422fa17cf3ddd75d292a8763b87fdb20591964f2e6ebe0",
+      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/LICENSE",
+      "source_blob": "3cc8b777b77259046155b82f23e189d4c5c56d6e"
+    },
+    "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "76000691f0de039d3080fe8226131f5c4bb29e8996c1de96b94823fad0499fbd",
+      "source": "https://github.com/php/php-src/blob/e4394946c2feeab74e79ae5c289a4c0120967dd1/LICENSE",
+      "source_blob": "ee42a57fffbbbbb7c7dcfa81dbf6981ec9a00770"
+    },
     "third_party/licenses/embedded/phpjs-attribution.txt": {
       "kind": "source-excerpt",
       "sha256": "7cf9b1d2cb4f4f904a647ccf1c1f24a4a65f1f68458391510cdfd024395a1c19",
@@ -6314,6 +6429,18 @@
       "source": "https://github.com/julianshapiro/velocity/blob/1ad0a8196fa973f96e347a9b7f5bdaf7498ed1a6/LICENSE.md",
       "source_blob": "55ddc863569afc131875f462743e9f7336f038a6"
     },
+    "third_party/licenses/embedded/vim-abap-2012-license-reference.txt": {
+      "kind": "source-excerpt",
+      "sha256": "2674c3970a446cea03ea7fb82c2960dc02c3dccfdbf4d1ac47d1a79613409281",
+      "source": "https://github.com/vim/vim/blob/7c5f1204101683f90214582f71e8c7ce54000487/runtime/doc/uganda.txt",
+      "source_blob": "82481dc27bb8b9ba5f8390fd2b931133efc8abdd"
+    },
+    "third_party/licenses/embedded/vscode-diff-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "4fe276ba2102717f0a69604efcd28b7f1ae1fe39a4481d9ac676b76c8d4190f9",
+      "source": "https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/src/LICENSE.txt",
+      "source_blob": "e405d570cb5a2d3349af9de28b2c2a371df04316"
+    },
     "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": {
       "kind": "whole-file",
       "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
@@ -6344,6 +6471,12 @@
       "source": "https://github.com/rasshofer/yaml-lint/blob/5d6c0a8a5ce540075c94e6fd09546f7415925469/LICENSE",
       "source_blob": "ede49191426f8fc0440bcfadf9f57c16ea72a6ef"
     },
+    "third_party/licenses/embedded/zend-engine-2.00-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "8d286e86ef7c19b210050eac33c97e0a43db161b06bdd1fc4f5afefd859cdbb2",
+      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/LICENSE",
+      "source_blob": "8acb9af4f8a589076f305c31501565a2cfe0f6ff"
+    },
     "third_party/licenses/embedded/zorba-jsoniq-apache-2.0.txt": {
       "kind": "whole-file",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -6361,66 +6494,6 @@
       "sha256": "d1e3655eb5b7ff81f26bfa20e1c9331cf8d1bbd061581ab7e93f8217c428dc36",
       "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.txt",
       "source_blob": "50cb1e898b46ac3dde498945bfdeb8fe3b27c669"
-    },
-    "third_party/licenses/embedded/codemirror-vim-mit-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "a3f2fe2ac6b471aa80c737c5d283dd049bdc903a73835ee6d4d2cac02fdd53bf",
-      "source": "https://github.com/codemirror/codemirror5/blob/475069f8f7fbe6bb21f54eed51e52ff6741335ce/LICENSE",
-      "source_blob": "ff7db4b99f55438e7ce496f8909912b60ad9bf95"
-    },
-    "third_party/licenses/embedded/vscode-diff-mit.txt": {
-      "kind": "whole-file",
-      "sha256": "4fe276ba2102717f0a69604efcd28b7f1ae1fe39a4481d9ac676b76c8d4190f9",
-      "source": "https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/src/LICENSE.txt",
-      "source_blob": "e405d570cb5a2d3349af9de28b2c2a371df04316"
-    },
-    "third_party/licenses/embedded/emmet-sublime-mit-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "ad57422ce09de35452197c8c38238859ec83106df5b7e89e91dbb43b137c30b2",
-      "source": "https://github.com/sergeche/emmet-sublime/blob/6741431234947a7f35d9ef5f2b0ebb424ef86648/LICENSE",
-      "source_blob": "e94c2b4932850938b9d011bc8ab566ca6f63c2ab"
-    },
-    "third_party/licenses/embedded/codemirror-vim-2014-mit.txt": {
-      "kind": "whole-file",
-      "sha256": "c7bae4ff453a099c61e5906014d3644319181834a47db839696dca0a85a76378",
-      "source": "https://github.com/codemirror/codemirror5/blob/6d0422678dc856b6d1319de6004691d050ef90da/LICENSE",
-      "source_blob": "d21bbea5a6338dde8895b5293d8bc125ac2fb6c4"
-    },
-    "third_party/licenses/embedded/codemirror-vim-replit-mit.txt": {
-      "kind": "whole-file",
-      "sha256": "aa8f65819a471c1a25fb3c0816c5a75e45f009b7899d292ee3cc70d9dbdd8f7e",
-      "source": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE",
-      "source_blob": "3af12e62d9b6de4259803e6afabae22ccd35ad7c"
-    },
-    "third_party/licenses/embedded/indent-finder-bsd-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "20d8460b036ea3e23c581efd2c42202036910894d4edb6760dda8b278a6626ad",
-      "source": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/doc/LICENSE.txt",
-      "source_blob": "0343095b2492f59091f2d645c0f02a98b242be61"
-    },
-    "third_party/licenses/embedded/php-source-3.01-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "24e8e3a9529204ead9422fa17cf3ddd75d292a8763b87fdb20591964f2e6ebe0",
-      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/LICENSE",
-      "source_blob": "3cc8b777b77259046155b82f23e189d4c5c56d6e"
-    },
-    "third_party/licenses/embedded/zend-engine-2.00-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "8d286e86ef7c19b210050eac33c97e0a43db161b06bdd1fc4f5afefd859cdbb2",
-      "source": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/LICENSE",
-      "source_blob": "8acb9af4f8a589076f305c31501565a2cfe0f6ff"
-    },
-    "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt": {
-      "kind": "whole-file",
-      "sha256": "dd097c0a268e9ecacaa5607c5dfb6b74b4ff198d259f0ca2fd2ee3188138dfe1",
-      "source": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/appendices/license.xml",
-      "source_blob": "6800d01adfce9dfb797c0b8a6047f297a55415fa"
-    },
-    "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt": {
-      "kind": "whole-file",
-      "sha256": "76000691f0de039d3080fe8226131f5c4bb29e8996c1de96b94823fad0499fbd",
-      "source": "https://github.com/php/php-src/blob/e4394946c2feeab74e79ae5c289a4c0120967dd1/LICENSE",
-      "source_blob": "ee42a57fffbbbbb7c7dcfa81dbf6981ec9a00770"
     }
   },
   "schema": 1,

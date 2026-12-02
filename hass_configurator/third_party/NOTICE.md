@@ -491,3 +491,15 @@ Exact 2022 PHP Manual X DevAPI and GD entity witnesses are now mapped;
 existing CC BY 3.0 attribution applies to positively established Manual
 material. No PHP/MySQL/GD package or new license election is asserted.
 Historical PHP/Zend/Manual notices remain; residual review is not closed.
+
+R5.7d.5d — Vim ABAP syntax-derived highlighting in Ace.
+Marius Piedallu van Wyk, Vim ABAP syntax revision 2.1, 23 October 2012;
+original syntax file acknowledges EPI-USE Labs for assistance. First
+Ace import 24 November 2012, contemporaneous Vim 7.3.720 witness
+20 November 2012. Current Ace rules retain adapted compound regular
+expressions as well as ABAP vocabulary. Preserve the complete historical
+Vim License text at third_party/licenses/embedded/vim-abap-2012-license-reference.txt (unmodified literal excerpt of the
+2012 runtime/doc/uganda.txt). The separate Ace BSD notice remains.
+This conservative reference does not establish a separate BSD grant,
+modified-port compliance, or full license clearance. No Vim editor or
+package is asserted. See docs/ACE_VIM_ABAP_RESEARCH.md.
