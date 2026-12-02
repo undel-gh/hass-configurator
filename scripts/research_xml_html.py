@@ -20,6 +20,7 @@ except ImportError:
 PACKAGE = ROOT / "hass_configurator"
 ACE = "68d7fd1c0f5ac50cdb610bf06b86074eab3be652"
 VALIDATOR = "724a15b0dd40841b03a7a8bc4abde8bdb16c0385"
+VALIDATOR_IMPORT = "b16964a98f53785ef9d19800f42f627aa0b1e303"
 DTD_DIR = "htdocs/sgml-lib/REC-html401-19991224/"
 PINS = {
     "xml": ("ajaxorg/ace", ACE, "src/mode/xml_highlight_rules.js", "c8d733b4c2488050d9e8b31dbb7affc298190291"),
@@ -35,6 +36,9 @@ PINS = {
     "latin1": ("w3c/markup-validator", VALIDATOR, DTD_DIR + "HTMLlat1.ent", "c6444860477c043b037294ac40566c753124e4d5"),
     "symbol": ("w3c/markup-validator", VALIDATOR, DTD_DIR + "HTMLsymbol.ent", "524bfe11bc4ff64229939c4f2ed7ee003848f2d1"),
     "special": ("w3c/markup-validator", VALIDATOR, DTD_DIR + "HTMLspecial.ent", "5ce5c6ad01f0e8c861559e619491d39b8feb677d"),
+    "latin1_2000": ("w3c/markup-validator", VALIDATOR_IMPORT, DTD_DIR + "HTMLlat1.ent", "c6444860477c043b037294ac40566c753124e4d5"),
+    "symbol_2000": ("w3c/markup-validator", VALIDATOR_IMPORT, DTD_DIR + "HTMLsymbol.ent", "524bfe11bc4ff64229939c4f2ed7ee003848f2d1"),
+    "special_2000": ("w3c/markup-validator", VALIDATOR_IMPORT, DTD_DIR + "HTMLspecial.ent", "5ce5c6ad01f0e8c861559e619491d39b8feb677d"),
 }
 XML_MODULE = "ace/mode/xml_highlight_rules"
 HTML_MODULE = "ace/mode/html"
@@ -236,6 +240,9 @@ def run(archive, residual_path, output):
         names = entity_names(current)
         if names != entity_names(decoded["entities2014"]) or names != entity_names(decoded["entities2015"]):
             raise ValueError("HTML entity name order drift")
+        for key in ("latin1", "symbol", "special"):
+            if sources[key] != sources[key + "_2000"]:
+                raise ValueError("Historical DTD import byte mismatch: " + key)
         dtd_groups = {k: dtd_names(sources[k]) for k in ("latin1", "symbol", "special")}
         flat = [name for group in dtd_groups.values() for name in group]
         if len(flat) != len(set(flat)) or set(flat) != set(names):
@@ -315,6 +322,7 @@ def run(archive, residual_path, output):
                        "html_void_set_equals_2014_51": True, "html_void_order_equals_2014_51": voids == VOID_2014_51,
                        "html_entity_group_counts": {k: len(v) for k, v in dtd_groups.items()},
                        "html_entity_count": len(names), "html_entity_same_set_as_dtd": True,
+                       "validator_dtd_import_2000_byte_equal_to_2025": True,
                        "html_entity_order_unchanged_since_2014": True,
                        "html_entity_same_order_as_dtd": names == flat,
                        "common_attributes": len(common), "event_attributes": len(events),
@@ -324,7 +332,7 @@ def run(archive, residual_path, output):
                        "enumerations": len(values), "enumerated_values": sum(map(len, values)),
                        "limitations": [
                            "Dated W3C page facts manually observed, not immutable Git or full web document byte pins.",
-                           "DTD Git witnesses are validator copies of HTML4 sets; exact original Ace acquisition route not established.",
+                           "DTD Git witnesses are exact 2000 import and 2025 validator copies of HTML4 sets; exact original Ace acquisition route not established.",
                            "Identifier/set equality does not prove copied DTD expression, third-party license applicability or clearance.",
                            "XML regex comparison is BMP only, not a conforming XML validator test.",
                            "No complete source reconstruction, legal clearance, package identity or worker nested audit."

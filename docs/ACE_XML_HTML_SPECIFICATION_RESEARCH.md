@@ -226,3 +226,40 @@ Expected 66 embedded records (+2), 89 notices (+1), 63 SBOM
 components (unchanged), 472 retained Ace / 492 vendor resources,
 no new OSV identity. No runtime, manifest or lock change.
 Review-open, no blanket clearance; PR #36/#32 remain Draft/HOLD.
+
+## R5.7d.5e addendum — contemporaneous DTD publication witnesses
+
+The earlier 2025 validator source pin has now been traced back to
+[original validator import b16964a9](https://github.com/w3c/markup-validator/commit/b16964a98f53785ef9d19800f42f627aa0b1e303),
+2000-01-26 15:44:04 UTC. Commit message explicitly records copying
+from http://www.w3.org/TR/1999/REC-html401-19991224/.
+All three entity files were fetched from the exact 2000 commit:
+HTMLlat1.ent c6444860477c043b037294ac40566c753124e4d5,
+HTMLsymbol.ent 524bfe11bc4ff64229939c4f2ed7ee003848f2d1,
+HTMLspecial.ent 5ce5c6ad01f0e8c861559e619491d39b8feb677d.
+Each matches the corresponding 2025 Git blob exactly. This
+establishes a strong historical publication-to-validator chain
+before the 2014 Ace import, not a reconstruction of the unique
+Ace acquisition. Pin all three 2000 files in embedded evidence
+and research script; no additional notice or package identity.
+
+Actual implementation artifact inspection:
+HEAD 592d7e90acb4b90683f8e4f2604763b76a396c4e,
+research run 46918842459 SUCCESS, both new XML/HTML steps PASS.
+Downloaded artifact 15627480291, ZIP 274813 bytes SHA-256
+d1fcb65a33671e2069c3cfc18a18561fe181c189ba3ae9a333b8456b4a93554b,
+CRC clean, four members. xml-html-specification.json 8411 bytes,
+SHA-256 c7371d59c03b53063deb6ee0ab368b7afa1b52fc3033b3562f5fa87e48047ea9.
+Exact HEAD, status specification-payloads-compared-review-open.
+All 13 source pins and 33 XML highlighter, 25 HTML completion,
+25 HTML mode and one Nunjucks module copy verified in plain
+and delivered forms; exact ISO notice; 252/252 entity set,
+unchanged Ace entity order since 2014, 112/112/112 element
+counts, 226/232/233 pair counts, all 226 initial pairs retained,
+21 common attributes / 55 event attributes / 49 enums / 115 values;
+both BMP counts and differences verified. XML production
+comments absent in all 33 target plain and minified copies.
+No full local suite; current addendum CI pending. No new runtime
+changes; 66 review/library records, 89 notices expected,
+three additional historical source pins (21 total in the two
+new review records). No new OSV identity, no clearance.

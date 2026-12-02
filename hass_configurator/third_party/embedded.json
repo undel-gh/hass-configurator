@@ -6212,9 +6212,24 @@
           "git_blob": "c426bca98c0cb0ce93a2730d708bdd36ed4f34cf",
           "marker": "ace/mode/nunjucks",
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-nunjucks.js"
+        },
+        {
+          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
+        },
+        {
+          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
+        },
+        {
+          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
         }
       ],
-      "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md."
+      "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md. Follow-up: W3C validator original 2000-01-26 import b16964a9 explicitly identifies the dated HTML4.01 publication as its source; all three .ent files have identical Git blobs to pinned 2025 witnesses, verified by fetching exact historical files. This strengthens W3C publication lineage, not the unique original Ace input. Research artifact 15627480291 from implementation HEAD 592d7e90 inspected, all payload comparisons PASS; follow-up exact-HEAD CI pending."
     }
   ],
   "font_provenance": {
