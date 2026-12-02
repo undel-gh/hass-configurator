@@ -49,3 +49,118 @@ Earlier 2012 XQLint parser includes named update and FT productions; July retain
 ## Disposition
 
 Prefer retain both original modes while evaluating new evidence; previous both-mode exclusion is fallback, not authorized. Zorba scoped notice added, W3C attribution provisional, Candillon own rights confirmed, REx output grant separate. eXide permission and final W3C notice review remain open; GraphQLSchema separate. Source/NOTICE/test increment only, no vendor/profile/lock/runtime change or additional outreach. Prior R5.5c exact HEAD all three CI workflows 7/7 SUCCESS; Python 224 tests in 13.282s (job 141793475099); prior ZIP inspection not performed in this increment. New CI, artifacts and Round 11 pending. No license clearance, risk acceptance, merge, issue closure, P1/AT-12, public release or real HAOS signoff.
+
+## R5.7b — document-specific attribution integration (2026-12-02)
+
+### Zorba exact notice reconciliation
+
+Rechecked pinned 860e0a58 scanner.l, LICENSE.txt, NOTICE.txt and NOTICE.xml.
+Shipped LICENSE content and Git blob d645695673349e3947e8e5ae42332d0ac3164cd7
+equal upstream; scanner header (606 characters, local blob
+9ba73c52228ed477eba0430c25717c5444c6811b) and master notice (388 characters,
+local blob 0131cef7fa7dd2341db7448fc42e4a39b337511d) are exact substrings
+of respective pinned source files (82d0d96d / 50cb1e89). Comparison
+performed on connector-returned text plus Git blob metadata; SHA-256
+whole/excerpt pins unchanged and prior exact-HEAD CI verified all 77
+notices. NOTICE.xml master license retains both FLWOR and ETH Zurich
+credits. Its foreign-files entry for src/compiler/parser/FlexLexer.h
+is separate from the mapped grammar rules; no scanner.l/parser.y or
+directory-wide src/compiler/parser entry identified in inspected XML.
+No inference of use of FlexLexer or other Zorba dependencies. Re-read
+scanner lines 121–124 and 156–171 and July JSONiq EBNF: same four
+bounded correspondences recorded above; no new semantic or byte-level
+Flex-to-EBNF equivalence claim. NOTICE now explicitly describes all four
+adaptations and downstream generation/minification. Existing three notices
+and Apache-2.0 partial record remain; no new engine/package/version,
+PURL, vulnerability query or original-source revision assertion.
+
+### Five W3C documents verified individually
+
+On 2026-12-02 opened each dated official W3C publication and its
+document-use link. All five are publicly available and have the
+original copyright line for their publication year; all document-use
+links lead to the 2023 Document License. Verified these exact
+title/status/date/URI and Appendix A witnesses:
+
+| Document | Publication status / date | Original copyright year | Grammar section |
+| --- | --- | ---: | --- |
+| [XQuery 3.0: An XML Query Language](https://www.w3.org/TR/2011/WD-xquery-30-20111213/) | W3C Working Draft, 2011-12-13 | 2011 | A XQuery 3.0 Grammar |
+| [XQuery Update Facility 1.0](https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/) | W3C Recommendation, 2011-03-17 | 2011 | A EBNF for XQuery 1.0 Grammar with Update extensions |
+| [XQuery Update Facility 3.0](https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/) | W3C First Public Working Draft, 2011-12-13 | 2011 | A EBNF for XQuery 3.0 Grammar with Update extensions |
+| [XQuery and XPath Full Text 1.0](https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/) | W3C Recommendation, 2011-03-17 | 2011 | A EBNF for XQuery 1.0 Grammar with Full Text extensions |
+| [XQuery Scripting Extension 1.0](https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/) | W3C Working Draft, 2010-04-08 | 2010 | A EBNF for XQuery 1.0 Grammar with Scripting Extensions |
+
+Each original notice identifies W3C (MIT, ERCIM, Keio) and the existing
+copyright notice is preserved in shipped NOTICE.md. Update 3.0 explicitly
+states no substantive differences from Update 1.0 at the First Public
+Working Draft's publication. Full Text also has an XPath grammar in
+Appendix B; no separate XPath payload is inferred. Scripting WD is
+not the later 2014 Note. The later 2013/2014 candidates remain chronological
+witnesses in the earlier research, not asserted original inputs.
+
+Reconfirmed the [2015 Document License](https://www.w3.org/copyright/document-license-2015/) and
+[2015-02-05 announcement](https://www.w3.org/news/2015/w3c-updates-general-document-license/) explicitly covering existing
+publications; [2023 successor](https://www.w3.org/copyright/document-license-2023/) changes holder identification
+but preserves implementation-related derivative permission. 2015 election
+retained for present redistribution. The scope includes implementation
+material in software/supporting materials/documentation, not publication
+of altered specifications. Document-copy notice identifies URI, existing
+copyright, status; implementation-derivative notice additionally specifies
+title and URI with 2015 holder list. Shipped NOTICE now carries each
+complete required derivative formula with placeholders filled, and each
+original copyright/status/date, not one generic group statement. Do not
+substitute W3C-20150513 (Software and Document License) or infer that
+normative EBNF is a clearly marked Code Component.
+
+Author-confirmed families remain the principal provenance evidence.
+Reopened 2012 parser d189eeeb and 2014 tokenizer EBNFs d6514598 / eff1da00:
+historical parser contains InsertExpr, DeleteExpr, ReplaceExpr, RenameExpr,
+TransformExpr, FTContainsExpr, FTSelection, FTScoreVar, ApplyStatement,
+AssignStatement, WhileStatement, ExitStatement and BlockExpr. The two
+retained tokenizer grammars include shared lexical productions and
+update/scripting/full-text keyword leads (copy, insert, delete, modify,
+rename, replace, exit, while, score). These findings corroborate family
+scope, not exact historical document use or a shipped full parser.
+Existing CC BY-SA JSONiq historical comparison remains separate.
+
+New ace-w3c-grammar-lineage-review is kind review, status partial,
+license/version/ecosystem null, both mode tokenizer module markers,
+five pinned XQLint/Ace evidence records. The Git evidence is not a
+W3C document byte pin; public W3C witnesses are dated web observations.
+No arbitrary web URL allowed in Git pin validation. The required complete
+per-document notices are embedded in already shipped NOTICE.md, no new
+license file or library SBOM entry. Full license text is linked at its
+authoritative dated URL; raw HTML retrieval to local environment failed
+(DNS resolution / direct download unavailable), so no standalone full
+offline license-text copy or raw-byte digest is claimed. This is a
+remaining evidence/packaging improvement, not omission of the mandatory
+implementation-derivative notices. Independent reviewers should capture
+the full official license and exact document witnesses if needed, review
+the conservative edition selection, and assess if any more specific
+input identification or additional notice is required. No fabricated
+SPDX identifier, full-mode license classification, legal clearance,
+or new author outreach.
+
+### Exact prior HEAD and checks
+
+R5.7a HEAD `11fee8fca0c7852180264384ce3a3e34df95e544`: all three workflows SUCCESS, 7/7 jobs:
+[offline](https://github.com/undel-gh/hass-configurator/actions/runs/46856871068),
+[rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46856871235),
+[native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46856871622).
+Routing/inventory job 143375584723 log: 255 Python tests in 15.787s, OK,
+including Slate and XQLint/REx regression tests. Downloaded exact-HEAD
+supply-chain-source artifact 15590693684, SHA-256
+a085f49b56ea2d742b531df0f78757655f932d366d960b84bc82e0d5172af260
+matches GitHub metadata, ZIP CRC clean. Parsed embedded-upstream-evidence:
+54 records, 77 notices, 4 literal/48 transformed relations; parsed
+source.cdx.json: 60 components, scoped XQLint/REx/Zorba Apache-2.0
+and Slate MIT, no versions/PURLs for those records, no eXide BOM entry.
+This supersedes prior HTTP 429 as a successful later exact-HEAD gate;
+not a rerun of the older Slate HEAD. Other four artifacts not inspected
+here. New expected 55 records / 77 notices / 60 BOM, one review record,
+no new notice resource or package. Added regression test checks all five
+exact document-specific notice blocks, scope and non-package record;
+expanded Zorba checks. No runtime, lock, profile, source-relation or
+release disposition change. New HEAD CI and independent cumulative
+Round 15 pending. R5.7b attribution-integrated-review-pending; eXide
+gate open, both modes retained-review-open, PR #36/#32 Draft/HOLD.

@@ -227,39 +227,65 @@ scanner header and master NOTICE excerpt (including FLWOR Foundation and
 ETH Zurich) are retained under third_party/licenses/embedded/zorba-*.txt.
 This is source-specific partial attribution to lexical material in
 mode-jsoniq.js, not inclusion of the Zorba engine or its full dependencies.
+R5.7b rechecked all three notices against the pinned source. JSONChar,
+JSONCharRef, JSONPredefinedCharRef and QuotString were adapted from the
+Zorba JSONiq scanner grammar into XQLint EBNF and generated/minified in
+Ace. The precise historical input revision remains unconfirmed. This
+attribution excludes the unrelated FlexLexer.h notice entry; no claim
+that other Zorba components or third-party files are shipped.
 
-W3C grammar source-family attribution (review-open; exact historical source
-revisions not established): Candillon identifies XQuery 3.0, Update Facility,
-Full Text and Scripting Extension as grammar input families. W3C made prior
-publications available under the 2015 Document License on 2015-02-05:
-https://www.w3.org/news/2015/w3c-updates-general-document-license/
+W3C document-specific attribution (R5.7b; review-open): William Candillon
+identifies the XQuery 3.0, Update Facility, Full Text and Scripting
+Extension grammar families as inputs (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671).
+W3C made prior publications available under the 2015 Document License
+on 2015-02-05: https://www.w3.org/news/2015/w3c-updates-general-document-license/
 License: https://www.w3.org/copyright/document-license-2015/
-The 2023 successor https://www.w3.org/copyright/document-license-2023/
-retains the software-implementation permission. The following dated
-documents are attribution witnesses, not asserted exact input revisions.
+Current document-use links resolve to the 2023 successor
+https://www.w3.org/copyright/document-license-2023/, which retains the implementation permission.
+The 2015 implementation-derivative permission is used here, not a license
+to publish modified technical specifications or an Apache-2.0 grant.
+The following notices are supplied conservatively for dated source-family
+witnesses; exact historical source editions are not established.
+They refer to material adapted into XQLint and then generated, bundled and
+minified in the retained Ace XQuery/JSONiq modes, not a complete parser or
+a normative specification. Original copyright and publication status are
+retained separately for each document, together with the complete required
+2015 derivative notice (title and URI filled in).
 
-Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document
-includes material copied from or derived from the W3C XQuery grammar
-specification families listed below (as adapted in XQLint, then generated
-and minified in Ace XQuery/JSONiq modes):
-
-- XQuery 3.0: An XML Query Language, Working Draft 2011-12-13,
+- **XQuery 3.0: An XML Query Language** — W3C Working Draft, 2011-12-13.
   https://www.w3.org/TR/2011/WD-xquery-30-20111213/
-- XQuery Update Facility 1.0, Recommendation 2011-03-17,
-  https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/
-- XQuery Update Facility 3.0, Working Draft 2011-12-13,
-  https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/
-- XQuery and XPath Full Text 1.0, Recommendation 2011-03-17,
-  https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/
-- XQuery Scripting Extension 1.0, Working Draft 2010-04-08,
-  https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/
+  Original copyright: Copyright © 2011 W3C® (MIT, ERCIM, Keio), All Rights Reserved. W3C liability, trademark and document use rules apply.
+  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from XQuery 3.0: An XML Query Language (https://www.w3.org/TR/2011/WD-xquery-30-20111213/).
 
-Original copyright © 2010 or 2011 W3C® (MIT, ERCIM, Keio), All Rights
-Reserved, as specified by the dated documents above. This is a software
-implementation, not a normative or modified W3C specification. W3C
-attribution is provisional and human-readable; exact source revision and
-final notice review remain open, and the W3C material is not assigned
-Apache-2.0 by this statement. See docs/ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md.
+- **XQuery Update Facility 1.0** — W3C Recommendation, 2011-03-17.
+  https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/
+  Original copyright: Copyright © 2011 W3C® (MIT, ERCIM, Keio), All Rights Reserved. W3C liability, trademark and document use rules apply.
+  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from XQuery Update Facility 1.0 (https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/).
+
+- **XQuery Update Facility 3.0** — W3C First Public Working Draft, 2011-12-13.
+  https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/
+  Original copyright: Copyright © 2011 W3C® (MIT, ERCIM, Keio), All Rights Reserved. W3C liability, trademark and document use rules apply.
+  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from XQuery Update Facility 3.0 (https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/).
+
+- **XQuery and XPath Full Text 1.0** — W3C Recommendation, 2011-03-17.
+  https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/
+  Original copyright: Copyright © 2011 W3C® (MIT, ERCIM, Keio), All Rights Reserved. W3C liability, trademark and document use rules apply.
+  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from XQuery and XPath Full Text 1.0 (https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/).
+
+- **XQuery Scripting Extension 1.0** — W3C Working Draft, 2010-04-08.
+  https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/
+  Original copyright: Copyright © 2010 W3C® (MIT, ERCIM, Keio), All Rights Reserved. W3C liability, trademark and document use rules apply.
+  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from XQuery Scripting Extension 1.0 (https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/).
+
+No claim of conformance, endorsement or complete historical grammar
+identity. W3C copyrights and applicable disclaimer/trademark conditions
+remain as stated in the linked license. The complete authoritative license
+is available at the dated URI above; this NOTICE carries the full
+implementation-derivative notice for each document, not a byte-pinned
+offline reproduction of the license page. See
+docs/ACE_ZORBA_W3C_GRAMMAR_ATTRIBUTION.md and embedded record
+ace-w3c-grammar-lineage-review. Independent attribution and exact-source
+review remain open; no W3C package or whole-mode license assignment.
 
 
 R5.6d.1: Kuroir is excluded from the curated runtime by maintainer decision

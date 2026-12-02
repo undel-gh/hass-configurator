@@ -140,10 +140,72 @@ class SupplyChainTests(unittest.TestCase):
                       read_file(PACKAGE, master))
         self.assertIn(b"Group of the ETH Zurich, Switzerland.",
                       read_file(PACKAGE, master))
+        self.assertEqual([inv["embedded"]["notices"][path]["source_blob"]
+                          for path in (license_path, header, master)], [
+            "d645695673349e3947e8e5ae42332d0ac3164cd7",
+            "82d0d96d6b8d55d593d1a4048b670a424664805e",
+            "50cb1e898b46ac3dde498945bfdeb8fe3b27c669"])
+        self.assertFalse(any(q["package"]["name"] == record["name"]
+                             for q in scan_queries(inv, [])))
+        shipped_notice = read_file(PACKAGE, "third_party/NOTICE.md")
+        self.assertIn(b"JSONPredefinedCharRef and QuotString were adapted", shipped_notice)
+        self.assertIn(b"unrelated FlexLexer.h notice entry", shipped_notice)
         component = next(c for c in sbom(inv, vendor)["components"]
                          if c["bom-ref"] == "embedded:ace-zorba-jsoniq-grammar-material")
         self.assertNotIn("version", component)
         self.assertNotIn("purl", component)
+
+
+    def test_w3c_document_specific_attribution(self):
+        inv, vendor = source_inventory()
+        cid = "ace-w3c-grammar-lineage-review"
+        record = next(c for c in inv["embedded"]["components"] if c["id"] == cid)
+        self.assertEqual((record["parent"], record["kind"], record["status"],
+                          record["license"], record["version"], record["ecosystem"]),
+                         ("ace", "review", "partial", None, None, None))
+        self.assertEqual(record["notices"], [])
+        self.assertEqual(record["locations"], [
+            {"file": "vendor/ace/mode-xquery.js",
+             "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js"},
+            {"file": "vendor/ace/mode-jsoniq.js",
+             "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js"}])
+        self.assertEqual(len(record["evidence"]), 5)
+        self.assertNotIn("embedded:" + cid,
+                         {c["bom-ref"] for c in sbom(inv, vendor)["components"]})
+        self.assertFalse(any(q["package"]["name"] == record["name"]
+                             for q in scan_queries(inv, [])))
+        notice = read_file(PACKAGE, "third_party/NOTICE.md").decode("utf-8")
+        block = notice.split("W3C document-specific attribution (R5.7b; review-open):", 1)[1]
+        block = block.split("R5.6d.1:", 1)[0]
+        self.assertIn("https://www.w3.org/copyright/document-license-2015/", block)
+        self.assertIn("https://www.w3.org/news/2015/w3c-updates-general-document-license/", block)
+        self.assertIn("https://www.w3.org/copyright/document-license-2023/", block)
+        self.assertIn("exact historical source editions are not established", block)
+        rows = (
+            ("XQuery 3.0: An XML Query Language", "W3C Working Draft", "2011-12-13",
+             "https://www.w3.org/TR/2011/WD-xquery-30-20111213/", "2011"),
+            ("XQuery Update Facility 1.0", "W3C Recommendation", "2011-03-17",
+             "https://www.w3.org/TR/2011/REC-xquery-update-10-20110317/", "2011"),
+            ("XQuery Update Facility 3.0", "W3C First Public Working Draft", "2011-12-13",
+             "https://www.w3.org/TR/2011/WD-xquery-update-30-20111213/", "2011"),
+            ("XQuery and XPath Full Text 1.0", "W3C Recommendation", "2011-03-17",
+             "https://www.w3.org/TR/2011/REC-xpath-full-text-10-20110317/", "2011"),
+            ("XQuery Scripting Extension 1.0", "W3C Working Draft", "2010-04-08",
+             "https://www.w3.org/TR/2010/WD-xquery-sx-10-20100408/", "2010"),
+        )
+        self.assertEqual(block.count("Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang)."), len(rows))
+        for title, status, date, uri, year in rows:
+            with self.subTest(document=uri):
+                expected = (
+                    f"- **{title}** — {status}, {date}.\n"
+                    f"  {uri}\n"
+                    f"  Original copyright: Copyright © {year} W3C® "
+                    "(MIT, ERCIM, Keio), All Rights Reserved. "
+                    "W3C liability, trademark and document use rules apply.\n"
+                    "  Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). "
+                    "This software or document includes material copied from or derived from "
+                    f"{title} ({uri}).")
+                self.assertEqual(block.count(expected), 1)
 
     def test_source_inventory_and_bom(self):
         inv, vendor = source_inventory()

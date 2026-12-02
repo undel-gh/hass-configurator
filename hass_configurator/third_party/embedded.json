@@ -470,7 +470,7 @@
         }
       ],
       "name": "XQLint lexer source and grammar material (Ace modes)",
-      "note": "Two retained lexer modes contain generated XQLint tokenizer code, not the removed xquery worker. Source relationships verify exact tokenizer bytes from XQLint 0.1.5 source commit; no full npm package identity asserted. Both exact 2014 REx v5.30 generator copyright/command headers now shipped as separate notices; modern REx Apache-2.0 license at 52f3bcc3 is a source reference only, not proof of 2014 output rights. XQLint source is Apache-2.0; grammar provenance remains open. All three XQLint modules per lexer have exact source relations (tokenizer and shared lexer literal; language wrapper two require renames). Browser-pack loader separately mapped with MIT notice and bounded standalone adaptation; exact package version remains unspecified. No risk acceptance. Historical 2013 BSD notice matches shipped Ace LICENSE after comment/whitespace normalization; REx author Gunther Rademacher confirms historical v5.30 output redistribution including modified/minified versions and Apache-2.0 for the two specific generated files, with no additional requirements (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132, checked 2026-11-27). Historical notices retained; no assertion about grammar ancestry. Full grammar ancestry remains open. R5.4a: 2013 BSD-era full tokenizer grammar bodies match the March 2014 reintroduction (XQuery also matches July); JSONiq March 23 string-rule delta reproduced exactly. Earlier parser/rule ancestry remains open. See docs/ACE_XQLINT_GRAMMAR_RESEARCH.md. R5.7a supersedes the earlier combined scope: William Candillon explicitly confirms use/modification/redistribution of his own grammar material and tokenizer code under Apache-2.0, including generated/minified forms (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671, rechecked 2026-12-02). He names W3C and Zorba inputs and knows of no further obligations; this is not a third-party grant. XQLint root Apache-2.0 LICENSE at exact source commit retained; tree has no separate NOTICE file. Original Ajax.org BSD historical header remains covered by vendor/licenses/ace.txt. Retained common lexer, two language wrappers and generated tokenizer source relationships rechecked (four literal inclusions, two exact require-to-_dereq_ renames); upstream Ace bundling/minification, no local runtime modifications. REx-generated portions now separately attributed under ace-rex-generated-tokenizers, with the three existing REx notices transferred, not removed; browser-pack/Zorba/eXide records unchanged. Scope covers XQLint material only, not the full generated tokenizers or modes. Historical 0.1.5 source metadata is not a full installed package version. Attribution integrated-review-pending, W3C/Zorba/eXide and independent review remain open.",
+      "note": "Two retained lexer modes contain generated XQLint tokenizer code, not the removed xquery worker. Source relationships verify exact tokenizer bytes from XQLint 0.1.5 source commit; no full npm package identity asserted. Both exact 2014 REx v5.30 generator copyright/command headers now shipped as separate notices; modern REx Apache-2.0 license at 52f3bcc3 is a source reference only, not proof of 2014 output rights. XQLint source is Apache-2.0; grammar provenance remains open. All three XQLint modules per lexer have exact source relations (tokenizer and shared lexer literal; language wrapper two require renames). Browser-pack loader separately mapped with MIT notice and bounded standalone adaptation; exact package version remains unspecified. No risk acceptance. Historical 2013 BSD notice matches shipped Ace LICENSE after comment/whitespace normalization; REx author Gunther Rademacher confirms historical v5.30 output redistribution including modified/minified versions and Apache-2.0 for the two specific generated files, with no additional requirements (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132, checked 2026-11-27). Historical notices retained; no assertion about grammar ancestry. Full grammar ancestry remains open. R5.4a: 2013 BSD-era full tokenizer grammar bodies match the March 2014 reintroduction (XQuery also matches July); JSONiq March 23 string-rule delta reproduced exactly. Earlier parser/rule ancestry remains open. See docs/ACE_XQLINT_GRAMMAR_RESEARCH.md. R5.7a supersedes the earlier combined scope: William Candillon explicitly confirms use/modification/redistribution of his own grammar material and tokenizer code under Apache-2.0, including generated/minified forms (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671, rechecked 2026-12-02). He names W3C and Zorba inputs and knows of no further obligations; this is not a third-party grant. XQLint root Apache-2.0 LICENSE at exact source commit retained; tree has no separate NOTICE file. Original Ajax.org BSD historical header remains covered by vendor/licenses/ace.txt. Retained common lexer, two language wrappers and generated tokenizer source relationships rechecked (four literal inclusions, two exact require-to-_dereq_ renames); upstream Ace bundling/minification, no local runtime modifications. REx-generated portions now separately attributed under ace-rex-generated-tokenizers, with the three existing REx notices transferred, not removed; browser-pack/Zorba/eXide records unchanged. Scope covers XQLint material only, not the full generated tokenizers or modes. Historical 0.1.5 source metadata is not a full installed package version. Attribution integrated-review-pending, W3C/Zorba/eXide and independent review remain open. R5.7b: W3C source-family review tracked separately in ace-w3c-grammar-lineage-review; document-specific implementation notices in shipped NOTICE.md, no Apache-2.0 assignment to W3C input material.",
       "notices": [
         "third_party/licenses/embedded/xqlint-reference.txt"
       ],
@@ -4534,7 +4534,7 @@
         }
       ],
       "name": "Zorba JSONiq-derived lexical grammar material in XQLint",
-      "note": "Candillon explicitly identifies Zorba as the source of JSONiq additions and four March 2014 lexical rule adaptations (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671). Pinned 2014-03-20 scanner.l corroborates character exclusion, four hex digits, same ordered nine escapes including apostrophe, and corresponding quoted string alternatives. Flex-to-EBNF comparison is documentary, not an exact source relation or semantic equivalence; precise original revision and earlier parser input remain open. Include original Apache-2.0 license, exact scanner copyright header and master NOTICE excerpt; no full Zorba package/runtime/version/PURL/OSV identity. Unrelated third-party NOTICE entries are not asserted shipped. Independent review and W3C/eXide rights disposition pending.",
+      "note": "Candillon explicitly identifies Zorba as the source of JSONiq additions and four March 2014 lexical rule adaptations (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671). Pinned 2014-03-20 scanner.l corroborates character exclusion, four hex digits, same ordered nine escapes including apostrophe, and corresponding quoted string alternatives. Flex-to-EBNF comparison is documentary, not an exact source relation or semantic equivalence; precise original revision and earlier parser input remain open. Include original Apache-2.0 license, exact scanner copyright header and master NOTICE excerpt; no full Zorba package/runtime/version/PURL/OSV identity. Unrelated third-party NOTICE entries are not asserted shipped. Independent review and W3C/eXide rights disposition pending. R5.7b: rechecked full upstream LICENSE equality, exact scanner header/master NOTICE excerpts, and NOTICE.xml foreign-files scope (separate FlexLexer.h entry, none specific to scanner.l/parser.y). Four lexical correspondences reconfirmed from exact scanner and current EBNF text; document adaptation in shipped NOTICE. Existing three notices sufficient for the presently identified lexical source family, pending exact-input and independent review; no full engine identity or clearance. Attribution integrated-review-pending.",
       "notices": [
         "third_party/licenses/embedded/zorba-jsoniq-apache-2.0.txt",
         "third_party/licenses/embedded/zorba-jsoniq-scanner-header.txt",
@@ -4865,6 +4865,55 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "d189eeeb83972c985d18c64791a5fbec520fce95",
+          "marker": "FTContainsExpr",
+          "url": "https://github.com/wcandillon/xqlint/blob/900d74d9fda1c2758af045ae6e970af969a43ae4/lib/XQueryParser.ebnf"
+        },
+        {
+          "git_blob": "d6514598ccf8d385e6baf70319745410630a5c79",
+          "marker": "exports.XQueryTokenizer",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/XQueryTokenizer.ebnf"
+        },
+        {
+          "git_blob": "4d2b8f6870eab5e565d059a78c3758b97124f5c2",
+          "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xquery.js"
+        },
+        {
+          "git_blob": "eff1da00eda14040b50cb2891ea2bcd0f9ba4385",
+          "marker": "exports.JSONiqTokenizer",
+          "url": "https://github.com/wcandillon/xqlint/blob/1778846ed8e707780d791fd3ffb41feccdf9de04/lib/lexers/JSONiqTokenizer.ebnf"
+        },
+        {
+          "git_blob": "afb8381588080c01ba4566cbaf7427075447bed8",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-jsoniq.js"
+        }
+      ],
+      "id": "ace-w3c-grammar-lineage-review",
+      "kind": "review",
+      "license": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-xquery.js",
+          "marker": "/node_modules/xqlint/lib/lexers/XQueryTokenizer.js"
+        },
+        {
+          "file": "vendor/ace/mode-jsoniq.js",
+          "marker": "/node_modules/xqlint/lib/lexers/JSONiqTokenizer.js"
+        }
+      ],
+      "name": "W3C grammar source-family and document-specific attribution review",
+      "note": "R5.7b: Candillon identifies W3C XQuery 3.0, Update Facility, Full Text and Scripting Extension inputs (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671). Five dated W3C document witnesses have individually verified title, publication status/date, original copyright and Appendix A grammar, and a per-document implementation-derivative notice in shipped third_party/NOTICE.md. Use W3C Document License 2015 (https://www.w3.org/copyright/document-license-2015/), expressly extended to existing publications on 2015-02-05 (https://www.w3.org/news/2015/w3c-updates-general-document-license/); each dated document's document-use link now resolves to the 2023 successor (https://www.w3.org/copyright/document-license-2023/). Exact historical input editions and retained expression mapping remain unresolved. Public W3C web sources are dated observations, not immutable Git blobs; Git pins here establish only the XQLint historical parser, retained tokenizer inputs and actual mode module markers. The earlier full parser is evidence, not a shipped payload. Required per-document notices are included inline in NOTICE, not separate Git-pinned license files; full authoritative license text is linked, not represented as a locally byte-verified copy. No new package, SPDX license expression, PURL or OSV identity. Do not equate the general document license with W3C Software License or W3C-20150513. Attribution integrated-review-pending; exact-source/independent review and eXide gate remain open.",
+      "notices": [],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -4911,7 +4960,8 @@
     "Vala original Redcar Bundles TextMate license preserved as a separate whole-file notice alongside later Butcher MIT notice. Historical source pins and reconstructed snippet tree identities cover the 14 inherited files, 17 additions, class/printf changes and 2011 filename-only rename; existing 31-dictionary comparison remains. Partial attribution only; independent review, mode/grammar rights and final clearance remain open.",
     "R5.4a: historical XQLint EBNF body continuity and JSONiq string delta pinned; earlier grammar sources and eXide-origin editing methods in retained XQuery/JSONiq modes remain review-open. CLA receipt is not evidence of original rightsholder grant. No runtime or scope change.",
     "R5.6e.4b: original Slate material retained in Cobalt receives scoped MIT attribution per Miner private 2026-12-02 grant; existing SPDX MIT template reused with explicit holder-specific NOTICE. No historical grant inference, new package/version or clearance for full Cobalt. Accumulated independent evidence and attribution review pending.",
-    "R5.7a: XQLint author's own Apache-2.0 permission and REx author's historical output grant separately mapped to retained mode fragments. Existing four XQLint/REx notices redistributed between two scoped attribution records, not removed; no additional package identity/version/PURL/OSV query, no new notice file, no runtime changes. W3C/Zorba input rights and eXide remain separate review gates; independent cumulative review pending."
+    "R5.7a: XQLint author's own Apache-2.0 permission and REx author's historical output grant separately mapped to retained mode fragments. Existing four XQLint/REx notices redistributed between two scoped attribution records, not removed; no additional package identity/version/PURL/OSV query, no new notice file, no runtime changes. W3C/Zorba input rights and eXide remain separate review gates; independent cumulative review pending.",
+    "R5.7b: Zorba three existing notices revalidated against exact upstream source; five W3C historical document witnesses individually attributed in shipped NOTICE under 2015 implementation-derivative permission. W3C review-only record has pinned XQLint/Ace lineage, not exact original W3C input bytes or a software package. No new embedded notice file, version/PURL/OSV identity or SBOM component. Full official W3C license linked; standalone offline byte-pinned copy and precise historical inputs unresolved, independent review and eXide gate remain open."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
