@@ -207,6 +207,30 @@ class SupplyChainTests(unittest.TestCase):
                     f"{title} ({uri}).")
                 self.assertEqual(block.count(expected), 1)
 
+    def test_indent_finder_scoped_reference(self):
+        inv, vendor = source_inventory()
+        record = next(c for c in inv["embedded"]["components"]
+                      if c["id"] == "ace-indent-finder-lineage-review")
+        self.assertEqual((record["kind"], record["status"], record["license"],
+                          record["version"], record["ecosystem"]),
+                         ("review", "partial", None, None, None))
+        self.assertEqual(record["locations"],
+                         [{"file": "vendor/ace/ext-whitespace.js", "marker": "$detectIndentation"}])
+        self.assertEqual(len(record["evidence"]), 11)
+        self.assertEqual(record["notices"],
+                         ["third_party/licenses/embedded/indent-finder-bsd-reference.txt"])
+        raw = read_file(PACKAGE, record["notices"][0])
+        self.assertEqual(git_blob_sha1(raw), "0343095b2492f59091f2d645c0f02a98b242be61")
+        self.assertIn(b"Copyright 2002 Philippe Fremy", raw)
+        self.assertIn(b"FREEBSD\nPROJECT OR CONTRIBUTORS", raw)
+        self.assertIn(b"POSSIBILITY OF SUCH DAMAGE.", raw)
+        self.assertEqual(git_blob_sha1(read_file(PACKAGE, "vendor/ace/ext-whitespace.js")),
+                         "c68c6f9d99254df85418501a53380a239775e585")
+        self.assertFalse(any(q["package"]["name"] == record["name"] for q in scan_queries(inv, [])))
+        bom = sbom(inv, vendor)
+        self.assertFalse(any(c["name"] == record["name"] for c in bom["components"]))
+        self.assertIn(b"Philippe Fremy", read_file(PACKAGE, "third_party/NOTICE.md"))
+
     def test_rstudio_scoped_bsd_attribution(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

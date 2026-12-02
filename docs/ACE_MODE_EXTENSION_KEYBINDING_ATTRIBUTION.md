@@ -164,3 +164,13 @@ preserved in NOTICE, new scoped source-derived BSD record (no npm identity).
 Eight bounded header relations and regression tests; four runtime
 containers mapped from actual residual artifact. No runtime/profile or
 new notice file. CI and independent review pending.
+
+## R5.7d.5b — Indent Finder provenance and attribution
+
+[Historical and algorithm assessment](ACE_INDENT_FINDER_RESEARCH.md).
+Explicit original Ace credit, author archive, 2002 release mirror and
+2010/2013 source history; complete matching two-condition BSD text
+preserved as review reference. Algorithm-level relation supported;
+no exact copied version or Python runtime component established. New
+partial review-only record, no PURL/OSV identity, no runtime changes.
+CI and independent review pending.

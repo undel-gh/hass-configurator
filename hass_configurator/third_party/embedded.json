@@ -5356,6 +5356,83 @@
         }
       ],
       "note": "R5.7d.5a: Eight RStudio mode/rules files imported via Ace PR #1117 (corporate CLA stated by jjallaire); all original headers AGPLv3. Explicit submission-specific BSD permission reported in PR #1622 comment 25126340; direct jjallaire comment 33615974 confirms four missed highlight-rule files. Relicensing commits 18ae7215 and b4418d2f cover all eight, but truncate the same disclaimer. Full historical Ace root BSD text equals existing vendor/licenses/ace.txt (Git blob 4760be2a); NOTICE preserves RStudio 2009-11 and original-source witness 2009-12 plus Ajax.org attribution. Eight bounded header-prefix relationships verify exact normalized terms and missing suffix against the full root LICENSE, not a recreated upstream file. RStudio source snapshot e5745713 supports all eight lineages, not exact original copy revision. Native residual census identifies these modules in four delivered containers only (within 233 inspected mode/extension/keybinding assets). Scoped source-derived BSD contribution, not RStudio product or npm package; no version/PURL/OSV identity. Independent review, current exact source revision and other nested code gates remain open."
+    },
+    {
+      "id": "ace-indent-finder-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "Indent Finder algorithm reference in Ace whitespace extension",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/ext-whitespace.js",
+          "marker": "$detectIndentation"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/indent-finder-bsd-reference.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "34dfeca0510dcacf0b98e03e79b0c21e49541d1a",
+          "marker": "Indent Finder is released under the BSD license.",
+          "url": "https://github.com/bluebird75/whoiam/blob/46529e6543c03ab466abc0826451e46f43a43079/archives/Indent_Finder.md"
+        },
+        {
+          "git_blob": "00bdac442b2c5c9074a66c85564a7f3920ed4d8c",
+          "marker": "Copyright 2002 Philippe Fremy",
+          "url": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/indent_finder.py"
+        },
+        {
+          "git_blob": "0343095b2492f59091f2d645c0f02a98b242be61",
+          "marker": "Copyright 2002 Philippe Fremy",
+          "url": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/doc/LICENSE.txt"
+        },
+        {
+          "git_blob": "dfb23a2e7033934a3b32253ccc03ca23eab34250",
+          "marker": "Copyright 2002 Philippe Fremy",
+          "url": "https://github.com/myint/indent-finder/blob/72ff37fd3d31f0de2d4220818ad27ef062fc4bde/LICENSE.txt"
+        },
+        {
+          "git_blob": "6b8e7526b7867560a30f3c62116744311c11be73",
+          "marker": "Copyright 2002-2008 Philippe Fremy",
+          "url": "https://github.com/myint/indent-finder/blob/72ff37fd3d31f0de2d4220818ad27ef062fc4bde/indent_finder.py"
+        },
+        {
+          "git_blob": "eda0fc9f14950c0d183a9b9d65b446f3d6e9efb0",
+          "marker": "Copyright 2002 Philippe Fremy",
+          "url": "https://github.com/myint/indent-finder/blob/da8b53d9f23070a13ef7249cff3bbd69b7087f03/LICENSE.txt"
+        },
+        {
+          "git_blob": "e161717f62f5086c641068721e3355c5b1088a41",
+          "marker": "Copyright 2002-2008 Philippe Fremy",
+          "url": "https://github.com/myint/indent-finder/blob/da8b53d9f23070a13ef7249cff3bbd69b7087f03/indent_finder.py"
+        },
+        {
+          "git_blob": "a6f316cff7bd612c438d4f09430e13c923b1f12a",
+          "marker": "based on http://www.freehackers.org/Indent_Finder",
+          "url": "https://github.com/ajaxorg/ace/blob/84b130acdb589cc497230ed56ed1a312090c6fb0/lib/ace/ext/whitespace.js"
+        },
+        {
+          "git_blob": "a0b08dbaac76c3afbc5a9b39ae91cba1296dee88",
+          "marker": "based on http://www.freehackers.org/Indent_Finder",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/ext/whitespace.js"
+        },
+        {
+          "git_blob": "e04dc56238cd6b69cd1594a90f544f851c7ef41c",
+          "marker": "exports.$detectIndentation",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/ext-whitespace.js"
+        },
+        {
+          "git_blob": "c68c6f9d99254df85418501a53380a239775e585",
+          "marker": "$detectIndentation",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/ext-whitespace.js"
+        }
+      ],
+      "note": "R5.7d.5b: Explicit Indent Finder algorithm credit in first March 2013 Ace source and current source. Author archive names Philippe Fremy, BSD and versions 1.0–1.4; 2002 Vim release mirror, imported 2010 source history and 2013 fork independently preserve two-condition BSD text (historical FREEBSD PROJECT OR CONTRIBUTORS wording unchanged). Exact historical download not retrieved. Original Python v1.0 modulo-based counts, continuation filtering and tab/space decision are related algorithmic principles; v1.4 uses typed successive-line transitions, mixed indentation counters and different decision heuristic. Ace has its own JavaScript scoring, limits and result shape; no literal code copy or exact Python version established. Preserve complete historical BSD text and author credit conservatively; review-only license:null does not claim the entire Ace extension is BSD-2-Clause or that a Python dependency is shipped. Exact built/delivered container pin, same module in unminified build. Original author archive describes encouragement of editor reuse. No source reconstruction, historical archive verification or independent legal clearance. See docs/ACE_INDENT_FINDER_RESEARCH.md."
     }
   ],
   "font_provenance": {
@@ -5959,6 +6036,12 @@
       "sha256": "aa8f65819a471c1a25fb3c0816c5a75e45f009b7899d292ee3cc70d9dbdd8f7e",
       "source": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE",
       "source_blob": "3af12e62d9b6de4259803e6afabae22ccd35ad7c"
+    },
+    "third_party/licenses/embedded/indent-finder-bsd-reference.txt": {
+      "kind": "whole-file",
+      "sha256": "20d8460b036ea3e23c581efd2c42202036910894d4edb6760dda8b278a6626ad",
+      "source": "https://github.com/vim-scripts/Indent-Finder/blob/0038b65f1f4e97f1e8bf453dd9445c1b99faac89/doc/LICENSE.txt",
+      "source_blob": "0343095b2492f59091f2d645c0f02a98b242be61"
     }
   },
   "schema": 1,

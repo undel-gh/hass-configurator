@@ -403,3 +403,15 @@ highlight-rule files); not a relicensing of RStudio as a whole.
 Retained material occurs in mode-r.js, mode-rdoc.js, mode-rhtml.js and
 mode-tex.js. See docs/ACE_RSTUDIO_RESEARCH.md. Scoped attribution integrated,
 independent review pending.
+
+R5.7d.5b — Indent Finder reference in Ace whitespace extension.
+Philippe Fremy, Copyright 2002 (historical source header 2002–2008).
+The Ace $detectIndentation source explicitly credits Indent Finder;
+its Python implementation is not established as a shipped component.
+Preserve the complete historical two-condition BSD text, including its
+original disclaimer wording, at third_party/licenses/embedded/indent-finder-bsd-reference.txt as conservative attribution.
+Ace's JavaScript implementation has its own scoring and structure;
+exact original version and copied expression are not established.
+This reference is not a blanket license assignment for ext-whitespace.js,
+a Python package identity or an independent clearance. See
+ docs/ACE_INDENT_FINDER_RESEARCH.md.
