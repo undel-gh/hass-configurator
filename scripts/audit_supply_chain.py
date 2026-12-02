@@ -735,8 +735,11 @@ def embedded_upstream_evidence(inv, fetch=None):
         if url not in cache:
             cache[url] = fetch(immutable_raw_url(url))
         raw = cache[url]
-        if git_blob_sha1(raw) != blob:
-            raise ValueError("Embedded upstream Git blob mismatch: " + url)
+        actual = git_blob_sha1(raw)
+        if actual != blob:
+            raise ValueError(
+                "Embedded upstream Git blob mismatch: " + url
+                + f" (expected {blob}, actual {actual}, bytes {len(raw)}, sha256 {sha(raw)})")
         return raw
     embedded = inv["embedded"]
     for item in embedded["components"]:

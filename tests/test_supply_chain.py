@@ -433,8 +433,15 @@ class SupplyChainTests(unittest.TestCase):
             with self.subTest(url=invalid), self.assertRaises(ValueError):
                 immutable_raw_url(invalid)
         inv, _ = source_inventory()
-        with self.assertRaisesRegex(ValueError, "Embedded upstream Git blob mismatch"):
-            embedded_upstream_evidence(inv, fetch=lambda url: b"not the pinned source")
+        bad = b"not the pinned source"
+        with self.assertRaisesRegex(ValueError, "Embedded upstream Git blob mismatch") as ctx:
+            embedded_upstream_evidence(inv, fetch=lambda url: bad)
+        message = str(ctx.exception)
+        first = inv["embedded"]["components"][0]["evidence"][0]
+        self.assertIn("expected " + first["git_blob"], message)
+        self.assertIn("actual " + git_blob_sha1(bad), message)
+        self.assertIn("bytes " + str(len(bad)), message)
+        self.assertIn("sha256 " + hashlib.sha256(bad).hexdigest(), message)
         self.assertEqual(git_blob_sha1(b""), "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391")
 
     def test_npm_notice_exact_archive_and_member(self):
