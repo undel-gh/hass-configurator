@@ -5855,6 +5855,366 @@
         }
       ],
       "note": "R5.7d.5d: Ace first import dated 2012-11-24 credits Vim ABAP syntax revision 2.1, Marius Piedallu van Wyk, 2012-10-23. Contemporaneous Vim 7.3.720 (2012-11-20) exact file and Vim License / runtime README inspected; standalone vim.org script download not acquired. Historical 0.6 mirror is distinct, not asserted as exact input. Current source and published plain build carry identical static keyword/compound expressions; 255/266 mapper positions occur in historical Vim vocabulary, 45/55 compound alternatives match after bounded regex syntax normalization; compound string unchanged since first import. Retained minified carrier has same Git blob as build; dedicated CI validates npm and source closure. Preserve author credit and complete historical Vim License excerpt as conservative reference; original Ace BSD header does not prove a separate grant from Vim rightsholders. 2025 Vim documentation clarification corroborates general license with file-specific exceptions, not retroactive separate grant. Modified-port obligations and rightsholder scope remain unresolved; no election of Vim II(c)/GPL or assertion that minified-only package meets them. No Vim editor/package/PURL/OSV identity. No runtime change; recommend scoped permission or separately approved physical exclusion before public release. See docs/ACE_VIM_ABAP_RESEARCH.md."
+    },
+    {
+      "id": "ace-xml-specification-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "XML 1.0 Name productions and Ace highlighter lineage",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-astro.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-coldfusion.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-csound_document.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-curly.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-django.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-ejs.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-ftl.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-haml.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-handlebars.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-html.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-html_elixir.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-html_ruby.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-jade.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-jsp.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-latte.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-liquid.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-luapage.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-markdown.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-mask.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-nunjucks.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-razor.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-rhtml.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-slim.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-smarty.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-soy_template.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-svg.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-twig.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-velocity.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-visualforce.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-vue.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        },
+        {
+          "file": "vendor/ace/mode-xml.js",
+          "marker": "ace/mode/xml_highlight_rules"
+        }
+      ],
+      "notices": [],
+      "evidence": [
+        {
+          "git_blob": "c8d733b4c2488050d9e8b31dbb7affc298190291",
+          "marker": "http://www.w3.org/TR/REC-xml/#NT-NameChar",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/xml_highlight_rules.js"
+        },
+        {
+          "git_blob": "fb1c1619a6e45c36b4654ddf0bc8adb963dce5ed",
+          "marker": "var tagRegex",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-xml.js"
+        },
+        {
+          "git_blob": "9b7f9c8880e70987ab9b17c52beea71115cc775b",
+          "marker": "ace/mode/xml_highlight_rules",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xml.js"
+        }
+      ],
+      "note": "R5.7d.5e: current Ace source quotes W3C XML 1.0 Fifth Edition (2008-11-26) NameStartChar/NameChar productions and direct URL. The two production comments are not present in the published plain mode-xml build or minified vendor. The retained tagRegex is a simplified editor heuristic, not literal productions or standards-compliant validation; BMP comparison has 11396/11282 extra code points and misses U+00B7 for subsequent chars. 33 XML highlighter carriers mapped using inspected baseline residual artifact 15623986315. Dedicated exact-HEAD comparison covers all copies and published plain payloads. Conservative dated document attribution in NOTICE, W3C Document License 2015 implementation route (retroactively extended to prior publications) distinct from Software License. Original specific import revision and full offline license text remain open; no new XML library, PURL or OSV identity, no worker-xml reintroduction. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md."
+    },
+    {
+      "id": "ace-html-specification-lineage-review",
+      "parent": "ace",
+      "kind": "review",
+      "status": "partial",
+      "name": "HTML element, attribute and entity metadata in Ace",
+      "license": null,
+      "version": null,
+      "ecosystem": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-astro.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-coldfusion.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-curly.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-django.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-ejs.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-handlebars.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-html.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-html_elixir.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-html_ruby.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-latte.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-liquid.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-luapage.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-markdown.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-nunjucks.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-razor.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-rhtml.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-slim.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-smarty.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-soy_template.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-twig.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-velocity.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-visualforce.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-vue.js",
+          "marker": "ace/mode/html_completions"
+        },
+        {
+          "file": "vendor/ace/mode-nunjucks.js",
+          "marker": "ace/mode/nunjucks"
+        }
+      ],
+      "notices": [
+        "third_party/licenses/embedded/html4-iso-entity-notice-reference.txt"
+      ],
+      "evidence": [
+        {
+          "git_blob": "3dce105650e15424d964b6e2e14421109cfa3ac8",
+          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html.js"
+        },
+        {
+          "git_blob": "d2b4531232377b29680f6f967e63906976c5e4bd",
+          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/nunjucks.js"
+        },
+        {
+          "git_blob": "a8d47e2039851539abae4c7d68098a159a5b963b",
+          "marker": "getHTMLEntityCompletions",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html_completions.js"
+        },
+        {
+          "git_blob": "0eaf0c1cf36fbb734e415e08b0c542855c4dfccd",
+          "marker": "var attributeMap",
+          "url": "https://github.com/ajaxorg/ace/blob/e1c86f453fd82fa84f3ef49eb2719c8a779e82e9/lib/ace/mode/html.js"
+        },
+        {
+          "git_blob": "77c3a98a360578941c19c3b3b014e9f522f448e3",
+          "marker": "var attributeMap",
+          "url": "https://github.com/ajaxorg/ace/blob/4cb699c9d0de54161fab7aa37a229c18b0acf4f0/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "8bddf57a1f24e8fe4b73abd2f5dc706ba298524c",
+          "marker": "&Aacute;",
+          "url": "https://github.com/ajaxorg/ace/blob/f972ecf85b34d676c8e8136bd24dcad827296b25/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "df5d4fda1979f1989a80d6694f1c70dd9944b7f8",
+          "marker": "'Aacute;'",
+          "url": "https://github.com/ajaxorg/ace/blob/dae68f0d395cbde42d823fd6dc0d47c8e040c2b8/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "170a82e45c2bb05f2dc79ca17d9847f60ae6ee46",
+          "marker": "http://dev.w3.org/html5/spec/syntax.html#optional-tags",
+          "url": "https://github.com/ajaxorg/ace/blob/285afeb4f2969596d0ebae7f50ce8b6731a50583/lib/ace/edit_session/folding.js"
+        },
+        {
+          "git_blob": "a74ee3ded0fd1188f62356efd1d45e5e2cc04caa",
+          "marker": "menuitem",
+          "url": "https://github.com/ajaxorg/ace/blob/121835bed8f09571c1ab8364fc9cd5225c4e0849/lib/ace/mode/html.js"
+        },
+        {
+          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
+        },
+        {
+          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
+        },
+        {
+          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
+        },
+        {
+          "git_blob": "a6e150346ac7e4bc3dab236b5287d2ec3c5b8f9f",
+          "marker": "getHTMLEntityCompletions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-html.js"
+        },
+        {
+          "git_blob": "960a324849becdc9596d57e5efa3fdcea7a06d21",
+          "marker": "ace/mode/html_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-html.js"
+        },
+        {
+          "git_blob": "c426bca98c0cb0ce93a2730d708bdd36ed4f34cf",
+          "marker": "ace/mode/nunjucks",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-nunjucks.js"
+        }
+      ],
+      "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md."
     }
   ],
   "font_provenance": {
@@ -6038,6 +6398,12 @@
       "sha256": "4d93df6544df47a49b25add3aff67ff9ff47e4756d85dd0c3e1beba8520ab9f2",
       "source": "https://github.com/hammerjs/hammer.js/blob/702e675f1bab25d5f6997989d43aaa5eae384f54/LICENSE.md",
       "source_blob": "e067655d694c1341ea3fb268301facb61c645d88"
+    },
+    "third_party/licenses/embedded/html4-iso-entity-notice-reference.txt": {
+      "kind": "source-excerpt",
+      "sha256": "1c4081ca6bfb1eeb8d34debfb6db33a72fb114eb2a41ddc993b4464324a664e3",
+      "source": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent",
+      "source_blob": "c6444860477c043b037294ac40566c753124e4d5"
     },
     "third_party/licenses/embedded/html5-reference.txt": {
       "kind": "whole-file",

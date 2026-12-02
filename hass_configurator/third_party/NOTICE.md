@@ -503,3 +503,64 @@ Vim License text at third_party/licenses/embedded/vim-abap-2012-license-referenc
 This conservative reference does not establish a separate BSD grant,
 modified-port compliance, or full license clearance. No Vim editor or
 package is asserted. See docs/ACE_VIM_ABAP_RESEARCH.md.
+
+R5.7d.5e — XML/HTML specification material in Ace modes.
+Conservative document-specific attribution for the identified grammar
+reference and HTML standard names/tables; no claim that entire Ace
+modes are licensed by W3C. Historical specification notices:
+
+Extensible Markup Language (XML) 1.0 (Fifth Edition), W3C Recommendation
+26 November 2008, https://www.w3.org/TR/2008/REC-xml-20081126/
+(section 2.3 productions 4 and 4a). Copyright © 2008 W3C® (MIT, ERCIM,
+Keio), All Rights Reserved. The original Ace source quotes the name
+productions; published builds retain a simplified regex, not the comments.
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or
+document includes material copied from or derived from Extensible
+Markup Language (XML) 1.0 (Fifth Edition),
+https://www.w3.org/TR/2008/REC-xml-20081126/.
+
+HTML5, A vocabulary and associated APIs for HTML and XHTML,
+W3C Working Draft 25 May 2011,
+https://www.w3.org/TR/2011/WD-html5-20110525/.
+Copyright © 2011 W3C® (MIT, ERCIM, Keio), All Rights Reserved.
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or
+document includes material copied from or derived from HTML5,
+https://www.w3.org/TR/2011/WD-html5-20110525/.
+
+HTML 5.1, A vocabulary and associated APIs for HTML and XHTML,
+W3C Working Draft 17 June 2014,
+https://www.w3.org/TR/2014/WD-html51-20140617/.
+Copyright © 2014 W3C® (MIT, ERCIM, Keio, Beihang), All Rights Reserved.
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or
+document includes material copied from or derived from HTML 5.1,
+https://www.w3.org/TR/2014/WD-html51-20140617/.
+The HTML5 and HTML 5.1 dated witnesses corroborate the historical
+void/optional tag metadata; exact original input edition not established.
+
+HTML 4.01 Specification, W3C Recommendation 24 December 1999,
+https://www.w3.org/TR/1999/REC-html401-19991224/ (section 24).
+Copyright © 1997-1999 W3C® (MIT, INRIA, Keio), All Rights Reserved.
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or
+document includes material copied from or derived from HTML 4.01
+Specification, https://www.w3.org/TR/1999/REC-html401-19991224/.
+252 retained entity names match the three historical HTML4 entity sets.
+The DTD sources credit portions to International Organization for
+Standardization 1986. Preserve the literal historical notice at
+third_party/licenses/embedded/html4-iso-entity-notice-reference.txt.
+Names only, no claim of inclusion of DTD code, comments or ISO standard.
+No election of the ISO SGML-specific permission for the entire Ace map.
+
+W3C Document License 2015:
+https://www.w3.org/copyright/document-license-2015/
+2015 update applies also to existing publications:
+https://www.w3.org/news/2015/w3c-updates-general-document-license/
+Historical 2002 terms:
+https://www.w3.org/copyright/document-license-2002/
+Current successor:
+https://www.w3.org/copyright/document-license-2023/
+Limited implementation derivatives are distinct from derivative
+technical specifications and from the W3C Software License.
+Original document copyright and status are kept above. Full offline
+authoritative license text and exact original acquisition lineage
+remain review-open (also for the existing XQuery grammar record).
+No blanket license clearance; see docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md.
