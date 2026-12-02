@@ -22,7 +22,8 @@ PROVIDER = "a133bfc925cb7feeb3ba578b23021eea15d7eeb5"
 DIST = "ffea1f36e2fad3c537145341732d95b24c5264be"
 LICENSE = "e405d570cb5a2d3349af9de28b2c2a371df04316"
 DELIVERED = "5f80e4a9b4251a8dbe322e2d85e211fa81df4ac2"
-REGISTRY = f"https://registry.npmjs.org/{NAME}/{VERSION}"
+PACKUMENT = f"https://registry.npmjs.org/{NAME}"
+REGISTRY = f"{PACKUMENT}/{VERSION}"
 TARBALL = f"https://registry.npmjs.org/{NAME}/-/{NAME}-{VERSION}.tgz"
 PROVIDER_URL = f"https://raw.githubusercontent.com/ajaxorg/ace/{ACE}/src/ext/diff/providers/default.js"
 MAX_DOWNLOAD = 8 * 1024 * 1024
@@ -38,7 +39,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def get(url):
-    if url not in (REGISTRY, TARBALL, PROVIDER_URL):
+    if url not in (PACKUMENT, REGISTRY, TARBALL, PROVIDER_URL):
         raise ValueError("unexpected evidence URL")
     opener = urllib.request.build_opener(NoRedirect())
     with opener.open(urllib.request.Request(url, headers={"User-Agent": "hass-configurator-diff-research/1", "Accept-Encoding": "identity"}), timeout=30) as response:
@@ -62,6 +63,32 @@ def pinned(data, expected):
     if blob(data) != expected:
         raise ValueError(f"Git blob mismatch: {blob(data)} != {expected}")
     return data
+
+
+def probe_missing_version(report):
+    """Collect positive registry evidence; only a corroborated current absence is a valid research outcome."""
+    raw = get(PACKUMENT)
+    data = json.loads(raw)
+    versions = data.get("versions")
+    if data.get("name") != NAME or not isinstance(versions, dict) or not versions:
+        raise ValueError("invalid package registry metadata")
+    report["packument"] = {"url": PACKUMENT, "http_status": 200,
+                            "sha256": sha256(raw), "versions": sorted(versions),
+                            "dist_tags": data.get("dist-tags"), "target_listed": VERSION in versions,
+                            "target_time": data.get("time", {}).get(VERSION)}
+    try:
+        tarball = get(TARBALL)
+    except urllib.error.HTTPError as error:
+        report["tarball_probe"] = {"url": TARBALL, "http_status": error.code}
+        if error.code != 404:
+            raise
+    else:
+        report["tarball_probe"] = {"url": TARBALL, "http_status": 200,
+                                   "sha256": sha256(tarball), "size": len(tarball)}
+        raise ValueError("tarball exists but version metadata unavailable; integrity unresolved")
+    if VERSION in versions:
+        raise ValueError("version listed despite version endpoint and tarball 404")
+    report["status"] = "registry-version-not-listed-tarball-404-nested-review-open"
 
 
 def verify_metadata(metadata, archive):
@@ -211,6 +238,9 @@ def run(source, output):
             raw_metadata = get(REGISTRY)
         except urllib.error.HTTPError as error:
             report["registry"] = {"http_status": error.code, "url": REGISTRY}
+            if error.code == 404:
+                probe_missing_version(report)
+                return
             raise
         report["registry"] = {"http_status": 200, "url": REGISTRY, "metadata_sha256": sha256(raw_metadata)}
         metadata = json.loads(raw_metadata)

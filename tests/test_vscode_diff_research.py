@@ -1,6 +1,8 @@
 import base64
 import hashlib
 import io
+import json
+import urllib.error
 import tarfile
 import unittest
 from unittest.mock import patch
@@ -80,3 +82,29 @@ class DiffResearchTests(unittest.TestCase):
         self.assertTrue(audit.windows(audit.tokens(code)))
         self.assertEqual(audit.tokens("// copyright example\n" + code), audit.tokens(code))
         self.assertEqual(audit.windows(["a"] * 16), set())
+
+    def test_missing_version_corroboration(self):
+        def error(url, status):
+            return urllib.error.HTTPError(url, status, "test", {}, None)
+
+        packument = {"name": audit.NAME, "versions": {"1.0.3": {}},
+                     "dist-tags": {"latest": "1.0.3"}, "time": {}}
+        report = {}
+        with patch.object(audit, "get", side_effect=[json.dumps(packument).encode(), error(audit.TARBALL, 404)]) as get:
+            audit.probe_missing_version(report)
+        self.assertEqual(report["status"], "registry-version-not-listed-tarball-404-nested-review-open")
+        self.assertFalse(report["packument"]["target_listed"])
+        self.assertEqual(report["tarball_probe"]["http_status"], 404)
+        self.assertEqual([x.args[0] for x in get.call_args_list], [audit.PACKUMENT, audit.TARBALL])
+        for metadata, tarball in [
+            ({**packument, "versions": {audit.VERSION: {}}}, error(audit.TARBALL, 404)),
+            (packument, b"unexpected archive"),
+            (packument, error(audit.TARBALL, 403)),
+            ({"name": audit.NAME, "versions": {}}, error(audit.TARBALL, 404)),
+        ]:
+            with self.subTest(metadata=metadata, tarball=tarball), patch.object(
+                    audit, "get", side_effect=[json.dumps(metadata).encode(), tarball]):
+                report = {}
+                with self.assertRaises((ValueError, urllib.error.HTTPError)):
+                    audit.probe_missing_version(report)
+                self.assertNotIn("status", report)

@@ -165,3 +165,34 @@ Baseline a440a6b65d4666bbc9e08677b78931d327519d56 passed all three
 workflows (46870625897, 46870625536, 46870625548); artifacts not inspected
 in this increment. New CI, report inspection, nested attribution, and
 any additional notice disposition remain pending. PR #36/#32 Draft/HOLD.
+
+## R5.7d.3a follow-up — observed registry 404 (2026-12-02)
+
+Exact HEAD 1c6f83e961f18a35cc9cd9e18266f4e31d8216e5, run 46873535959:
+retained rebuild and native payload jobs SUCCESS, new Diff job 143433683944
+FAILURE at version metadata GET, HTTP 404. Five tests passed; pinned
+checkout and provider verification passed. Downloaded and inspected
+[artifact 15599767108](https://github.com/undel-gh/hass-configurator/actions/runs/46873535959/artifacts/15599767108),
+ZIP SHA-256 2c43e84260ee42e20d76c0404f5459a80863f97f2f271c1897aba963568dec3e
+(matches upload log), CRC clean, one vscode-diff.json, source_checkout exact.
+Report confirms dist SHA-256 3f378520ba888e790fd0212264309c545d95d969fdc09b23c61d0a7a58b26fcb,
+existing MIT notice byte-equal, delivered ext-diff SHA-256
+b973805f4f2037a856a0aefb4fb3fa0089e240cc1da7d26e18cff4e3cee819fa,
+2362 normalized generated lines and 50 wrapper lines. No npm tarball acquired.
+Nested census: 96 tracked TS paths, 85 dist declaration names; path.ts and
+uri.ts each zero shared declaration names and zero qualifying 16-token
+windows. This strengthens the source-only hypothesis but does not establish
+absence of transformed expression. Other leads include C# port in
+base/common/diff/diff.ts (zero shared names/windows); no new clearance.
+
+The version endpoint 404 alone is not a script defect, nor proof of
+nonpublication. Add a bounded package metadata (packument) and exact
+tarball URL probe. Only if packument is valid, target version unlisted
+and tarball responds 404 may the research job complete with explicit
+registry-version-not-listed-tarball-404-nested-review-open status.
+Other errors, conflicting metadata or accessible unverified tarball remain
+fail-closed. Existing positive archive integrity checks unchanged.
+A successful research run in this branch records current unavailability,
+not archive verification or historical proof that a version never existed.
+No inventory, NOTICE, runtime, SBOM or license disposition change. New CI
+and artifact inspection pending.
