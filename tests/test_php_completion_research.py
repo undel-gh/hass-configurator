@@ -50,3 +50,19 @@ class PhpCompletionResearchTests(unittest.TestCase):
             ref = audit.git(root, "rev-parse", "HEAD").decode().strip()
             rows = list(audit.source_blobs(root, ref, False))
             self.assertEqual(rows, [("x.c", audit.blob((root / "x.c").read_bytes()), (root / "x.c").read_bytes())])
+
+    def test_large_fileinfo_exception_is_exact_and_bounded(self):
+        for expected, size in audit.LARGE_FILEINFO.items():
+            path = "ext/fileinfo/data_file.c"
+            audit.validate_blob_size(path, expected, size, size)
+            for args in ((path, expected, size + 1, size + 1),
+                         ("other.c", expected, size, size),
+                         (path, "0" * 40, size, size),
+                         (path, expected, size, audit.MAX_TOTAL + 1)):
+                with self.subTest(args=args), self.assertRaises(ValueError):
+                    audit.validate_blob_size(*args)
+        audit.validate_blob_size("ordinary.c", "0" * 40, audit.MAX_BLOB, audit.MAX_BLOB)
+        with self.assertRaisesRegex(ValueError, "ordinary.c.*size="):
+            audit.validate_blob_size("ordinary.c", "0" * 40, audit.MAX_BLOB + 1, audit.MAX_BLOB + 1)
+        with self.assertRaises(ValueError):
+            audit.validate_blob_size("ordinary.c", "0" * 40, -1, 0)

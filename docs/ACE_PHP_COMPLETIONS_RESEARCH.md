@@ -151,3 +151,37 @@ license disposition, including possible bounded physical remediation
 of malformed descriptions if required and approved. No runtime
 modifications, no full local suite, no license clearance. PR #36/#32
 remain Draft/HOLD.
+
+## R5.7d.5c.1 — first corpus run failure and bounded correction
+
+Exact HEAD bf022b48a7ff9bcd6f6d76a7f6f10c6595e28527: Offline foundation 46895898758 and migration
+rehearsal 46895898836 SUCCESS; retained research 46895898813 FAILURE,
+three existing jobs SUCCESS. PHP job 143512066133 passed all five
+tests and all Git fetches, failed in source_blobs size guard.
+Actually downloaded [artifact 15612115666](https://github.com/undel-gh/hass-configurator/actions/runs/46895898813/artifacts/15612115666):
+561 bytes, SHA-256 077ca2cc5f69f1aac958d375e7f70395f02091f01372f08e35382d0c5920adb0
+matches metadata, CRC clean; exact source_checkout, incomplete status.
+Only PHP 5.2.17 completed: 1363 files, 24702363 bytes, 2991 candidates,
+6227 match relations across three Ace maps, 41 files with non-UTF8 bytes.
+No row results emitted before failure; no coverage percentage inferred.
+
+Untruncated Git tree metadata for all five remaining php-src and three
+doc-en snapshots inspected. The only selected files above 8 MiB are
+ext/fileinfo/data_file.c:
+- 5.3.29: fed2728e9f3c6619ca02c03e5598e2c059f18b37, 13820441 bytes.
+- 5.4.34 and 5.5.18: 15e0fa6a8aedbfd2bd979f9bbad264b7e8412138, 15801957 bytes.
+- 5.6.2: 5b24670a729f93451fb08ff6812c3fba6b256878, 16998743 bytes.
+- 7.3.20: fb48cbdb35c02ffb031f6d692d68437558488b9d, 32171095 bytes.
+
+Metadata total selected source size per remaining PHP snapshot
+44989493 / 47535282 / 49655415 / 51632064 / 77931069 bytes.
+Manual XML snapshots 37246561 / 44250024 / 33336697 bytes, no oversized
+members. The original MAX_TOTAL is 512 MiB per snapshot; failure is
+consistent with the single-member 8 MiB limit, not cumulative volume.
+Keep original limits, allow only four exact path/hash/size tuples
+under a separate 32 MiB absolute cap, verify actual bytes against Git
+blob as before. No skipping the file, no general increase. Diagnostic
+includes path/hash/size/total; sixth regression test checks wrong
+path/hash/length, aggregate bound and ordinary file negative.
+New CI and full corpus artifact pending. No license election,
+runtime or inventory changes. PR #36/#32 Draft/HOLD.

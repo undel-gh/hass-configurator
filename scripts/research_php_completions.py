@@ -18,6 +18,15 @@ ACE_REFS = (
 PHP_REFS = {"5.2.17":"dabfd7727f5496ebd913488f6a996117f8597686","5.3.29":"babeca356b657f2fe14a8be21d31eadadc5a971a","5.4.34":"68e556fc008f46d43716a53bce58d62d0f8b8f5a","5.5.18":"a856d8cc4f18ebd63c112a55f3de20602e7d12a3","5.6.2":"f94c1df85fb004bb35091da5cebe730589a409b8","7.3.20":"f1a84334be96b4b440fa9726ae8bb116e509455a"}
 DOC_REFS = {"2014":"d7a244ba75f1e8c7a5be8ec229b02190c4c68f58","2020":"087a636933ab1797a0f3ef2955b5f01fc7afdaab","2022":"9fc8bcc0836f56a98cf432c8f933e0d96c8d680a"}
 MAX_BLOB = 8 * 1024 * 1024
+# Large generated fileinfo tables, checked in untruncated pinned Git trees.
+# Permit only the exact path, Git blob and byte length; retain all other bounds.
+LARGE_FILEINFO = {
+    "fed2728e9f3c6619ca02c03e5598e2c059f18b37": 13820441,
+    "15e0fa6a8aedbfd2bd979f9bbad264b7e8412138": 15801957,
+    "5b24670a729f93451fb08ff6812c3fba6b256878": 16998743,
+    "fb48cbdb35c02ffb031f6d692d68437558488b9d": 32171095,
+}
+MAX_EXCEPTION_BLOB = 32 * 1024 * 1024
 MAX_TOTAL = 512 * 1024 * 1024
 MAX_FILES = 40000
 MAX_MATCHES = 250000
@@ -82,6 +91,16 @@ def require_ref(repo, ref):
         raise ValueError("wrong source revision")
 
 
+def validate_blob_size(path, expected, size, total):
+    """Fail closed except for exact, bounded generated fileinfo witnesses."""
+    exception = (path == "ext/fileinfo/data_file.c"
+                 and LARGE_FILEINFO.get(expected) == size
+                 and 0 <= size <= MAX_EXCEPTION_BLOB)
+    if size < 0 or (size > MAX_BLOB and not exception) or total > MAX_TOTAL:
+        raise ValueError(f"corpus byte bound exceeded: {path} blob={expected} "
+                         f"size={size} total={total}")
+
+
 def source_blobs(repo, ref, doc):
     """Read tracked regular blobs only via Git objects, never checkout/execute."""
     require_ref(repo, ref)
@@ -110,8 +129,7 @@ def source_blobs(repo, ref, doc):
                     raise ValueError("unexpected Git batch header")
                 size = int(parts[2])
                 total += size
-                if size < 0 or size > MAX_BLOB or total > MAX_TOTAL:
-                    raise ValueError("corpus byte bound exceeded")
+                validate_blob_size(path, expected, size, total)
                 raw = proc.stdout.read(size)
                 if len(raw) != size or proc.stdout.read(1) != b"\n" or blob(raw) != expected:
                     raise ValueError("Git corpus blob mismatch")
