@@ -342,3 +342,26 @@ R5.6e.4b — Slate material retained in Ace Cobalt only: Slate theme by Wilson M
 R5.7a — XQLint and REx scoped author grants (2026-12-02). William Candillon, author of XQLint, confirms Apache-2.0 permission for his own grammar material and tokenizer code, including generated/minified versions embedded in Ace (https://github.com/wcandillon/xqlint/issues/131#issuecomment-7277922671). The exact XQLint source LICENSE is retained as third_party/licenses/embedded/xqlint-reference.txt; historical Ajax.org B.V. BSD copyright and terms are preserved in vendor/licenses/ace.txt. The retained common lexer and language wrappers derive from the 2014 XQLint source commit 1778846ed8e707780d791fd3ffb41feccdf9de04; Ace's upstream adaptation renames two require calls in each language wrapper to _dereq_ and bundles/minifies the source. No new local source modification. Only the retained XQLint material is attributed here, not the full package or all grammar inputs.
 
 Gunther Rademacher confirms redistribution of REx v5.30 generated JavaScript, including modified/minified forms, and Apache-2.0 or permissive licensing for the generated portions of the specific July 24, 2014 XQueryTokenizer.js and JSONiqTokenizer.js (https://github.com/GuntherRademacher/rex-parser-generator/issues/80#issuecomment-7224280132). Apache-2.0 elected for these REx-generated portions. Preserve both original generator copyright/command headers in third_party/licenses/embedded/rex-2014-xquery-generator-notice.txt and rex-2014-jsoniq-generator-notice.txt in that directory, and the complete Apache-2.0 text in third_party/licenses/embedded/rex-current-license-reference.txt. The modern license text is used with the explicit historical-output permission, not as evidence of retroactive licensing. Generated portions are mixed with grammar/user material; no blanket Apache-2.0 assignment to the tokenizers, modes, W3C/Zorba inputs, browser-pack or eXide code. REx generator itself is not shipped. Scoped attribution integrated, accumulated independent review pending.
+
+R5.7d — residual mode/extension/keybinding attribution (2026-12-02).
+CodeMirror-derived Vim keybinding material: Marijn Haverbeke and others,
+MIT as explicitly credited in the Ace Vim source. Preserve the full
+CodeMirror MIT text at third_party/licenses/embedded/codemirror-vim-mit-reference.txt from the pinned 2021 witness,
+separately from the historical Ambiance review reference. Scope is Vim-derived
+material in keybinding-vim.js, not inclusion of the entire CodeMirror editor
+or a claim of exact original import version.
+
+VS Code diff algorithm in ext-diff.js: Microsoft Corporation, MIT;
+upstream generated source via mkslanc/vscode-diff-bundle, declared source
+version 1.1.1 and MIT. Preserve complete Microsoft MIT text at
+third_party/licenses/embedded/vscode-diff-mit.txt. Generated block matches pinned source dist/index.js after
+line whitespace normalization; Ace-specific provider wrapper follows it.
+Exact npm archive, original VS Code revision and full imported notice closure
+remain review-open. No full VS Code runtime or npm package identity asserted.
+
+Emmet Sublime historical adapter review: Ace $updateTabstops references
+Sergey Chikuyonok's emmet-sublime pyPreprocessText. Later MIT text preserved
+at third_party/licenses/embedded/emmet-sublime-mit-reference.txt as review evidence; April 2013 source predates the
+December 2013 LICENSE addition, so historical scope remains open. This is
+not a blanket grant for the adapter or evidence of shipping the Emmet core.
+See docs/ACE_MODE_EXTENSION_KEYBINDING_ATTRIBUTION.md.

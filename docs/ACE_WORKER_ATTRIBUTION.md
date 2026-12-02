@@ -862,3 +862,7 @@ See [R5.7a evidence and integration](ACE_XQLINT_GRAMMAR_RESEARCH.md#r57a--xqlint
 ## R5.7c — eXide residual remediation assessment (2026-12-02)
 
 [Assessment](ACE_EXIDE_REMEDIATION_ASSESSMENT.md) replays exact historical/current methods, finds the identical bounded span in both minified modes and documents minimal inheritance-based removal and independent implementation alternatives. eXide #939 open/no reply, current source paths corrected in research only. No replacement, external outreach, source/profile/lock or NOTICE change. Existing review-only eXide record remains partial and unlicensed; no new SBOM entry. Prior R5.7b exact HEAD 256 tests and all workflows SUCCESS, source ZIP 55/77/60 verified. Current research HEAD CI pending, Round 15 and HOLD unchanged.
+
+## R5.7d — residual attribution initial integration (2026-12-02)
+
+[Research](ACE_MODE_EXTENSION_KEYBINDING_ATTRIBUTION.md): prior exact artifact covers 233/233 minified and unminified target members; original literal marker set only finds XQLint in two already-known modes. New source evidence identifies CodeMirror Vim, vscode-diff-bundle 1.1.1 (2362 normalized prefix lines), and earlier Emmet Sublime adapter with later MIT reference. Two scoped partial MIT records, one review-only record, three new pinned whole-file notices, one bounded relation. No package identity or runtime change. Expected 58/80/62, 4+49 relations. Expanded census and lead triage pending; do not clear historical notices or residual scope. Prior R5.7c CI all success (metadata). Round 15 and HOLD remain.

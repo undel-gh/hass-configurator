@@ -80,3 +80,7 @@ R5.7b HEAD `46ef30599ddd5298be452e2a3799f56bcd50e557` all three workflows SUCCES
 [rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46858388055),
 [native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46858388031).
 Offline Routing/inventory job 143380836926 log: 256 tests in 14.808s, including W3C and Zorba checks OK. Downloaded exact-HEAD source artifact 15590619746; locally SHA-256 9293fd5bd6f51b1952b5e935bb7053896e44ce0a4d2dd473180447bdaec768ba matches metadata, CRC clean. Parsed embedded-upstream-evidence.json: 55 records, 77 notices, 602 source-file entries, 4 literal/48 transformed relations. Parsed source.cdx.json: 60 components; XQLint/REx/Zorba Apache-2.0 and Slate MIT scoped records, no version/PURL; W3C/eXide review-only absent from BOM. Other artifacts not inspected in this increment. No local full suite. R5.7c research/decision proposal only; new HEAD CI pending, cumulative Round 15 and release gates remain. No runtime, notice file, lock, profile, source-relation or component-count changes.
+
+### Issue link correction follow-up (2026-12-02)
+
+Maintainer reports correcting #939 links. Re-read issue: both now use lib/ace/mode/, but both point to jsoniq.js. Correct XQuery link is https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/lib/ace/mode/xquery.js. Issue remains open without comments; no new grant, no external edit.
