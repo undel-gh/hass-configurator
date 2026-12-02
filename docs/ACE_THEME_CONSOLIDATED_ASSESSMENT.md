@@ -352,3 +352,19 @@ Prior exact HEAD `53a76fe87c4b37d884e615e8e9a0f75f63b18832`: [offline](https://g
 [rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46745407998)
 all SUCCESS (metadata only, ZIP contents not inspected). New HEAD CI and
 independent review pending. PR #36/#32 Draft/HOLD.
+
+### Slate original EML evidence update (2026-12-02)
+
+Original EML received (12579 bytes; SHA-256 and reproducible body-hash
+method in [custody addendum](ACE_AUTHOR_ARCHIVE_RESEARCH.md#original-eml-custody-and-authentication-evidence-2026-12-02)).
+Grant agrees with PDF; receiving Gmail headers report DKIM/SPF/DMARC/ARC
+pass; local relaxed body SHA-256 matches four stored DKIM/ARC bh values.
+Public DNS key lookup unavailable; RSA and full ARC validation not
+independently performed. Independent reviewer replay still pending.
+No raw correspondence published; existing scoped MIT grant status and
+Cobalt disposition unchanged. Previous exact HEAD `4230c5b81295bb363dee8e27380081e5a1ddbf92`:
+[offline](https://github.com/undel-gh/hass-configurator/actions/runs/46846233915),
+[rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46846233982),
+[native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46846234912)
+all SUCCESS (metadata only, artifact contents not inspected). New
+documentation HEAD CI pending. PR #36/#32 Draft/HOLD.
