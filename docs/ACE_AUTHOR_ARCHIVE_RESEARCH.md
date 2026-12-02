@@ -597,3 +597,53 @@ requested attribution unchanged. Cobalt remains elevated and
 retained-review-open; independent review and scoped MIT notice
 integration remain pending. No change to canonical dispositions,
 runtime, NOTICE, embedded inventory or SBOM. No additional outreach.
+
+## R5.6e.4b — Slate MIT attribution integration (2026-12-02)
+
+Implement the new author permission recorded above, without historical
+license inference or clearance for Cobalt as a whole. Rechecked
+Rus's 2006 Cobalt credit (21aea24e85732c2d588db8de8d32190a73c6c1d2),
+current Ace Cobalt input (3c685f253c723122c55800f7ce7ee7374963c428)
+and current CSS (c03a84d41aec8e661a6729bd394e24366343267f)
+at pinned Git URLs. Both CSS roles explicitly present in source and
+delivered JS (Git blob e700e60aa7b0b08828e66d5cabcd4f40285d0df4):
+support.constant #EB939A and meta.tag #9EFFFF. The earlier supplied
+Slate input pin and 32/14, 28/10 scope comparisons remain the basis;
+the private Slate source was not re-read in this increment. No claim
+of a complete generated CSS reconstruction or copyrightability of
+individual colors.
+
+New embedded record ace-theme-slate-original is an unversioned scoped
+source-family attribution (kind library per existing BOM convention,
+status partial, ecosystem null, MIT), not a newly installed dependency.
+Only vendor/ace/theme-cobalt.js is mapped, with two exact selector/color
+markers. Public Git evidence establishes lineage; private grant
+custody is separately documented here, not a fictional public pin.
+NOTICE adds the requested credit and Copyright (c) Wilson Miner
+for original Slate material (no invented year), read together with
+the existing complete SPDX MIT standard text
+third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt
+(SHA-256 b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5).
+This deliberately reuses the already pinned unmodified template,
+following the Gruvbox/Smeagol split notice convention; no historical
+Slate LICENSE is asserted and no new notice source kind is introduced.
+The filename reflects the original use of the shared license text.
+The assembled notice is the holder-specific NOTICE plus that template.
+No raw correspondence or private data published.
+
+Canonical matrix and clarification plan now map the additional component
+but preserve retained/elevated/review-open. Contact status
+attribution-integrated-review-pending. Expected source inventory:
+53 embedded records, 77 embedded notice files, 59 SBOM components
+(prior 52/77/58; one attribution identity, no new notice file or OSV
+package query). Counts are expected until exact-HEAD artifact review.
+No change to vendor bytes, worker profile, package lock, runtime or
+other theme dispositions. Added regression tests for exact retained
+markers, notice pin/credit/scope, partial MIT BOM without version/PURL
+or OSV query, and matrix consistency. Prior exact HEAD
+`d177680bf034e735b7df583ac714df53d91cc4d3` workflows [offline](https://github.com/undel-gh/hass-configurator/actions/runs/46852071869),
+[rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46852072035),
+[native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46852071894)
+all SUCCESS (metadata only). New HEAD CI and accumulated independent
+review pending; no full RSA verification, Rus permission or final
+license clearance. PR #36/#32 Draft/HOLD.

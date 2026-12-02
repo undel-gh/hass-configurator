@@ -499,6 +499,38 @@ class SupplyChainTests(unittest.TestCase):
         self.assertNotIn("purl", component)
         self.assertNotIn("version", component)
 
+    def test_slate_scoped_mit_attribution(self):
+        inv, vendor = source_inventory()
+        cid = "ace-theme-slate-original"
+        notice = "third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt"
+        path = "vendor/ace/theme-cobalt.js"
+        record = next(c for c in inv["embedded"]["components"] if c["id"] == cid)
+        self.assertEqual((record["parent"], record["kind"], record["status"],
+                          record["license"], record["version"], record["ecosystem"]),
+                         ("ace", "library", "partial", "MIT", None, None))
+        self.assertEqual(record["notices"], [notice])
+        self.assertEqual(record["locations"], [
+            {"file": path, "marker": ".ace-cobalt .ace_support.ace_constant {\\n  color: #EB939A"},
+            {"file": path, "marker": ".ace-cobalt .ace_meta.ace_tag {\\n  color: #9EFFFF"}])
+        raw = read_file(PACKAGE, path)
+        self.assertEqual(git_blob_sha1(raw), "e700e60aa7b0b08828e66d5cabcd4f40285d0df4")
+        for location in record["locations"]:
+            self.assertIn(location["marker"].encode(), raw)
+        self.assertEqual(hashlib.sha256(read_file(PACKAGE, notice)).hexdigest(),
+                         "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5")
+        self.assertEqual(inv["embedded"]["notices"][notice]["kind"], "whole-file")
+        shipped_notice = read_file(PACKAGE, "third_party/NOTICE.md")
+        self.assertIn(b"Slate theme by Wilson Miner. Copyright (c) Wilson Miner", shipped_notice)
+        self.assertIn(b"shared, unmodified SPDX MIT template", shipped_notice)
+        self.assertIn(b"not the full Cobalt theme", shipped_notice)
+        component = next(c for c in sbom(inv, vendor)["components"]
+                         if c["bom-ref"] == "embedded:" + cid)
+        self.assertEqual(component["licenses"], [{"expression": "MIT"}])
+        self.assertNotIn("version", component)
+        self.assertNotIn("purl", component)
+        self.assertFalse(any(q["package"]["name"] == record["name"]
+                             for q in scan_queries(inv, [])))
+
     def test_legacy_github_scoped_attribution(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

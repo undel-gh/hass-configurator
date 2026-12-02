@@ -105,10 +105,12 @@
       "theme": "cobalt",
       "distribution": "retained",
       "historical_declaration": "ajax-bsd",
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-slate-original"
+      ],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open."
+      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open. R5.6e.4b: original Slate material now mapped to scoped MIT grant/notice; attribution integrated-review-pending, not an original 2005 MIT declaration. Rus own contribution, official TextMate/Ace scope and independent evidence/attribution review remain open."
     },
     {
       "theme": "crimson_editor",

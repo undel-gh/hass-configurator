@@ -195,9 +195,11 @@
       "locations": [
         "vendor/ace/theme-cobalt.js"
       ],
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-slate-original"
+      ],
       "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
-      "basis_and_gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped grant received; independent custody/scope review and final MIT notice mapping pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
+      "basis_and_gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped attribution integrated in ace-theme-slate-original (NOTICE plus existing full MIT text); independent custody/scope/attribution review pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
       "first_action_contacts": [
         "cobalt-rus",
         "slate-miner"
@@ -815,8 +817,8 @@
         "cobalt"
       ],
       "route": "Maintainer-supplied private email response, 2026-12-02 (+03:00); PDF and original EML custody pins in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
-      "status": "mit-grant-received-scoped-independent-review-pending-2026-12-02",
-      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. Reply confirms no original license in 2005 and no surviving author copy; permission under MIT for original Slate material to extent Miner owns rights; preferred credit: Slate theme by Wilson Miner. Author-side review of supplied PDF and original EML: receiving-server authentication results recorded, four relaxed DKIM/ARC body hashes independently recomputed locally; RSA signature/DNS key verification and independent reviewer replay still pending. No public grant link. Rus own contribution, final notice mapping and independent review remain open; no blanket Cobalt MIT assignment."
+      "status": "attribution-integrated-review-pending",
+      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. Reply confirms no original license in 2005 and no surviving author copy; permission under MIT for original Slate material to extent Miner owns rights; preferred credit: Slate theme by Wilson Miner. Author-side review of supplied PDF and original EML: receiving-server authentication results recorded, four relaxed DKIM/ARC body hashes independently recomputed locally; RSA signature/DNS key verification and independent reviewer replay still pending. No public grant link. R5.6e.4b scoped MIT notice mapping integrated; Rus own contribution and independent review remain open; no blanket Cobalt MIT assignment."
     },
     {
       "id": "github-port",

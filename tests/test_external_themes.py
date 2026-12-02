@@ -303,7 +303,13 @@ class ExternalThemeTests(unittest.TestCase):
                           "priority-license-scope": 1, "core-linked-review": 2,
                           "existing-clarification": 3, "new-clarification-candidate": 9,
                           "excluded-no-restore": 2})
+        self.assertEqual(canonical["cobalt"]["additional_components"],
+                         ["ace-theme-slate-original"])
+        self.assertEqual(canonical["cobalt"]["disposition"], "retained-review-open")
+        self.assertEqual(canonical["cobalt"]["review_priority"], "elevated")
         contacts = {item["id"]: item for item in plan["contacts"]}
+        self.assertEqual(contacts["slate-miner"]["status"],
+                         "attribution-integrated-review-pending")
         self.assertEqual(len(contacts), len(plan["contacts"]))
         self.assertEqual(sum(item["phase"] == "proposed-round-1"
                              for item in contacts.values()), 8)
