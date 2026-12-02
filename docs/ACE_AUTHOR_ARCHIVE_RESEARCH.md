@@ -543,3 +543,57 @@ require independent review before implementation/acceptance; do not
 invent copyright year or assign MIT to entire Cobalt. No runtime,
 notice, SBOM, component or canonical disposition changes in this
 receipt checkpoint. No additional outreach sent.
+
+### Original EML custody and authentication evidence (2026-12-02)
+
+Maintainer supplied the original exported RFC 5322/MIME message in
+addition to the previously pinned PDF. Raw EML: 12579 bytes, SHA-256
+`999774748e3264a2fac9c8b692a97346b8675afe6c9f33bcc6c633ba378721b8`.
+225 CRLF line endings; Python email BytesParser (default policy) reported
+no top-level defects. Multipart/alternative contains decoded text/plain
+(2117 bytes) and text/html (2790 bytes). Plain-text grant agrees with
+the PDF. The quoted original inquiry explicitly concerns original Slate
+material retained in the Ace Cobalt adaptation, including the requested
+MIT/BSD/permissive grant to the extent Miner holds rights. In-Reply-To
+and References agree within this message; the separate original sent
+message has not been independently matched. Date header:
+2026-12-02 00:52:31 +01:00 = 2026-12-01 23:52:31 UTC =
+2026-12-02 02:52:31 +03:00 (consistent with PDF display). Receiving
+header timestamp: 2026-12-01 23:52:33 UTC.
+
+The preserved mx.google.com Authentication-Results reports DKIM pass
+(aligned wilsonminer.com, selector google), SPF pass, DMARC pass
+(policy none), ARC pass (i=1). ARC-Authentication-Results i=2 reports
+the same. These are receiving-server assertions present in the supplied
+export, not newly executed independent SPF/DMARC/ARC validation.
+
+Locally recomputed relaxed body canonicalization directly over raw
+MIME bytes (no transfer decoding for this check): split at first
+CRLF CRLF, collapse runs of SP/TAB in each body line to SP, remove
+trailing SP/TAB, drop trailing empty lines and terminate with one
+CRLF; SHA-256 then base64. Result:
+`qFWk1n+iofVxKqNqQaC2goHGxIOtjKH3gXgpCksaCtA=`.
+Matches all four stored bh tags: sender DKIM-Signature,
+X-Google-DKIM-Signature, and ARC-Message-Signature i=1 and i=2.
+All four declare relaxed/relaxed and rsa-sha256, no l= body-length
+limit. This verifies consistency of the supplied body with the stored
+hash tags, not RSA signature authenticity or header integrity.
+Sender DKIM t=1796169153, x=1796773953 (2026-12-08 23:52:33 UTC).
+Attempted public DNS TXT lookup of google._domainkey.wilsonminer.com
+through HTTPS DNS resolver; unavailable in this environment (web
+access failure and local DNS resolution failure). No public key
+retrieved and no independent RSA or full ARC chain verification.
+Independent reviewer should preserve original bytes, capture dated DNS
+key evidence if available, verify signed headers/body with a DKIM
+implementation and record exact method/time and any expiration
+limitation. Do not equate body hash match or receiving-server PASS
+with independent signature verification.
+
+Original PDF and EML remain private evidence for restricted reviewer
+access; only digest, scoped grant and technical verification summary
+recorded. No raw email, message IDs, addresses, transport IPs, signatures
+or private download links published. Scope of the MIT grant and
+requested attribution unchanged. Cobalt remains elevated and
+retained-review-open; independent review and scoped MIT notice
+integration remain pending. No change to canonical dispositions,
+runtime, NOTICE, embedded inventory or SBOM. No additional outreach.
