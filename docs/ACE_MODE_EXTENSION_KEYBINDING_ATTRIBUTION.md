@@ -116,3 +116,7 @@ open without comments; maintainer corrected directory but both
 current links point to jsoniq.js at check. Correct XQuery path
 lib/ace/mode/xquery.js; no external issue edit. New exact HEAD CI,
 expanded source census and cumulative Round 15 pending.
+
+## Expanded reproducible source census (R5.7d continuation)
+
+Added scripts/audit_ace_residual.py and a native research step using the already pinned exact Ace source checkout and npm archive, no new network fetch for census. Enumerate every selected mode/extension/keybinding in both forms, verify archive SHA/SRI, delivered member identity and vendor manifest. Extract lexical module/require candidates, old markers and broader rights/provenance/URL/editor-lineage/historical-library leads. Scan tracked production source-directory candidates and mapped module-path candidates, verify each against Git blob, report unmapped/ambiguous paths. This is lexical, not AST or source-rebuild evidence. One bounded excerpt per marker class per line; source candidates are not proof of inclusion. No absence or license decision from missing markers. New report residual-attribution.json pending CI and review. Added scanner selection, module mapping, lead capture, archive completeness negative controls. First integration commit db179d8ce9550843ef51ed5b4547c57679651122; census follow-up changes research tooling, not runtime. R5.7d remains open until exact-HEAD report is inspected and leads dispositioned. No local full suite or complete census run in container (DNS unavailable).

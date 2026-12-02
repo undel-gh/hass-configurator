@@ -65,6 +65,9 @@ jobs:
       - name: Compare native module sources and static theme/snippet payloads
         run: |
           python scripts/audit_ace_native.py --source /tmp/hc-native-source --ace /tmp/ace-builds-1.45.2.tgz --work /tmp/hc-native-work --output /tmp/hc-native-evidence/native-payloads.json
+      - name: Scan residual modes, extensions and keybindings (research only)
+        run: |
+          python scripts/audit_ace_residual.py --source /tmp/hc-native-source --ace /tmp/ace-builds-1.45.2.tgz --output /tmp/hc-native-evidence/residual-attribution.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4
