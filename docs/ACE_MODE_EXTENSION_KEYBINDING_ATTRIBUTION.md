@@ -67,7 +67,7 @@ archive not retrieved (registry direct access unavailable). Do not
 infer npm archive contains license. Preserve full MIT and identify
 bundle source in NOTICE. Exact Microsoft source and imported notice
 closure remain open. Delivered ext-diff.js
-5f80e4a9b4251a8dbe322e2d85e211fa41df4ac2 contains provider module.
+5f80e4a9b4251a8dbe322e2d85e211fa81df4ac2 contains provider module.
 No full VS Code or npm identity/version/PURL/OSV query inferred.
 
 ## Emmet Sublime adapter
@@ -124,3 +124,7 @@ Added scripts/audit_ace_residual.py and a native research step using the already
 ## R5.7d.1 — exact census inspection (2026-12-02)
 
 [Classification and research queue](ACE_RESIDUAL_CENSUS_CLASSIFICATION.md). Downloaded native ZIP 15593558463; SHA/CRC and exact HEAD verified, 233 dual assets, 492 module paths, 512 tracked sources, 1182 source marker rows. New priority leads RStudio, Indent_Finder, PHP descriptions, Vim ABAP, XML/HTML spec material and 35 non-generic generated grammar headers; generator/keyword/source-only findings separate. Prior marker hits only XQLint in target bundles. Native/rehearsal success; Offline foundation failed exact ext-diff Git blob check before Python tests. Two Git trees and pinned archive match delivered metadata, raw mismatch cause unverified. Improve fail-closed diagnostics only, no pin/runtime/notice/disposition change. Census inspection complete, detailed rights and remaining generic-hit triage open; new HEAD CI pending, Round 15/HOLD.
+
+## R5.7d.2 — Vim historical and successor attribution (2026-12-02)
+
+[Import lineage and notice integration](ACE_CODEMIRROR_VIM_RESEARCH.md): first CodeMirror import October 2014, contemporaneous MIT, November rename; 2022 CodeMirror 5 cm5-vim split and December 2023 Replit / January 2024 Ace source-family witnesses. Retained parseLangmap maps by 31 lines/three exact changes, two full MIT notices added to existing partial record. No new BOM identity or runtime change. Corrected ext-diff evidence pin transcription error (see census correction), no check bypass. Expected 58/82/62, 4+50 relations; exact HEAD CI and independent Round 15 pending.

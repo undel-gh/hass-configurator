@@ -4931,7 +4931,9 @@
         }
       ],
       "notices": [
-        "third_party/licenses/embedded/codemirror-vim-mit-reference.txt"
+        "third_party/licenses/embedded/codemirror-vim-mit-reference.txt",
+        "third_party/licenses/embedded/codemirror-vim-2014-mit.txt",
+        "third_party/licenses/embedded/codemirror-vim-replit-mit.txt"
       ],
       "evidence": [
         {
@@ -4958,9 +4960,49 @@
           "git_blob": "c7be3e30bf8ecbd0fac7ad74216d760d73fc775d",
           "marker": "ace/keyboard/vim",
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/keybinding-vim.js"
+        },
+        {
+          "git_blob": "27f18c6ebaab86bd3b47e5a52232ab1f6e0237b9",
+          "marker": "Distributed under an MIT license: http://codemirror.net/LICENSE",
+          "url": "https://github.com/ajaxorg/ace/blob/f47c3ea8bd80abab2c010733f7cbff27ec099799/lib/ace/keyboard/vim2.js"
+        },
+        {
+          "git_blob": "92c54de2bea0a8e527f373731fc8d5572dde81f9",
+          "marker": "CodeMirror, copyright (c) by Marijn Haverbeke and others",
+          "url": "https://github.com/codemirror/codemirror5/blob/6d0422678dc856b6d1319de6004691d050ef90da/keymap/vim.js"
+        },
+        {
+          "git_blob": "d230fde6afe5dced210d3037fffe727411bf1cdc",
+          "marker": "https://raw.githubusercontent.com/codemirror/CodeMirror/master/",
+          "url": "https://github.com/ajaxorg/ace/blob/f47c3ea8bd80abab2c010733f7cbff27ec099799/tool/update_deps.js"
+        },
+        {
+          "git_blob": "9d243cc702e198ff40046960a43b00c98606fc83",
+          "marker": "function parseLangmap(langmapString, remapCtrl)",
+          "url": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/src/vim.js"
+        },
+        {
+          "git_blob": "b0c829fd3164ebdfb075333b7b53793ee6ac47f2",
+          "marker": "function parseLangmap(langmapString)",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/keyboard/vim.js"
+        },
+        {
+          "git_blob": "f3d0ea8af03f5dfa6b4e28ebbd34abab1b360d26",
+          "marker": "function parseLangmap(langmapString)",
+          "url": "https://github.com/ajaxorg/ace/blob/5becebf25c5c7d0b7bf4dd954ac2ca6a8dc45630/src/keyboard/vim.js"
+        },
+        {
+          "git_blob": "d21bbea5a6338dde8895b5293d8bc125ac2fb6c4",
+          "marker": "Copyright (C) 2014 by Marijn Haverbeke",
+          "url": "https://github.com/codemirror/codemirror5/blob/6d0422678dc856b6d1319de6004691d050ef90da/LICENSE"
+        },
+        {
+          "git_blob": "3af12e62d9b6de4259803e6afabae22ccd35ad7c",
+          "marker": "Copyright (C) 2018-2021 by Marijn Haverbeke",
+          "url": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE"
         }
       ],
-      "note": "R5.7d: Current Ace source explicitly identifies CodeMirror and MIT; October 2021 CodeMirror and November 2021 Ace update share header and substantial code. Preserve complete pinned 2021 MIT LICENSE; no separate keymap LICENSE found in that tree. Original port revision and full history remain open. No entire CodeMirror editor or package identity; historical Ambiance reference separate. Scoped attribution integrated-review-pending."
+      "note": "R5.7d: Current Ace source explicitly identifies CodeMirror and MIT; October 2021 CodeMirror and November 2021 Ace update share header and substantial code. Preserve complete pinned 2021 MIT LICENSE; no separate keymap LICENSE found in that tree. Original port revision and full history remain open. No entire CodeMirror editor or package identity; historical Ambiance reference separate. Scoped attribution integrated-review-pending. R5.7d.2: first CodeMirror import f47c3ea8 (2014-10-11, vim2.js) includes MIT header contemporaneous with 2014 root LICENSE; a185414f replaced old handler with same prior vim2.js blob. Historical update_deps.js uses moving CodeMirror master; exact input commit still unknown. CodeMirror 5 removed in-tree Vim in July 2022 and copied cm5-vim during build. Replit codemirror-vim December 2023 source and January 2024 Ace update show additional lineage; current parseLangmap 31-line function equals the historical Replit body after exactly three bounded line substitutions, and minified delivery retains langmap/remapCtrl. Preserve full 2014 CodeMirror and 2018-2021 Replit MIT notices alongside existing 2021 witness. One overlapping source family in one Ace handler, not a second independently installed package. Exact sync revisions, complete history/notice closure and independent review remain open; no separate package/PURL/OSV identity."
     },
     {
       "id": "ace-vscode-diff-bundle",
@@ -5007,12 +5049,12 @@
           "url": "https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/src/LICENSE.txt"
         },
         {
-          "git_blob": "5f80e4a9b4251a8dbe322e2d85e211fa41df4ac2",
+          "git_blob": "5f80e4a9b4251a8dbe322e2d85e211fa81df4ac2",
           "marker": "ace/ext/diff/providers/default",
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/ext-diff.js"
         }
       ],
-      "note": "R5.7d: Ace generated stamp names vscode-diff-bundle@1.1.1, pinned source package declares MIT and 1.1.1, entire dist/index.js matches first 2362 nonempty trimmed lines of provider through end autogenerated; Ace-specific wrapper follows. Preserve Microsoft MIT src/LICENSE.txt and identify mkslanc bundling source. Exact published npm archive, original Microsoft revision and complete imported-source/third-party notice closure open. Downloader references moving main. No installed VS Code/npm package identity. Scoped attribution integrated-review-pending."
+      "note": "R5.7d: Ace generated stamp names vscode-diff-bundle@1.1.1, pinned source package declares MIT and 1.1.1, entire dist/index.js matches first 2362 nonempty trimmed lines of provider through end autogenerated; Ace-specific wrapper follows. Preserve Microsoft MIT src/LICENSE.txt and identify mkslanc bundling source. Exact published npm archive, original Microsoft revision and complete imported-source/third-party notice closure open. Downloader references moving main. No installed VS Code/npm package identity. Scoped attribution integrated-review-pending. R5.7d.2 correction: exact raw CI diagnostic confirmed a one-character transcription error in the original minified evidence pin (fa41 instead of fa81); corrected to actual Git tree/delivered/raw blob, not a byte change or validation bypass."
     },
     {
       "id": "ace-emmet-sublime-lineage-review",
@@ -5113,7 +5155,8 @@
     "R5.6e.4b: original Slate material retained in Cobalt receives scoped MIT attribution per Miner private 2026-12-02 grant; existing SPDX MIT template reused with explicit holder-specific NOTICE. No historical grant inference, new package/version or clearance for full Cobalt. Accumulated independent evidence and attribution review pending.",
     "R5.7a: XQLint author's own Apache-2.0 permission and REx author's historical output grant separately mapped to retained mode fragments. Existing four XQLint/REx notices redistributed between two scoped attribution records, not removed; no additional package identity/version/PURL/OSV query, no new notice file, no runtime changes. W3C/Zorba input rights and eXide remain separate review gates; independent cumulative review pending.",
     "R5.7b: Zorba three existing notices revalidated against exact upstream source; five W3C historical document witnesses individually attributed in shipped NOTICE under 2015 implementation-derivative permission. W3C review-only record has pinned XQLint/Ace lineage, not exact original W3C input bytes or a software package. No new embedded notice file, version/PURL/OSV identity or SBOM component. Full official W3C license linked; standalone offline byte-pinned copy and precise historical inputs unresolved, independent review and eXide gate remain open.",
-    "R5.7d: 233 retained mode/extension/keybinding minified and unminified prior marker rows reviewed; CodeMirror Vim and VS Code diff scoped MIT records plus Emmet review-only later MIT reference. Historical 14 notice references retained. Expanded source census and disposition of remaining leads required; no complete source lineage, absence, license clearance, or whole-package identity inferred from markers."
+    "R5.7d: 233 retained mode/extension/keybinding minified and unminified prior marker rows reviewed; CodeMirror Vim and VS Code diff scoped MIT records plus Emmet review-only later MIT reference. Historical 14 notice references retained. Expanded source census and disposition of remaining leads required; no complete source lineage, absence, license clearance, or whole-package identity inferred from markers.",
+    "R5.7d.2: original CodeMirror Vim 2014 MIT and post-split Replit MIT attribution integrated into existing Vim source-family record with one bounded three-line adaptation relation. Exact imported revisions and full source/notice review pending; no new package/BOM identity. Diff evidence pin typo corrected to exact actual raw/tree blob; no bytes changed."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -5655,6 +5698,18 @@
       "sha256": "ad57422ce09de35452197c8c38238859ec83106df5b7e89e91dbb43b137c30b2",
       "source": "https://github.com/sergeche/emmet-sublime/blob/6741431234947a7f35d9ef5f2b0ebb424ef86648/LICENSE",
       "source_blob": "e94c2b4932850938b9d011bc8ab566ca6f63c2ab"
+    },
+    "third_party/licenses/embedded/codemirror-vim-2014-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "c7bae4ff453a099c61e5906014d3644319181834a47db839696dca0a85a76378",
+      "source": "https://github.com/codemirror/codemirror5/blob/6d0422678dc856b6d1319de6004691d050ef90da/LICENSE",
+      "source_blob": "d21bbea5a6338dde8895b5293d8bc125ac2fb6c4"
+    },
+    "third_party/licenses/embedded/codemirror-vim-replit-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "aa8f65819a471c1a25fb3c0816c5a75e45f009b7899d292ee3cc70d9dbdd8f7e",
+      "source": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE",
+      "source_blob": "3af12e62d9b6de4259803e6afabae22ccd35ad7c"
     }
   },
   "schema": 1,
@@ -6346,6 +6401,19 @@
         "git_blob": "a133bfc925cb7feeb3ba578b23021eea15d7eeb5",
         "marker": "// autogenerated from vscode-diff-bundle@1.1.1 with command build",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/ext/diff/providers/default.js"
+      }
+    },
+    {
+      "relation": "ace-vim-parse-langmap-three-lines",
+      "upstream": {
+        "git_blob": "9d243cc702e198ff40046960a43b00c98606fc83",
+        "marker": "function parseLangmap(langmapString, remapCtrl)",
+        "url": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/src/vim.js"
+      },
+      "container": {
+        "git_blob": "b0c829fd3164ebdfb075333b7b53793ee6ac47f2",
+        "marker": "function parseLangmap(langmapString)",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/keyboard/vim.js"
       }
     }
   ],

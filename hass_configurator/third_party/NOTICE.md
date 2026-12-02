@@ -365,3 +365,16 @@ at third_party/licenses/embedded/emmet-sublime-mit-reference.txt as review evide
 December 2013 LICENSE addition, so historical scope remains open. This is
 not a blanket grant for the adapter or evidence of shipping the Emmet core.
 See docs/ACE_MODE_EXTENSION_KEYBINDING_ATTRIBUTION.md.
+
+R5.7d.2 — CodeMirror Vim historical and successor attribution.
+The original October 2014 CodeMirror import already carried MIT. Preserve
+the complete contemporaneous 2014 MIT notice at third_party/licenses/embedded/codemirror-vim-2014-mit.txt,
+in addition to the existing 2021 source witness. The later separate
+replit/codemirror-vim source (December 2023) contains retained related
+material, including the parseLangmap adaptation in Ace; preserve its
+complete MIT notice at third_party/licenses/embedded/codemirror-vim-replit-mit.txt (Marijn Haverbeke and others,
+2018–2021). The three notices apply to the overlapping CodeMirror Vim
+source family in keybinding-vim.js; not three separate installed packages,
+not the entire CodeMirror or Replit editor, and not a grant for unrelated
+Ace code. Ace modifications remain separately covered by its own terms.
+Exact synchronization revisions and complete attribution review remain open.

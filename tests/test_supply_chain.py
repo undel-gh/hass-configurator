@@ -216,7 +216,7 @@ class SupplyChainTests(unittest.TestCase):
              "c7be3e30bf8ecbd0fac7ad74216d760d73fc775d",
              "codemirror-vim-mit-reference.txt", b"Copyright (C) 2017 by Marijn Haverbeke"),
             ("ace-vscode-diff-bundle", "ext-diff.js",
-             "5f80e4a9b4251a8dbe322e2d85e211fa41df4ac2",
+             "5f80e4a9b4251a8dbe322e2d85e211fa81df4ac2",
              "vscode-diff-mit.txt", b"Copyright (c) 2015 - present Microsoft Corporation"),
             ("ace-emmet-sublime-lineage-review", "ext-emmet.js",
              "794aa6e6c87f42a81c152cb51461450aeaea452e",
@@ -229,7 +229,17 @@ class SupplyChainTests(unittest.TestCase):
                 self.assertEqual([x["file"] for x in record["locations"]],
                                  ["vendor/ace/" + filename])
                 self.assertEqual(git_blob_sha1(read_file(PACKAGE, "vendor/ace/" + filename)), blob)
-                self.assertEqual(record["notices"], ["third_party/licenses/embedded/" + notice])
+                expected = ["third_party/licenses/embedded/" + notice]
+                if cid == "ace-codemirror-vim":
+                    expected += ["third_party/licenses/embedded/codemirror-vim-2014-mit.txt",
+                                 "third_party/licenses/embedded/codemirror-vim-replit-mit.txt"]
+                self.assertEqual(record["notices"], expected)
+                # Cross-check the minified evidence pin against delivered bytes.
+                built = [pin for pin in record["evidence"]
+                         if pin["url"].endswith("/src-min-noconflict/" + filename)]
+                self.assertEqual(len(built), 1)
+                self.assertEqual(built[0]["git_blob"],
+                                 git_blob_sha1(read_file(PACKAGE, "vendor/ace/" + filename)))
                 self.assertIn(copyright_marker, read_file(PACKAGE, record["notices"][0]))
                 self.assertFalse(any(q["package"]["name"] == record["name"]
                                      for q in scan_queries(inv, [])))
@@ -249,6 +259,60 @@ class SupplyChainTests(unittest.TestCase):
                          "ffea1f36e2fad3c537145341732d95b24c5264be")
         self.assertEqual(rows[0]["container"]["git_blob"],
                          "a133bfc925cb7feeb3ba578b23021eea15d7eeb5")
+
+    def test_vim_historical_and_successor_attribution(self):
+        inv, vendor = source_inventory()
+        record = next(c for c in inv["embedded"]["components"]
+                      if c["id"] == "ace-codemirror-vim")
+        prefix = "third_party/licenses/embedded/"
+        for filename, blob, marker in (
+            ("codemirror-vim-2014-mit.txt", "d21bbea5a6338dde8895b5293d8bc125ac2fb6c4",
+             b"Copyright (C) 2014 by Marijn Haverbeke"),
+            ("codemirror-vim-replit-mit.txt", "3af12e62d9b6de4259803e6afabae22ccd35ad7c",
+             b"Copyright (C) 2018-2021 by Marijn Haverbeke"),
+        ):
+            path = prefix + filename
+            self.assertIn(path, record["notices"])
+            raw = read_file(PACKAGE, path)
+            self.assertIn(marker, raw)
+            self.assertEqual(git_blob_sha1(raw), blob)
+            self.assertEqual(inv["embedded"]["notices"][path]["source_blob"], blob)
+        raw = read_file(PACKAGE, "vendor/ace/keybinding-vim.js")
+        self.assertIn(b"langmap", raw)
+        self.assertIn(b"remapCtrl", raw)
+        rows = [r for r in inv["embedded"]["source_relationships"]
+                if r["relation"] == "ace-vim-parse-langmap-three-lines"]
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["upstream"]["git_blob"],
+                         "9d243cc702e198ff40046960a43b00c98606fc83")
+        self.assertEqual(rows[0]["container"]["git_blob"],
+                         "b0c829fd3164ebdfb075333b7b53793ee6ac47f2")
+        c = next(c for c in sbom(inv, vendor)["components"]
+                 if c["bom-ref"] == "embedded:ace-codemirror-vim")
+        self.assertEqual(c["licenses"], [{"expression": "MIT"}])
+        self.assertNotIn("version", c)
+        self.assertNotIn("purl", c)
+
+    def test_vim_parse_langmap_relation_is_bounded(self):
+        relation = "ace-vim-parse-langmap-three-lines"
+        left = [b"line %d" % i for i in range(31)]
+        left[0] = b"function parseLangmap(langmapString, remapCtrl) {"
+        left[11] = b"if (langmapString == '') return { keymap: keymap, string: '', remapCtrl: remapCtrl };"
+        left[29] = b"return { keymap: keymap, string: langmapString, remapCtrl: remapCtrl };"
+        left[30] = b"}"
+        right = left.copy()
+        right[0] = b"function parseLangmap(langmapString) {"
+        right[11] = b"if (!langmapString) return { keymap: keymap, string: '' };"
+        right[29] = b"return { keymap: keymap, string: langmapString };"
+        def encode(lines):
+            return b"\n".join(b"    " + x if i in (0, 30) else b"      " + x
+                              for i, x in enumerate(lines)) + b"\n"
+        a, b = encode(left), encode(right)
+        self.assertTrue(embedded_source_relation(a, b, relation))
+        for bad in (b.replace(b"line 12\n", b"changed\n", 1),
+                    b + b, b.replace(right[11], b"changed", 1),
+                    b.replace(b"      line 15\n", b"", 1)):
+            self.assertFalse(embedded_source_relation(a, bad, relation))
 
     def test_vscode_diff_generated_prefix_is_bounded(self):
         relation = "ace-vscode-diff-generated-prefix"

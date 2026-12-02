@@ -297,7 +297,7 @@ SOURCE_RELATIONS = {"literal-full-source-substring", "xqlint-two-require-renames
                     "ace-edifact-java-two-triggers", "ace-liquid-html-prefix",
                     "ace-wollok-java-retained-blocks", "ace-lsl-identical-raw",
                     "ace-sqlserver-ms-procedure-shared", "ace-sqlserver-ms-function-shared",
-                    "ace-vscode-diff-generated-prefix"}
+                    "ace-vscode-diff-generated-prefix", "ace-vim-parse-langmap-three-lines"}
 
 
 SQLSERVER_SHARED_BLOCKS = {
@@ -359,6 +359,39 @@ def embedded_source_relation(upstream, container, relation):
     """Apply only named, bounded source transformations to immutable blobs."""
     if not upstream or relation not in SOURCE_RELATIONS:
         raise ValueError("Invalid embedded source relation")
+    if relation == "ace-vim-parse-langmap-three-lines":
+        # One named, 31-line function in two pinned sources. Preserve all
+        # internal text except the three observed parameter/state changes.
+        def block(raw, header):
+            lines = raw.split(b"\n")
+            starts = [i for i, line in enumerate(lines)
+                      if line.strip(b" \t\r") == header]
+            if len(starts) != 1:
+                return []
+            start = starts[0]
+            line = lines[start]
+            indent = line[:len(line) - len(line.lstrip(b" \t"))]
+            for end in range(start + 1, len(lines)):
+                if lines[end].rstrip(b" \t\r") == indent + b"}":
+                    return [line.strip(b" \t\r") for line in lines[start:end + 1]
+                            if line.strip(b" \t\r")]
+            return []
+        old_header = b"function parseLangmap(langmapString, remapCtrl) {"
+        new_header = b"function parseLangmap(langmapString) {"
+        left, right = block(upstream, old_header), block(container, new_header)
+        if len(left) != 31 or len(right) != 31:
+            return False
+        for index, before, after in (
+            (0, old_header, new_header),
+            (11, b"if (langmapString == '') return { keymap: keymap, string: '', remapCtrl: remapCtrl };",
+             b"if (!langmapString) return { keymap: keymap, string: '' };"),
+            (29, b"return { keymap: keymap, string: langmapString, remapCtrl: remapCtrl };",
+             b"return { keymap: keymap, string: langmapString };"),
+        ):
+            if left[index] != before or right[index] != after:
+                return False
+            left[index] = after
+        return left == right
     if relation == "ace-vscode-diff-generated-prefix":
         # Exactly the observed generated 1.1.1 block, not JS equivalence.
         # Ignore only blank lines, surrounding horizontal whitespace and CRLF.
