@@ -95,3 +95,14 @@ class AceWorkerProfileTests(unittest.TestCase):
                 self.skipTest("Symlinks unavailable")
             with self.assertRaisesRegex(ValueError, "Unsafe vendor entry"):
                 verify_vendor_tree(root, resources)
+
+    def test_delivered_profile_rejects_missing_or_wrong_php_upstream_pin(self):
+        for name in ("mode-php.js", "mode-php_laravel_blade.js"):
+            for missing in (True, False):
+                lock = copy.deepcopy(self.lock)
+                if missing:
+                    del lock["files_sha256"][name]
+                else:
+                    lock["files_sha256"][name] = "0" * 64
+                with self.assertRaisesRegex(ValueError, "Unexpected PHP upstream lock digest"):
+                    delivered_family(self.profile, lock)

@@ -5569,7 +5569,7 @@
           "url": "https://github.com/php/web-php/blob/b24d3106d45cc39e34ae0055386a1ae387019a20/public/license/3_0.txt"
         }
       ],
-      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open. R5.7d.5c.1 corpus 2399/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 manually confirmed PHP-3.0 Enchant/Fileinfo name+description candidates (one overlaps PHP-3.01). All seven distinct Enchant/Fileinfo blobs opened and header verified. Four exact normalized accidental C-body strings and signature with boolean-to-bool change mapped to ext/dom/document.c. Template confirm_extname_compiled has placeholder header, unresolved. Recommend scoped downstream PHP v4/BSD-3-Clause election ONLY for positively established covered expressions after final evidence reconciliation; historical text remains preserved, no blanket license or package identity. No runtime edits; explicit remediation proposal for malformed entries. R5.7d.5c.1 final checkpoint: exact 9ce3ff89 artifact 15612382382 inspected, 2447/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 PHP-3.0 (one overlap), still candidate counts, not license clearance. For positively established PHP-source expressions in the pinned, manually examined PHP-licensed witnesses, the downstream disposition elects PHP License v4 (BSD-3-Clause) under historical upgrade clauses; includes the directly mapped four DOM C fragments while retained. Historical notices remain as provenance, not additional operative requirements for the elected portion. No election for merely suggested/unmatched source, independent third-party material, Manual, signatures without established origin or the whole map. Record stays review-only/partial."
+      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open. R5.7d.5c.1 corpus 2399/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 manually confirmed PHP-3.0 Enchant/Fileinfo name+description candidates (one overlaps PHP-3.01). All seven distinct Enchant/Fileinfo blobs opened and header verified. Four exact normalized accidental C-body strings and signature with boolean-to-bool change mapped to ext/dom/document.c. Template confirm_extname_compiled has placeholder header, unresolved. Recommend scoped downstream PHP v4/BSD-3-Clause election ONLY for positively established covered expressions after final evidence reconciliation; historical text remains preserved, no blanket license or package identity. No runtime edits; explicit remediation proposal for malformed entries. R5.7d.5c.1 final checkpoint: exact 9ce3ff89 artifact 15612382382 inspected, 2447/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 PHP-3.0 (one overlap), still candidate counts, not license clearance. For positively established PHP-source expressions in the pinned, manually examined PHP-licensed witnesses, the downstream disposition elects PHP License v4 (BSD-3-Clause) under historical upgrade clauses; includes the directly mapped four DOM C fragments while retained. Historical notices remain as provenance, not additional operative requirements for the elected portion. No election for merely suggested/unmatched source, independent third-party material, Manual, signatures without established origin or the whole map. Record stays review-only/partial. R5.7d.5c.3: four erroneous C descriptions physically removed in R5.7d.5c.2, and skeleton placeholder removed; historical evidence retained. Two locale entries retain keys and signatures with stray brace removed, but malformed descriptions are emptied. Exact upstream C signature census artifact 15616891517 has 2068/2564 candidate rows (including skeleton), not clearance. No extension of scoped election to candidate-only signatures."
     },
     {
       "id": "ace-zend-proto-lineage-review",
@@ -5641,7 +5641,7 @@
           "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/zend_builtin_functions.c"
         }
       ],
-      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references. R5.7d.5c.1: 50 current rows have Zend-2.0-header candidate (12 also Manual). Recommend scoped Zend v3/BSD-3-Clause election for positively established covered expressions after final evidence reconciliation, not a blanket assignment; old reference retained. Header hints alone insufficient for each row. R5.7d.5c.1 final checkpoint: choose Zend Engine License v3 (BSD-3-Clause) via section 4 of v2.00 for positively established Zend-source expressions in the pinned manually examined zend_builtin_functions.c witness. Preserve historical notice and copyright; no blanket assignment to all 50 candidate rows, entire engine, Manual or other code. Record stays review-only/partial."
+      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references. R5.7d.5c.1: 50 current rows have Zend-2.0-header candidate (12 also Manual). Recommend scoped Zend v3/BSD-3-Clause election for positively established covered expressions after final evidence reconciliation, not a blanket assignment; old reference retained. Header hints alone insufficient for each row. R5.7d.5c.1 final checkpoint: choose Zend Engine License v3 (BSD-3-Clause) via section 4 of v2.00 for positively established Zend-source expressions in the pinned manually examined zend_builtin_functions.c witness. Preserve historical notice and copyright; no blanket assignment to all 50 candidate rows, entire engine, Manual or other code. Record stays review-only/partial. R5.7d.5c.3: exact artifact 15616891517 independently maps 36 signatures to Zend-2.0-header candidates. These are candidate matches, not new license-election scope."
     },
     {
       "id": "ace-php-manual-lineage-review",
@@ -5745,9 +5745,49 @@
           "git_blob": "bc9b940806cca1dc26e82f39b7cea10e046a0e75",
           "marker": "<refpurpose>Executes a statement",
           "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/sqlsrv/functions/sqlsrv-execute.xml"
+        },
+        {
+          "git_blob": "4806da7886bd5d51cd68555aaf021683ebb4d8ea",
+          "marker": "<methodname>mysql_xdevapi\\expression</methodname>",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/mysql_xdevapi/functions/mysql-xdevapi.expression.xml"
+        },
+        {
+          "git_blob": "d22628cc6d9c740213fbdbf0d714587944786d31",
+          "marker": "<methodname>mysql_xdevapi\\getSession</methodname>",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/mysql_xdevapi/functions/mysql-xdevapi.getsession.xml"
+        },
+        {
+          "git_blob": "41d3063257a17e0120177f504ad4443f05f0ace8",
+          "marker": "&gd.image.new;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/image/functions/imagecreatefrombmp.xml"
+        },
+        {
+          "git_blob": "cbcee8232a0707dbe331062a308b194b4b4ced32",
+          "marker": "&gd.image.new;",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/image/functions/imagecreatefromwebp.xml"
+        },
+        {
+          "git_blob": "f7f7c0782ee437907b00a23132720fba9447dcff",
+          "marker": "<!ENTITY gd.image.new",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/language-snippets.ent"
+        },
+        {
+          "git_blob": "06ca9dc4e3d99c474bc24232719b82b7a6bfddc2",
+          "marker": "There is no delete keyword or function",
+          "url": "https://github.com/php/doc-en/blob/9fc8bcc0836f56a98cf432c8f933e0d96c8d680a/reference/filesystem/functions/delete.xml"
+        },
+        {
+          "git_blob": "0db1df7a326af8c435998d76a419276cd06b9d1a",
+          "marker": "<refname>ucfirst</refname>",
+          "url": "https://github.com/php/doc-en/blob/d7a244ba75f1e8c7a5be8ec229b02190c4c68f58/reference/strings/functions/ucfirst.xml"
+        },
+        {
+          "git_blob": "a54514411a8a89863131a758e9b683acf70f1a7c",
+          "marker": "<refname>lcfirst</refname>",
+          "url": "https://github.com/php/doc-en/blob/d7a244ba75f1e8c7a5be8ec229b02190c4c68f58/reference/strings/functions/lcfirst.xml"
         }
       ],
-      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open. R5.7d.5c.1 final checkpoint: actual artifact 15612382382 inspected, 689 rows have Manual candidate (overlap with source), 227 of 232 nonempty 2022 additions have Manual candidate. Bounded display transform contributed 48 new 2022 rows and one additional witness on an already matched original row. Maintain CC BY 3.0 on positively established Manual-derived material, including extracted/reformatted descriptions; no conversion to BSD, no blanket assignment by date/name, record remains review-only/partial."
+      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open. R5.7d.5c.1 final checkpoint: actual artifact 15612382382 inspected, 689 rows have Manual candidate (overlap with source), 227 of 232 nonempty 2022 additions have Manual candidate. Bounded display transform contributed 48 new 2022 rows and one additional witness on an already matched original row. Maintain CC BY 3.0 on positively established Manual-derived material, including extracted/reformatted descriptions; no conversion to BSD, no blanket assignment by date/name, record remains review-only/partial. R5.7d.5c.3: exact 2022 X DevAPI namespaced methodsynopsis/refpurpose witnesses and both GD entity-based descriptions established. These additional Manual-derived descriptions are covered by existing CC BY attribution; no MySQL or GD component asserted. The non-function delete completion removed, ucfirst description rewritten independently to correct false lowercase claim. Manual signature census remains bounded and review-open."
     }
   ],
   "font_provenance": {

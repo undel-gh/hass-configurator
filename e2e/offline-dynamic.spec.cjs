@@ -765,7 +765,14 @@ for (const name of ['php', 'php_laravel_blade']) {
       return new PHP().getFunctionCompletions().map(({ caption, snippet, docHTML }) =>
         ({ caption, snippet, docHTML }));
     });
-    expect(rows.length).toBe(2564);
+    expect(rows.length).toBe(2562);
+    for (const key of ['confirm_extname_compiled', 'delete']) {
+      expect(rows.find(row => row.caption === key)).toBeUndefined();
+    }
+    for (const key of ['getKeywords', 'locale_get_keywords']) {
+      expect(rows.find(row => row.caption === key)).toEqual({caption: key, snippet: key + '($0)', docHTML: ''});
+    }
+    expect(rows.find(row => row.caption === 'ucfirst').docHTML).toBe('Uppercase the first character of a string.');
     for (const key of ['dom_document_schema_validate_file', 'dom_document_schema_validate',
       'dom_document_relaxNG_validate_file', 'dom_document_relaxNG_validate_xml']) {
       expect(rows.find(row => row.caption === key)).toEqual({caption: key, snippet: key + '($0)', docHTML: ''});

@@ -44,6 +44,12 @@ class PhpCompletionOverlayTests(unittest.TestCase):
             self.assertEqual(len(matches), 4)
             self.assertEqual({m["key"] for m in matches}, set(overlay.PHP_ROW_PINS))
             self.assertTrue(all(m["desc"] == b'""' and not m["sig"].endswith(b' */"') for m in matches))
+            metadata = {m["key"]: m for m in overlay.PHP_METADATA_ROW.finditer(raw)}
+            self.assertEqual(set(metadata), set(overlay.PHP_METADATA_PINS) - overlay.PHP_REMOVED_KEYS)
+            for key in overlay.PHP_LOCALE_KEYS:
+                self.assertEqual(metadata[key]["desc"], b'""')
+                self.assertFalse(metadata[key]["sig"].endswith(b' {"'))
+            self.assertEqual(metadata[b"ucfirst"]["desc"], overlay.PHP_UCFIRST_DESCRIPTION)
             self.assertEqual(overlay.removed_php_rows(raw), [])
             with self.assertRaises(ValueError):
                 overlay.transform_php(name, raw)
@@ -57,7 +63,10 @@ class PhpCompletionOverlayTests(unittest.TestCase):
                 with self.subTest(name=name):
                     raw = tar.extractfile("package/src-min-noconflict/" + name).read()
                     self.assertEqual(digest(raw), original)
-                    self.assertEqual(len(overlay.removed_php_rows(raw)), 4)
+                    self.assertEqual(len(overlay.removed_php_rows(raw)), 9)
+                    with patch.dict(overlay.PHP_INTERMEDIATE, {name: "0" * 64}):
+                        with self.assertRaisesRegex(ValueError, "intermediate PHP"):
+                            overlay.transform_php(name, raw)
                     clean = overlay.apply_overlay(name, raw)
                     self.assertEqual(digest(clean), expected)
                     self.assertEqual(clean, (VENDOR / name).read_bytes())

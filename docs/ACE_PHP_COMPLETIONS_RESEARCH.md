@@ -564,3 +564,122 @@ unmatched-description coverage. This is an upstream-map provenance
 pass; the four approved delivered signature edits are separately pinned
 by the overlay. Manual methodsynopsis-wide census and full independent
 review remain open. No result count until new artifact inspection.
+
+
+## R5.7d.5c.3 — signature evidence and remaining metadata remediation
+
+Baseline 045e9f1638b15722b6e660cecba8950afd873b72. Research run 46904343826 and rehearsal
+46904343875 SUCCESS; Offline foundation 46904343881 FAILURE only in
+Routing / inventory (Python), tests
+test_main_calls_overlay_verification_and_records_result and
+test_main_propagates_overlay_verification_failure. Both synthetic
+rehearsal families omit real PHP files, so production delivered_family
+correctly rejects the missing upstream PHP pin. Scope substitution of
+PHP_PINS to the synthetic test context only; add explicit production
+negative tests for each missing/wrong PHP lock digest. No guard relaxed.
+Docker, HAOS fixture and Chromium jobs at this baseline SUCCESS.
+
+### Inspected independent C signature report
+
+Actually downloaded artifact 15616891517 from run 46904343826:
+861558 bytes, ZIP SHA-256
+0e565fd4c8b0d6602a62fcfed7118b954ea34aeb37a4f28b5c1c55537fb1ea1c
+matches GitHub metadata; CRC clean, one php-completions.json member,
+29887409 bytes SHA-256
+8f47d55ca950da5787c02d0566004a586b81c16df173f6c86005ea6c46bec888.
+Exact source_checkout, corpus-matches-generated-review-open, all nine
+snapshots complete. Strict upstream description metric unchanged:
+2447/2478. Independent C signature candidate coverage 2068/2564
+(80.66%), 11056 witness relations; 57/86 empty/null-description rows
+and 12/31 unmatched-description rows have a C signature witness.
+
+| Exclusive candidate header set | Rows |
+| --- | ---: |
+| PHP-3.01 | 2004 |
+| Zend-2.0 | 36 |
+| PHP-3.0 | 26 |
+| PHP-3.0 + PHP-3.01 | 1 |
+| Other/unclassified (skeleton) | 1 |
+| None | 496 |
+
+The 12 unmatched-description keys with C signatures are create_function,
+debug_zval_dump, getKeywords, imagepsextendfont, is_countable,
+locale_get_keywords, pg_delete, pg_insert, pg_select, pg_update,
+ucfirst, xmlwriter_write_element_ns. Candidate headers are not legal
+determinations. Report pertains to the upstream map, not the overlaid
+delivered map, and does not change the scoped license election.
+
+### Exact historical X DevAPI and GD evidence
+
+Recovered exact 2022 doc-en source paths; the filenames contain a dot
+between mysql-xdevapi and the function name, not a hyphen or bare name.
+At revision 9fc8bcc0836f56a98cf432c8f933e0d96c8d680a:
+- reference/mysql_xdevapi/functions/mysql-xdevapi.expression.xml
+  4806da7886bd5d51cd68555aaf021683ebb4d8ea;
+- reference/mysql_xdevapi/functions/mysql-xdevapi.getsession.xml
+  d22628cc6d9c740213fbdbf0d714587944786d31.
+Both refpurpose strings equal the upstream descriptions. The
+methodsynopsis has the exact qualified name, type, parameter and return
+type used by the upstream modern signature. Refname is unqualified
+while the Ace key uses the namespace with underscore substitution.
+This explains the previous same-basename comparator miss. Both GD
+descriptions were separately traced to the exact gd.image.new entity
+in the preceding increment. Map all four and the entity witness in
+the existing PHP Manual review record; add delete/ucfirst/lcfirst
+historical evidence for remediation provenance. Preserve existing
+Manual CC BY 3.0 attribution, no inference of inclusion of MySQL or GD
+implementation. Source pins are not proof of the unique import route.
+
+### Independent Manual signature census
+
+Schema 2 report adds bounded methodsynopsis lexical rendering across
+all three dated doc-en snapshots independently of description matches.
+Accept simple literal types and explicit type unions, fully recognized
+required parameters and simple explicitly initialized optional
+parameters. Render modern and required-only legacy forms, compare
+exact whitespace-normalized signatures with explicit qualified or
+unqualified key mapping. Mask comments/CDATA; no XML parser, DTD/entity
+resolution or generic name/markup inference. Complex modifiers,
+variadic/reference/optional syntax or unsupported initializers remain
+unmatched rather than guessed. Keep C and Manual counts separately,
+plus combined unique coverage and Manual-only counts. New artifact
+required before a coverage percentage is asserted. This is not a
+full grammar or complete reconstruction of the original extractor.
+
+### Second physical overlay stage
+
+Maintainer requested the R5.7d.5c.3 increment. Apply the previously
+proposed five metadata dispositions, identical in both containers:
+- remove confirm_extname_compiled (skeleton template) and delete
+  (the Manual explicitly states it is not a PHP function);
+- replace the incorrect ucfirst description with newly written
+  factual wording "Uppercase the first character of a string.";
+- retain getKeywords and locale_get_keywords keys and signature
+  content except a stray opening brace; clear both malformed
+  descriptions rather than preserve broken comment markup.
+The last choice deliberately omits low-quality descriptions without
+removing usable completion keys. No PHP runtime API implementation is
+changed. Total nine upstream rows touched, seven retained, two removed;
+expected delivered map cardinality 2562 (browser check pending).
+Second stage removes 402 bytes from each intermediate container,
+1124 bytes total per file vs upstream. Original lock unchanged.
+
+| Member | Intermediate SHA-256 | Final SHA-256 |
+| --- | --- | --- |
+| mode-php.js | 093329320651ac0650335c7578f8c056d04c88f354daa5e6ca160eed8aea54fc | ff69c89ea870eee2e076c8aeba2133622175a2d7aed8a44a1a9fd60365f7a242 |
+| mode-php_laravel_blade.js | 811e660d800527b656a905488d72e825da244a9fcbc4d90ddb55e937157c751d | a47828d6e593818abd4f89fc4c441660aff34d215d0507d785b3c3d537faa3e1 |
+
+Each original row hash, both intermediate digests and both final
+digests are pinned in ace_asset_overlay.py. Apply only from original
+upstream, validate intermediate, then final. Distribution gate rejects
+exact original and intermediate carriers and exact obsolete rows in
+bounded scans; this does not prove absence of arbitrary encodings.
+Manifest and inventory pin updated together:
+6a9ff31dbbedc8b9a0673c3f339f62873059796f3f8d2f6f87314e620dfc8db9.
+Browser tests updated for both mode containers, cardinality, removed
+keys, cleared descriptions and corrected ucfirst. Tests cover strict
+upstream pin and intermediate hash. Existing 63 embedded records, 87
+notices and 492 vendor resources unchanged; no new OSV identity.
+No full local suite: DNS to GitHub unavailable. CI/artifact inspection
+pending. All three PHP/Zend/Manual records remain partial/review-only;
+historical notices preserved. No blanket clearance, PR #36/#32 HOLD.

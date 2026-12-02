@@ -480,3 +480,14 @@ C-body display strings removed and stray signature comment delimiters
 stripped. Completion keys are preserved. No other PHP data changed;
 PHP/Zend/Manual historical notices and scoped election remain. See
 `docs/ACE_PHP_COMPLETIONS_RESEARCH.md`. This is not whole-map clearance.
+
+R5.7d.5c.3 supersedes the earlier "no other PHP data changed" boundary:
+remove the skeleton template and non-function delete completion; correct
+ucfirst with newly written factual wording; retain both locale keys but
+clear malformed descriptions and remove stray opening signature braces.
+Both PHP mode containers receive the same nine-row total overlay. The
+first overlay digest is separately preserved as an intermediate check.
+Exact 2022 PHP Manual X DevAPI and GD entity witnesses are now mapped;
+existing CC BY 3.0 attribution applies to positively established Manual
+material. No PHP/MySQL/GD package or new license election is asserted.
+Historical PHP/Zend/Manual notices remain; residual review is not closed.

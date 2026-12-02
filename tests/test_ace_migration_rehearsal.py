@@ -9,6 +9,7 @@ from contextlib import contextmanager, ExitStack
 from unittest.mock import patch
 
 from scripts import prepare_ace_migration as migration
+from scripts import ace_worker_profile
 
 
 class MigrationRehearsalTests(unittest.TestCase):
@@ -155,6 +156,9 @@ class MigrationRehearsalTests(unittest.TestCase):
                 ACE_SHA256=migration.sha(archive.read_bytes()),
                 ACE_SRI=migration.sri(archive.read_bytes()),
                 ACE_LICENSE_SHA256=migration.sha(license_bytes)))
+            # This synthetic family contains no real PHP mode payloads. Scope
+            # the fixture substitution to this context; production pins stay strict.
+            stack.enter_context(patch.object(ace_worker_profile, "PHP_PINS", {}))
             stack.enter_context(patch("sys.argv", argv))
             stack.enter_context(patch.object(migration, "inspect_candidate", return_value=(ace, family)))
             yaml = stack.enter_context(patch.object(migration, "inspect_yaml",

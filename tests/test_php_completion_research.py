@@ -100,3 +100,40 @@ class PhpCompletionResearchTests(unittest.TestCase):
         self.assertEqual(list(audit.signature_hits(index, "Thing::g", "bool Thing::g(string arg)")),
                          [("g", "class-prefix-removed")])
         self.assertEqual(list(audit.signature_hits(index, "f", "bool f()")), [])
+
+    def test_manual_signature_rendering_is_bounded_and_name_scoped(self):
+        raw = ('<methodsynopsis><type class="union"><type>GdImage</type>'
+               '<type>false</type></type><methodname>imagecreatefrombmp</methodname>'
+               '<methodparam><type>string</type><parameter>filename</parameter>'
+               '</methodparam></methodsynopsis>')
+        rows = list(audit.manual_signature_candidates(raw))
+        self.assertEqual(rows[0], ("imagecreatefrombmp",
+                                   "imagecreatefrombmp(string $filename): GdImage|false",
+                                   1, "modern-explicit-fields"))
+        idx = audit.manual_signature_index({
+            "imagecreatefrombmp": [rows[0][1], None],
+            "unrelated": [rows[0][1], ""]})
+        self.assertEqual(list(audit.manual_signature_hits(idx, *rows[0][:2])),
+                         [("imagecreatefrombmp", "qualified-key")])
+        for bad in (raw.replace("<type>string</type>", "<type>&external;</type>"),
+                    "<!--" + raw + "-->", "<![CDATA[" + raw + "]]>",
+                    raw.replace("<methodparam>", '<methodparam choice="opt">'),
+                    raw.replace("<parameter>filename</parameter>",
+                                "<parameter>filename</parameter><modifier>unknown</modifier>")):
+            self.assertEqual(list(audit.manual_signature_candidates(bad)), [])
+
+    def test_manual_namespace_and_explicit_optional_default(self):
+        raw = ('<methodsynopsis><type>mysql_xdevapi\\Session</type>'
+               '<methodname>mysql_xdevapi\\getSession</methodname>'
+               '<methodparam><type>string</type><parameter>uri</parameter>'
+               '</methodparam></methodsynopsis>')
+        name, sig, _, _ = next(audit.manual_signature_candidates(raw))
+        self.assertEqual(sig, r"mysql_xdevapi\getSession(string $uri): mysql_xdevapi\Session")
+        idx = audit.manual_signature_index({"mysql_xdevapi_getsession": [sig, None]})
+        self.assertEqual(list(audit.manual_signature_hits(idx, name, sig)),
+                         [("mysql_xdevapi_getsession", "qualified-key")])
+        opt = ('<methodsynopsis><type>int</type><methodname>f</methodname>'
+               '<methodparam choice="opt"><type>int</type><parameter>n</parameter>'
+               '<initializer>0</initializer></methodparam></methodsynopsis>')
+        self.assertEqual(list(audit.manual_signature_candidates(opt)),
+                         [("f", "f(int $n = 0): int", 1, "modern-explicit-fields")])

@@ -32,6 +32,7 @@ MAX_TOTAL = 512 * 1024 * 1024
 MAX_FILES = 40000
 MAX_MATCHES = 250000
 MAX_SIGNATURE_MATCHES = 150000
+MAX_MANUAL_SIGNATURE_MATCHES = 150000
 
 PROTO = re.compile(r"/\*\s*(?:\{\{\{\s*)?proto\s+(.*?)\*/", re.S)
 NAME = re.compile(r"([A-Za-z_][A-Za-z0-9_:]*)\s*\(")
@@ -246,6 +247,88 @@ def signature_hits(index, name, sig):
             yield key, relation
 
 
+# Deliberately limited lexical DocBook subset. Do not resolve entities, parse
+# DTDs, execute XML, or infer unsupported optional/overload syntax.
+METHOD = re.compile(r"<methodsynopsis>(.*?)</methodsynopsis>", re.S)
+NONCONTENT = re.compile(r"<!--.*?-->|<!\[CDATA\[.*?\]\]>", re.S)
+SIMPLE_TYPE = r"[A-Za-z_][A-Za-z0-9_\\]*"
+SIMPLE_NAME = r"[A-Za-z_][A-Za-z0-9_\\]*(?:::[A-Za-z_][A-Za-z0-9_]*)?"
+TYPE_TAG = r"<type>\s*(" + SIMPLE_TYPE + r")\s*</type>"
+UNION_TAG = r'<type class="union">\s*((?:' + TYPE_TAG.replace("(", "(?:", 1) + r"\s*){2,16})</type>"
+TYPE_BLOCK = r"(?:" + TYPE_TAG.replace("(", "(?:", 1) + "|" + UNION_TAG.replace("(", "(?:", 1) + ")"
+METHOD_HEAD = re.compile(r"\s*(?P<ret>" + TYPE_BLOCK +
+                         r")\s*<methodname>\s*(?P<name>" + SIMPLE_NAME +
+                         r")\s*</methodname>")
+PARAM = re.compile(r'\s*<methodparam(?P<opt> choice="opt")?>\s*(?P<type>' +
+                   TYPE_BLOCK + r')\s*<parameter>\s*(?P<name>[A-Za-z_][A-Za-z0-9_]*)'
+                   r'\s*</parameter>\s*(?:<initializer>\s*(?P<default>[A-Za-z_][A-Za-z0-9_:\\]*|[-+]?[0-9]+|\?)'
+                   r'\s*</initializer>\s*)?</methodparam>')
+
+
+def render_type(raw):
+    simple = re.fullmatch(TYPE_TAG, raw)
+    if simple:
+        return simple[1]
+    union = re.fullmatch(UNION_TAG, raw)
+    if union:
+        return "|".join(re.findall(TYPE_TAG, union[1]))
+    raise ValueError("unsupported type")
+
+
+def manual_signature_candidates(text):
+    """Emit only fully recognized method declarations; no fuzzy name match.
+
+    Preserve line positions after masking comments/CDATA. Reject incomplete
+    syntax, modifiers, unknown entities, unsupported references/defaults,
+    nested tags other than simple type unions, and optional legacy forms.
+    """
+    text = NONCONTENT.sub(lambda m: re.sub(r"[^\n]", " ", m[0]), text)
+    for match in METHOD.finditer(text):
+        body = match[1]
+        if len(body) > 16384:
+            continue
+        head = METHOD_HEAD.match(body)
+        if not head:
+            continue
+        name, result = head["name"], render_type(head["ret"])
+        tail = body[head.end():]
+        params = []
+        if not re.fullmatch(r"\s*<void\s*/>\s*|\s*", tail):
+            while tail.strip() and len(params) < 64:
+                param = PARAM.match(tail)
+                if not param or bool(param["opt"]) != (param["default"] is not None):
+                    break
+                params.append((render_type(param["type"]), param["name"], param["default"]))
+                tail = tail[param.end():]
+            if tail.strip():
+                continue
+        line = text.count("\n", 0, match.start()) + 1
+        modern = ", ".join(t + " $" + p + (" = " + d if d is not None else "")
+                           for t, p, d in params)
+        yield name, name + "(" + modern + "): " + result, line, "modern-explicit-fields"
+        if all(d is None for _, _, d in params):
+            legacy = ", ".join(t + " " + p for t, p, _ in params)
+            yield name, result + " " + name + "(" + legacy + ")", line, "legacy-required-fields"
+
+
+def manual_signature_index(entries):
+    index = defaultdict(set)
+    for key, (sig, _desc) in entries.items():
+        index[norm(sig)].add(key)
+    return index
+
+
+def manual_signature_hits(index, name, sig):
+    """Exact rendered signature, with explicit name/key correspondence."""
+    qualified = name.replace("\\", "_").replace("::", "_").casefold()
+    unqualified = name.rsplit("::", 1)[-1].rsplit("\\", 1)[-1].casefold()
+    for key in sorted(index.get(norm(sig), ())):
+        if key.casefold() == qualified:
+            yield key, "qualified-key"
+        elif key.casefold() == unqualified:
+            yield key, "unqualified-key"
+
+
 def build_index(maps):
     index = defaultdict(set)
     for cohort, entries in maps.items():
@@ -258,8 +341,8 @@ def build_index(maps):
 
 
 def run(ace, php, docs, output):
-    report = {"schema": 1, "source_checkout": git(ROOT, "rev-parse", "HEAD").decode().strip(),
-              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped; 2022 only pinned Alias and simple inline call display transform; no general entity resolution; source headers are hints only; independent C proto signature candidates compared even for empty/unmatched prose; Manual methodsynopsis not compared by this pass; no absence or legal clearance"}
+    report = {"schema": 2, "source_checkout": git(ROOT, "rev-parse", "HEAD").decode().strip(),
+              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped; 2022 only pinned Alias and simple inline call display transform; no general entity resolution; source headers are hints only; independent C proto signature candidates compared even for empty/unmatched prose; independent Manual methodsynopsis restricted lexical rendering (simple required params, explicit optional defaults and union return types); no generic entity expansion; no absence or legal clearance"}
     try:
         maps = {}
         for label, ref, path, expected, count in ACE_REFS:
@@ -275,11 +358,13 @@ def run(ace, php, docs, output):
         matches = defaultdict(list)
         sig_index = signature_index(current)
         sig_matches = defaultdict(list)
-        count = sig_count = 0
+        manual_index = manual_signature_index(current)
+        manual_matches = defaultdict(list)
+        count = sig_count = manual_count = 0
         for repo, refs, doc in ((php, PHP_REFS, False), (docs, DOC_REFS, True)):
             for label, ref in refs.items():
                 files = total = candidate_count = matched_count = invalid_utf8 = 0
-                signature_count = 0
+                signature_count = manual_signature_count = 0
                 alias_evidence = None
                 if doc and label == "2022":
                     entities = git(repo, "show", ref + ":language-defs.ent")
@@ -307,6 +392,17 @@ def run(ace, php, docs, output):
                                 signature_count += 1
                                 if sig_count > MAX_SIGNATURE_MATCHES:
                                     raise ValueError("too many signature matches")
+                    if doc:
+                        for name, sig, line, form in manual_signature_candidates(text):
+                            for key, relation in manual_signature_hits(manual_index, name, sig):
+                                manual_matches[key].append({
+                                    "snapshot": label, "revision": ref, "path": path,
+                                    "git_blob": expected, "line": line, "source_name": name,
+                                    "rendering": form, "key_relation": relation})
+                                manual_count += 1
+                                manual_signature_count += 1
+                                if manual_count > MAX_MANUAL_SIGNATURE_MATCHES:
+                                    raise ValueError("too many Manual signature matches")
                     raw_candidates = ((name, sig, desc, line, "literal-normalized")
                                       for name, sig, desc, line in candidates(text, doc))
                     rendered_candidates = ((name, sig, desc, line, "docbook-inline-call")
@@ -332,6 +428,7 @@ def run(ace, php, docs, output):
                 report["corpus"].append({"family": "doc-en" if doc else "php-src", "snapshot": label,
                                          "revision": ref, "files": files, "bytes": total, "candidates": candidate_count,
                                          "matches": matched_count, "independent_signature_matches": signature_count,
+                                         "independent_manual_signature_matches": manual_signature_count,
                                          "invalid_utf8_files": invalid_utf8,
                                          "alias_entity_evidence": alias_evidence})
         rows = []
@@ -347,6 +444,7 @@ def run(ace, php, docs, output):
                          "changed_from_original": key in maps["original"] and current[key] != maps["original"][key],
                          "current_header_hints": sorted({x["header_hint"] for x in hits}),
                          "independent_c_signature_witnesses": sig_matches.get(key, []),
+                         "independent_manual_signature_witnesses": manual_matches.get(key, []),
                          "witnesses_by_map": historical})
         report["rows"] = rows
         report["summary"] = {
@@ -360,6 +458,10 @@ def run(ace, php, docs, output):
             "independent_c_signature_matched_empty_description": sum(bool(not r["description_length"] and r["independent_c_signature_witnesses"]) for r in rows),
             "independent_c_signature_matched_unmatched_description": sum(bool(r["description_length"] and not r["current_header_hints"] and r["independent_c_signature_witnesses"]) for r in rows),
             "independent_c_signature_match_relations": sig_count,
+            "independent_manual_signature_match_relations": manual_count,
+            "independent_manual_signature_matched": sum(bool(r["independent_manual_signature_witnesses"]) for r in rows),
+            "independent_manual_signature_only": sum(bool(r["independent_manual_signature_witnesses"] and not r["independent_c_signature_witnesses"]) for r in rows),
+            "independent_combined_signature_matched": sum(bool(r["independent_manual_signature_witnesses"] or r["independent_c_signature_witnesses"]) for r in rows),
             "code_marker_keys": [r["key"] for r in rows if r["code_marker"]],
             "url_marker_keys": [r["key"] for r in rows if r["url_marker"]],
         }
