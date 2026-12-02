@@ -1,0 +1,140 @@
+# R5.7d.3 — VS Code diff original revision, npm archive and nested attribution
+
+Date: 2026-12-02. Baseline `2e2d71c04069bf7233dc2e75b3ab2c4dc565e1e7`.
+Partial research checkpoint; original download revision, npm archive identity and
+complete nested notice disposition remain open. PR #36/#32 Draft/HOLD.
+
+## Exact baseline and custody
+
+PR #36 REST metadata returned draft=true and exact baseline HEAD.
+All three baseline workflow runs completed successfully:
+[Offline foundation 46867588969](https://github.com/undel-gh/hass-configurator/actions/runs/46867588969),
+[migration rehearsal 46867588914](https://github.com/undel-gh/hass-configurator/actions/runs/46867588914),
+[retained worker research 46867588853](https://github.com/undel-gh/hass-configurator/actions/runs/46867588853).
+The workflow query was scoped to the exact commit. No ZIP contents independently
+reviewed here. The corrected Diff pin passed CI; earlier failed runs remain
+failed. No local full suite. Container DNS cannot resolve GitHub or npm registry;
+connector reads used for source evidence. Later GitHub read returned HTTP 429.
+
+## Bundle chronology and transformation
+
+- [2026-09-03 10:21:06Z](https://github.com/mkslanc/vscode-diff-bundle/commit/a9bd713a243f554fa9c4b95625be465ad392b47d):
+  update vscode diff to last version. Changes across base/common and editor/common,
+  including all main diff algorithms and path/URI helpers; dist/index.js changes.
+- [2026-09-22 10:23:36Z](https://github.com/mkslanc/vscode-diff-bundle/commit/e73a15d96c77c9dde7fd242466b2b439845a6cf7):
+  version 1.1.1, fixes to dist, optimizer, entry point and abstractText;
+  version stamp. Exact tree inspected.
+- [download.js](https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/download.js)
+  blob 4a2ff8263720187c2e4a6e916bae9f98e7188ba2 starts with Microsoft moving main,
+  recursively follows TypeScript imports starting from DefaultLinesDiffComputer,
+  writes downloaded text. No original commit pin or single atomic download.
+- [optimize.js](https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/optimize.js)
+  blob 62dee946cb2a168eaa2ce9446a044de40f869fb3 substitutes CharCode,
+  simplifies assertions and declarations, modifies Rollup tree-shaking and
+  calls cleanup. These explain why some file blobs differ from Microsoft.
+  [src/index.ts](https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/src/index.ts)
+  blob 8397bf026c067c70a277eec30fda77117d19a16c adds separate refinement logic.
+  [stamp-bundle.js](https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/stamp-bundle.js)
+  blob 52901465ec6abcc02e2e251809bc8480890d4dd3 stamps package name/version,
+  not original source revision.
+- package.json blob 654a6353f7c6d77d50f1dc87bfa6e477264d7b3f:
+  MIT, version 1.1.1, no declared runtime dependencies; nyc, pkgroll and
+  typescript are devDependencies. This is Git source metadata, not proof
+  of archive content or complete generated dependency closure.
+- dist/index.js blob ffea1f36e2fad3c537145341732d95b24c5264be, tree size
+  87769 bytes; connector text 2387 split lines including final empty line.
+  Stamp and exports.computeDiff inspected. Prior R5.7d comparator establishes
+  the Ace leading generated block's 2362 trimmed nonempty lines; not rerun
+  here due to API limit. No claim of byte-identical entire Ace provider.
+
+## Dated Microsoft witness
+
+GitHub commits API query for microsoft/vscode until 2026-09-03T10:21:06Z
+returned [f13577c8148d0e687623f6dea9868d9d57411393](https://github.com/microsoft/vscode/commit/f13577c8148d0e687623f6dea9868d9d57411393),
+committer date 2026-09-03T10:15:30Z (5 min 36 s before bundle update).
+This is a dated candidate, not an assertion that the downloader saw that
+commit or that unchanged blobs uniquely identify it.
+
+Compared file contents and Git blob metadata at this exact Microsoft SHA
+against the exact bundle 1.1.1 tree. Seven of nine targeted paths have identical
+Git blob IDs (and identical trimmed nonempty line counts and matches).
+
+| Path relative to src/vs/ | Identical Git blob |
+| --- | --- |
+| editor/common/diff/defaultLinesDiffComputer/defaultLinesDiffComputer.ts | 0da7983fc6c43b4fddd5a7aac4f2fef38583e759 |
+| editor/common/diff/defaultLinesDiffComputer/algorithms/myersDiffAlgorithm.ts | 9cdbdb8549fdfd9e218beecb8102ffe8b751f353 |
+| editor/common/diff/defaultLinesDiffComputer/algorithms/dynamicProgrammingDiffing.ts | ff9306210b9fd1eeed23947ff41cfa5a9770eed3 |
+| editor/common/diff/defaultLinesDiffComputer/heuristicSequenceOptimizations.ts | aaf411d7998bef4bb56c8e4c0c41504c46f284b9 |
+| editor/common/diff/defaultLinesDiffComputer/computeMovedLines.ts | 20e1550aca18698a38976b2511f7043e539004f5 |
+| base/common/path.ts | c61fa5831cfe837e4934298c01b594567dbeecf8 |
+| base/common/charCode.ts | de0a25badecd2a7694c303feddcfa555f8a46dab |
+
+Two transformed candidates:
+- arrays.ts: bundle 9349ecf9155f0c8d10aa5fe5af293e0efe6595cc,
+  Microsoft 9e12edbab2a0ce7c0ee88f2d35e11b9896272072;
+  121/121 nonempty trimmed bundle lines found in set of 820 upstream lines.
+- uri.ts: bundle b88c38b4b7b7baf3929e21a4678165224ca7ac0d,
+  Microsoft d148dc10f26bf8a19615e052df3dde23c481099c;
+  481/519 nonempty trimmed bundle lines found in set of 676 upstream lines.
+  Set membership counts repetitions; not ordered or transformation proof.
+
+All nine Microsoft source headers state Microsoft copyright and MIT.
+Existing full MIT notice from bundle src/LICENSE.txt remains in distribution.
+A fresh Microsoft root license comparison was attempted but rate limited;
+do not infer fresh byte equality. Do not assign VS Code product version,
+Microsoft whole-package identity, exact original download revision or PURL
+from these witnesses.
+
+## Nested notice lead: Node.js path
+
+The actual pinned [path.ts](https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/src/vs/base/common/path.ts)
+has a separate Joyent / Node contributors MIT copyright and permission block
+and cites Node v22.15.0 lib/path.js and subsequent modifications.
+It is byte-identified with the Microsoft witness by Git blob metadata.
+That proves inclusion in source tree, not in generated runtime.
+
+Inspected dist/index.js directly. Top-level named class/function census contains
+diff algorithms, ranges, array utilities, text classes and wrapper. No top-level
+path.ts functions (normalizeString, validateString, isPathSeparator,
+isPosixPathSeparator, isWindowsDeviceRoot, formatExt, _format) or URI classes;
+targeted lexical search did not find normalizeString, win32, posix, basename,
+dirname, URI, Uri, encodeURIComponent or require calls. Source has path and
+URI helper code; generated payload appears narrower due to tree shaking.
+This is a preliminary source-only lead; anonymous/inlined code not ruled out.
+Do not declare Node runtime dependency, create PURL/OSV identity, or add a
+runtime notice based solely on a source-tree hit. If retained expression is
+established, preserve the complete scoped Joyent/Node notice. CharCode source
+has ASCII/Unicode references; URI cites RFC3986; strings.ts cites surrogate
+pairs and terminal documentation. These are leads, not evidence that prose
+or tables survive in runtime. No completed full nested census.
+
+## Published npm archive gate
+
+The package/version stamp and Git tree do not establish publication.
+Direct registry lookup failed in container (DNS) and browser retrieval of
+registry metadata, npm version page, unpkg and jsDelivr metadata was inaccessible.
+Public npm publisher profile lists vscode-diff-bundle but the indexed entry is
+1.0.3; not an authoritative version list and not evidence 1.1.1 is absent.
+No tarball retrieved; no observed dist.integrity, shasum, gitHead, archive
+members, dist byte match or LICENSE presence/absence. In particular
+package.json files lists dist and README; do not conclude the archive lacks a
+license from this field alone.
+
+Remaining acquisition: GET registry version metadata; preserve HTTP response
+status and metadata; if available download its dist.tarball as inert bytes,
+check declared SRI/shasum, record SHA-256, list safe regular members and compare
+package.json, dist/index.js and notices to exact Git witnesses. No npm install,
+lifecycle scripts or execution of downloaded JS. If 1.1.1 not published,
+document registry evidence and retain source-derived identity only.
+Then complete nested source-to-dist mapping and historical notice disposition;
+use scoped comparators/negative controls as appropriate. Do not change
+inventory identity or loosen existing validation in advance of this evidence.
+
+## Disposition
+
+R5.7d.3 partial: source chronology and dated Microsoft witness established;
+original revision not uniquely established; archive and nested notice closure
+pending. Existing ace-vscode-diff-bundle partial MIT record retained without
+license/identity changes. No runtime, notice, inventory, SBOM, profile, lock,
+or audit code changes. No new external author contact. This checkpoint is
+not license clearance, independent approval or merge authorization.
