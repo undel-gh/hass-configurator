@@ -31,6 +31,7 @@ MAX_EXCEPTION_BLOB = 32 * 1024 * 1024
 MAX_TOTAL = 512 * 1024 * 1024
 MAX_FILES = 40000
 MAX_MATCHES = 250000
+MAX_SIGNATURE_MATCHES = 150000
 
 PROTO = re.compile(r"/\*\s*(?:\{\{\{\s*)?proto\s+(.*?)\*/", re.S)
 NAME = re.compile(r"([A-Za-z_][A-Za-z0-9_:]*)\s*\(")
@@ -213,6 +214,38 @@ def signature_kind(candidate, delivered):
     return "different-or-transformed"
 
 
+def signature_candidates(text):
+    """Independently collect C proto declarations, even without prose."""
+    for match in PROTO.finditer(text):
+        lines = match[1].strip().splitlines()
+        if not lines:
+            continue
+        sig = lines[0].strip()
+        name = NAME.search(sig)
+        if name:
+            yield name[1], sig, text.count("\n", 0, match.start()) + 1
+
+
+def signature_index(entries):
+    index = defaultdict(set)
+    for key, (sig, _desc) in entries.items():
+        index[(base_name(key), norm(sig))].add(key)
+    return index
+
+
+def signature_hits(index, name, sig):
+    """Exact whitespace-normalized signature; optional explicit class prefix."""
+    variants = [(norm(sig), "normalized-exact")]
+    m = NAME.search(sig)
+    if m and "::" in m[1]:
+        shortened = sig[:m.start(1)] + m[1].rsplit("::", 1)[-1] + sig[m.end(1):]
+        if norm(shortened) != norm(sig):
+            variants.append((norm(shortened), "class-prefix-removed"))
+    for value, relation in variants:
+        for key in sorted(index.get((base_name(name), value), ())):
+            yield key, relation
+
+
 def build_index(maps):
     index = defaultdict(set)
     for cohort, entries in maps.items():
@@ -226,7 +259,7 @@ def build_index(maps):
 
 def run(ace, php, docs, output):
     report = {"schema": 1, "source_checkout": git(ROOT, "rev-parse", "HEAD").decode().strip(),
-              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped; 2022 only pinned Alias and simple inline call display transform; no general entity resolution; source headers are hints only; no absence or legal clearance"}
+              "status": "incomplete", "corpus": [], "method": "same basename (casefold/class suffix) and exact normalized description; manual markup stripped; 2022 only pinned Alias and simple inline call display transform; no general entity resolution; source headers are hints only; independent C proto signature candidates compared even for empty/unmatched prose; Manual methodsynopsis not compared by this pass; no absence or legal clearance"}
     try:
         maps = {}
         for label, ref, path, expected, count in ACE_REFS:
@@ -240,10 +273,13 @@ def run(ace, php, docs, output):
         current = maps["current"]
         index = build_index(maps)
         matches = defaultdict(list)
-        count = 0
+        sig_index = signature_index(current)
+        sig_matches = defaultdict(list)
+        count = sig_count = 0
         for repo, refs, doc in ((php, PHP_REFS, False), (docs, DOC_REFS, True)):
             for label, ref in refs.items():
                 files = total = candidate_count = matched_count = invalid_utf8 = 0
+                signature_count = 0
                 alias_evidence = None
                 if doc and label == "2022":
                     entities = git(repo, "show", ref + ":language-defs.ent")
@@ -260,6 +296,17 @@ def run(ace, php, docs, output):
                         invalid_utf8 += 1
                         text = raw.decode("utf-8", errors="replace")
                     hint = "manual-refpurpose" if doc else header_hint(text)
+                    if not doc:
+                        for name, sig, line in signature_candidates(text):
+                            for key, relation in signature_hits(sig_index, name, sig):
+                                sig_matches[key].append({
+                                    "snapshot": label, "revision": ref, "path": path,
+                                    "git_blob": expected, "line": line, "source_name": name,
+                                    "header_hint": hint, "signature_relation": relation})
+                                sig_count += 1
+                                signature_count += 1
+                                if sig_count > MAX_SIGNATURE_MATCHES:
+                                    raise ValueError("too many signature matches")
                     raw_candidates = ((name, sig, desc, line, "literal-normalized")
                                       for name, sig, desc, line in candidates(text, doc))
                     rendered_candidates = ((name, sig, desc, line, "docbook-inline-call")
@@ -284,7 +331,8 @@ def run(ace, php, docs, output):
                     raise ValueError("empty corpus snapshot")
                 report["corpus"].append({"family": "doc-en" if doc else "php-src", "snapshot": label,
                                          "revision": ref, "files": files, "bytes": total, "candidates": candidate_count,
-                                         "matches": matched_count, "invalid_utf8_files": invalid_utf8,
+                                         "matches": matched_count, "independent_signature_matches": signature_count,
+                                         "invalid_utf8_files": invalid_utf8,
                                          "alias_entity_evidence": alias_evidence})
         rows = []
         for key, (sig, desc) in current.items():
@@ -298,6 +346,7 @@ def run(ace, php, docs, output):
                          "url_marker": bool(re.search(r"https?://", desc or "")),
                          "changed_from_original": key in maps["original"] and current[key] != maps["original"][key],
                          "current_header_hints": sorted({x["header_hint"] for x in hits}),
+                         "independent_c_signature_witnesses": sig_matches.get(key, []),
                          "witnesses_by_map": historical})
         report["rows"] = rows
         report["summary"] = {
@@ -307,6 +356,10 @@ def run(ace, php, docs, output):
             "current_matched_nonempty": sum(bool(r["description_length"] and r["current_header_hints"]) for r in rows),
             "current_unmatched_nonempty": sum(bool(r["description_length"] and not r["current_header_hints"]) for r in rows),
             "header_hint_combinations": dict(Counter("+".join(r["current_header_hints"]) or "none" for r in rows)),
+            "independent_c_signature_matched": sum(bool(r["independent_c_signature_witnesses"]) for r in rows),
+            "independent_c_signature_matched_empty_description": sum(bool(not r["description_length"] and r["independent_c_signature_witnesses"]) for r in rows),
+            "independent_c_signature_matched_unmatched_description": sum(bool(r["description_length"] and not r["current_header_hints"] and r["independent_c_signature_witnesses"]) for r in rows),
+            "independent_c_signature_match_relations": sig_count,
             "code_marker_keys": [r["key"] for r in rows if r["code_marker"]],
             "url_marker_keys": [r["key"] for r in rows if r["url_marker"]],
         }

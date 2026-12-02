@@ -86,3 +86,17 @@ class PhpCompletionResearchTests(unittest.TestCase):
                          [("date_create_immutable", None, "&unknown; DateTimeImmutable::__construct()", 1)])
         self.assertEqual(list(audit.manual_rendered_candidates('<refnamediv><refname>x</refname><refpurpose><function>x</function>()</refpurpose></refnamediv>')), [])
         self.assertEqual(list(audit.manual_rendered_candidates('<refnamediv><refname>x</refname><refpurpose>plain text</refpurpose></refnamediv>')), [])
+
+    def test_independent_signature_matching_even_without_description(self):
+        text = "/* proto int f() */\n/* proto bool Thing::g(string arg)\nprose */"
+        candidates = list(audit.signature_candidates(text))
+        self.assertEqual(candidates, [("f", "int f()", 1),
+                                     ("Thing::g", "bool Thing::g(string arg)", 2)])
+        entries = {"f": ["int f()", None], "g": ["bool g(string arg)", ""],
+                   "unrelated": ["int f()", None]}
+        index = audit.signature_index(entries)
+        self.assertEqual(list(audit.signature_hits(index, "f", "int   f()")),
+                         [("f", "normalized-exact")])
+        self.assertEqual(list(audit.signature_hits(index, "Thing::g", "bool Thing::g(string arg)")),
+                         [("g", "class-prefix-removed")])
+        self.assertEqual(list(audit.signature_hits(index, "f", "bool f()")), [])

@@ -464,3 +464,103 @@ The other 27 unmatched descriptions and all independent signature
 provenance remain under review. Existing 63 embedded records, 87
 notices and partial review-only records are not promoted; no new
 identity or license clearance. PR #36/#32 Draft/HOLD.
+
+
+### R5.7d.5c.2 — CI correction and targeted residual inspection
+
+The remediation commit 70f6c3dc4e343534a189337a996cf4ca5af69a68 passed
+retained-worker research run 46903407819; Offline foundation run
+46903407584 failed source and installed inventory checks because the
+inventory's vendor_manifest_sha256 still held the pre-overlay value.
+The vendor verification step itself passed all 492 files. Correct only
+the inventory pin, from
+cf46143b1377e89089acb14dfbbbf866fa3839e1c4878de9036171a92535e85f
+to 19498df356ca55db6add36de9c3530b0d5de82e8f097ccf98aff5f8d37f5c924,
+computed from exact committed manifest; reconstructing the previous
+two digests reproduces the old pin. No validation relaxation.
+
+Reopened all three pinned Ace maps (2306/2311/2564 keys). Ten of
+the eleven previously unmatched edited 2014 descriptions have unchanged
+signatures: create_function removed parenthetical aside; debug_zval_dump
+capitalization/punctuation; getKeywords and locale_get_keywords remove
+parenthetical aside but retain malformed formatting; imagepsextendfont
+changes parentheses; four pg_* rows add spacing around arrows;
+xmlwriter_write_element_ns corrects spelling. The source lineage is
+strong, but exact current text comparison is not the previous census.
+join changes both signature and prose and needs a separate alias witness.
+The 2020 debug_print_backtrace correction removed malformed C material,
+replacing both fields; don't attribute new prose solely to the old C block.
+
+Additional exact doc-en source witnesses (read, not inferred from names).
+2014 commit d7a244ba75f1e8c7a5be8ec229b02190c4c68f58:
+- reference/errorfunc/functions/debug-print-backtrace.xml
+  2010904a71a5bb51a2ae8b14d6da2a1aaebebca2: description para contains
+  exact delivered short phrase following function markup; signature differs.
+- reference/misc/functions/die.xml
+  bc607a11166cc9ed299110651d7c699f4af73f07 and exit.xml
+  9bd7afc9f1b9b84b222454420b2405ba4f88689e: explicit alias relation;
+  exit refpurpose exactly equals die's delivered description.
+- language/control-structures/include.xml
+  17075e6bf7292905ba944a75ce9800b11afb710d and include-once.xml
+  b6fe04cde461cc67c0293911a9a9377f7a95abca: initial prose closely
+  corresponds to both descriptions; not exact refpurpose extraction.
+- language/control-structures/require.xml
+  f29c3f693777585787fb2f1be4c319966dc69cce and require-once.xml
+  eccd7400bbcab36503b3b50f0fa95f549d403fee: related construct definitions,
+  not exact delivered expression. reference/var/functions/isset.xml
+  67e156c4f4231b0e76200cef188b6154db3b29b1: shorter delivered wording
+  differs and omits the non-null condition; signature only structurally similar.
+- reference/strings/functions/ucfirst.xml
+  0db1df7a326af8c435998d76a419276cd06b9d1a and lcfirst.xml
+  a54514411a8a89863131a758e9b683acf70f1a7c: delivered ucfirst description
+  exactly matches lcfirst refpurpose instead of ucfirst; incorrect API
+  documentation, not proof of a specific extraction route.
+- reference/strings/functions/join.xml
+  6a5043d505c1267dc417ed1d1af193b3710d5c68 and implode.xml
+  d339489694916263e691c31c2652cc51e57ea43e: explicit alias;
+  implode returnvalues paragraph matches current join description
+  after joining array/elements across linebreak and omitting final period.
+  Strong distinct Manual witness; signature not uniquely attributable.
+
+2020 commit 087a636933ab1797a0f3ef2955b5f01fc7afdaab:
+- reference/array/functions/array-key-first.xml
+  3095e6b85c16fdd4449a7f5ab502a77953ccebc4 and array-key-last.xml
+  e6ab8d099d0c7965e1469318e313a57b3be35c14: returnvalues paragraphs
+  closely match delivered descriptions after array to arr, null entity
+  to NULL, terminal punctuation removal. No generic entity expansion.
+- reference/var/functions/is-countable.xml
+  991ae97ab2d618f33d306657478448132cc44f1c: returnvalues paragraph
+  matches after simple true/false entity display and punctuation change;
+  methodsynopsis type/name/parameter agree. Not refpurpose matches.
+
+2022 commit 9fc8bcc0836f56a98cf432c8f933e0d96c8d680a:
+- reference/filesystem/functions/delete.xml
+  06ca9dc4e3d99c474bc24232719b82b7a6bfddc2: explicit non-function
+  documentation page, delivered shortened refpurpose, recommend remove
+  invalid completion only after separate approval.
+- reference/image/functions/imagecreatefrombmp.xml
+  41d3063257a17e0120177f504ad4443f05f0ace8 and imagecreatefromwebp.xml
+  cbcee8232a0707dbe331062a308b194b4b4ced32: both reference exactly
+  gd.image.new; language-snippets.ent f7f7c0782ee437907b00a23132720fba9447dcff
+  defines that entity as the exact delivered description. Both
+  methodsynopsis fields correspond to the retained modern signatures.
+  No inference that GD C code is in runtime.
+- mysql_xdevapi_expression / mysql_xdevapi_getsession: current official
+  Manual corroborates descriptions and names; exact 2022 paths not
+  acquired (HTTP 404 on candidate paths), historical disposition open.
+
+These are separately inspected targeted witnesses, not a recalculation
+of the 98.75% strict census or a blanket grant. No additional inventory
+identity, component or notice file; existing Manual CC BY attribution
+and scoped PHP/Zend election remain. The remaining malformed locale rows,
+ucfirst, skeleton placeholder and delete are not silently changed.
+
+Independent C proto signature census now indexes all 2564 upstream map
+signatures independently of nonempty descriptions. It permits exact
+whitespace normalization and explicit class-prefix removal only,
+records all candidate witnesses with header/path/blob/line, bounds the
+signature match count separately, and reports empty-description and
+unmatched-description coverage. This is an upstream-map provenance
+pass; the four approved delivered signature edits are separately pinned
+by the overlay. Manual methodsynopsis-wide census and full independent
+review remain open. No result count until new artifact inspection.
