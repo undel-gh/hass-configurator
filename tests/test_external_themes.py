@@ -343,6 +343,9 @@ class ExternalThemeTests(unittest.TestCase):
             "mortalis13": (
                 "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
                 "posted-no-new-reply-2026-12-02"),
+            "fredleblanc": (
+                "https://github.com/fredleblanc/Clouds/issues/2#issuecomment-7341048680",
+                "posted-no-new-reply-2026-12-02"),
             "justin-palmer": (
                 "Maintainer-reported email sent; https://www.scalerotate.com/about "
                 "(public contact lead); https://github.com/caged",
@@ -356,8 +359,6 @@ class ExternalThemeTests(unittest.TestCase):
             if item["phase"] == "proposed-round-1" and contact_id not in sent:
                 with self.subTest(contact=contact_id):
                     self.assertTrue(item["status"].startswith("not-sent"))
-        self.assertEqual(contacts["fredleblanc"]["status"],
-                         "not-sent-alternative-channel-pending")
 
 
     def test_standard_css_multiset_does_not_hide_duplicates_or_declarations(self):
