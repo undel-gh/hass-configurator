@@ -250,12 +250,12 @@ class ImportedGrammarResearchTests(unittest.TestCase):
     def test_pig_explicit_keyword_omissions(self):
         raw = (b'<plist><dict><key>patterns</key><array><dict>'
                b'<key>match</key><string>\\b(load|store|register|define|LOAD|STORE|REGISTER|DEFINE)\\b</string>'
-               b'</dict><dict><key>match</key><string>\\b(int|long)\\b</string>'
+               b'</dict><dict><key>match</key><string>\\b(int|long|float)\\b</string>'
                b'</dict></array></dict></plist>')
         # Use the same literal grammar prefixes as the scoped production gate.
-        current = br'{regex:/\b(?:ASSERT|LOAD|STORE|OTHER)\b/},{regex:/\b(?:int|long|float)\b/}'
+        current = br'{regex:/\b(?:ASSERT|LOAD|STORE|OTHER)\b/},{regex:/\b(?:int|long|float|double)\b/}'
         spec = {"upstream_2009": "old", "upstream_2015": "new",
-                "keyword_count": 4, "type_count": 2,
+                "keyword_count": 4, "type_count": 3,
                 "removed_keywords": ["REGISTER", "DEFINE"], "retained_keyword_count": 2}
         row = {"id": "pig", "grammar": None, "named_local_review": spec}
         report = audit.check_named_local_review(
