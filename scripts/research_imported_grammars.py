@@ -854,12 +854,19 @@ def check_named_local_review(row, cached, early, current, carrier_raw):
         data = types[0][len(r"\b("):-len(r")\b")].split("|")
         if len(data) != spec["type_count"]:
             raise ValueError("Pig original datatype scope drift")
-        markers = ("|" + "|".join(words[n:]) + "|", r"\b(?:" + "|".join(data) + "|")
+        removed = spec["removed_keywords"]
+        if len(removed) != len(set(removed)) or any(words[n:].count(x) != 1 for x in removed):
+            raise ValueError("Pig explicit keyword omission drift")
+        retained = [x for x in words[n:] if x not in removed]
+        if len(retained) != spec["retained_keyword_count"]:
+            raise ValueError("Pig retained keyword count drift")
+        markers = ("|" + "|".join(retained) + "|", r"\b(?:" + "|".join(data) + "|")
         for raw in [early, current] + [raw for pair in carrier_raw.values() for raw in pair]:
             pats = lexical_patterns(raw)[0]
             if any(not any(marker in p for p in pats) for marker in markers):
                 raise ValueError("Pig retained ordered vocabulary drift")
-        return {"keyword_positions": n, "datatype_positions": len(data),
+        return {"keyword_positions": n, "retained_keyword_positions": len(retained),
+                "removed_keywords": removed, "datatype_positions": len(data),
                 "exact_ordered_fragments_all_carriers": True}
     if id_ in {"sparql", "turtle"}:
         uid, patterns = rdf_editable_patterns(cached(spec["editable_grammar"]))

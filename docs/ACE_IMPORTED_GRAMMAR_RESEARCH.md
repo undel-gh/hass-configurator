@@ -1469,8 +1469,8 @@ https://packagecontrol.io/packages/Apache%20Pig preserves missing
 chrislongo/Pig README attribution to tc/pig-latin-tmbundle.
 Tommy Chheng 2009 grammar 3d51f15a unchanged when MIT license
 (Copyright 2014) added 2015-02-07, before Ace import. Five short
-exact fields; distinctive original uppercase 28-position keyword
-block (including repeated LIMIT) retained contiguous inside
+exact fields; distinctive original uppercase 26/28-position keyword
+block (REGISTER and DEFINE omitted; repeated LIMIT retained) contiguous inside
 expanded first/current Ace rule, and six-type prefix retained.
 Original chrislongo intermediate missing; Pig-named forks examined
 now point to matthayes/sublime-text-pig, not proven exact missing
@@ -1509,3 +1509,7 @@ follow-up: scoped MEL/Pig attribution review; Alda MPL and AutoIt
 selection/rights assessment; unresolved original Batch/MIPS/sCrypt
 and RDF authority. Do not advance to consolidated grammar clearance
 before these decisions are recorded.
+
+Correction: 6f29ac03 repairs truncated MIPS blob pin; native CI #151
+caught the Pig 28-position assumption. Exactly 26 survive in order,
+with REGISTER and DEFINE removed. Tests bind those explicit omissions.

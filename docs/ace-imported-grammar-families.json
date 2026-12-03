@@ -1638,7 +1638,7 @@
         }
       ],
       "disposition": "historical-input-unrecovered-review-open",
-      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only. R5.7d.6e.4: Recovered Package Control README witness https://packagecontrol.io/packages/Apache%20Pig explicitly credits Tommy Chheng's tc/pig-latin-tmbundle. 2009 source and 2015 MIT-license-bearing tree grammar identical; five short exact lexical fields and distinctive ordered 28-keyword block (including repeated LIMIT), plus six-type prefix, survive initial/current Ace. Original chrislongo/Pig intermediate still unrecovered; two inspected Pig-named forks now point to matthayes/sublime-text-pig and are not established exact intermediate. MIT candidate limited to proven upstream source material, no claim over Chris Longo expansion.",
+      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only. R5.7d.6e.4: Recovered Package Control README witness https://packagecontrol.io/packages/Apache%20Pig explicitly credits Tommy Chheng's tc/pig-latin-tmbundle. 2009 source and 2015 MIT-license-bearing tree grammar identical; five short exact lexical fields and distinctive ordered 26/28-keyword block (REGISTER and DEFINE omitted; repeated LIMIT retained), plus six-type prefix, survive initial/current Ace. Original chrislongo/Pig intermediate still unrecovered; two inspected Pig-named forks now point to matthayes/sublime-text-pig and are not established exact intermediate. MIT candidate limited to proven upstream source material, no claim over Chris Longo expansion.",
       "named_local_review": {
         "upstream_2009": {
           "repository": "tc/pig-latin-tmbundle",
@@ -1653,7 +1653,12 @@
           "git_blob": "3d51f15a1313f1d7792438adb5b047b13744b3ea"
         },
         "keyword_count": 28,
-        "type_count": 6
+        "type_count": 6,
+        "removed_keywords": [
+          "REGISTER",
+          "DEFINE"
+        ],
+        "retained_keyword_count": 26
       }
     },
     {
