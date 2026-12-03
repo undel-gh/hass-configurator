@@ -1248,9 +1248,12 @@ class SupplyChainTests(unittest.TestCase):
             with self.subTest(theme=name):
                 self.assertIn({"file": "vendor/ace/theme-" + name + ".js",
                                "marker": "ace/theme/" + name}, record["locations"])
-                self.assertFalse(any(c["kind"] == "library" and any(
-                    loc["file"] == "vendor/ace/theme-" + name + ".js"
-                    for loc in c["locations"]) for c in embedded["components"]))
+                libraries = sorted(c["id"] for c in embedded["components"]
+                                   if c["kind"] == "library" and any(
+                                       loc["file"] == "vendor/ace/theme-" + name + ".js"
+                                       for loc in c["locations"]))
+                self.assertEqual(libraries, ["ace-theme-vibrant-ink-original"]
+                                 if name == "vibrant_ink" else [])
 
     def test_r56a_theme_encoded_paths_are_exact_and_canonical(self):
         # Independent literal expectations; do not generate from validator allowlist.
