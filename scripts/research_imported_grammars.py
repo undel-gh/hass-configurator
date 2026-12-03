@@ -457,6 +457,165 @@ def check_vbscript_residual(row, cached, current, carrier_raw):
             "limitations": "Source lineage only; neither grant authority nor protectability decided."}
 
 
+LICENSE_BLOCK_END = b"***** END LICENSE BLOCK ***** */"
+
+
+def historical_ace_license_block(raw):
+    """Extract one leading, literal historical Ace license block."""
+    if (not raw.startswith(b"/* ***** BEGIN LICENSE BLOCK *****")
+            or raw.count(LICENSE_BLOCK_END) != 1):
+        raise ValueError("Missing or ambiguous historical Ace license block")
+    return raw.partition(LICENSE_BLOCK_END)[0] + LICENSE_BLOCK_END
+
+
+def historical_ace_wrapper_body(raw):
+    historical_ace_license_block(raw)
+    body = raw.partition(LICENSE_BLOCK_END)[2].lstrip()
+    if not body.startswith(b"define(function"):
+        raise ValueError("Unexpected historical Ace wrapper body")
+    return body
+
+
+def check_pattern_introductions(introductions, cached):
+    """Presence/absence in exact pinned parent/child grammar files, not authorship proof."""
+    results = []
+    for item in introductions:
+        before = set(plist_patterns(cached(item["before"])))
+        after = set(plist_patterns(cached(item["after"])))
+        patterns = item["patterns"]
+        if not patterns or len(set(patterns)) != len(patterns):
+            raise ValueError("Unexpected historical pattern introduction scope")
+        if any(p in before or p not in after for p in patterns):
+            raise ValueError("Historical pattern introduction differs")
+        results.append({"before": item["before"]["revision"],
+                        "after": item["after"]["revision"],
+                        "author_metadata": item["author"],
+                        "patterns": [pattern_digest(p) for p in patterns]})
+    return results
+
+
+def check_jade_authority(row, cached, current, carrier_raw):
+    """Reconstruct original PR/template/header and retained literal lineage."""
+    spec = row["jade_authority"]
+    original = cached(spec["original"])
+    generated = cached(spec["original_generated"])
+    initial = cached(row["ace_history"])
+    uuid_source = cached(row["uuid_provenance"]["uuid_ace"])
+    rebased_gen = next(p for p in row["other"]
+                       if p["revision"] == "8e199d4b24703dec6863607676544b748dd062cc"
+                       and p["path"] == row["ace_history"]["path"])
+    if (original != initial or generated != cached(rebased_gen)
+            or cached(spec["original_uuid"]) != uuid_source):
+        raise ValueError("Original/rebased Jade PR blob mismatch")
+    old_root = cached(spec["old_root"])
+    new_root = cached(spec["new_root"])
+    if (old_root != cached(spec["generated_branch_root"])
+            or old_root != cached(spec["pre_bsd_root"])
+            or new_root != cached(spec["rebased_parent_root"])
+            or old_root == new_root
+            or b"Licensed under the tri-license MPL/LGPL/GPL." not in old_root
+            or b"Redistribution and use in source and binary forms" not in new_root):
+        raise ValueError("Historical Jade root-license sequence mismatch")
+    roots = [p for p in row["other"] if p["path"] == "LICENSE"
+             and p["revision"] in {row["ace_history"]["revision"], rebased_gen["revision"]}]
+    if len(roots) != 2 or any(cached(p) != new_root for p in roots):
+        raise ValueError("Rebased Jade root-license mismatch")
+    first_header = historical_ace_license_block(original)
+    template = cached(spec["template"])
+    if (b"Version: MPL 1.1/GPL 2.0/LGPL 2.1" not in first_header
+            or b"Alexander Hanhikoski" not in first_header
+            or historical_ace_license_block(generated) != historical_ace_license_block(template)
+            or b"Distributed under the BSD license" not in historical_ace_license_block(template)
+            or b"theme_mode.tmpl.js" not in cached(spec["converter"])):
+        raise ValueError("Jade generated license-template witness mismatch")
+    wrapper_before = cached(spec["wrapper_before"])
+    wrapper_after = cached(spec["wrapper_after"])
+    if (historical_ace_license_block(wrapper_before) != first_header
+            or b"Distributed under the BSD license" not in historical_ace_license_block(wrapper_after)
+            or b"Alexander Hanhikoski" in historical_ace_license_block(wrapper_after)
+            or historical_ace_wrapper_body(wrapper_before) != historical_ace_wrapper_body(wrapper_after)):
+        raise ValueError("Jade wrapper header-only change mismatch")
+    origin = set(plist_patterns(cached(row["grammar"])))
+    early = set(lexical_patterns(original, quoted_keys=True)[0])
+    generated_values = set(lexical_patterns(generated, quoted_keys=True)[0])
+    uuid_values = set(lexical_patterns(uuid_source, quoted_keys=True)[0])
+    current_values = set(lexical_patterns(current, quoted_keys=True)[0])
+    all_values = current_values.copy()
+    for pair in carrier_raw.values():
+        for raw in pair:
+            all_values &= set(lexical_patterns(raw, quoted_keys=True)[0])
+    expected = set(spec["retained_literals"])
+    if (len(expected) != 4 or origin & all_values != expected
+            or not expected <= generated_values & uuid_values
+            or early & all_values != set(spec["first_ace_all_carrier"])):
+        raise ValueError("Jade retained literal authority witness mismatch")
+    introductions = check_pattern_introductions(spec["source_introductions"], cached)
+    old_grammar = next(p for p in row["uuid_provenance"]["alternate_grammars"]
+                       if p["revision"] == "648fadc3c69ebf55af15523381d205f36fd65ad6")
+    if (r"\)" not in plist_patterns(cached(old_grammar))
+            or set(p for item in spec["source_introductions"] for p in item["patterns"]) != expected):
+        raise ValueError("Jade historical contributor scope mismatch")
+    return {"original_pr": spec["pr"], "original_rebased_blobs_exact": True,
+            "original_pr_root_tri_license": True, "rebased_root_bsd": True,
+            "generated_header_exact_template": True, "wrapper_body_exact": True,
+            "original_grammar_retained": len(expected),
+            "first_ace_retained_all_carriers": len(early & all_values),
+            "retained_pattern_sha256": sorted(pattern_digest(p) for p in expected),
+            "source_introductions": introductions,
+            "status": spec["status"],
+            "limitations": "Pinned file and literal lineage only; historical author dates and authority assessed separately."}
+
+
+def verify_typescript_mirrors(original, mirrors, readme, source_readme, other_readmes):
+    """Byte identity and source-credit witnesses; no inferred license."""
+    if len(mirrors) != 3 or any(raw != original for raw in mirrors):
+        raise ValueError("Historical TypeScript mirror bytes differ")
+    if (b"Author: Microsoft Open Technologies, Inc." not in readme
+            or b"provided as a sample" not in readme
+            or b"Microsoft's ST2 language file" not in source_readme
+            or len(other_readmes) != 2
+            or any(b"sublime-text-vi-emacs-typescript-enabled.aspx" not in raw
+                   for raw in other_readmes)):
+        raise ValueError("Historical TypeScript sample source credit differs")
+
+
+def check_typescript_authority(row, cached, current, carrier_raw):
+    """Check original sample bytes and exact historical/current field lineage."""
+    spec = row["typescript_authority"]
+    original = cached(row["grammar"])
+    verify_typescript_mirrors(
+        original, [cached(p) for p in spec["mirrors"]], cached(spec["sample_readme"]),
+        cached(spec["mirror_source_readme"]), [cached(p) for p in spec["other_readmes"]])
+    source = set(plist_patterns(original))
+    early = set(lexical_patterns(cached(row["ace_history"]), quoted_keys=True)[0])
+    history = [set(lexical_patterns(cached(p), quoted_keys=True)[0])
+               for p in spec["history"]]
+    now = set(lexical_patterns(current, quoted_keys=True)[0])
+    if (len(source) != 7 or len(early) != 6 or len(now) != 5
+            or source & now or early & now or len(history) != 3
+            or not {spec["source_keywords"], spec["source_types"], spec["source_this"]} <= source
+            or spec["initial_keywords"] != "(?:" + spec["source_keywords"] + ")"
+            or not {spec["initial_keywords"], spec["initial_types"]} <= early):
+        raise ValueError("Historical TypeScript source/initial pattern scope differs")
+    for layer in history[:2]:
+        if not {spec["expanded_keywords"], spec["initial_types"]} <= layer:
+            raise ValueError("Historical TypeScript expansion witness differs")
+    retained = {spec["current_keywords"], spec["current_types"]}
+    if not retained <= history[2] & now:
+        raise ValueError("TypeScript 2018 rewrite witness differs")
+    for pair in carrier_raw.values():
+        for raw in pair:
+            if not retained <= set(lexical_patterns(raw, quoted_keys=True)[0]):
+                raise ValueError("TypeScript retained keyword/type witness differs")
+    return {"mirror_count": 3, "byte_exact_mirrors": True,
+            "sample_credit": spec["attributed_author"], "source_unique": len(source),
+            "initial_unique": len(early), "current_unique": len(now),
+            "exact_source_current": len(source & now), "exact_initial_current": len(early & now),
+            "retained_keyword_type_sha256": sorted(pattern_digest(p) for p in retained),
+            "historical_expansion_and_rewrite": True, "status": spec["status"],
+            "limitations": "Exact mirror and lexical lineage only; original sample distribution license not established."}
+
+
 PLSQL_DICTIONARIES = ("keywords", "builtinConstants", "builtinFunctions", "dataTypes")
 
 
@@ -845,6 +1004,12 @@ def run(source, archive, residual_path, output):
                         row, cached, current_raw, raw_carriers)
                 if row.get("vbscript_residual"):
                     result["vbscript_residual"] = check_vbscript_residual(
+                        row, cached, current_raw, raw_carriers)
+                if row.get("jade_authority"):
+                    result["jade_authority"] = check_jade_authority(
+                        row, cached, current_raw, raw_carriers)
+                if row.get("typescript_authority"):
+                    result["typescript_authority"] = check_typescript_authority(
                         row, cached, current_raw, raw_carriers)
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]

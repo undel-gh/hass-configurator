@@ -206,3 +206,46 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                     b'{"support.constant.asp":"A B"}'):
             with self.assertRaises(ValueError):
                 audit.vbscript_mapper_group(bad, token)
+
+    def test_jade_historical_license_and_wrapper_scope(self):
+        prefix = b"/* ***** BEGIN LICENSE BLOCK *****\n"
+        end = audit.LICENSE_BLOCK_END
+        first = prefix + b"old\n" + end + b"\n\ndefine(function() {});"
+        second = prefix + b"new\n" + end + b"\n\ndefine(function() {});"
+        self.assertNotEqual(audit.historical_ace_license_block(first),
+                            audit.historical_ace_license_block(second))
+        self.assertEqual(audit.historical_ace_wrapper_body(first),
+                         audit.historical_ace_wrapper_body(second))
+        for bad in (first.replace(end, b"missing"), first + end, b"junk" + first,
+                    first.replace(b"define(function", b"other(function")):
+            with self.assertRaises(ValueError):
+                audit.historical_ace_wrapper_body(bad)
+
+    def test_jade_historical_pattern_introduction_scope(self):
+        def grammar(pattern):
+            return (b'<plist version="1.0"><dict><key>patterns</key><array><dict>'
+                    b'<key>match</key><string>' + pattern
+                    + b'</string></dict></array></dict></plist>')
+        before, after = {"revision": "before"}, {"revision": "after"}
+        raws = {"before": grammar(b"old"), "after": grammar(b"new")}
+        spec = [{"before": before, "after": after,
+                 "author": "example", "patterns": ["new"]}]
+        cached = lambda pin: raws[pin["revision"]]
+        self.assertEqual(len(audit.check_pattern_introductions(spec, cached)), 1)
+        raws["before"] = raws["after"]
+        with self.assertRaises(ValueError):
+            audit.check_pattern_introductions(spec, cached)
+
+    def test_typescript_historical_mirror_and_sample_credit(self):
+        original = b"original\r\n"
+        mirrors = [original] * 3
+        readme = b"Author: Microsoft Open Technologies, Inc.\nprovided as a sample"
+        source = b"Microsoft's ST2 language file"
+        others = [b"sublime-text-vi-emacs-typescript-enabled.aspx"] * 2
+        audit.verify_typescript_mirrors(original, mirrors, readme, source, others)
+        for bad_mirrors, bad_credit in (([original, original, b"original\n"], readme),
+                                        (mirrors, b"unattributed"),
+                                        (mirrors[:2], readme)):
+            with self.assertRaises(ValueError):
+                audit.verify_typescript_mirrors(original, bad_mirrors, bad_credit,
+                                                source, others)

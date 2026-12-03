@@ -958,6 +958,29 @@ class SupplyChainTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     immutable_raw_url(bad)
 
+    def test_jade_typescript_authority_remains_review_only(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        matrix = json.loads((PACKAGE.parent / "docs/ace-imported-grammar-families.json")
+                            .read_text(encoding="utf-8"))
+        rows = {r["id"]: r for r in matrix["rows"]}
+        review = records["ace-generated-grammar-local-input-review"]
+        self.assertIsNone(review["license"])
+        for name in ("jade", "typescript"):
+            self.assertEqual(rows[name]["disposition"], "historical-input-candidate-review-open")
+            for filename in rows[name]["carriers"]:
+                self.assertIn({"file": "vendor/ace/" + filename,
+                               "marker": "ace/mode/" + name + "_highlight_rules"},
+                              review["locations"])
+            self.assertFalse(any(c["id"].startswith("ace-grammar-" + name)
+                                 for c in records.values()))
+        self.assertEqual(len(rows["typescript"]["typescript_authority"]["mirrors"]), 3)
+        self.assertTrue(any(e["marker"] == "Author: Microsoft Open Technologies, Inc."
+                            for e in review["evidence"]))
+        self.assertTrue(any("theme_mode.tmpl.js" in e["url"] for e in review["evidence"]))
+        self.assertNotIn("embedded:" + review["id"],
+                         {c["bom-ref"] for c in sbom(inv, vendor)["components"]})
+
     def test_slate_scoped_mit_attribution(self):
         inv, vendor = source_inventory()
         cid = "ace-theme-slate-original"
