@@ -945,6 +945,19 @@ class SupplyChainTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 immutable_raw_url(bad)
 
+    def test_vbscript_encoded_grammar_paths_are_exact(self):
+        for revision in ("b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783",
+                         "037cb3e850b3023cbd5be90ecba121eddb865a76"):
+            url = ("https://github.com/textmate/asp.vb.net.tmbundle/blob/" + revision
+                   + "/Syntaxes/ASP%20VB.net.plist")
+            self.assertEqual(immutable_raw_url(url),
+                             url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))
+            for bad in (url.replace(revision, "0"*40),
+                        url.replace("ASP%20VB.net", "Other%20VB.net"),
+                        url.replace("%20", "%2520")):
+                with self.assertRaises(ValueError):
+                    immutable_raw_url(bad)
+
     def test_slate_scoped_mit_attribution(self):
         inv, vendor = source_inventory()
         cid = "ace-theme-slate-original"

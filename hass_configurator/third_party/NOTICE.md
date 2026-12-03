@@ -760,3 +760,11 @@ parent remains. The later official ASP Class_Initialize/Class_Terminate
 extension is not included in this attribution.
 Separate residual review: two PHP-derived numeric/variable expressions,
 Sublime REM adaptation and other unmapped material remain open.
+
+Residual research supplement: credit the PHP Scripting Dictionary
+contributors Justin French, Sune Foldager and Allan Odgaard, and
+basiphobe for Sublime VBScript PR #1 (2012). Historical SVN-root
+license corroborated by the 2009 Redcar mirror and later official
+README grants; original 2005 rights authority not established.
+No blanket VBScript license assignment, new PHP or Sublime component
+identity, or conclusion that the short REM expression is protectable.

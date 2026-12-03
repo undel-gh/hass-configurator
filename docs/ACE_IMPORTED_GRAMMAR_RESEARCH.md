@@ -1074,3 +1074,98 @@ to the later ASP XML field, not just independent pattern presence.
 Review-only inventory evidence includes primary PHP and ASP
 sources plus the historical PHP grant. No additional VB license
 record; Dart candidate wording updated to integrated scope.
+
+### R5.7d.6e.1 — VBScript scoped ASP attribution and residual rights
+
+Baseline 72c99860d6b4865af58a5549eff6cda97be7fd4b all three
+workflows SUCCESS (47124473178 / 47124473242 / 47124473148).
+Source artifact 15732121372 downloaded and inspected: 204919 bytes,
+SHA-256 5ded8f3c14ecc3707ce10183978627260d58789d762e88c172184058dc05d22e,
+nine members CRC clean; 80 CycloneDX components, Dart partial BSD
+without version/PURL. Previous native artifact 15730138847 exact HEAD.
+
+**Scoped attribution integrated, residual retained.** Four ASP-specific
+ordered groups, positively mapped from 2005 Rich Barton ASP via
+2011 official ASP, 2006/2011 ASP vb.NET, first/2012 Sublime, first Ace
+and current keywordMapper:
+| Token | Identifier positions | Scope |
+| --- | ---: | --- |
+| support.class.asp | 6 | objects |
+| support.class.collection.asp | 7 | collections |
+| support.constant.asp | 15 | properties |
+| support.function.event.asp | 6 | original events |
+
+34 ordered positions total (not a copyright percentage or claim that
+identifiers themselves are copyrightable). Official ASP 2011 adds
+Class_Initialize/Class_Terminate after the original six events; this
+suffix is explicitly excluded. The four exact current mapper values
+are checked in source, npm plain and delivered minified; source XML
+patterns and first Ace regex wrapper explicitly verified by new gates.
+PHP 2005 does not contain these complete groups. Original ASP and ASP
+vb.NET README grants first added by Michael Sheets on 2011-11-29
+(574f1bfa and 9ff5e7ed); both and the pinned pre-Ace-import 2011
+README files are byte-identical to each other; the shared TextMate
+notice is their exact license-section excerpt. Prior complete
+tree/exception review retained. Credit Rich Barton and Thomas Aylott,
+not exclusive ownership. One new partial source-family record
+ace-grammar-vbscript-textmate-asp, reusing existing notice;
+no version/PURL/OSV, no whole-mode grant or full bundle identity.
+The existing local-input review record retains VBScript explicitly
+for PHP-derived numeric and variable expressions, REM adaptation
+and all other unmapped material. 17 scoped families / 20 with no
+scoped record, but 21 families in the unresolved review group census
+including VBScript residual; all scoped records remain partial.
+
+**PHP residual.** The 2005 original PHP and ASP dictionary sources
+remain exact pinned evidence. The absence of a local license file
+in the split 2005 Git tree is not evidence that the whole SVN repo
+lacked a grant. Historical common SVN-root LICENSE corroborated:
+- December 2006 public TextMate mailing-list message references an
+  open bundle license at macromates.com/svn/Bundles/trunk/LICENSE
+  (https://lists.macromates.com/hyperkitty/list/textmate%40lists.macromates.com/2006/12/?count=200).
+- 2009-02-13 initial danlucraft/redcar-bundles commit 21ff196d
+  contains full historical SVN-root LICENSE explicitly naming the
+  MacroMates repository (blob 4446030e...), original credits
+  (README includes CSS/PHP Justin French), and PHP grammar
+  (blob 06d86997...). Third-party historical copy, not original
+  SVN server archive; tree af76bf05 nontruncated, 6479 entries.
+  No ASP/ASP vb.NET grammar files found in this initial mirror,
+  despite README credit. Direct old SVN root URLs not retrievable.
+- 2009 mirrored PHP and 2012 official PHP share the numeric core
+  with old PHP/ASP but omit the old L/l/UL/etc suffix; neither
+  retains the exact old ASP/VB dollar-variable expression.
+  Therefore the 2009 mirror and later 2011 official README grant
+  corroborate permissive bundle licensing before Ace import but
+  do not alone demonstrate original 2005 rights authority for
+  both exact inherited expressions. No PHP-specific license
+  record promotion; retain credit and separate question for
+  later combined review. No author outreach.
+
+**Sublime residual.** PR #1
+https://github.com/SublimeText/VBScript/pull/1 by basiphobe,
+opened 2012-03-22, merged 2012-03-23, empty body, maintainer
+acknowledgment only. Commit 4fbd6ac3 changes a single XML
+begin pattern from apostrophe to apostrophe/REM alternation.
+No express separate grant in checked PR, review comments or
+historical tree. Ace first import keeps exact alternation;
+2012-12-27 cleanup b4243b9f removes grouping; 2016-02-05
+667dd072 (Ace PR #2881) adds a word boundary; 2016-02-08
+bfc12ea6 replaces it with whitespace/end lookahead, which
+persists in current source/plain/minified. Thus no claim that
+current REM behavior was independently created. Very short
+language-driven expression, constrained syntax and possible
+limited protectable expression are relevant to proportional
+assessment, not a legal determination. No automatic exclusion,
+remediation, or grant inference. Original contribution
+authority remains open; no new package identity.
+
+Machine checks verify exact scoped groups in old ASP literal
+fields, historical plist layers and first Ace; current literal
+mapper concatenations and carrier values; shared grant bytes;
+mirror numeric subset and absence of old complete fields;
+exact Sublime REM history. Scope is deliberately narrower
+than full highlighter. New exact encoded source URL allowlist
+only for two pinned official ASP vb.NET grammar paths. No
+runtime, manifest, profile, dependency lock, exclusions or
+new notice bytes. Expected inventory 86, notices 101, BOM 81.
+Final exact HEAD CI and artifact inspection pending.
