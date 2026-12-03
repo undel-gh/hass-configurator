@@ -207,9 +207,12 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                 dict(spec, parent_keyword_additions=["missing"]), parent, first, current)
 
     def test_geshi_autoit_literal_groups_and_carrier_equality(self):
-        php = (b"'KEYWORDS' => array(1 => array('and'), 2 => array('@macro'),"
+        php = (b"    'KEYWORDS' => array(1 => array('and'), 2 => array('@macro'),"
                b"3 => array('abs'), 4 => array('fn()'), 5 => array('include-once'),"
-               b"6 => array('wrap')), 'SYMBOLS' => array(")
+               b"6 => array('wrap')),\n    'SYMBOLS' => array(\n"
+               b"        'KEYWORDS' => array(),\n        'SYMBOLS' => array()")
+        with self.assertRaises(ValueError):
+            audit.geshi_autoit_groups(php + b"\n    'KEYWORDS' => array(")
         early = (b"var autoItKeywords = 'and|abs|' + 'fn()|include-once|wrap'\n"
                  b"var atKeywords = 'macro'\nthis.$rules = {}")
         current = early.replace(b"'\n", b"';\n")

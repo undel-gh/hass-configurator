@@ -722,11 +722,13 @@ def geshi_autoit_groups(raw):
     if not 0 < len(raw) <= MAX_SOURCE:
         raise ValueError("Invalid GeSHi AutoIt source size")
     text = raw.decode("utf-8")
-    start = "'KEYWORDS' => array("
-    end = "'SYMBOLS' => array("
-    if text.count(start) != 1 or text.count(end) != 1:
+    # The historical PHP tables also contain nested KEYWORDS/SYMBOLS
+    # entries. Match only the pinned top-level four-space layout.
+    starts = list(re.finditer(r"(?m)^    'KEYWORDS' => array\(", text))
+    ends = list(re.finditer(r"(?m)^    'SYMBOLS' => array\(", text))
+    if len(starts) != 1 or len(ends) != 1 or starts[0].end() >= ends[0].start():
         raise ValueError("Ambiguous GeSHi keyword section")
-    section = text.split(start, 1)[1].split(end, 1)[0]
+    section = text[starts[0].end():ends[0].start()]
     literal = r"'[A-Za-z0-9_@()\-]+'"
     groups = []
     for n in range(1, 7):
