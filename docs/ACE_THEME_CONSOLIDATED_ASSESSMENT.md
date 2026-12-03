@@ -57,8 +57,8 @@ HAOS acceptance performed. Green CI does not determine legal rights.
 | standard-retain-review | 31 | Independent evidence/notice review; no new author query by default |
 | priority-license-scope | 1 | Monokai existing-thread clarification, release gate |
 | core-linked-review | 2 | TextMate/Cloud9 Day joint review and scoped Ace request |
-| existing-clarification | 3 | Maintain existing Cobalt/Legacy GitHub/Xcode threads |
-| new-clarification-candidate | 9 | Grouped candidate source/rights inquiries |
+| existing-clarification | 4 | Maintain existing Cobalt/Legacy GitHub/Xcode threads and Vibrant Ink scoped grant/port follow-up |
+| new-clarification-candidate | 8 | Grouped candidate source/rights inquiries |
 | excluded-no-restore | 2 | Preserve exclusions; no restoration or outreach by default |
 
 R5.6e.3a completed the seven previously generic CSS provenance checks.
@@ -125,7 +125,7 @@ delivery location.
 | tomorrow_night_bright | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | tomorrow_night_eighties | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | twilight | standard-retain-review | — | Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
-| vibrant_ink | new-clarification-candidate | — | Recovered 2006 ZIP exact first Ace input; no express grant, distinct JS addon consent; original Palmer and Schwartz port scope open. [Evidence](ACE_VIBRANT_INK_RESEARCH.md) |
+| vibrant_ink | existing-clarification | ace-theme-vibrant-ink-original | Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded. [Evidence](ACE_VIBRANT_INK_RESEARCH.md) |
 | xcode | existing-clarification | — | Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
 
 ## Existing requests — fresh status
@@ -183,7 +183,7 @@ suitable support channel. Do not expose private contact addresses.
 | fredleblanc | clouds, clouds_midnight | https://github.com/fredleblanc/Clouds/issues/2 | Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. |
 | idlefingers | idle_fingers | https://github.com/idlefingers/idlefingers_textmate_theme | Damien Timewell: original 2008 input grant, Ace DOCTYPE-only import/added collab row, required attribution; repository issue route available, verify suitable channel. |
 | mig | merbivore, merbivore_soft | https://github.com/mig/gedit-themes (identity witness; use appropriate verified public contact, not unrelated issue) | Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient. |
-| justin-palmer | vibrant_ink | Current professional/public contact not verified; historical Mephisto/rubyosa evidence in report | Own 2006 original exact theme file and Ace adaptation, permission and credit; expressly separate Prototype/Scriptaculous JS syntax addon. |
+| justin-palmer | vibrant_ink | Private EML response 2026-12-02; custody in ACE_AUTHOR_ARCHIVE_RESEARCH.md | Scoped MIT confirmation integrated; no duplicate outreach by default. Separate Schwartz port/relicensing and syntax addon scope. |
 | eibbors | katzenmilch | https://github.com/eibbors/Bubububububad | Own Katzenmilch/Bubububububad contribution and inherited Coal Graal material, actual source/terms and attribution; distinguish inspiration from copying. |
 | mortalis13 | iplastic | https://github.com/ajaxorg/ace/pull/2421 | 2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC. |
 | rob-rix | mono_industrial | Historical Wiki rbrtrx/yeahnah.org; current identity/contact needs verification | Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work. |
@@ -369,9 +369,9 @@ Cobalt disposition unchanged. Previous exact HEAD `4230c5b81295bb363dee8e2738008
 all SUCCESS (metadata only, artifact contents not inspected). New
 documentation HEAD CI pending. PR #36/#32 Draft/HOLD.
 
-### R5.6e.4 — Justin Palmer email sent (2026-12-02)
+### R5.6e.4 — Justin Palmer email sent (2026-12-02) — historical checkpoint, superseded by R5.6e.4c below
 
-Maintainer reports sending the Vibrant Ink licensing clarification email to Justin Palmer. Public contact lead: [ScaleRotate About](https://www.scalerotate.com/about); identity/channel research in [ACE_AUTHOR_CONTACT_VERIFICATION.md](ACE_AUTHOR_CONTACT_VERIFICATION.md). Actual recipient address, exact send timestamp, message bytes and delivery not independently inspected; no reply reported. This supersedes Palmer's prior unsent status. Six of nine planned communications now sent (five publicly verified postings and one maintainer-reported email); Fred LeBlanc, Matthew Swasey and Rob Rix remain pending. No license grant or canonical disposition changes. No private addresses or correspondence published. Regression test updated to preserve the distinction between public postings and maintainer-reported email. Prior exact HEAD `817f2923224a3914c75e2a076614dd68bb96f354`: [offline](https://github.com/undel-gh/hass-configurator/actions/runs/46847913532), [rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46847913270), [native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46847913502) all SUCCESS (metadata only, artifacts not inspected). New HEAD CI pending. PR #36/#32 Draft/HOLD.
+Maintainer reports sending the Vibrant Ink licensing clarification email to Justin Palmer. Public contact lead: [ScaleRotate About](https://www.scalerotate.com/about); identity/channel research in [ACE_AUTHOR_CONTACT_VERIFICATION.md](ACE_AUTHOR_CONTACT_VERIFICATION.md). At this historical checkpoint the sent message and delivery had not been independently inspected; the response is now recorded below in R5.6e.4c. This superseded Palmer's prior unsent status. Six of nine planned communications now sent (five publicly verified postings and one maintainer-reported email); Fred LeBlanc, Matthew Swasey and Rob Rix remain pending. No license grant or canonical disposition changes. No private addresses or correspondence published. Regression test updated to preserve the distinction between public postings and maintainer-reported email. Prior exact HEAD `817f2923224a3914c75e2a076614dd68bb96f354`: [offline](https://github.com/undel-gh/hass-configurator/actions/runs/46847913532), [rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46847913270), [native/rebuild](https://github.com/undel-gh/hass-configurator/actions/runs/46847913502) all SUCCESS (metadata only, artifacts not inspected). New HEAD CI pending. PR #36/#32 Draft/HOLD.
 
 ### R5.6e.4 — Clouds follow-up posted (2026-12-02)
 
@@ -380,3 +380,33 @@ Maintainer reports sending the Vibrant Ink licensing clarification email to Just
 ## R5.6e.4b — Slate MIT attribution integration (2026-12-02)
 
 [Scoped integration and evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md#r56e4b--slate-mit-attribution-integration-2026-12-02): new partial MIT source-family record ace-theme-slate-original, Cobalt-only exact selector/color markers, holder-specific NOTICE credit and existing pinned full SPDX MIT template. No added runtime resource, version/PURL or vulnerability query; expected 53 embedded records / 77 embedded notices / 59 SBOM components, pending exact-HEAD artifact inspection. Cobalt retains elevated/retained-review-open; only additional_components mapping changed. Slate contact attribution-integrated-review-pending, Rus/official TextMate/Ace scope and independent evidence/attribution review remain open. No new outreach or release clearance. Under maintainer's cumulative review policy, accumulate further attribution increments for Round 15 rather than require independent review of every grant; CI still required per increment. PR #36/#32 Draft/HOLD.
+
+## R5.6e.4c — Vibrant Ink MIT attribution integration (2026-12-03)
+
+Supersedes earlier Palmer no-response/no-grant checkpoints. Both
+supplied independent reviews of fd837e79b2546e1b779bed57d8ed143dcdabbc2b
+identify the missing integration (reviewer 1 P2 / REQUEST CHANGES;
+reviewer 2 P3 / scoped APPROVE). Treat as P2 corrective work.
+Direct private author response 2026-12-02 confirms MIT for original
+Vibrant Ink material. [Custody and authentication](ACE_AUTHOR_ARCHIVE_RESEARCH.md)
+records the EML hash, local four-body-hash match, receiving-server
+results and reviewer 2's reported independent RSA verification;
+no PDF supplied for this particular grant. [Retained lineage](ACE_VIBRANT_INK_RESEARCH.md)
+maps the recovered original exact first Ace input and seven CSS
+roles to partial MIT record ace-theme-vibrant-ink-original. Holder-specific
+credit and full existing pinned MIT template in NOTICE. No historical
+license document, invented copyright year, version, PURL or OSV
+identity; no claim to Prototype/Script.aculo.us, Schwartz port/
+relicensing, later Ace changes, wrapper or graphics.
+Vibrant Ink remains retained/elevated/retained-review-open.
+Move its action group from new-clarification-candidate to
+existing-clarification; 4 existing / 8 candidate, still 48 rows.
+Contact phase retains original proposed-round-1 queue; status
+attribution-integrated-review-pending. Seven of nine communications
+sent, six public postings and one private reply; Swasey and Rix
+remain pending, Fred follow-up sent without new reply. No new
+outreach. Independent integration review pending; no blanket
+clearance. Expected 67 embedded records, 89 notices, 64 SBOM
+components, 472 Ace / 492 vendor. All prior exact HEAD CI 9/9
+success; new corrective HEAD CI pending. No runtime changes.
+PR #36/#32 Draft/HOLD.

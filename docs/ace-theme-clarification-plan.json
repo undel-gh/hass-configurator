@@ -18,11 +18,11 @@
     },
     {
       "id": "existing-clarification",
-      "count": 3
+      "count": 4
     },
     {
       "id": "new-clarification-candidate",
-      "count": 9
+      "count": 8
     },
     {
       "id": "excluded-no-restore",
@@ -760,15 +760,16 @@
       "distribution": "retained",
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "action_group": "new-clarification-candidate",
+      "action_group": "existing-clarification",
       "locations": [
         "vendor/ace/theme-vibrant_ink.js"
       ],
-      "additional_components": [],
+      "additional_components": [
+        "ace-theme-vibrant-ink-original"
+      ],
       "evidence_document": "docs/ACE_VIBRANT_INK_RESEARCH.md",
-      "basis_and_gap": "Recovered 2006 ZIP exact first Ace input; no express grant, distinct JS addon consent; original Palmer and Schwartz port scope open.",
+      "basis_and_gap": "Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded.",
       "first_action_contacts": [
-        "justin-palmer",
         "ace-maintainers"
       ]
     },
@@ -908,9 +909,9 @@
       "themes": [
         "vibrant_ink"
       ],
-      "route": "Maintainer-reported email sent; https://www.scalerotate.com/about (public contact lead); https://github.com/caged",
-      "status": "maintainer-reported-email-sent-2026-12-02",
-      "question": "Own 2006 original exact theme file and Ace adaptation, permission and credit; expressly separate Prototype/Scriptaculous JS syntax addon. R5.6e.4a: 2009 Cocoa-dev self-reference connects alternateidea.com and Caged; GitHub links ScaleRotate, contact affordance observed. No delivery verification. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md. Maintainer confirmed email sent on 2026-12-02; exact send timestamp, recipient address, sent-message bytes and delivery not independently inspected. No reply reported."
+      "route": "Maintainer-supplied private email response, 2026-12-02; EML custody pin in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "status": "attribution-integrated-review-pending",
+      "question": "Original 2006 exact theme and Ace adaptation, permission and credit. Palmer replies: The license is MIT. Feel free to use, copy and distribute as you wish. Scope limited to original author-owned theme material, excludes Prototype/Script.aculo.us syntax resources. Local body hash matches all four DKIM/ARC tags; receiving-server authentication passes; supplied reviewer 2 reports independently valid DKIM RSA. No raw email or public grant link; no independent sent-message match. No further Palmer outreach by default; Schwartz port/relicensing remains separate. R5.6e.4c attribution integrated, independent integration review pending."
     },
     {
       "id": "eibbors",

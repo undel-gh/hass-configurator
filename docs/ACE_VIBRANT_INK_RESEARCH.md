@@ -222,12 +222,74 @@ must not be applied to theme distribution merely because both were
 in one ZIP. Neither syntax bundle file is being added to our delivery
 or assigned a license/component identity.
 
-Original source identity materially strengthened; original theme
-rights still open. Keep retained/elevated/review-open; ask Palmer
-about permission and any required attribution for this exact
-historical theme and its Ace adaptation. Schwartz question can
-focus on original grant/acquisition context and relicensing rather
-than recovery of missing original settings. No outreach sent.
+At this archive-recovery checkpoint, original theme rights were still
+open. Superseded by the direct MIT confirmation in R5.6e.4c below.
+Keep retained/elevated/review-open for separate Schwartz/Ace scope;
+no outreach was sent in the archive-recovery increment.
 Preserve privately supplied ZIP for independent reproduction; do
 not commit raw archive, extracted files or new license text.
 Documentary update only, no new automated test or local full suite.
+
+## R5.6e.4c — Scoped MIT confirmation and attribution (2026-12-03)
+
+On 2026-12-02 at 15:20:18 UTC, Justin Palmer responded to the
+maintainer's inquiry about his original 2006 Vibrant Ink TextMate
+color theme, modifications, commercial redistribution and the
+derivative Ace theme: "The license is MIT. Feel free to use, copy
+and distribute as you wish." MIT is therefore expressly confirmed
+for Palmer's original theme material to the extent of his rights.
+This does not establish a contemporaneous 2006 license document or
+a date for any original license election. No specific copyright
+notice, year or extra condition was stated. The inquiry expressly
+excluded the separate Prototype/Script.aculo.us syntax resources
+from the same ZIP; the response does not license those resources.
+No assertion of absence of third-party inputs based on silence.
+
+Private EML SHA-256
+f42e66486c77209cde11d9c9cf2a43a7d5e3eb3bc32052dd466376377348c753,
+14165 bytes; see ACE_AUTHOR_ARCHIVE_RESEARCH.md for custody,
+body hash and distinction between local and supplied reviewer RSA
+verification. Recovered theme raw blob 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1
+equals the initial 2011 Ace input; current input
+a1e5cf288b8fb82ef8a6d2182feef521d886aa4b. Re-fetched exact pinned
+initial/current sources and current CSS and delivered JS. The
+private ZIP was not re-read in this correction; the recovered
+archive pin and earlier exact comparison plus supplied reviewer
+archive checks support the source relation. No new HTTP/WARC
+provenance or whole converter reconstruction.
+
+Current CSS Git blob 87b296cb71029cb8ec6a134d2ad14fb76e0c8b96
+and delivered JS blob 0930e2718f1e2f7025b7d70bf4907582058e68df
+contain all seven retained selector/color relations:
+keyword #FF6600, constant #339999, string #66FF00,
+regexp #44B4CC, comment #9933CC, attribute #99CC99,
+function-name #FFCC00 (grouped selectors are not assertions about
+every role within the group). Map these exact markers in
+ace-theme-vibrant-ink-original, an unversioned partial MIT
+source-family attribution (kind library per existing BOM convention,
+ecosystem null); not a new installed package. The record pins
+initial/current plist UUID and seven exact retained CSS markers.
+No claim that individual colors are copyrightable, or that all
+theme CSS is covered by this grant.
+
+NOTICE pairs "Copyright (c) Justin Palmer (original Vibrant Ink
+material)" and original author credit with the existing complete
+unmodified SPDX MIT text at
+third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt
+(SHA-256 b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5;
+original source blob d817195dad53ec992418c28ffca5fbd1cd86502a).
+No invented copyright year or author-required wording. Historical
+publication year 2006 is separately identified, not presumed to
+be a copyright notice. Preserve MIT copyright and permission text
+together. Michael Schwartz's 2011 Ace port, historical tri-license
+to BSD transition, later contributions, wrapper and separate
+graphics remain open, not licensed by Palmer. Original HTTP
+provenance and independent corrective integration review also
+remain open. Retain/elevated/retained-review-open unchanged.
+No runtime bytes, archive/manifest/profile, new outreach or
+license terms for other themes changed.
+
+Both supplied reviews of fd837e79b2546e1b779bed57d8ed143dcdabbc2b
+identified missing Palmer integration (P2 in reviewer 1,
+P3 in reviewer 2); treat as P2 correction. No new independent
+approval is inferred for the corrective HEAD. PR #36/#32 Draft/HOLD.

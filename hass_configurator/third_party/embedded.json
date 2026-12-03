@@ -6230,6 +6230,97 @@
         }
       ],
       "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md. Follow-up: W3C validator original 2000-01-26 import b16964a9 explicitly identifies the dated HTML4.01 publication as its source; all three .ent files have identical Git blobs to pinned 2025 witnesses, verified by fetching exact historical files. This strengthens W3C publication lineage, not the unique original Ace input. Research artifact 15627480291 from implementation HEAD 592d7e90 inspected, all payload comparisons PASS; follow-up exact-HEAD CI pending."
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "67d774a6bf8369d6810a2fcdd7543568e5a5f0f1",
+          "marker": "4B7A9AA6-C472-4460-BA48-199E2624956B",
+          "url": "https://github.com/ajaxorg/ace/blob/2eea795ed9d70a8126c6527621b00040d32d32f4/lib/ace/theme/textmate/Vibrant%20Ink.tmTheme"
+        },
+        {
+          "git_blob": "a1e5cf288b8fb82ef8a6d2182feef521d886aa4b",
+          "marker": "4B7A9AA6-C472-4460-BA48-199E2624956B",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/tool/tmthemes/Vibrant%20Ink.tmTheme"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_keyword,\n.ace-vibrant-ink .ace_meta {\n  color: #FF6600",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_constant,\n.ace-vibrant-ink .ace_constant.ace_character,\n.ace-vibrant-ink .ace_constant.ace_character.ace_escape,\n.ace-vibrant-ink .ace_constant.ace_other {\n  color: #339999",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_string {\n  color: #66FF00",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_string.ace_regexp {\n  color: #44B4CC",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_comment {\n  color: #9933CC",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_entity.ace_other.ace_attribute-name {\n  font-style: italic;\n  color: #99CC99",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        },
+        {
+          "git_blob": "87b296cb71029cb8ec6a134d2ad14fb76e0c8b96",
+          "marker": ".ace-vibrant-ink .ace_entity.ace_name.ace_function,\n.ace-vibrant-ink .ace_support.ace_function,\n.ace-vibrant-ink .ace_variable {\n  color: #FFCC00",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/vibrant_ink-css.js"
+        }
+      ],
+      "id": "ace-theme-vibrant-ink-original",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_keyword,\\n.ace-vibrant-ink .ace_meta {\\n  color: #FF6600"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_constant,\\n.ace-vibrant-ink .ace_constant.ace_character,\\n.ace-vibrant-ink .ace_constant.ace_character.ace_escape,\\n.ace-vibrant-ink .ace_constant.ace_other {\\n  color: #339999"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_string {\\n  color: #66FF00"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_string.ace_regexp {\\n  color: #44B4CC"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_comment {\\n  color: #9933CC"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_entity.ace_other.ace_attribute-name {\\n  font-style: italic;\\n  color: #99CC99"
+        },
+        {
+          "file": "vendor/ace/theme-vibrant_ink.js",
+          "marker": ".ace-vibrant-ink .ace_entity.ace_name.ace_function,\\n.ace-vibrant-ink .ace_support.ace_function,\\n.ace-vibrant-ink .ace_variable {\\n  color: #FFCC00"
+        }
+      ],
+      "name": "Original Vibrant Ink theme material (Ace Vibrant Ink attribution)",
+      "note": "Justin Palmer's 2026-12-02 private reply expressly confirms MIT for his original 2006 Vibrant Ink TextMate color theme in response to a request covering derivative Ace use. Scope limited to original author-owned material; no original publication license artifact or specific historical license date inferred. Exact recovered original file Git blob 67d774a6bf8369d6810a2fcdd7543568e5a5f0f1 equals initial Ace input; current input and seven retained selector/color relations pinned. Holder-specific credit/copyright (no invented year) in third_party/NOTICE.md read with existing complete SPDX MIT standard text. Private EML custody and separately attributed reviewer RSA result in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md; no public grant URL, no raw correspondence or recipient details. Excludes Prototype/Script.aculo.us syntax resources, Schwartz port/relicensing, later Ace modifications, wrapper and images. Partial source-family attribution; no new installed package, version/PURL/OSV identity, copyrightability judgment or whole-theme clearance. Retained/elevated/review-open.",
+      "notices": [
+        "third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {

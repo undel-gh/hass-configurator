@@ -848,6 +848,45 @@ class SupplyChainTests(unittest.TestCase):
         self.assertFalse(any(q["package"]["name"] == record["name"]
                              for q in scan_queries(inv, [])))
 
+    def test_vibrant_ink_scoped_mit_attribution(self):
+        inv, vendor = source_inventory()
+        cid = "ace-theme-vibrant-ink-original"
+        notice = "third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt"
+        path = "vendor/ace/theme-vibrant_ink.js"
+        record = next(c for c in inv["embedded"]["components"] if c["id"] == cid)
+        self.assertEqual((record["parent"], record["kind"], record["status"],
+                          record["license"], record["version"], record["ecosystem"]),
+                         ("ace", "library", "partial", "MIT", None, None))
+        self.assertEqual(record["notices"], [notice])
+        expected = [
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_keyword,\\n.ace-vibrant-ink .ace_meta {\\n  color: #FF6600"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_constant,\\n.ace-vibrant-ink .ace_constant.ace_character,\\n.ace-vibrant-ink .ace_constant.ace_character.ace_escape,\\n.ace-vibrant-ink .ace_constant.ace_other {\\n  color: #339999"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_string {\\n  color: #66FF00"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_string.ace_regexp {\\n  color: #44B4CC"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_comment {\\n  color: #9933CC"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_entity.ace_other.ace_attribute-name {\\n  font-style: italic;\\n  color: #99CC99"},
+            {"file":"vendor/ace/theme-vibrant_ink.js", "marker":".ace-vibrant-ink .ace_entity.ace_name.ace_function,\\n.ace-vibrant-ink .ace_support.ace_function,\\n.ace-vibrant-ink .ace_variable {\\n  color: #FFCC00"},
+        ]
+        self.assertEqual(record["locations"], expected)
+        raw = read_file(PACKAGE, path)
+        self.assertEqual(git_blob_sha1(raw), "0930e2718f1e2f7025b7d70bf4907582058e68df")
+        for location in expected:
+            self.assertIn(location["marker"].encode(), raw)
+        self.assertEqual(hashlib.sha256(read_file(PACKAGE, notice)).hexdigest(),
+                         "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5")
+        self.assertEqual(inv["embedded"]["notices"][notice]["kind"], "whole-file")
+        shipped_notice = read_file(PACKAGE, "third_party/NOTICE.md")
+        self.assertIn(b"Copyright (c) Justin Palmer (original Vibrant Ink material)", shipped_notice)
+        self.assertIn(b"not the entire Ace theme, Schwartz's port/relicensing", shipped_notice)
+        self.assertIn(b"does not cover the separate Prototype/Script.aculo.us syntax resources", shipped_notice)
+        component = next(c for c in sbom(inv, vendor)["components"]
+                         if c["bom-ref"] == "embedded:" + cid)
+        self.assertEqual(component["licenses"], [{"expression": "MIT"}])
+        self.assertNotIn("version", component)
+        self.assertNotIn("purl", component)
+        self.assertFalse(any(q["package"]["name"] == record["name"]
+                             for q in scan_queries(inv, [])))
+
     def test_legacy_github_scoped_attribution(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

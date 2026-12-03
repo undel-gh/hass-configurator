@@ -111,3 +111,14 @@ Keep all four contacts unsent until actual maintainer delivery is
 reported/verified. PR #36/#32 Draft/HOLD; issues #9/#24/#33/#34/#35/#37
 remain open. Prior exact HEAD workflow metadata: [Ace migration rehearsal](https://github.com/undel-gh/hass-configurator/actions/runs/46744544040) completed/success; [Ace retained worker rebuild research](https://github.com/undel-gh/hass-configurator/actions/runs/46744544150) completed/success; [Offline foundation](https://github.com/undel-gh/hass-configurator/actions/runs/46744544055) completed/success.
 No artifact ZIP inspection or local full suite. New HEAD CI pending.
+
+## Received author responses — 2026-12-03 correction
+
+Palmer's original-theme MIT reply dated 2026-12-02 is now recorded
+in ACE_AUTHOR_ARCHIVE_RESEARCH.md and ACE_VIBRANT_INK_RESEARCH.md.
+Prior prospective identity/channel assessment is historical,
+not a current lack-of-response claim. Supplied reviewer 2 reports
+independent DKIM RSA verification and matching historical identity
+chain; local review reproduced all four body hashes, not RSA.
+The grant covers original Vibrant Ink only. No private addresses
+or new contacts published, no duplicate author outreach planned.

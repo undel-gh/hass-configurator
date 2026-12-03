@@ -647,3 +647,63 @@ or OSV query, and matrix consistency. Prior exact HEAD
 all SUCCESS (metadata only). New HEAD CI and accumulated independent
 review pending; no full RSA verification, Rus permission or final
 license clearance. PR #36/#32 Draft/HOLD.
+
+## R5.6e.4c — Vibrant Ink private author response and custody (2026-12-03)
+
+Maintainer supplied original EML, not a PDF, for Justin Palmer's
+reply. File 14165 bytes, SHA-256
+f42e66486c77209cde11d9c9cf2a43a7d5e3eb3bc32052dd466376377348c753.
+Locally re-read the exact bytes with Python email BytesParser
+(default policy), no top-level defects. Multipart/alternative
+contains text/plain (2765 decoded bytes) and text/html (3650).
+Date header 2026-12-02 09:20:18 -0600 = 15:20:18 UTC.
+Receiving header timestamp 2026-12-02 15:20:30 UTC.
+In-Reply-To and References agree within the supplied message;
+no separate sent-message bytes or independent match. Both decoded
+parts agree on the operative permission. Quoted inquiry explicitly
+identifies the original 2006 color theme, recovered download ZIP,
+exact Ace import and downstream use/modification/commercial
+redistribution including Ace derivative; expressly excludes
+Prototype/Script.aculo.us syntax resources. Author reply:
+"The license is MIT. Feel free to use, copy and distribute as you wish."
+No special credit/copyright wording or third-party rights statement
+given; MIT scope limited to his own original material.
+
+Preserved mx.google.com Authentication-Results reports DKIM pass
+(aligned gmail.com, selector 20260707), SPF pass, DMARC pass,
+ARC pass (i=1); ARC-Authentication-Results i=2 agrees.
+These are receiving-server assertions within the supplied EML.
+Locally recomputed relaxed body SHA-256 over original raw body:
+split header/body at first empty line, collapse horizontal
+whitespace runs to single space, remove line-end whitespace,
+remove trailing empty lines and join with CRLF including terminal
+CRLF. Base64 rZvLNc89FLNaocMjIBdDY3RksyUuno/+Pof7g4kxFps=
+matches all four stored DKIM/ARC bh values. This verifies body
+consistency, not header integrity or independent RSA/ARC validation.
+Sender DKIM t=1796224830; x=1796829630 (2026-12-09 15:20:30 UTC).
+
+Supplied independent reviewer 2 report for exact HEAD
+fd837e79b2546e1b779bed57d8ed143dcdabbc2b separately reports all
+four bh matches and successful full DKIM RSA verification with
+dkimpy and public DNS key 20260707._domainkey.gmail.com; also
+reports Slate RSA verification with google._domainkey.wilsonminer.com.
+Reviewer 1 independently read the EML and verified its SHA-256
+and scope. These are supplied reviewer results, not a locally
+executed RSA replay. No original reviewer DNS TXT bytes, transcript
+or signed review package supplied here. Preserve dated DNS key
+evidence and verification transcript privately if available.
+DKIM authenticates the signed domain/message, not copyright
+ownership or personal identity by itself. Public historical identity
+chain is in ACE_AUTHOR_CONTACT_VERIFICATION.md; reviewer 2 reports
+matching sender identity. No addresses, full headers, Message-ID,
+raw message, private file link or entire correspondence committed.
+No fabricated PDF pin; private EML available to reviewers with
+maintainer authorization. The earlier Slate local RSA limitation
+remains historically accurate; reviewer 2's later reported RSA
+result is distinct from it.
+
+Canonical scoped MIT attribution integrated, as documented in
+ACE_VIBRANT_INK_RESEARCH.md. Existing full MIT reference reused,
+no extra notice file or version/PURL. Original theme grant resolved
+at author scope; Schwartz port/relicensing and subsequent changes
+remain open. No additional outreach or clearance.

@@ -301,12 +301,21 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          {"standard-retain-review": 31,
                           "priority-license-scope": 1, "core-linked-review": 2,
-                          "existing-clarification": 3, "new-clarification-candidate": 9,
+                          "existing-clarification": 4, "new-clarification-candidate": 8,
                           "excluded-no-restore": 2})
         self.assertEqual(canonical["cobalt"]["additional_components"],
                          ["ace-theme-slate-original"])
         self.assertEqual(canonical["cobalt"]["disposition"], "retained-review-open")
         self.assertEqual(canonical["cobalt"]["review_priority"], "elevated")
+        vibrant = canonical["vibrant_ink"]
+        self.assertEqual(vibrant["additional_components"], ["ace-theme-vibrant-ink-original"])
+        self.assertEqual((vibrant["distribution"], vibrant["review_priority"],
+                          vibrant["disposition"], vibrant["historical_declaration"]),
+                         ("retained", "elevated", "retained-review-open", "ajax-bsd"))
+        vibrant_plan = next(row for row in plan["rows"] if row["theme"] == "vibrant_ink")
+        self.assertEqual(vibrant_plan["action_group"], "existing-clarification")
+        self.assertEqual(vibrant_plan["first_action_contacts"], ["ace-maintainers"])
+        self.assertIn("Schwartz port/relicensing", vibrant["remaining_review"])
         contacts = {item["id"]: item for item in plan["contacts"]}
         self.assertEqual(contacts["slate-miner"]["status"],
                          "attribution-integrated-review-pending")
@@ -331,8 +340,8 @@ class ExternalThemeTests(unittest.TestCase):
                 self.assertTrue(item["status"].startswith("not-sent"))
 
         # The proposed-round phase records the original queue, not delivery.
-        # Pin posted requests and maintainer-reported email while keeping other contacts
-        # unsent; posting a request does not change any rights disposition.
+        # Pin posted requests and scoped Palmer response while keeping other contacts
+        # unsent; delivery alone does not change rights dispositions.
         sent = {
             "monokai-existing": (
                 "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
@@ -353,9 +362,9 @@ class ExternalThemeTests(unittest.TestCase):
                 "https://github.com/fredleblanc/Clouds/issues/2#issuecomment-7341048680",
                 "posted-no-new-reply-2026-12-02"),
             "justin-palmer": (
-                "Maintainer-reported email sent; https://www.scalerotate.com/about "
-                "(public contact lead); https://github.com/caged",
-                "maintainer-reported-email-sent-2026-12-02"),
+                "Maintainer-supplied private email response, 2026-12-02; "
+                "EML custody pin in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+                "attribution-integrated-review-pending"),
         }
         for contact_id, expected in sent.items():
             with self.subTest(contact=contact_id):
