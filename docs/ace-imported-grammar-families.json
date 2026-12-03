@@ -800,10 +800,28 @@
           "revision": "071f0165ed380ebf26cf3c99b96fd86e40793411",
           "path": "README.md",
           "git_blob": "c210c3cf11440e63b0c4a6bef4a42cb3b7c82424"
+        },
+        {
+          "repository": "justinfx/MayaSublime",
+          "revision": "9fdc327554082f47df7c321fae02690fbfe1247f",
+          "path": "MEL.tmLanguage",
+          "git_blob": "b3a219c3db30f358a9c7b844884988937b7fd233"
+        },
+        {
+          "repository": "justinfx/MayaSublime",
+          "revision": "464eb1b82a434b954c2bfd3b719bfae7dfd041c8",
+          "path": "MEL.tmLanguage",
+          "git_blob": "b3a219c3db30f358a9c7b844884988937b7fd233"
+        },
+        {
+          "repository": "justinfx/MayaSublime",
+          "revision": "464eb1b82a434b954c2bfd3b719bfae7dfd041c8",
+          "path": "LICENSE",
+          "git_blob": "ab99edf144fa0402a866b91eac0c11700890469d"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open."
+      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open. MayaSublime 2012 first addition and 2016 post-license file are byte-identical to 2013 witness. Leading source comment explicitly attributes bitbucket.org/hoolymama/mel.tmbundle revision a9a88f12edd7; original remains unrecovered. Justin Israel MIT LICENSE added 2016, not authority to license upstream grammar. Preserve preamble as evidence; strip only that exact literal for inert XML parsing."
     },
     {
       "id": "mips",

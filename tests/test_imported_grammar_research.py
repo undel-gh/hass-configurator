@@ -18,6 +18,17 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             with self.assertRaises((ValueError, UnicodeError)):
                 audit.plist_patterns(bad)
 
+    def test_exact_mel_preamble_only(self):
+        raw = (b'<?xml version="1.0"?><plist version="1.0"><dict>'
+               b'<key>match</key><string>literal</string></dict></plist>')
+        self.assertEqual(audit.grammar_patterns(audit.MEL_PREAMBLE + raw,
+                                                "MEL.tmLanguage"), ["literal"])
+        for path, prefix in (("other.tmLanguage", audit.MEL_PREAMBLE),
+                             ("MEL.tmLanguage", b"<!-- different -->\\n"),
+                             ("MEL.tmLanguage", audit.MEL_PREAMBLE.replace(b"a9a88", b"fffff"))):
+            with self.assertRaises((ValueError, SyntaxError)):
+                audit.grammar_patterns(prefix + raw, path)
+
     def test_json_grammar_patterns_and_fail_closed(self):
         raw = (b'{"scopeName":"source.example","patterns":[{"match":"a"},'
                b'{"begin":"b","end":"b"}],"repository":{"nested":'

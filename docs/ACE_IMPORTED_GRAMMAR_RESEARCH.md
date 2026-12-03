@@ -707,3 +707,27 @@ and delivered modules. Full tree/exception, nested source
 review, license notices and eventual scoped integration
 remain open. No complete local suite: container DNS to
 GitHub unavailable. PR #36/#32 Draft/HOLD.
+
+#### MEL deeper source boundary and exact preamble
+
+MayaSublime history shows the grammar added on 2012-07-03
+(9fdc327554082f47df7c321fae02690fbfe1247f) and MIT LICENSE
+added on 2016-09-12 (464eb1b82a434b954c2bfd3b719bfae7dfd041c8).
+The grammar blob at both commits is byte-identical to the
+2013 witness b3a219c3db30f358a9c7b844884988937b7fd233.
+Important contrary evidence: the leading source comment
+explicitly names https://bitbucket.org/hoolymama/mel.tmbundle/src/a9a88f12edd7/Syntaxes/MEL.tmLanguage
+as source. Thus neither the 2016 Justin Israel MIT grant
+nor the 2013 Breslow Ace CLA automatically establishes
+authority to redistribute the earlier hoolymama grammar.
+Original Mercurial revision a9a88f12edd7 not acquired;
+keep rights review-open. Pin both historical files and
+the later MIT license as evidence, not shipped notice.
+
+The leading comment precedes the XML declaration, so the
+strict XML parser would reject this historically malformed
+preamble. Verify full original blob before parsing, strip
+only the exact fixed attribution comment for MEL.tmLanguage,
+retain all existing XML safety gates, test exact and altered
+prefixes. Same handling for additional MEL comparisons.
+No generic relaxation, no change to vendor bytes.

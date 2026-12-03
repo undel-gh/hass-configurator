@@ -134,9 +134,20 @@ def json_grammar_patterns(raw):
     return patterns
 
 
+# Historical MayaSublime input has one exact source-attribution comment
+# before the XML declaration. Preserve and verify the full blob in pinned();
+# strip only this fixed preamble for XML parsing, never arbitrary comments.
+MEL_PREAMBLE = (
+    b"<!-- \n\tSourced from: https://bitbucket.org/hoolymama/mel.tmbundle/"
+    b"src/a9a88f12edd7/Syntaxes/MEL.tmLanguage \n-->\n"
+)
+
+
 def grammar_patterns(raw, path):
     if path.endswith(".json") or path.endswith(".JSON-tmLanguage"):
         return json_grammar_patterns(raw)
+    if path == "MEL.tmLanguage" and raw.startswith(MEL_PREAMBLE):
+        raw = raw[len(MEL_PREAMBLE):]
     return plist_patterns(raw)
 
 
@@ -449,7 +460,7 @@ def run(source, archive, residual_path, output):
                 result["additional_grammar_comparisons"] = []
                 for p in row["other"]:
                     if p["path"].endswith(".tmLanguage"):
-                        alt = plist_patterns(cache[(p["repository"], p["revision"], p["path"])])
+                        alt = grammar_patterns(cache[(p["repository"], p["revision"], p["path"])], p["path"])
                         result["additional_grammar_comparisons"].append({
                             "git_blob": p["git_blob"], "exact_to_primary_grammar": len(set(alt) & set(origin)),
                             "comparison": stats(alt, current, copies)})
