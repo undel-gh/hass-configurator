@@ -816,6 +816,66 @@ class SupplyChainTests(unittest.TestCase):
         self.assertNotIn("purl", component)
         self.assertNotIn("version", component)
 
+    def test_imported_grammar_scoped_records_and_review_boundaries(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        matrix = json.loads((PACKAGE.parent / "docs/ace-imported-grammar-families.json")
+                            .read_text(encoding="utf-8"))
+        self.assertEqual(len(matrix["rows"]), 37)
+        rows = {r["id"]: r for r in matrix["rows"]}
+        self.assertEqual(len(rows), 37)
+        self.assertEqual(len({n for r in rows.values() for n in r["carriers"]}), 40)
+        scoped = {
+            "apache_conf": ("ace-grammar-apache-conf", "BSD-2-Clause-Views"),
+            "elixir": ("ace-grammar-elixir-tmbundle", "Apache-2.0"),
+            "julia": ("ace-grammar-julia-textmate", "MIT"),
+            "nasal": ("ace-grammar-nasal-tmbundle", "MIT"),
+            "smithy": ("ace-grammar-smithy-vscode", "Apache-2.0"),
+        }
+        components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        for name, (cid, license_id) in scoped.items():
+            with self.subTest(grammar=name):
+                record = records[cid]
+                self.assertEqual((record["parent"], record["kind"], record["status"],
+                                  record["license"], record["version"], record["ecosystem"]),
+                                 ("ace", "library", "partial", license_id, None, None))
+                self.assertEqual({l["file"] for l in record["locations"]},
+                                 {"vendor/ace/" + n for n in rows[name]["carriers"]})
+                for l in record["locations"]:
+                    self.assertIn(l["marker"].encode(), read_file(PACKAGE, l["file"]))
+                self.assertTrue(record["notices"])
+                component = components["embedded:" + cid]
+                self.assertEqual(component["licenses"], [{"expression": license_id}])
+                self.assertNotIn("version", component)
+                self.assertNotIn("purl", component)
+                self.assertFalse(any(q["package"]["name"] == record["name"]
+                                     for q in scan_queries(inv, [])))
+        for cid, names in (
+                ("ace-imported-grammar-unresolved-review",
+                 {"abc", "forth", "prolog", "rust", "smarty", "vala"}),
+                ("ace-generated-grammar-local-input-review",
+                 {n for n, r in rows.items() if r["lead_kind"] == "local"})):
+            record = records[cid]
+            self.assertEqual((record["kind"], record["status"], record["license"],
+                              record["version"], record["ecosystem"]),
+                             ("review", "partial", None, None, None))
+            self.assertEqual({(l["file"], l["marker"]) for l in record["locations"]},
+                             {("vendor/ace/" + f, "ace/mode/" + n + "_highlight_rules")
+                              for n in names for f in rows[n]["carriers"]})
+            self.assertNotIn("embedded:" + cid, components)
+        self.assertEqual(set(scoped), {r["id"] for r in rows.values()
+                         if r["disposition"] == "scoped-attribution-integrated-review-open"})
+        for filename, pin in (
+                ("apache-conf-grammar-license.txt", "6be6dcf42ae600521f6b1e0c29671ec5b77f41f89574cad6e884737bca64ecb5"),
+                ("elixir-tmbundle-license-reference.txt", "947f6a274b6003b0576c70351333705fbb2415e3cb6fe14dd1107712f594bc4e"),
+                ("julia-textmate-mit-reference.txt", "43a7508f30e97ef1c0b4478879987ec4c634a4312205c8f92c8dd3d0283c99fe"),
+                ("nasal-tmbundle-mit.txt", "5811825d4b24dee2f3db06e4f02e74b232d0440b910ec41a71cc7b4a5a6428ff"),
+                ("smithy-vscode-apache-2.0.txt", "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"),
+                ("smithy-vscode-notice.txt", "71665c7032b8c9335ce2789f975a905c0d9d5be010d4f7f33523dc9701014bd1")):
+            path = "third_party/licenses/embedded/" + filename
+            self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
+            self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
+
     def test_slate_scoped_mit_attribution(self):
         inv, vendor = source_inventory()
         cid = "ace-theme-slate-original"

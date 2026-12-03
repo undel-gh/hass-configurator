@@ -76,6 +76,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_xml_html_research.py
       - name: Compare retained XML/HTML specification material
         run: python scripts/research_xml_html.py --ace /tmp/ace-builds-1.45.2.tgz --residual /tmp/hc-native-evidence/residual-attribution.json --output /tmp/hc-native-evidence/xml-html-specification.json
+      - name: Test inert imported grammar comparisons
+        run: python -m unittest discover -s tests -p test_imported_grammar_research.py
+      - name: Compare retained grammar families to pinned historical inputs
+        run: python scripts/research_imported_grammars.py --source /tmp/hc-native-source --ace /tmp/ace-builds-1.45.2.tgz --residual /tmp/hc-native-evidence/residual-attribution.json --output /tmp/hc-native-evidence/imported-grammars.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

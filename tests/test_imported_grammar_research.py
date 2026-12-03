@@ -1,0 +1,63 @@
+"""Synthetic negative controls for inert imported grammar research."""
+import unittest
+
+from scripts import research_imported_grammars as audit
+
+
+class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_plist_literal_positions_and_reject_entities(self):
+        raw = (b'<?xml version="1.0"?><plist version="1.0"><dict>'
+               b'<key>patterns</key><array><dict><key>match</key><string>a&lt;b</string>'
+               b'<key>begin</key><string>same</string><key>end</key><string>same</string>'
+               b'</dict></array></dict></plist>')
+        self.assertEqual(audit.plist_patterns(raw), ["a<b", "same", "same"])
+        for bad in (b'<!DOCTYPE plist [<!ENTITY x "x">]>' + raw,
+                    b'<!ENTITY x SYSTEM "file:///etc/passwd">' + raw,
+                    raw.replace(b"<key>begin</key>", b"<string>begin</string>"),
+                    raw.decode().encode("utf-16")):
+            with self.assertRaises((ValueError, UnicodeError)):
+                audit.plist_patterns(bad)
+
+    def test_lexical_literals_only_and_bounded_normalization(self):
+        raw = br'''{regex: 'a\\b'}, {regex: /a\/b/i}, {regex: "\\x"}, {regex: run()},
+                   {regex: "one" + "two"}, {regex: "\u0041"}, {regex: "\123"}'''
+        values, skipped = audit.lexical_patterns(raw)
+        self.assertEqual(values, [r"a\b", "a/b", r"\x", "A"])
+        self.assertEqual(skipped, 1)
+        self.assertEqual(audit.candidate_key(r"\b(?i:DOC)\b"),
+                         audit.candidate_key(r"\b(?:DOC)\b"))
+        self.assertNotEqual(audit.candidate_key("foo"), audit.candidate_key("bar"))
+
+    def test_distinct_sets_and_all_carriers(self):
+        report = audit.stats(["a", "a", "b", "c"], ["a", "b", "b"], {
+            "one": (["a", "b"], ["a", "b"]),
+            "two": (["a", "b"], ["b"])})
+        self.assertEqual((report["grammar_positions"], report["grammar_unique"],
+                          report["exact_current"], report["exact_all_carriers"]),
+                         (4, 3, 2, 1))
+        self.assertEqual(report["all_carrier_witnesses"],
+                         [{"sha256": audit.pattern_digest("b"), "characters": 1}])
+
+    def test_pin_scope_and_tamper(self):
+        raw = b"fixture"
+        pin = {"repository": "owner/repo", "revision": "1"*40,
+               "path": "Syntaxes/Space Name.tmLanguage",
+               "git_blob": audit.git_blob_sha1(raw)}
+        fetched = []
+        def fetch(url):
+            fetched.append(url)
+            return raw
+        self.assertEqual(audit.pinned(pin, fetch), raw)
+        self.assertTrue(fetched[0].endswith("/Syntaxes/Space%20Name.tmLanguage"))
+        with self.assertRaises(ValueError):
+            audit.pinned(pin, lambda url: raw+b"x")
+        for path in ("../x", "x%2fy", "x//y", "/x", "x?y"):
+            with self.assertRaises(ValueError):
+                audit.pinned({**pin, "path": path}, fetch)
+
+    def test_module_requires_unique_definition(self):
+        module = b'ace.define("ace/mode/x_highlight_rules",[],function(){});'
+        self.assertEqual(audit.module_bytes(module, "ace/mode/x_highlight_rules"), module)
+        for raw in (b"nothing", module+module):
+            with self.assertRaises(ValueError):
+                audit.module_bytes(raw, "ace/mode/x_highlight_rules")

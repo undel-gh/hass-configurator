@@ -1,0 +1,802 @@
+{
+  "schema": 1,
+  "baseline": "0dcec08ef69077d81b324127858f15d0cfda520e",
+  "baseline_artifact": 15700331947,
+  "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
+  "status": "source-family-review-open",
+  "rows": [
+    {
+      "id": "abc",
+      "current_path": "src/mode/abc_highlight_rules.js",
+      "current_blob": "be0adee2a0c142c12431f89814d5d6821954afc5",
+      "lead_kind": "direct",
+      "lead": "SublimeABC",
+      "carriers": [
+        "mode-abc.js"
+      ],
+      "grammar": {
+        "repository": "jimhawkridge/SublimeABC",
+        "revision": "452f797361b43cbe40847b6b58baaded79f4ba0d",
+        "path": "ABC Notation.tmLanguage",
+        "git_blob": "cf9ae518da7631f39c07e2c26834fa5e2793910c"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "8019a21475618b03127459e43b4825660208c3ac",
+        "path": "lib/ace/mode/abc_highlight_rules.js",
+        "git_blob": "6ffe9c9b67e9c5773192abee526363ee9d6451fb"
+      },
+      "other": [
+        {
+          "repository": "jimhawkridge/SublimeABC",
+          "revision": "452f797361b43cbe40847b6b58baaded79f4ba0d",
+          "path": "README.md",
+          "git_blob": "21ab02cc93ffa09e8c9cedb3867878592a47e6dd"
+        }
+      ],
+      "disposition": "retained-lineage-review-open",
+      "rights": "Original license not established; separate Zupfnoter modifications and earlier CLA evidence do not clear Hawkridge grammar. Snippet exclusion does not clear retained mode."
+    },
+    {
+      "id": "actionscript",
+      "current_path": "src/mode/actionscript_highlight_rules.js",
+      "current_blob": "9acad78f85e2f4e3d8276cd6aa901e1c1ebab727",
+      "lead_kind": "local",
+      "lead": "actionscript.tmbundle/Syntaxes/ActionScript.plist",
+      "carriers": [
+        "mode-actionscript.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "alda",
+      "current_path": "src/mode/alda_highlight_rules.js",
+      "current_blob": "5a0370ed46383aeeca378e88d401fe6a13780b93",
+      "lead_kind": "local",
+      "lead": "alda.JSON-tmLanguage",
+      "carriers": [
+        "mode-alda.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "apache_conf",
+      "current_path": "src/mode/apache_conf_highlight_rules.js",
+      "current_blob": "f98168377f61742e2df40600c13681fb45babc7d",
+      "lead_kind": "direct",
+      "lead": "ApacheConf.tmLanguage",
+      "carriers": [
+        "mode-apache_conf.js"
+      ],
+      "grammar": {
+        "repository": "colinta/ApacheConf.tmLanguage",
+        "revision": "531a2cca6a0533205dce65ddf21e5c11a27bb916",
+        "path": "ApacheConf.tmLanguage",
+        "git_blob": "aa78ab7be2a3d01ef85c7dde08ca4fa1de80a023"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "8b4c88d63682d068a94a1716023f0e976cfe3598",
+        "path": "lib/ace/mode/apache_conf_highlight_rules.js",
+        "git_blob": "c310612df223923ce6e07eed643f6600308bf7da"
+      },
+      "other": [
+        {
+          "repository": "colinta/ApacheConf.tmLanguage",
+          "revision": "531a2cca6a0533205dce65ddf21e5c11a27bb916",
+          "path": "LICENSE",
+          "git_blob": "8da8c54ab739186d54698fed6e99231eb95db7a1"
+        }
+      ],
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "BSD-2-Clause-Views, Colin T.A. Gray 2012, complete contemporaneous license. Direct URL, one exact distinctive closing-tag rule, extensive transformed directive groups. No Apache server package.",
+      "minimum_common": 1
+    },
+    {
+      "id": "assembly_x86",
+      "current_path": "src/mode/assembly_x86_highlight_rules.js",
+      "current_blob": "ac97ae89321850b65b90af3b258529c7cc1c33a2",
+      "lead_kind": "local",
+      "lead": "Assembly x86.tmLanguage",
+      "carriers": [
+        "mode-assembly_x86.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "autohotkey",
+      "current_path": "src/mode/autohotkey_highlight_rules.js",
+      "current_blob": "fecaa360044dfd651409f143f51782799d5e9406",
+      "lead_kind": "local",
+      "lead": "AutoHotKey.tmLanguage",
+      "carriers": [
+        "mode-autohotkey.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "batchfile",
+      "current_path": "src/mode/batchfile_highlight_rules.js",
+      "current_blob": "c9d79bf966047f3ddd7d0c99f22add43fd0cecab",
+      "lead_kind": "local",
+      "lead": "Sublime Text 2/Packages/Batch File/Batch File.tmLanguage",
+      "carriers": [
+        "mode-batchfile.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "clue",
+      "current_path": "src/mode/clue_highlight_rules.js",
+      "current_blob": "e87e994199b42b4c6f2b7777485f1239394324f5",
+      "lead_kind": "local",
+      "lead": "clue.json",
+      "carriers": [
+        "mode-clue.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "dart",
+      "current_path": "src/mode/dart_highlight_rules.js",
+      "current_blob": "749296fee607902cffda5a95a710112df45441de",
+      "lead_kind": "local",
+      "lead": "UUID 958518BC-799F-477A-99F9-5B28EBF230F6",
+      "carriers": [
+        "mode-dart.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "elixir",
+      "current_path": "src/mode/elixir_highlight_rules.js",
+      "current_blob": "f5da32c796c482c89e617188e598e4b6efd34274",
+      "lead_kind": "direct",
+      "lead": "Elixir.tmLanguage",
+      "carriers": [
+        "mode-elixir.js",
+        "mode-html_elixir.js"
+      ],
+      "grammar": {
+        "repository": "elixir-editors/elixir-tmbundle",
+        "revision": "dcf1fc125c81c904fae8dc91d483905bdb5d5f5d",
+        "path": "Syntaxes/Elixir.tmLanguage",
+        "git_blob": "133de535eddafaf1e39317acb757740ad4ec2c64"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "4da689e71b52825332fd115909fa0bcbc76ca438",
+        "path": "lib/ace/mode/elixir_highlight_rules.js",
+        "git_blob": "a52bdf4f3a17a5816c0fa63ea8f5b2923a7e7520"
+      },
+      "other": [
+        {
+          "repository": "elixir-editors/elixir-tmbundle",
+          "revision": "dcf1fc125c81c904fae8dc91d483905bdb5d5f5d",
+          "path": "LICENSE",
+          "git_blob": "26684e1f8cd50576a7509d8cc96822832e295136"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "399e25ceaf58c7c3d1505715f41535ef0406947a",
+          "path": "lib/ace/mode/elixir_highlight_rules.js",
+          "git_blob": "a13492beca9033cf94eaaf914fee07edacabfe1a"
+        }
+      ],
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Apache-2.0, Copyright 2012 Plataformatec. Historical old elixir-lang URL, recover pre-import snapshot in elixir-editors successor. Short license declaration plus existing full Apache text; no Elixir runtime.",
+      "minimum_common": 1
+    },
+    {
+      "id": "erlang",
+      "current_path": "src/mode/erlang_highlight_rules.js",
+      "current_blob": "aab17398f9e5000d0c012c08d6aa9d11a67b1b8f",
+      "lead_kind": "local",
+      "lead": "erlang.tmbundle/Syntaxes/Erlang.plist",
+      "carriers": [
+        "mode-erlang.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "forth",
+      "current_path": "src/mode/forth_highlight_rules.js",
+      "current_blob": "d1be8f77c777c86f7a32df96df6f8f89c1eeb820",
+      "lead_kind": "direct",
+      "lead": "Forth.tmLanguage",
+      "carriers": [
+        "mode-forth.js"
+      ],
+      "grammar": {
+        "repository": "vze26m98/Forth.tmbundle",
+        "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+        "path": "Syntaxes/Forth.tmLanguage",
+        "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "867857b3f70e6c123966966a1798aa4672edd361",
+        "path": "lib/ace/mode/forth_highlight_rules.js",
+        "git_blob": "0c3303e74f656ce7a063e09c445e7dd97dd584b6"
+      },
+      "other": [
+        {
+          "repository": "vze26m98/Forth.tmbundle",
+          "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+          "path": "info.plist",
+          "git_blob": "42fd27c406e69de76a5384ea9be00a68d181b0b3"
+        }
+      ],
+      "disposition": "retained-lineage-review-open",
+      "rights": "Charles Turner contact credit in bundle info; no license obtained from checked LICENSE/README paths. Explicit source URL and converted boundary/case patterns; exact original Ace import date not established, 2016 witness is later."
+    },
+    {
+      "id": "haskell",
+      "current_path": "src/mode/haskell_highlight_rules.js",
+      "current_blob": "a75c11e69dbcd274fb49874afe790a22c4088190",
+      "lead_kind": "local",
+      "lead": "haskell.tmbundle/Syntaxes/Haskell.plist",
+      "carriers": [
+        "mode-haskell.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "hjson",
+      "current_path": "src/mode/hjson_highlight_rules.js",
+      "current_blob": "c0316f1a911352c651fafaddd56cf4de75490210",
+      "lead_kind": "local",
+      "lead": "Hjson.tmLanguage",
+      "carriers": [
+        "mode-hjson.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "ini",
+      "current_path": "src/mode/ini_highlight_rules.js",
+      "current_blob": "0213d7984266df19a0958995ec1676dcc074f179",
+      "lead_kind": "local",
+      "lead": "ini.tmbundle/Syntaxes/Ini.plist",
+      "carriers": [
+        "mode-ini.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "io",
+      "current_path": "src/mode/io_highlight_rules.js",
+      "current_blob": "9e341e881b1d585e9e423050223768c0b122d057",
+      "lead_kind": "local",
+      "lead": "io.tmbundle/Syntaxes/io.plist",
+      "carriers": [
+        "mode-io.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "jade",
+      "current_path": "src/mode/jade_highlight_rules.js",
+      "current_blob": "c6166d6f6e80daed36c2cd78e8d175a89efaaf82",
+      "lead_kind": "local",
+      "lead": "UUID C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B",
+      "carriers": [
+        "mode-jade.js",
+        "mode-vue.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "jssm",
+      "current_path": "src/mode/jssm_highlight_rules.js",
+      "current_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+      "lead_kind": "local",
+      "lead": "jssm.tmLanguage",
+      "carriers": [
+        "mode-jssm.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "julia",
+      "current_path": "src/mode/julia_highlight_rules.js",
+      "current_blob": "f813f89f77b6562196decbd0aa7415df0c178101",
+      "lead_kind": "direct",
+      "lead": "Julia.tmbundle/Syntaxes/Julia.tmLanguage",
+      "carriers": [
+        "mode-julia.js"
+      ],
+      "grammar": {
+        "repository": "JuliaLang/julia",
+        "revision": "9219260a672b0e83c05dd3f00b62787273648d1a",
+        "path": "contrib/Julia.tmbundle/Syntaxes/Julia.tmLanguage",
+        "git_blob": "e0ca3493aef9e6340d0ed1d84916564971e3d5a6"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "ea07bfb4e70436fb33d59e1eb68ff8157b7fd0fc",
+        "path": "lib/ace/mode/julia_highlight_rules.js",
+        "git_blob": "acff4f4a5e6847091d254527cec70215a506393c"
+      },
+      "other": [
+        {
+          "repository": "JuliaLang/julia",
+          "revision": "9219260a672b0e83c05dd3f00b62787273648d1a",
+          "path": "LICENSE.md",
+          "git_blob": "f056c82a3961d452d36822f19d56ed5b04e2ccd4"
+        },
+        {
+          "repository": "JuliaLang/julia",
+          "revision": "88b96124f676a0cc33f4db6e497212a65c65df60",
+          "path": "contrib/Julia.tmbundle/Syntaxes/Julia.tmLanguage",
+          "git_blob": "61526746488ab01dd4d1ab420e455b7fba2e904d"
+        },
+        {
+          "repository": "JuliaLang/julia",
+          "revision": "88b96124f676a0cc33f4db6e497212a65c65df60",
+          "path": "LICENSE.md",
+          "git_blob": "d808c8a1aa969cd4f019757ea129e901a6fa0d66"
+        }
+      ],
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Julia project MIT historical license, 2011 Karpinski grammar origin, 2013 and 2014 snapshots; 2014 source witness same day but after Ace fix. Exact import input/date remains open. Scope retained grammar only, not interpreter or external Julia libraries.",
+      "minimum_common": 1
+    },
+    {
+      "id": "logiql",
+      "current_path": "src/mode/logiql_highlight_rules.js",
+      "current_blob": "390a1c7d9adc1a416bc6eef75b8c467586f62548",
+      "lead_kind": "local",
+      "lead": "LogicBlox.tmLanguage UUID 59bf5022-e261-453f-b1cb-9f9fa0712413",
+      "carriers": [
+        "mode-logiql.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "mel",
+      "current_path": "src/mode/mel_highlight_rules.js",
+      "current_blob": "8b950ccbdf7157490c07093848a2559a1148578c",
+      "lead_kind": "local",
+      "lead": "MEL.tmLanguage UUID 69554E52-391D-42BC-9F65-7A77444BA1CF",
+      "carriers": [
+        "mode-mel.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "mips",
+      "current_path": "src/mode/mips_highlight_rules.js",
+      "current_blob": "0e2cb2381cd34f49ba9fc32064eb41b93c61d4be",
+      "lead_kind": "local",
+      "lead": "mips.tmLanguage",
+      "carriers": [
+        "mode-mips.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "nasal",
+      "current_path": "src/mode/nasal_highlight_rules.js",
+      "current_blob": "f94f8aea23abaa6eb175df51ea01074496666153",
+      "lead_kind": "direct",
+      "lead": "Nasal.tmLanguage",
+      "carriers": [
+        "mode-nasal.js"
+      ],
+      "grammar": {
+        "repository": "BobDotCom/Nasal.tmbundle",
+        "revision": "95113f60db7cb7ac7b6c3d854683773879407a48",
+        "path": "Syntaxes/Nasal.tmLanguage",
+        "git_blob": "a1db6e886d50f7154f3d543038fbe279d092f5fe"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "4fff99e320539a1472ce0512cd1fd3e5fc7f2ca6",
+        "path": "src/mode/nasal_highlight_rules.js",
+        "git_blob": "f94f8aea23abaa6eb175df51ea01074496666153"
+      },
+      "other": [
+        {
+          "repository": "BobDotCom/Nasal.tmbundle",
+          "revision": "95113f60db7cb7ac7b6c3d854683773879407a48",
+          "path": "LICENSE",
+          "git_blob": "26780532d9ec22adb96a11a7fa50df0e44e7efd3"
+        },
+        {
+          "repository": "BobDotCom/Nasal.tmbundle",
+          "revision": "95113f60db7cb7ac7b6c3d854683773879407a48",
+          "path": "README.md",
+          "git_blob": "fed66e3054bd69fe53ca8229e9639465a9c77168"
+        }
+      ],
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Exact immutable URL in Ace, MIT Copyright (c) 2023 BobDotCom; 2023-10-12 input, 2023-10-16 import, same source blob as current. Scope retained grammar, not FlightGear/Nasal interpreter.",
+      "minimum_common": 1
+    },
+    {
+      "id": "pig",
+      "current_path": "src/mode/pig_highlight_rules.js",
+      "current_blob": "9cba61df709a0985d5f8bcfa0ae0435abd3bac30",
+      "lead_kind": "local",
+      "lead": "Pig.tmLanguage",
+      "carriers": [
+        "mode-pig.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "plsql",
+      "current_path": "src/mode/plsql_highlight_rules.js",
+      "current_blob": "591a820473e379db963ba57cba55e889941cc3ed",
+      "lead_kind": "local",
+      "lead": "empty generator source label",
+      "carriers": [
+        "mode-plsql.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "prisma",
+      "current_path": "src/mode/prisma_highlight_rules.js",
+      "current_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+      "lead_kind": "local",
+      "lead": "../convert.json",
+      "carriers": [
+        "mode-prisma.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "prolog",
+      "current_path": "src/mode/prolog_highlight_rules.js",
+      "current_blob": "99cb4da5479fd4222d3c1fefe1300b9f2805564c",
+      "lead_kind": "direct",
+      "lead": "stephenroller/prolog-tmbundle",
+      "carriers": [
+        "mode-prolog.js"
+      ],
+      "grammar": null,
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "6461d62f900a2ae79e61fa616d39053039fc238a",
+        "path": "lib/ace/mode/prolog_highlight_rules.js",
+        "git_blob": "22cdcbb3bbabf1768dd56954c83da170b8bb63fd"
+      },
+      "other": [],
+      "disposition": "source-acquisition-review-open",
+      "rights": "Named stephenroller/prolog-tmbundle source inaccessible through checked endpoints; historical Ace fix 2013-11-30, source URL survives. Exact input, license and possible alternate fork not established."
+    },
+    {
+      "id": "rust",
+      "current_path": "src/mode/rust_highlight_rules.js",
+      "current_blob": "a9fa0505477300488d2828f5bb180a73e8c8a02d",
+      "lead_kind": "direct",
+      "lead": "Rust.tmLanguage",
+      "carriers": [
+        "mode-rust.js"
+      ],
+      "grammar": {
+        "repository": "dbp/sublime-rust",
+        "revision": "a553a3f4b280a903dfe220790e9fbd234ad3f447",
+        "path": "Rust.tmLanguage",
+        "git_blob": "db6da73310928804640fe42123363a81a927c350"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "47b9c6c22536d27425742b5d5c650a6908a69f6b",
+        "path": "lib/ace/mode/rust_highlight_rules.js",
+        "git_blob": "acb6c92aa1f350c01b7f89ff65f434197ae50c51"
+      },
+      "other": [
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "a553a3f4b280a903dfe220790e9fbd234ad3f447",
+          "path": "README.md",
+          "git_blob": "9836a957ac301c52c01944d524be86cf265f483f"
+        }
+      ],
+      "disposition": "nested-rights-review-open",
+      "rights": "README declares MIT, credits Daniel Patterson rewrite of Felix Martini package, primary Vim syntax Patrick Walton/Ben Blum, Tom Ellis TextMate help. Exact historical input and nested rights unresolved; no whole-grammar MIT or Rust compiler identity."
+    },
+    {
+      "id": "scrypt",
+      "current_path": "src/mode/scrypt_highlight_rules.js",
+      "current_blob": "161f5ab437db15e1f5b93a66fb822927556053ac",
+      "lead_kind": "local",
+      "lead": "tmscrypt.tmLanguage",
+      "carriers": [
+        "mode-scrypt.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "smarty",
+      "current_path": "src/mode/smarty_highlight_rules.js",
+      "current_blob": "7fb9575ab7736f9c1c7b433dfc344afbe08316dc",
+      "lead_kind": "direct",
+      "lead": "Smarty.tmLanguage",
+      "carriers": [
+        "mode-smarty.js"
+      ],
+      "grammar": {
+        "repository": "amitsnyderman/sublime-smarty",
+        "revision": "4011d20e5cf50f655ac754ca0409a8c4b8e95ba2",
+        "path": "Syntaxes/Smarty.tmLanguage",
+        "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "99f49fdc4998097d03ba31a32012511dbc045520",
+        "path": "lib/ace/mode/smarty_highlight_rules.js",
+        "git_blob": "f67ee068a5461964e756e5f1bd224571749962db"
+      },
+      "other": [
+        {
+          "repository": "amitsnyderman/sublime-smarty",
+          "revision": "4011d20e5cf50f655ac754ca0409a8c4b8e95ba2",
+          "path": "README.md",
+          "git_blob": "aee1d3992aa68b512e41af1132449f099075d750"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "42f274a42cd50c43cd13d261f18a29169865a0b2",
+          "path": "lib/ace/mode/smarty_highlight_rules.js",
+          "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703"
+        }
+      ],
+      "disposition": "nested-rights-review-open",
+      "rights": "README credits PHP Smarty TextMate bundle; no express grant in checked README or LICENSE path. Trace earlier grammar and author permissions."
+    },
+    {
+      "id": "smithy",
+      "current_path": "src/mode/smithy_highlight_rules.js",
+      "current_blob": "40c45002230f744b71ef13fcc2891e054f735d9c",
+      "lead_kind": "direct",
+      "lead": "smithy.tmLanguage",
+      "carriers": [
+        "mode-smithy.js"
+      ],
+      "grammar": {
+        "repository": "smithy-lang/smithy-vscode",
+        "revision": "8d70ba89dfab9a5c94997d9dde3a74986dbbacc4",
+        "path": "syntaxes/smithy.tmLanguage",
+        "git_blob": "aac9d243477af59422c8fdf3e1585f97177082e5"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "4d80ec844c9ef54e60d9cc7128bccfe6944dd967",
+        "path": "lib/ace/mode/smithy_highlight_rules.js",
+        "git_blob": "54ddcfb623693c06c77db4e94428a720f1f0d9d8"
+      },
+      "other": [
+        {
+          "repository": "smithy-lang/smithy-vscode",
+          "revision": "8d70ba89dfab9a5c94997d9dde3a74986dbbacc4",
+          "path": "LICENSE",
+          "git_blob": "67db8588217f266eb561f75fae738656325deac9"
+        },
+        {
+          "repository": "smithy-lang/smithy-vscode",
+          "revision": "8d70ba89dfab9a5c94997d9dde3a74986dbbacc4",
+          "path": "NOTICE",
+          "git_blob": "04a4288a7f7f4f7a8c263f9cbcd1a20c34ca57e3"
+        },
+        {
+          "repository": "smithy-lang/smithy-vscode",
+          "revision": "8d70ba89dfab9a5c94997d9dde3a74986dbbacc4",
+          "path": "package.json",
+          "git_blob": "710ffbf0e30157789305f08439c2aa5ac58d9fe7"
+        }
+      ],
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Apache-2.0, Copyright 2019 Amazon.com, Inc. or its affiliates, full LICENSE and NOTICE from 2020-07-17 snapshot before 2020-07-27 Ace import. Historical manifest identifies awslabs URL and grammar path. Only grammar, not VS Code extension or dependencies; manifest 0.2.0 not embedded package version.",
+      "minimum_common": 1
+    },
+    {
+      "id": "soy_template",
+      "current_path": "src/mode/soy_template_highlight_rules.js",
+      "current_blob": "b6f61520c552f840cd1214d8e987f69e8e3ac67f",
+      "lead_kind": "local",
+      "lead": "SoyTemplate.tmLanguage",
+      "carriers": [
+        "mode-soy_template.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "sparql",
+      "current_path": "src/mode/sparql_highlight_rules.js",
+      "current_blob": "837fef7eea986d5a960fd92528d85a7aed579bd8",
+      "lead_kind": "local",
+      "lead": "sparql.tmLanguage",
+      "carriers": [
+        "mode-sparql.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "turtle",
+      "current_path": "src/mode/turtle_highlight_rules.js",
+      "current_blob": "c4a9e549c0ba89be23bda7d47b413e3bf41cf21b",
+      "lead_kind": "local",
+      "lead": "turtle.tmLanguage",
+      "carriers": [
+        "mode-turtle.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "typescript",
+      "current_path": "src/mode/typescript_highlight_rules.js",
+      "current_blob": "37fa3781dd12dbcf3b3f87e51f09cbe86531f2a7",
+      "lead_kind": "local",
+      "lead": "UUID 21e323af-f665-4161-96e7-5087d262557e",
+      "carriers": [
+        "mode-tsx.js",
+        "mode-typescript.js",
+        "mode-vue.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    },
+    {
+      "id": "vala",
+      "current_path": "src/mode/vala_highlight_rules.js",
+      "current_blob": "f4797277df9c12a906671a3d0b5858f6687a6a3c",
+      "lead_kind": "direct",
+      "lead": "Vala.tmLanguage",
+      "carriers": [
+        "mode-vala.js"
+      ],
+      "grammar": {
+        "repository": "technosophos/Vala-TMBundle",
+        "revision": "40ec6f4f5e1cf921d521d0589fd9e7fc6ba0b305",
+        "path": "Syntaxes/Vala.tmLanguage",
+        "git_blob": "f4e1f6637234a11be71dad97f9a2a745ad3490c9"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "a7cac9466d563ed31bad9e0fa8d13b463ee5f6d9",
+        "path": "lib/ace/mode/vala_highlight_rules.js",
+        "git_blob": "f199426d38f552876bb031762721d59cad06eaeb"
+      },
+      "other": [
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "40ec6f4f5e1cf921d521d0589fd9e7fc6ba0b305",
+          "path": "README.md",
+          "git_blob": "d74231b55b3f6caa79067ddc8666aa4733b18921"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "bb84dccd11ef7edd01882367e241bdcbfcf164bc",
+          "path": "Syntaxes/Vala.tmLanguage",
+          "git_blob": "041006fa4346f8b8130c5b4e0eaa9b1a25cc0e1f"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "bb84dccd11ef7edd01882367e241bdcbfcf164bc",
+          "path": "LICENSE",
+          "git_blob": "1ee64503bcb3ae31e5b01f5cf61e9a02846cb3a3"
+        }
+      ],
+      "disposition": "nested-rights-review-open",
+      "rights": "Original Daniel Lucraft, Java TextMate grammar explicitly inherited, 2013 pre-import grammar; MIT added Nov 2014 after June Ace import and later grammar blob differs. Existing Vala snippet notices do not clear highlighter. Need Java/Redcar grammar comparison and rights scope."
+    },
+    {
+      "id": "vbscript",
+      "current_path": "src/mode/vbscript_highlight_rules.js",
+      "current_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+      "lead_kind": "local",
+      "lead": "UUID 7F9C9343-D48E-4E7D-BFE8-F680714DCD3E",
+      "carriers": [
+        "mode-vbscript.js"
+      ],
+      "grammar": null,
+      "ace_history": null,
+      "other": [],
+      "disposition": "local-input-research-pending",
+      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+    }
+  ]
+}

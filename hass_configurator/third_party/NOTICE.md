@@ -564,3 +564,77 @@ Original document copyright and status are kept above. Full offline
 authoritative license text and exact original acquisition lineage
 remain review-open (also for the existing XQuery grammar record).
 No blanket license clearance; see docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md.
+
+R5.7d.6a — Imported grammar source-family attribution (partial).
+
+ApacheConf TextMate grammar: Copyright (c) 2012, Colin T.A. Gray.
+Full contemporaneous license in
+third_party/licenses/embedded/apache-conf-grammar-license.txt
+(BSD-2-Clause-Views; both redistribution conditions, disclaimer,
+and additional views/conclusions sentence retained verbatim).
+The Ace highlighter is a converted/adapted grammar from the
+historical ApacheConf.tmLanguage source, not Apache HTTP Server.
+Scope limited to positively mapped retained grammar material.
+
+Elixir TextMate bundle: Copyright 2012 Plataformatec.
+Historical Apache-2.0 declaration retained verbatim in
+third_party/licenses/embedded/elixir-tmbundle-license-reference.txt;
+read with the complete Apache-2.0 text already retained at
+third_party/licenses/embedded/rex-current-license-reference.txt.
+Ace converted/adapted the historical TextMate grammar into
+JavaScript highlighting rules, bundled/minified in mode-elixir.js
+and mode-html_elixir.js. Only the original grammar-derived
+material is attributed here, not the Elixir runtime or full bundle.
+
+Julia TextMate grammar: historical Julia project MIT copyright
+(c) 2009-2014: Jeff Bezanson, Stefan Karpinski, Viral B. Shah,
+and other contributors, as specified by the exact MIT license
+section in third_party/licenses/embedded/julia-textmate-mit-reference.txt.
+The historical Julia TextMate definition was introduced by Stefan
+Karpinski in 2011; retained Ace rules derive from the grammar.
+Original MIT section preserved without external-library list;
+no claim that Julia interpreter or any of its external libraries
+are shipped. Exact original acquisition revision remains open.
+
+Nasal TextMate bundle: Copyright (c) 2023 BobDotCom.
+Full MIT license in third_party/licenses/embedded/nasal-tmbundle-mit.txt.
+Exact 2023-10-12 input is identified by immutable source URL
+in Ace; Ace converted/adapted it into the retained 2023-10-16
+JavaScript highlighter. Not FlightGear or Nasal interpreter.
+
+Smithy for VS Code: Copyright 2019 Amazon.com, Inc. or its affiliates.
+All Rights Reserved. Apache-2.0 text and historical NOTICE reproduced
+verbatim in third_party/licenses/embedded/smithy-vscode-apache-2.0.txt
+and third_party/licenses/embedded/smithy-vscode-notice.txt.
+Ace converted/adapted the TextMate grammar into JavaScript highlighting
+rules, bundled/minified as mode-smithy.js. The historical VS Code
+extension, its version, lodash and vscode-nls are not installed
+or assigned as embedded package identities by this record.
+
+The above five attributions preserve original notices and distinguish
+Ace modifications/conversion from source grammar material. The Ace
+BSD parent notice remains applicable to Ace contributions; no
+whole-mode license substitution. Apache-2.0 modified-file notice
+placement and remaining inherited material are independent-review
+gates; no new edits to delivered JS in this increment.
+
+Additional source credits / review-only:
+ABC highlighter partially converted from Jim Hawkridge's SublimeABC;
+Zupfnoter-specific adaptations separate. Forth from
+Charles Turner's Forth.tmbundle (bundle contact credit, not a rights
+grant). Prolog source refers to stephenroller/prolog-tmbundle;
+original input unavailable. Rust source declares dbp/sublime-rust,
+whose historical README declares MIT and credits Daniel Patterson,
+Felix Martini, Vim syntax maintainers Patrick Walton and Ben Blum,
+and Tom Ellis's TextMate mode; nested terms remain review-open.
+Smarty source refers to amitsnyderman/sublime-smarty, itself
+credited as based on PHP Smarty TextMate bundle; no express grant
+established. Vala grammar traces technosophos/Vala-TMBundle,
+Daniel Lucraft's original and Java TextMate grammar material;
+later Butcher MIT notice already retained for the separate Vala
+snippet scope; do not extend that disposition to the grammar
+without resolving inherited material. These six source families
+and 26 local/UUID grammar-generator leads are review-only. See
+docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and
+docs/ace-imported-grammar-families.json. No license clearance,
+outreach, runtime exclusion or new package identity.
