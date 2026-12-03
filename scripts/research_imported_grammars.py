@@ -282,6 +282,68 @@ def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
             "external_includes": includes, "alternates": alt_results}
 
 
+def check_vbscript_inherited(row, cached, current, carrier_raw):
+    """Bounded PHP/ASP/VB lineage, not a general OpenStep parser or license grant."""
+    spec = row["vbscript_inherited"]
+    legacy = [cached(spec[key]) for key in ("php_2005", "asp_2005")]
+    markers = spec["legacy_markers"]
+    if len(markers) != 2 or any(not m.startswith('match = "') or
+            not all(m.encode("utf-8") in raw for raw in legacy) for m in markers):
+        raise ValueError("Missing PHP/ASP original literal witness")
+    asp = cached(spec["asp_2011"])
+    vb_layers = [cached(spec[key]) for key in ("vb_2006", "vb_2011", "sublime_2011")]
+    sublime = cached(row["grammar"])
+    early = cached(row["ace_history"])
+    current_values, _ = lexical_patterns(current)
+    early_values, _ = lexical_patterns(early, quoted_keys=True)
+    a = set(plist_patterns(asp))
+    b, c, initial_clone = (set(plist_patterns(raw)) for raw in vb_layers)
+    later_clone = set(plist_patterns(sublime))
+    if (len(b) != 33 or b != initial_clone or len(c) != 34
+            or initial_clone - later_clone != {"'"}
+            or later_clone - initial_clone != {"('|REM)"}):
+        raise ValueError("Unexpected pre-clone or Sublime pattern delta")
+    num = spec["asp_numeric"]
+    # One reviewed numeric expression only; the PHP/ASP OpenStep literal
+    # uses old word boundaries. No arbitrary normalization or regex execution.
+    legacy_numeric = unquote_js(markers[0].removeprefix('match = "').removesuffix('"'))
+    if (legacy_numeric.replace(r"\<", r"\b").replace(r"\>", r"\b") != num
+            or num not in a or spec["vb_numeric"] != "-?" + num
+            or spec["ace_numeric"] != re.sub(r"(?<!\\)\((?!\?)", "(?:", spec["vb_numeric"])):
+        raise ValueError("PHP numeric lineage transformation differs")
+    if (spec["asp_variable"] not in a
+            or spec["vb_variable"] != spec["asp_variable"] + r"\s*"
+            or any(spec["vb_numeric"] not in layer or spec["vb_variable"] not in layer
+                   for layer in (b, c, initial_clone, later_clone))):
+        raise ValueError("Missing inherited VB numeric/variable pattern")
+    for literal in (spec["ace_numeric"], spec["vb_variable"]):
+        if (literal not in early_values or literal not in current_values
+                or not all(literal in lexical_patterns(raw)[0]
+                           for pair in carrier_raw.values() for raw in pair)):
+            raise ValueError("Missing retained inherited VB expression")
+    for marker in spec["retained_asp_fragments"]:
+        if not marker or not all(marker.encode() in raw for raw in
+                                 [legacy[1], asp, *vb_layers, sublime, early, current] +
+                                 [raw for pair in carrier_raw.values() for raw in pair]):
+            raise ValueError("Missing ASP-specific retained fragment")
+        if marker.encode() in legacy[0]:
+            raise ValueError("ASP-specific marker unexpectedly in historical PHP")
+    grant = cached(spec["php_grant"])
+    notice = read_file(PACKAGE, "third_party/licenses/embedded/textmate-io-bundle-license.txt")
+    if notice not in grant:
+        raise ValueError("Historical PHP grant excerpt mismatch")
+    return {"preclone_unique": len(b), "initial_sublime_unique": len(initial_clone),
+            "preclone_exact_to_initial_sublime": len(b & initial_clone),
+            "later_official_unique": len(c), "sublime_2012_unique": len(later_clone),
+            "sublime_added": sorted(later_clone - initial_clone),
+            "sublime_removed": sorted(initial_clone - later_clone),
+            "php_asp_exact_old_fields": len(markers),
+            "retained_php_family_expressions": 2,
+            "retained_asp_specific_fragments": spec["retained_asp_fragments"],
+            "php_grant_excerpt_exact": True,
+            "limitations": "Literal field comparison only; historical contributor authority and intermediate rights remain open."}
+
+
 PLSQL_DICTIONARIES = ("keywords", "builtinConstants", "builtinFunctions", "dataTypes")
 
 
@@ -662,6 +724,9 @@ def run(source, archive, residual_path, output):
                     result["ace_sql_lineage"] = compare_plsql(
                         row, cached(row["ace_sql_lineage"]["pin"]),
                         cached(row["ace_history"]), current_raw, raw_carriers)
+                if row.get("vbscript_inherited"):
+                    result["vbscript_inherited"] = check_vbscript_inherited(
+                        row, cached, current_raw, raw_carriers)
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]
                 h = row["ace_history"]

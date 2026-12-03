@@ -841,6 +841,7 @@ class SupplyChainTests(unittest.TestCase):
             "hjson": ("ace-grammar-hjson", "MIT"),
             "jssm": ("ace-grammar-jssm", "MIT"),
             "prisma": ("ace-grammar-prisma-vscode", "Apache-2.0"),
+            "dart": ("ace-grammar-dart-tmbundle", "BSD-3-Clause"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -896,10 +897,26 @@ class SupplyChainTests(unittest.TestCase):
                 ("clue-vscode-mit.txt", "fa37906b210b6b2592cfa744402cc641904c0d5cb28d91e0a56746dcba0b137d"),
                 ("hjson-sublime-mit.txt", "2164c7b23ede004282e53a7cda37ce11de5d74dbd807199a411b34420645bd91"),
                 ("jssm-sublime-mit.txt", "caadb5579d76ac4d78aa39cae09b93d0c4f1c1429bccc0a52069a13b69dc1859"),
-                ("prisma-vscode-apache-2.0.txt", "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4")):
+                ("prisma-vscode-apache-2.0.txt", "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"),
+                ("dart-tmbundle-bsd-3-clause.txt", "a303cb8375fdd328934376a26b7795bd4d71c0deafac2fdab52c361b5cebfb0c")):
             path = "third_party/licenses/embedded/" + filename
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
+
+    def test_dart_attribution_and_vbscript_assessment_boundary(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        dart = records["ace-grammar-dart-tmbundle"]
+        self.assertEqual(dart["notices"], ["third_party/licenses/embedded/dart-tmbundle-bsd-3-clause.txt"])
+        self.assertEqual(inv["embedded"]["notices"][dart["notices"][0]]["source_blob"],
+                         "81764fd4e9a6456569ec5f618a562b9881e95e4c")
+        self.assertIn(b"Copyright 2012, the Dart project authors.",
+                      read_file(PACKAGE, dart["notices"][0]))
+        review = records["ace-generated-grammar-local-input-review"]
+        self.assertIn({"file": "vendor/ace/mode-vbscript.js",
+                       "marker": "ace/mode/vbscript_highlight_rules"}, review["locations"])
+        self.assertNotIn("ace-grammar-vbscript", records)
+        self.assertNotIn("ace-grammar-vbscript-textmate", records)
 
     def test_named_grammar_encoded_path_is_exact(self):
         url = ("https://github.com/Nessphoro/sublimeassembly/blob/"

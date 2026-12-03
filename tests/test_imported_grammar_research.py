@@ -177,3 +177,10 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                     mini.replace(b"|row_number|", b"|other|")):
             with self.assertRaises(ValueError):
                 audit.compare_plsql(row, sql, first, current, {"one": (current, bad)})
+
+    def test_vbscript_inherited_rejects_missing_legacy_witness(self):
+        row = {"vbscript_inherited": {"php_2005": "php", "asp_2005": "asp",
+                                      "legacy_markers": ['match = "a"', 'match = "b"']}}
+        with self.assertRaisesRegex(ValueError, "original literal witness"):
+            audit.check_vbscript_inherited(
+                row, lambda pin: b'match = "a"', b"", {})

@@ -979,3 +979,88 @@ and rejects missing/ambiguous UUID fields and nested pin mismatch.
 Synthetic regression checks cover missing retained marker, alternate
 byte drift, include drift, SQL rule order, and dictionary tampering.
 No runtime edits, no additional notice or package record.
+
+### R5.7d.6d.1 — Dart attribution integration and VBScript inherited-rights assessment
+
+Baseline b76bad83f2c5f47530f1a72b05fb2137c8e8714e all three
+workflows SUCCESS (47120943229 / 47120943256 / 47120943291).
+Downloaded actual native artifact 15731036488, 315618 bytes,
+SHA-256 9382f98494726199dcbe57d672bfb5b18a583f43ea717fe0424cd724d88c86dc,
+six members, CRC clean, exact checkout. Dart 12 distinct patterns
+in current/plain/minified (11 also initial), VBScript nine exact
+all carriers and first Ace; both UUID and external include checks pass.
+
+**Dart integrated, partial only.** Separate 2012-10-31 Dart bundle
+tree 8a83478224c17fc6d72e65e1b4baaa78e803d745, nontruncated 10
+recursive entries, AUTHORS (Google Inc.) and LICENSE inspected.
+No other root or adjacent rights candidate identified; original
+Dart.tmLanguage contains no inline rights statement; companion
+Dart.textmate and AUTHORS additionally pinned. Historical LICENSE
+1521 bytes, SHA-256 a303cb8375fdd328934376a26b7795bd4d71c0deafac2fdab52c361b5cebfb0c,
+Git blob 81764fd4e9a6456569ec5f618a562b9881e95e4c. Copy entire exact notice.
+Two specific exact bitwise/arithmetic expressions verified in
+original, first Ace, current and delivered; 12 all-carrier threshold
+with one >=20-character witness. No external Javadoc material
+assigned: old source includes text.html.javadoc but first Ace
+does not reference that scope or DocCommentHighlightRules;
+current uses separate Ace DocCommentHighlightRules. Separate
+nested review retained. No full SDK, compiler, extension or
+runtime package identity; no version, PURL or OSV.
+
+**VBScript assessment only.** Full nontruncated historical tree
+scope reviewed: ASP (2011, 24 entries), ASP vb.NET (2011, 41),
+Sublime VBScript (2012, 18), PHP (2005, 3 and 2012, 116).
+No root/adjacent rights sidecar for selected ASP/VB/PHP grammars;
+official ASP/ASP vb.NET README grants and exceptions match the
+existing TextMate notice. Inline source credits are substantive
+inheritance, not separate license terms. Sublime 2012 README
+credits Thomas Aylott but contains no express grant. PHP 2005
+tree contains two syntax files and no root license; 2011-09
+PHP README.markdown is historical changelog, 2011-11-18
+simplification adds standard grant, and 2012-09-27 README.mdown
+is byte-identical to official ASP and ASP vb.NET README
+(32d8f85a...). Later PHP grant is relevant but does not by itself
+establish original contributor authority for the 2005 material.
+
+New precise lineage witnesses:
+- PHP Scripting Dictionary 2005-01-03 (95a6eb51), names Justin
+  French, Sune Foldager, Allan Odgaard; first ASP 2005-01-13
+  (1ea1cbb5), Rich Barton, explicitly based on that dictionary.
+  Both old OpenStep files have two exact match-field strings
+  (numeric literal and dollar-prefixed variable). No arbitrary
+  OpenStep parsing or execution. Numeric old word boundaries
+  become XML word boundaries, VB.NET adds optional minus, and
+  Ace converts unescaped capturing opens into noncaptures.
+  Variable pattern changes boundaries/capture and whitespace,
+  retaining characteristic x7f-xff spelling. Both final patterns
+  are verified in Ace source and all carriers by the new gate.
+  This strengthens PHP-derived scope; not proof of violation.
+- ASP-specific object/collection groups absent from the checked
+  2005 PHP source are identical across initial ASP, 2011 ASP,
+  2006/2011 ASP vb.NET, initial/2012 Sublime, early/current Ace
+  and all carriers. These are positive retained source-family
+  candidates under official ASP repository grant, distinct from
+  PHP-derived regexes; no exclusive holder or whole-mode grant.
+- Pre-clone 2006-09-10 ASP vb.NET (b38897ab, before Sublime
+  2011-11-17) has the same 33 unique literal pattern fields as
+  first Sublime clone; later 2011 official grammar differs in
+  comment matching. In 2012 Sublime, the only distinct pattern
+  delta versus first clone is apostrophe -> apostrophe or REM;
+  scopeName/bracket/folding/snippet edits are not covered by
+  this literal field observation. Current Ace independently
+  recognizes REM, so intermediate contribution rights not
+  automatically cleared. No assertion of full file equivalence.
+
+Disposition: scoped ASP-specific TextMate attribution is a
+candidate; identify precise retained-only scope and preserve PHP
+ancestry and intermediate grant questions separately. VBScript
+remains review-only in this tranche as requested (assessment
+rather than license assignment). Do not extend the TextMate grant
+to the entire VBScript mode. No new author outreach or exclusion.
+New machine checks pin old literal fields, preclone and comment
+delta, bounded numeric transformation and PHP-derived retained
+patterns, ASP-specific fragments across carriers, exact shared
+PHP grant excerpt. Exact HEAD CI pending, no full local suite.
+Dart one new record/notice, expected inventory 85, notices 101,
+BOM 80, 16 scoped grammar families / 21 rights-review-open.
+No vendor, profile, lock, manifest or runtime changes.

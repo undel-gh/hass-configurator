@@ -376,10 +376,22 @@
           "revision": "ffa9d874c4bf123646467eab8844f51bb77fc7e4",
           "path": "LICENSE",
           "git_blob": "7af3211cf800031d2defd80d7bac4a1a83d5053f"
+        },
+        {
+          "repository": "guillermooo/dart-sublime-bundle",
+          "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+          "path": "AUTHORS",
+          "git_blob": "3433a37e34c84f3a6ba233e51c9184c5bef01bde"
+        },
+        {
+          "repository": "guillermooo/dart-sublime-bundle",
+          "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+          "path": "Dart.tmbundle/Syntaxes/Dart.textmate",
+          "git_blob": "d04d533a71cfe798f2fc0c96faec860ffb51a7ec"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "PR #1094 expressly identifies official Google SVN grammar. Same UUID and byte-identical historical 2012-10-31 separate bundle published by Seth Ladd (current repository guillermooo/dart-sublime-bundle); complete contemporaneous BSD-3-Clause LICENSE Copyright 2012 the Dart project authors, Google Inc., duplicated in README. SDK historical root LICENSE absent because SVN LICENSE moved into dart directory in 2014-02-10 commit; later license confirms project grant and external library exception. External text.html.javadoc include: first Ace import has no external Javadoc dependency, current imports Ace DocCommentHighlightRules; separate embedded doc-comment lineage remains open. Scoped Dart grammar notice candidate pending exact CI and integration; no SDK or runtime identity.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "PR #1094 expressly identifies official Google SVN grammar. Same UUID and byte-identical historical 2012-10-31 separate bundle published by Seth Ladd (current repository guillermooo/dart-sublime-bundle); complete contemporaneous BSD-3-Clause LICENSE Copyright 2012 the Dart project authors, Google Inc., duplicated in README. SDK historical root LICENSE absent because SVN LICENSE moved into dart directory in 2014-02-10 commit; later license confirms project grant and external library exception. External text.html.javadoc include: first Ace import has no external Javadoc dependency, current imports Ace DocCommentHighlightRules; separate embedded doc-comment lineage remains open. Scoped Dart grammar notice candidate pending exact CI and integration; no SDK or runtime identity. R5.7d.6d.1: partial historical Dart grammar material only. Ace PR #1094 explicitly identifies official Google SVN input. Byte-identical 2012-10-31 separate bundle, published by Seth Ladd before Ace import, includes complete BSD-3-Clause LICENSE/README and AUTHORS (Google Inc.). Historical tree 8a83478224c17fc6d72e65e1b4baaa78e803d745 nontruncated, 10 entries; AUTHORS and LICENSE inspected, no further root/adjacent rights candidates or inline rights statement in selected grammar. Artifact 15731036488 at b76bad83 confirms 12 distinct retained patterns in current/plain/minified, 11 also first Ace. Exact bitwise and arithmetic operator witnesses. External text.html.javadoc include excluded from this attribution: first Ace import does not reference Javadoc or DocCommentHighlightRules; current uses separate Ace DocCommentHighlightRules. No whole-mode license substitution, SDK, compiler or runtime package identity. No version/PURL/OSV. Exact converter replay, earlier contributor authority and nested doc-comment lineage remain review-open.",
       "uuid_provenance": {
         "uuid": "958518BC-799F-477A-99F9-5B28EBF230F6",
         "uuid_ace": {
@@ -406,8 +418,22 @@
           "origin": "(<<|>>>?|~|\\^|\\||&)",
           "current": "(<<|>>>?|~|\\^|\\||&)",
           "relation": "exact"
+        },
+        {
+          "origin": "(\\-|\\+|\\*|\\/|\\~\\/|%)",
+          "current": "(\\-|\\+|\\*|\\/|\\~\\/|%)",
+          "relation": "exact"
         }
-      ]
+      ],
+      "named_tree": {
+        "git_tree": "8a83478224c17fc6d72e65e1b4baaa78e803d745",
+        "api_tree_entries": 10,
+        "tree_review": "checked-root-authors-and-license-no-additional-exception-candidate",
+        "license_path": "LICENSE",
+        "license_blob": "81764fd4e9a6456569ec5f618a562b9881e95e4c",
+        "artifact": 15731036488
+      },
+      "minimum_common": 12
     },
     {
       "id": "elixir",
@@ -1750,10 +1776,46 @@
           "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
           "path": "README.mdown",
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/php.tmbundle",
+          "revision": "95a6eb519f5f8670d1a34a59fa8f4036ebabbcd8",
+          "path": "Syntaxes/PHP.plist",
+          "git_blob": "bec46ce0f27db560f18f0262be6ef6df1e78082f"
+        },
+        {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "1ea1cbb5b3045314f90614709466bdbd73b3b90d",
+          "path": "Syntaxes/ASP.plist",
+          "git_blob": "7e1a96e2c4f3a44f0501dd594453fa5c4d335eff"
+        },
+        {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783",
+          "path": "Syntaxes/ASP VB.net.plist",
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b"
+        },
+        {
+          "repository": "textmate/php.tmbundle",
+          "revision": "30d3ca21c34f6a4d605bce08880c127070f53cf1",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/php.tmbundle",
+          "revision": "30d3ca21c34f6a4d605bce08880c127070f53cf1",
+          "path": "Syntaxes/PHP.plist",
+          "git_blob": "bc5fd9925dc0379759834f7c8421e3a232426646"
+        },
+        {
+          "repository": "textmate/php.tmbundle",
+          "revision": "7f3fa473fce1b426652bc57a78e99afa6de82aa0",
+          "path": "README.markdown",
+          "git_blob": "0b7a131149cf852c6d21f6844f14dc4a094e1380"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript.",
+      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript. R5.7d.6d.1: 2005-01-03 PHP Scripting Dictionary and 2005-01-13 initial ASP source share exact old OpenStep numeric and dollar-variable match fields; later ASP XML has word boundaries and captured dollar, VB.NET adds optional sign/whitespace, Ace converts numeric groups to noncaptures. Both persist in vendor. 2006-09-10 official ASP vb.NET pre-clone and 2011-11-17 initial Sublime share 33 distinct literal patterns; 2012 Sublime delta adds REM alternative, no other unique pattern delta. 2011 official ASP vb.NET/ASP and 2012 PHP README grant is exact existing TextMate license excerpt; 2005 PHP checked tree has no express grant, later grant not proof of original contributor authority. Positively mapped ASP-specific groups and VB.NET-only material support a future narrowly scoped TextMate attribution; do not extend to PHP-derived patterns, intermediate REM adaptation or whole mode. This tranche is assessment only for VBScript; no record promotion or new license assignment.",
       "uuid_provenance": {
         "uuid": "7F9C9343-D48E-4E7D-BFE8-F680714DCD3E",
         "uuid_ace": {
@@ -1790,7 +1852,101 @@
           "current": "(\\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\\b\\s*",
           "relation": "exact"
         }
-      ]
+      ],
+      "vbscript_inherited": {
+        "php_2005": {
+          "repository": "textmate/php.tmbundle",
+          "revision": "95a6eb519f5f8670d1a34a59fa8f4036ebabbcd8",
+          "path": "Syntaxes/PHP.plist",
+          "git_blob": "bec46ce0f27db560f18f0262be6ef6df1e78082f"
+        },
+        "asp_2005": {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "1ea1cbb5b3045314f90614709466bdbd73b3b90d",
+          "path": "Syntaxes/ASP.plist",
+          "git_blob": "7e1a96e2c4f3a44f0501dd594453fa5c4d335eff"
+        },
+        "asp_2011": {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
+          "path": "Syntaxes/ASP.plist",
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245"
+        },
+        "vb_2006": {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783",
+          "path": "Syntaxes/ASP VB.net.plist",
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b"
+        },
+        "vb_2011": {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+          "path": "Syntaxes/ASP VB.net.plist",
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391"
+        },
+        "sublime_2011": {
+          "repository": "SublimeText/VBScript",
+          "revision": "d7749e799df7b14ee0f61b8589dcb12dbb56bf3e",
+          "path": "VBScript.tmLanguage",
+          "git_blob": "4a8ab1afb3c00ecb3140928e6b15ba33755a2079"
+        },
+        "legacy_markers": [
+          "match = \"\\\\<((0(x|X)[0-9a-fA-F]*)|(([0-9]+\\\\.?[0-9]*)|(\\\\.[0-9]+))((e|E)(\\\\+|-)?[0-9]+)?)(L|l|UL|ul|u|U|F|f)?\\\\>\"",
+          "match = \"\\\\$[a-zA-Z_\\x7f-\\xff][a-zA-Z0-9_\\x7f-\\xff]*?\\\\>\""
+        ],
+        "asp_numeric": "\\b((0(x|X)[0-9a-fA-F]*)|(([0-9]+\\.?[0-9]*)|(\\.[0-9]+))((e|E)(\\+|-)?[0-9]+)?)(L|l|UL|ul|u|U|F|f)?\\b",
+        "vb_numeric": "-?\\b((0(x|X)[0-9a-fA-F]*)|(([0-9]+\\.?[0-9]*)|(\\.[0-9]+))((e|E)(\\+|-)?[0-9]+)?)(L|l|UL|ul|u|U|F|f)?\\b",
+        "ace_numeric": "-?\\b(?:(?:0(?:x|X)[0-9a-fA-F]*)|(?:(?:[0-9]+\\.?[0-9]*)|(?:\\.[0-9]+))(?:(?:e|E)(?:\\+|-)?[0-9]+)?)(?:L|l|UL|ul|u|U|F|f)?\\b",
+        "asp_variable": "(\\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\\b",
+        "vb_variable": "(\\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\\b\\s*",
+        "retained_asp_fragments": [
+          "Application|ObjectContext|Request|Response|Server|Session",
+          "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables"
+        ],
+        "php_grant": {
+          "repository": "textmate/php.tmbundle",
+          "revision": "30d3ca21c34f6a4d605bce08880c127070f53cf1",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        "tree_reviews": [
+          {
+            "repository": "textmate/php.tmbundle",
+            "revision": "95a6eb519f5f8670d1a34a59fa8f4036ebabbcd8",
+            "git_tree": "e5b3fa0b77c4e2c3e5f430a01c94d65024575bbe",
+            "entries": 3,
+            "scope": "no historical root grant or adjacent license in checked tree"
+          },
+          {
+            "repository": "textmate/php.tmbundle",
+            "revision": "30d3ca21c34f6a4d605bce08880c127070f53cf1",
+            "git_tree": "434b8d96513cef56fb9225da524a2bd45db3aa42",
+            "entries": 116,
+            "scope": "README grant same as shared TextMate notice; no root/adjacent exception candidate; later grammar materially revised"
+          },
+          {
+            "repository": "textmate/asp.tmbundle",
+            "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
+            "git_tree": "a700008769e5ec40d565234f1770b4a6a4fb4f6e",
+            "entries": 24,
+            "scope": "README grant; no root or adjacent rights file; inline PHP ancestry"
+          },
+          {
+            "repository": "textmate/asp.vb.net.tmbundle",
+            "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+            "git_tree": "1724e8be54056a866719a8d39b4aa768a5cf0085",
+            "entries": 41,
+            "scope": "README grant; no root or adjacent rights file; inline ASP ancestry"
+          },
+          {
+            "repository": "SublimeText/VBScript",
+            "revision": "7bbefa85f32de362d85d9247d7cc942fc8744704",
+            "git_tree": "2c02a8c2b11dacb1a4cb891ddac4d92c4224bdf2",
+            "entries": 18,
+            "scope": "no explicit grant or adjacent exception; readme credits original author"
+          }
+        ]
+      }
     }
   ]
 }

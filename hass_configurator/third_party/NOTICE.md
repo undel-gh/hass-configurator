@@ -719,3 +719,27 @@ Other named/local families remain review-only, including SPARQL/Turtle
 (original Apache-2.0 grant scope), sCrypt (contribution authority),
 Alda, AutoHotkey/AutoIt, Batchfile, MEL, MIPS and Pig.
 See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and machine register.
+
+R5.7d.6d.1 — Dart TextMate grammar material (partial).
+
+Copyright 2012, the Dart project authors. All rights reserved.
+Historical BSD-3-Clause license, including original Google Inc.
+non-endorsement clause, reproduced byte-for-byte in
+third_party/licenses/embedded/dart-tmbundle-bsd-3-clause.txt.
+The 2012-10-31 Dart bundle published by Seth Ladd contains the same
+grammar blob as the official Dart SVN-derived SDK source cited in
+Ace PR #1094. Only positively mapped Dart grammar-derived material
+is attributed here; not the external Javadoc include, separate Ace
+DocCommentHighlightRules, complete Dart bundle, SDK, compiler or
+runtime. No version, PURL or OSV identity. Ace parent BSD remains.
+
+VBScript inherited-rights research only: credit Rich Barton (ASP),
+Thomas Aylott (ASP vb.NET), original PHP Scripting Dictionary
+contributors Justin French, Sune Foldager and Allan Odgaard, and
+subsequent TextMate/Sublime/Ace contributors. Historical official
+ASP and ASP vb.NET README grants and exceptions match the existing
+shared TextMate notice. Two distinctive PHP-derived numeric/variable
+rules are traced to the January 2005 PHP and ASP sources; original
+rights and intermediate Sublime adaptation are not yet cleared.
+No new VBScript license assignment or whole-mode grant in this
+increment. See research report and machine register.
