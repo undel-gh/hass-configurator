@@ -842,10 +842,112 @@
           "revision": "8e199d4b24703dec6863607676544b748dd062cc",
           "path": "LICENSE",
           "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "781b85f5999e303d4cde4041134a6f2a6b9c2e82"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "3c81f747d63e2dd62b012c517a4db1d5012fda44"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "06ae031ae142ca39ce9e7d12d75d43246b2ab614",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "410420380407cdd8a54311f650450de267518666"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "760f19dfc944516da78a02b32b4745b8e8db70e2",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "40aeec694afb076eb0929eadb57b7e4020158bf0",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "86750fbadbae7df1db9938eeb6101d7a21f0361c",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "tool/theme_mode.tmpl.js",
+          "git_blob": "5d9cf21d14113636d9c782eb6159a335f1cb64ed"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "8e199d4b24703dec6863607676544b748dd062cc",
+          "path": "tool/tmlanguage.js",
+          "git_blob": "008f5f0ed295afa025926f0cc32be7641cdf1440"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "lib/ace/mode/jade.js",
+          "git_blob": "3886179d314c711fbb39ada544acf2c281ed18d3"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "ff2ac65b2b0856091d01ce96e8662a98683d038d",
+          "path": "lib/ace/mode/jade.js",
+          "git_blob": "57e68b9f77bd854231f25ed12f81bf1c46a15d74"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "ebc6fd07a878cab98baf8a2a79abcceea61c89be",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "4de12bc70508d903feb04096552116af40c11967"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "cd99cdc3d03c5c298484c89e087b8e7d9572efa4",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "67ea7d79f1fe54a0286add7dd42d622a53e3093f"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "9b8930eeaca9cb3b9e9c60eaad444762957502c4",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "244e12fe0bd647feb132b0e554d52a9bc880664c"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "0276d306a7b0a21efab02d576094af844886cbd6",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "482c2bb34239054f4e80a5be4f48c78782b6cbf5"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "cc565c710073bd2cd3297d82907f1a93ce267abc",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "66f2d6b709b6f10d1c857527f59090b23077bb32"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Historical source family miksago/jade-tmbundle now ThisIsMissEm/jade-tmbundle; first 2010 Micheil Smith grammar, 2012 July and August snapshots share UUID; README names original maintainer and TJ Holowaychuk, no express grant in inspected trees. First Ace July 2012 highlighter has MPL 1.1/GPL 2.0+/LGPL 2.1+ header, credits Torikian and Hanhikoski; September generated rewrite has BSD header, UUID attached 2012-09-09. Header replacement is not proof of upstream license; trace retained July material and source-family contributor authority. davidrios snapshot has different UUID; comparison candidate only, not primary source. Current embeds Ace Markdown/SCSS/Less/Coffee/JavaScript modes; external grammar input scope remains open. No new license assignment. Root Ace LICENSE was already BSD and byte-identical in July and September (4760be2a); the specific early file header is contrary evidence, not proof the entire Ace release or retained mode is copyleft. Trace whether template carryover/rewrite explains header, do not assert active copyleft or legal conflict solely from this header.",
+      "rights": "R5.7d.6e.2 supersedes the earlier date inference: PR #930 preserves original July commit 7ecbe036 with tri-license root and byte-identical initial highlighter 781b85f5. Actual root Ace transition 40aeec69 (2012-09-06) is independently corroborated by 2012-09-17 Mozilla Hacks announcement. Rebased 83e0a6b8 has July author date but September 11 committer date and September 10 BSD parent. Original September 7 generated branch 118574c8 still has tri-license root but generated BSD header exactly equals template; rebased 8e199d4b is byte-identical generated body. Wrapper jade.js has byte-identical body after header change, removed Hanhikoski credit; specific authority for initial contributions not established. PR #930 Garen Torikian confirms converter use, not external grant. Four exact historical Jade grammar expressions persist across both carriers, three first observed in Luke Gallagher August 2011 contributions; parent/child pins, paren present in 2010 Micheil Smith source then removed/restored. No express grant in checked historical bundle, maintainer TJ Holowaychuk not exclusive owner, later nested Ace modes separate. Root BSD and generated header do not establish original external rights; no active whole-mode copyleft conclusion, no new license assignment. Retain review-only.",
       "uuid_provenance": {
         "uuid": "C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B",
         "uuid_ace": {
@@ -875,6 +977,156 @@
           "source.coffee",
           "source.js"
         ]
+      },
+      "jade_authority": {
+        "pr": 930,
+        "original": {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "781b85f5999e303d4cde4041134a6f2a6b9c2e82"
+        },
+        "original_generated": {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "3c81f747d63e2dd62b012c517a4db1d5012fda44"
+        },
+        "original_uuid": {
+          "repository": "ajaxorg/ace",
+          "revision": "06ae031ae142ca39ce9e7d12d75d43246b2ab614",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "410420380407cdd8a54311f650450de267518666"
+        },
+        "old_root": {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        "generated_branch_root": {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        "pre_bsd_root": {
+          "repository": "ajaxorg/ace",
+          "revision": "760f19dfc944516da78a02b32b4745b8e8db70e2",
+          "path": "LICENSE",
+          "git_blob": "853e4fd5a5652c970ee8b122b05a0656b68011e0"
+        },
+        "new_root": {
+          "repository": "ajaxorg/ace",
+          "revision": "40aeec694afb076eb0929eadb57b7e4020158bf0",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        "rebased_parent_root": {
+          "repository": "ajaxorg/ace",
+          "revision": "86750fbadbae7df1db9938eeb6101d7a21f0361c",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        "template": {
+          "repository": "ajaxorg/ace",
+          "revision": "118574c8c9e63c04a1563c0ef00c18653058cade",
+          "path": "tool/theme_mode.tmpl.js",
+          "git_blob": "5d9cf21d14113636d9c782eb6159a335f1cb64ed"
+        },
+        "converter": {
+          "repository": "ajaxorg/ace",
+          "revision": "8e199d4b24703dec6863607676544b748dd062cc",
+          "path": "tool/tmlanguage.js",
+          "git_blob": "008f5f0ed295afa025926f0cc32be7641cdf1440"
+        },
+        "wrapper_before": {
+          "repository": "ajaxorg/ace",
+          "revision": "7ecbe0365365d843e88d4b4dd157efef5de1ca70",
+          "path": "lib/ace/mode/jade.js",
+          "git_blob": "3886179d314c711fbb39ada544acf2c281ed18d3"
+        },
+        "wrapper_after": {
+          "repository": "ajaxorg/ace",
+          "revision": "ff2ac65b2b0856091d01ce96e8662a98683d038d",
+          "path": "lib/ace/mode/jade.js",
+          "git_blob": "57e68b9f77bd854231f25ed12f81bf1c46a15d74"
+        },
+        "retained_literals": [
+          "\\)",
+          "[#!]\\{[^\\}]+\\}",
+          "\\.[\\w-]+",
+          "#[\\w-]+"
+        ],
+        "first_ace_all_carrier": [
+          "[#!]\\{[^\\}]+\\}"
+        ],
+        "source_introductions": [
+          {
+            "before": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "ebc6fd07a878cab98baf8a2a79abcceea61c89be",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "4de12bc70508d903feb04096552116af40c11967"
+            },
+            "after": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "cd99cdc3d03c5c298484c89e087b8e7d9572efa4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "67ea7d79f1fe54a0286add7dd42d622a53e3093f"
+            },
+            "patterns": [
+              "\\.[\\w-]+",
+              "#[\\w-]+"
+            ],
+            "author": "Luke Gallagher"
+          },
+          {
+            "before": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "0276d306a7b0a21efab02d576094af844886cbd6",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "482c2bb34239054f4e80a5be4f48c78782b6cbf5"
+            },
+            "after": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "cc565c710073bd2cd3297d82907f1a93ce267abc",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "66f2d6b709b6f10d1c857527f59090b23077bb32"
+            },
+            "patterns": [
+              "[#!]\\{[^\\}]+\\}"
+            ],
+            "author": "Luke Gallagher"
+          },
+          {
+            "before": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "cd99cdc3d03c5c298484c89e087b8e7d9572efa4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "67ea7d79f1fe54a0286add7dd42d622a53e3093f"
+            },
+            "after": {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "9b8930eeaca9cb3b9e9c60eaad444762957502c4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "244e12fe0bd647feb132b0e554d52a9bc880664c"
+            },
+            "patterns": [
+              "\\)"
+            ],
+            "author": "Luke Gallagher (restoration; present in 2010 Micheil Smith source)"
+          }
+        ],
+        "date_observations": {
+          "original_author": "2012-07-24T17:39:09Z",
+          "original_committer": "2012-07-24T17:39:09Z",
+          "rebased_author": "2012-07-24T17:39:09Z",
+          "rebased_committer": "2012-09-11T06:20:18Z",
+          "root_bsd_author": "2012-09-06T16:28:23Z",
+          "root_bsd_committer": "2012-09-06T20:39:19Z"
+        },
+        "status": "original-branch-and-template-provenance-established-contributor-authority-open"
       }
     },
     {
@@ -1654,9 +1906,70 @@
         "path": "lib/ace/mode/typescript_highlight_rules.js",
         "git_blob": "5065e473e8b1ee6bd0407adc45233ae27f21a210"
       },
-      "other": [],
+      "other": [
+        {
+          "repository": "stoffera/sublimetext2-typescript-plugin",
+          "revision": "e75fb141108927de48609acc613e6c3fde1189e3",
+          "path": "TypeScriptPlugin/typescript.tmlanguage",
+          "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+        },
+        {
+          "repository": "eranation/sublime-text-2-typescript",
+          "revision": "d1cac38f987fd4e9986dd7c8a2093b3599881895",
+          "path": "TypeScript/typescript.tmlanguage",
+          "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+        },
+        {
+          "repository": "ericclemmons/sublime-typescript",
+          "revision": "4c8a8ec24b88e622c16a96a59be6bb3031b07c7a",
+          "path": "TypeScript.tmLanguage",
+          "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+        },
+        {
+          "repository": "stoffera/sublimetext2-typescript-plugin",
+          "revision": "e75fb141108927de48609acc613e6c3fde1189e3",
+          "path": "TypeScriptPlugin/README-sublime-typescript.txt",
+          "git_blob": "a2868b9ddbd9f21548f8cea093182247c72ccdc1"
+        },
+        {
+          "repository": "stoffera/sublimetext2-typescript-plugin",
+          "revision": "fa9f46fd31c6ad885252d30b2f5c00ea1820aac0",
+          "path": "README.md",
+          "git_blob": "7f7f0ce1f4bcddfb7b7fbab69d2c1c74b64a68cb"
+        },
+        {
+          "repository": "eranation/sublime-text-2-typescript",
+          "revision": "d1cac38f987fd4e9986dd7c8a2093b3599881895",
+          "path": "README.md",
+          "git_blob": "f012f745783cab01e47773162989cc7ec992fea9"
+        },
+        {
+          "repository": "ericclemmons/sublime-typescript",
+          "revision": "4c8a8ec24b88e622c16a96a59be6bb3031b07c7a",
+          "path": "README.md",
+          "git_blob": "c8e8fd7fb1aed664d0bac11f94f45c09ac0b2539"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "29e19fc062a85382a561ca5d23194df79d7d522e",
+          "path": "lib/ace/mode/typescript_highlight_rules.js",
+          "git_blob": "030a1d44d66f05d02611ae42dd7e0841cf527818"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "8ed91c1f4292469361116e2adf20c7a1ea5ad5f0",
+          "path": "lib/ace/mode/typescript_highlight_rules.js",
+          "git_blob": "fb68548bca1f38d039528b24cbe9cc9c8485ae84"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "fc4746b8f222cf33bd396d56509c4118cb152cd4",
+          "path": "lib/ace/mode/typescript_highlight_rules.js",
+          "git_blob": "0eb82458aaae13db4989cd69f84bb79cca95f249"
+        }
+      ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Exact original grammar tool/typescript.tmlanguage added alongside highlighter by Garen J. Torikian in PR #1001, matching UUID. Seven source regexes, no exact current literal equality; preserved ordered constructor keyword fragment and storage token name with substantial later edits. Original XML has no explicit license/author; Ace highlighter BSD header credits Torikian, PR refers to email not public text. No external Microsoft grammar/compiler identity or license inferred; initial grammar acquisition/authority remains review-open. JavaScript inheritance is Ace-specific; all three retained copies required.",
+      "rights": "R5.7d.6e.2: exact input XML recovered from Ace PR #1001 plus three byte-identical historical Sublime copies (October 15/24, November 21 2012), same Git blob and UUID. Preserved accompanying sample README explicitly attributes Microsoft Open Technologies, Inc.; mirror READMEs and initial commit identify Microsoft source and October 1 MSDN publication. Official archived publication by Olivier Bloch offers sample syntax files, invites improvements, and explicitly welcomes third-party packages in November 2012 comments (Eran Medan and Eric Clemmons); no express distribution license text for the specific sample located, original ZIP unavailable. Compiler Apache-2.0 and later Microsoft grammar repos are not evidence of this particular grant. Garen Torikian credited for Ace conversion, not presumed original XML author. PR #1001 refers to unavailable email and Cloud9 PR #2255 (404); public merge acknowledgment not license grant. Initial seven source patterns, six literal Ace fields, current five, no exact full source/current equality; specific ordered keyword/type lineage persists through 2012 expansion and 2018 TSX rewrite. No independent Microsoft package/version/PURL/OSV identity. No new license assignment; retain review-only.",
       "uuid_provenance": {
         "uuid": "21e323af-f665-4161-96e7-5087d262557e",
         "uuid_ace": {
@@ -1665,14 +1978,116 @@
           "path": "lib/ace/mode/typescript_highlight_rules.js",
           "git_blob": "5065e473e8b1ee6bd0407adc45233ae27f21a210"
         },
-        "alternate_grammars": [],
+        "alternate_grammars": [
+          {
+            "repository": "stoffera/sublimetext2-typescript-plugin",
+            "revision": "e75fb141108927de48609acc613e6c3fde1189e3",
+            "path": "TypeScriptPlugin/typescript.tmlanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          },
+          {
+            "repository": "eranation/sublime-text-2-typescript",
+            "revision": "d1cac38f987fd4e9986dd7c8a2093b3599881895",
+            "path": "TypeScript/typescript.tmlanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          },
+          {
+            "repository": "ericclemmons/sublime-typescript",
+            "revision": "4c8a8ec24b88e622c16a96a59be6bb3031b07c7a",
+            "path": "TypeScript.tmLanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          }
+        ],
         "external_includes": [
           "source.js"
         ],
         "retained_fragments": [
           "constructor|declare|interface|as|AS",
           "storage.type.variable.ts"
-        ]
+        ],
+        "byte_identical_alternate": true
+      },
+      "typescript_authority": {
+        "pr": 1001,
+        "mirrors": [
+          {
+            "repository": "stoffera/sublimetext2-typescript-plugin",
+            "revision": "e75fb141108927de48609acc613e6c3fde1189e3",
+            "path": "TypeScriptPlugin/typescript.tmlanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          },
+          {
+            "repository": "eranation/sublime-text-2-typescript",
+            "revision": "d1cac38f987fd4e9986dd7c8a2093b3599881895",
+            "path": "TypeScript/typescript.tmlanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          },
+          {
+            "repository": "ericclemmons/sublime-typescript",
+            "revision": "4c8a8ec24b88e622c16a96a59be6bb3031b07c7a",
+            "path": "TypeScript.tmLanguage",
+            "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+          }
+        ],
+        "sample_readme": {
+          "repository": "stoffera/sublimetext2-typescript-plugin",
+          "revision": "e75fb141108927de48609acc613e6c3fde1189e3",
+          "path": "TypeScriptPlugin/README-sublime-typescript.txt",
+          "git_blob": "a2868b9ddbd9f21548f8cea093182247c72ccdc1"
+        },
+        "mirror_source_readme": {
+          "repository": "stoffera/sublimetext2-typescript-plugin",
+          "revision": "fa9f46fd31c6ad885252d30b2f5c00ea1820aac0",
+          "path": "README.md",
+          "git_blob": "7f7f0ce1f4bcddfb7b7fbab69d2c1c74b64a68cb"
+        },
+        "other_readmes": [
+          {
+            "repository": "eranation/sublime-text-2-typescript",
+            "revision": "d1cac38f987fd4e9986dd7c8a2093b3599881895",
+            "path": "README.md",
+            "git_blob": "f012f745783cab01e47773162989cc7ec992fea9"
+          },
+          {
+            "repository": "ericclemmons/sublime-typescript",
+            "revision": "4c8a8ec24b88e622c16a96a59be6bb3031b07c7a",
+            "path": "README.md",
+            "git_blob": "c8e8fd7fb1aed664d0bac11f94f45c09ac0b2539"
+          }
+        ],
+        "publication": "https://learn.microsoft.com/en-us/archive/blogs/interoperability/sublime-text-vi-emacs-typescript-enabled",
+        "publication_date": "2012-10-01",
+        "attributed_author": "Microsoft Open Technologies, Inc.",
+        "ace_converter": "Garen J. Torikian",
+        "history": [
+          {
+            "repository": "ajaxorg/ace",
+            "revision": "29e19fc062a85382a561ca5d23194df79d7d522e",
+            "path": "lib/ace/mode/typescript_highlight_rules.js",
+            "git_blob": "030a1d44d66f05d02611ae42dd7e0841cf527818"
+          },
+          {
+            "repository": "ajaxorg/ace",
+            "revision": "8ed91c1f4292469361116e2adf20c7a1ea5ad5f0",
+            "path": "lib/ace/mode/typescript_highlight_rules.js",
+            "git_blob": "fb68548bca1f38d039528b24cbe9cc9c8485ae84"
+          },
+          {
+            "repository": "ajaxorg/ace",
+            "revision": "fc4746b8f222cf33bd396d56509c4118cb152cd4",
+            "path": "lib/ace/mode/typescript_highlight_rules.js",
+            "git_blob": "0eb82458aaae13db4989cd69f84bb79cca95f249"
+          }
+        ],
+        "source_keywords": "\\b(constructor|declare|interface|as|AS)\\b",
+        "source_types": "\\b(string|bool|number)\\b",
+        "source_this": "\\b(this)\\.",
+        "initial_keywords": "(?:\\b(constructor|declare|interface|as|AS)\\b)",
+        "expanded_keywords": "(?:\\b(constructor|declare|interface|as|AS|public|private|class|extends|export|super)\\b)",
+        "current_keywords": "(?:\\b(constructor|declare|interface|as|AS|public|private|extends|export|super|readonly|module|namespace|abstract|implements)\\b)",
+        "initial_types": "(?:\\b(this\\.|string\\b|bool\\b|number)\\b)",
+        "current_types": "(?:\\b(this\\.|string\\b|bool\\b|boolean\\b|number\\b|true\\b|false\\b|undefined\\b|any\\b|null\\b|(?:unique )?symbol\\b|object\\b|never\\b|enum\\b))",
+        "status": "microsoft-sample-origin-corroborated-specific-grant-open"
       }
     },
     {

@@ -840,9 +840,10 @@ literal patterns, UUID 21e323af-f665-4161-96e7-5087d262557e,
 source.js include. Garen J. Torikian contributed both files;
 original XML contains no express grant or author; Ace BSD
 header names contributor and PR refers to an email whose
-contents are unavailable. External source acquisition unknown;
-do not infer Microsoft compiler or modern TypeScript grammar
-license from language name. No exact current regex matches
+contents are unavailable. External source acquisition was unresolved at this checkpoint;
+R5.7d.6e.2 now corroborates the exact Microsoft Open Technologies
+2012 Sublime sample origin below, not its specific grant. Do not infer
+compiler or modern grammar licensing. No exact current regex matches
 in preliminary scan; retained constructor keyword prefix and
 storage token name persist in source/initial/current and all
 three runtime copies. Later changes expand keyword groups and
@@ -929,12 +930,14 @@ and artifact inspection pending; no public release signoff.
 #### R5.7d.6d follow-up evidence and fail-closed controls
 
 Jade first-file tri-license header must be read with contemporaneous
-root LICENSE: the July 2012 first-import tree and September 7 generated
-tree both have the same BSD root LICENSE blob
+root LICENSE: the rebased first-import and generated trees both have
+the same BSD root LICENSE blob
 4760be2a6220cf545129b233e20574f2a7bb630e (both historical pins).
-This does not prove a global license change between those commits;
-the file-specific header is a historical issue to reconcile, not
-evidence of an active whole-mode copyleft obligation in current Ace.
+R5.7d.6e.2 corrects the chronological interpretation: original PR branch
+commits and the 2012-09-06 root-license transition are recovered below.
+The rebased first-import commit has July author date but September
+11 committer date. File-specific history does not establish an active
+whole-mode copyleft obligation in current Ace.
 
 A bounded comparison of the indexed TechOnTheNet alphabetic function
 list (current search witness, not a verified historical snapshot)
@@ -1169,3 +1172,102 @@ only for two pinned official ASP vb.NET grammar paths. No
 runtime, manifest, profile, dependency lock, exclusions or
 new notice bytes. Expected inventory 86, notices 101, BOM 81.
 Final exact HEAD CI and artifact inspection pending.
+
+### R5.7d.6e.2 — Jade and TypeScript original contribution authority
+
+Baseline 090861610eb845e8cee36dccf4e2f687faa4b302 all three
+workflows SUCCESS (47128701530 / 47128701633 / 47128701677).
+No license promotion, runtime or dependency changes.
+
+**Jade: original branch recovered, earlier chronology corrected.**
+Ace PR #930 (Garen Torikian, 2012-09-11) explicitly describes
+the converter and converting Jade. Original PR commit 7ecbe036
+author and committer 2012-07-24; tri-license root LICENSE
+853e4fd5..., initial highlighter blob 781b85f5 (identical to
+rebased 83e0a6b8), same tri-license file header. The root
+transition 40aeec69, author 2012-09-06, changes LICENSE from
+853e4fd5... to 4760be2a...; corroborated by Matt Pardee's
+2012-09-17 announcement https://hacks.mozilla.org/2012/09/the-ace-editor-hits-v1-0/
+describing September 7 transition. Rebased 83e0a6b8 has author
+date July 24 but committer September 11 and BSD root from
+parent 86750fba (September 10). Original PR branch 118574c8
+(September 7) still has tri-license root yet new BSD highlighter
+header identical to tool/theme_mode.tmpl.js, generator source
+explicitly uses this template. Rebased generated blob 3c81f747
+identical. Original 06ae031a UUID highlighter identical to
+rebased 779c00ea. The mode wrapper jade.js (not highlighter)
+retains byte-identical body when header changes from tri-license
+to BSD by ff2ac65b; initial contributor names Garen Torikian and
+Alexander Hanhikoski, latter omitted in changed header. Source
+history supports actual project transition and template origin;
+does not itself establish consent of every holder or grant on
+external grammar. PR discussion confirms converter and merge,
+not a separate authority statement. No public CLA proof for
+these contributions located. Do not infer whole-mode copyleft.
+
+Source-family retained literals: July 2012 Jade grammar has
+four exact expressions across current source and both carrier
+copies. The closing-parenthesis literal is already present in
+Micheil Smith's 2010 grammar (removed and restored by Luke
+Gallagher in August 2011). Class and ID expressions first
+observed in Luke Gallagher cd99cdc3 (2011-08-04), absent
+previous ebc6fd07. Interpolation first observed in cc565c71
+(2011-08-11), absent previous 0276d306. Parenthesis restored
+in 9b8930ee (2011-08-08). Only interpolation is also exact
+in first Ace and all current carriers. The initial/source
+and September converted versions share additional transformed
+patterns (include, doctype, mixins), not exact expression
+equivalence. Four exact fields are not copyright percentages.
+Historical bundle credits Micheil Smith and later maintainer
+TJ Holowaychuk; original authority remains open, including
+Luke Gallagher's retained changes. Do not infer Jade/Pug
+language package MIT applies to this separate grammar. No
+new license or exclusion.
+
+**TypeScript: exact Microsoft Open Technologies sample origin.**
+GitHub code search on original comment found three 2012
+historical Sublime copies. All have identical CRLF Git blob
+08cf29bd08272f26de351dda09d7f6c1d47859cb to Ace input:
+- eranation/sublime-text-2-typescript d1cac38f (2012-10-15),
+  README links October 1 MSDN syntax highlighting publication.
+- stoffera/sublimetext2-typescript-plugin e75fb141 (2012-10-24),
+  initial commit explicitly says grammar taken from Microsoft.
+  Preserved TypeScriptPlugin/README-sublime-typescript.txt
+  a2868b9d... explicitly credits Microsoft Open Technologies,
+  Inc. and describes sample syntax highlighting; no express
+  license text. November 5 root README confirms copying
+  Microsoft's ST2 language file, same grammar blob.
+- ericclemmons/sublime-typescript 4c8a8ec2 (2012-11-21),
+  README links originating code and October 1 blog post.
+Original publication (Microsoft Learn archive):
+https://learn.microsoft.com/en-us/archive/blogs/interoperability/sublime-text-vi-emacs-typescript-enabled
+by Olivier Bloch, Microsoft Open Technologies, Inc.,
+2012-10-01, offers sample syntax files, solicits improvements.
+November 16 and 26 comments welcome Eran Medan and Eric
+Clemmons package distribution/maintenance. Public conduct is
+strong corroboration of publication and intended community
+use, not a complete express license grant. Original ZIP
+and terms not acquired; no express grant in recovered
+sample README or inspected mirror trees. CodePlex compiler
+Apache-2.0 is a separate artifact: Oct 2012 mirror tree
+931d9df5 contains LICENSE.txt but no Sublime grammar, later
+Microsoft grammar repositories postdate import. No license
+assignment from compiler or modern grammar. PR #1001 names
+unavailable email and Cloud9 PR #2255 (API 404), public
+maintainer merge acknowledgment only. Garen Torikian is
+Ace contributor/converter, not established XML author.
+
+TypeScript source: seven unique source expressions, six
+initial Ace, five current, zero exact source-current or
+initial-current regex equality. The original constructor
+keyword order and separate primitive/this patterns become
+combined/expanded Ace fields. 29e19fc0 (2012-10-02) extends
+constructor group; 8ed91c1f (2015-10-27) restructures to
+tsRules and adds class-specific rule; fc4746b8 (2018-07-15)
+rewrites TSX handling with current expanded keyword/type
+fields and JS no_regex concatenation. Three carriers:
+mode-typescript.js, mode-tsx.js, mode-vue.js. These changes
+do not establish independent recreation of original material.
+No Microsoft compiler, runtime, version or PURL identity.
+Both families remain review-only. No outreach, exclusion,
+new notice bytes or attribution record. Exact CI pending.

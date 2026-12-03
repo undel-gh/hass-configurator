@@ -768,3 +768,18 @@ license corroborated by the 2009 Redcar mirror and later official
 README grants; original 2005 rights authority not established.
 No blanket VBScript license assignment, new PHP or Sublime component
 identity, or conclusion that the short REM expression is protectable.
+
+R5.7d.6e.2 — Jade and TypeScript provenance research only.
+
+Jade: credit original Jade TextMate bundle contributors including
+Micheil Smith and Luke Gallagher; historical maintainer TJ
+Holowaychuk; Ace contributors Garen Torikian and Alexander
+Hanhikoski. Original Ace PR branch and template/header history
+reconciled; no new license assignment for external grammar.
+
+TypeScript: credit Microsoft Open Technologies, Inc. for the
+2012 Sublime syntax sample, corroborated by preserved original
+sample README and byte-identical historical copies; credit
+Garen Torikian for Ace conversion. Original sample-specific
+license remains review-open; no Apache-2.0 assumption from
+compiler, no new component or whole-mode license assignment.
