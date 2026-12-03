@@ -1969,7 +1969,7 @@
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "R5.7d.6e.2: exact input XML recovered from Ace PR #1001 plus three byte-identical historical Sublime copies (October 15/24, November 21 2012), same Git blob and UUID. Preserved accompanying sample README explicitly attributes Microsoft Open Technologies, Inc.; mirror READMEs and initial commit identify Microsoft source and October 1 MSDN publication. Official archived publication by Olivier Bloch offers sample syntax files, invites improvements, and explicitly welcomes third-party packages in November 2012 comments (Eran Medan and Eric Clemmons); no express distribution license text for the specific sample located, original ZIP unavailable. Compiler Apache-2.0 and later Microsoft grammar repos are not evidence of this particular grant. Garen Torikian credited for Ace conversion, not presumed original XML author. PR #1001 refers to unavailable email and Cloud9 PR #2255 (404); public merge acknowledgment not license grant. Initial seven source patterns, six literal Ace fields, current five, no exact full source/current equality; specific ordered keyword/type lineage persists through 2012 expansion and 2018 TSX rewrite. No independent Microsoft package/version/PURL/OSV identity. No new license assignment; retain review-only.",
+      "rights": "R5.7d.6e.2: exact input XML recovered from Ace PR #1001 plus three byte-identical historical Sublime copies (October 15/24, November 21 2012), same Git blob and UUID. Preserved accompanying sample README explicitly attributes Microsoft Open Technologies, Inc.; mirror READMEs and initial commit identify Microsoft source and October 1 MSDN publication. Official archived publication by Olivier Bloch offers sample syntax files, invites improvements, and explicitly welcomes third-party packages in November 2012 comments (Eran Medan and Eric Clemmons); no express distribution license text for the specific sample located, original ZIP unavailable. Compiler Apache-2.0 and later Microsoft grammar repos are not evidence of this particular grant. Garen Torikian credited for Ace conversion, not presumed original XML author. PR #1001 refers to unavailable email and Cloud9 PR #2255 (404); public merge acknowledgment not license grant. Initial seven source patterns, six literal Ace fields, current five, no exact full source/current equality; specific ordered keyword/type lineage persists through 2012 expansion and 2018 TSX rewrite. No independent Microsoft package/version/PURL/OSV identity. No new license assignment; retain review-only. Contemporary January 2012 Chromium MSDN sample license reproduction is a conditional MS-LPL lead only, not a grant for this sample; potential source-distribution and platform restrictions require specific grant verification.",
       "uuid_provenance": {
         "uuid": "21e323af-f665-4161-96e7-5087d262557e",
         "uuid_ace": {
@@ -2087,7 +2087,14 @@
         "current_keywords": "(?:\\b(constructor|declare|interface|as|AS|public|private|extends|export|super|readonly|module|namespace|abstract|implements)\\b)",
         "initial_types": "(?:\\b(this\\.|string\\b|bool\\b|number)\\b)",
         "current_types": "(?:\\b(this\\.|string\\b|bool\\b|boolean\\b|number\\b|true\\b|false\\b|undefined\\b|any\\b|null\\b|(?:unique )?symbol\\b|object\\b|never\\b|enum\\b))",
-        "status": "microsoft-sample-origin-corroborated-specific-grant-open"
+        "status": "microsoft-sample-origin-corroborated-specific-grant-open",
+        "sample_terms_lead": {
+          "status": "context-only-applicability-not-established",
+          "historical_reference": "https://groups.google.com/a/chromium.org/g/chromium-checkins/c/02H3ZmNnUKQ",
+          "reference_date": "2012-01-31",
+          "license_reference": "https://spdx.org/licenses/MS-LPL",
+          "limitations": "Chromium r119924 reproduces then-existing MSDN sample/example fallback terms, including MS-LPL sections 3(D) and 3(F); this is not evidence that these terms applied to the specific October 2012 Microsoft Open Technologies blog download. Original ZIP and applicable publication/download terms remain unavailable. Do not assign MS-LPL or Apache-2.0; if applicable, Windows-only restriction is material to Linux/HAOS distribution."
+        }
       }
     },
     {

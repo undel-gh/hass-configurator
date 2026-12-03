@@ -1271,3 +1271,31 @@ do not establish independent recreation of original material.
 No Microsoft compiler, runtime, version or PURL identity.
 Both families remain review-only. No outreach, exclusion,
 new notice bytes or attribution record. Exact CI pending.
+
+**Conditional historical MSDN terms lead.** Chromium r119924, dated
+2012-01-31, reproduces MS-LPL for MSDN sample/example code lacking
+a separate agreement:
+https://groups.google.com/a/chromium.org/g/chromium-checkins/c/02H3ZmNnUKQ
+See https://spdx.org/licenses/MS-LPL sections 3(D) (source-form
+redistribution terms) and 3(F) (Windows platform limitation).
+This contemporaneous third-party reproduction does not establish
+that the October 2012 Microsoft Open Technologies blog or its
+specific archive was subject to those terms. The original ZIP
+and applicable publication/download agreement are still missing.
+If applicable, platform limitation would be material for Linux/
+HAOS; no MS-LPL assignment, infringement conclusion or automatic
+exclusion. Preserve the lead separately from actual source grants.
+Public encouragement of distribution cannot by itself resolve
+platform, modification or sublicense terms.
+
+Initial mirror tree checks: stoffera tree 72151dcf (9 entries,
+nontruncated), eranation tree 45952ed4 (5 entries, nontruncated),
+no separate LICENSE/COPYING/NOTICE file; sample README in stoffera.
+Exact native artifact 15739801563 for 5b898c41 inspected: 321663
+bytes, SHA-256 ab30d5d1edd75fd057926f28f44a7d10eef0edad2de41ea2b115e627987b1209,
+six members CRC clean; 203 historical pin occurrences / 201 unique.
+Original/rebased Jade blobs, template header, wrapper body, four
+retained literals (one also in initial Ace), three TypeScript exact
+mirrors, two transformed keyword/type witnesses and all carriers
+PASS. This follow-up adds documentation/register context only;
+new exact HEAD CI remains to be verified separately.
