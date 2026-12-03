@@ -210,6 +210,12 @@ THEME_REFERENCE_PATHS = {
 }
 
 
+# Exact historical Assembly x86 grammar path; no general encoded-path allowance.
+GRAMMAR_REFERENCE_PATHS = {
+    ("Nessphoro", "sublimeassembly", "b65bde9a7ea9456ca4181cb1b2845672214d32e6", "Assembly x86.tmLanguage"),
+}
+
+
 def immutable_raw_url(url):
     """Only exact public GitHub commit/blob evidence, never mutable tags."""
     match = re.fullmatch(
@@ -229,7 +235,8 @@ def immutable_raw_url(url):
         ssms = (owner == "microsoft" and repo == "sql-server-samples"
                 and commit == SQLSERVER_REFERENCE_REV and decoded in SQLSERVER_REFERENCE_PATHS)
         theme = (owner, repo, commit, decoded) in THEME_REFERENCE_PATHS
-        if (not (textmate or ssms or theme or url in vala_historical_pins())
+        grammar = (owner, repo, commit, decoded) in GRAMMAR_REFERENCE_PATHS
+        if (not (textmate or ssms or theme or grammar or url in vala_historical_pins())
                 or quote(decoded, safe="/") != filename):
             raise ValueError("Unsafe encoded embedded evidence URL: " + url)
     path = PurePosixPath(filename)

@@ -196,8 +196,23 @@
           "git_blob": "2277611611d45280f49bf49e7205983de80659f8"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Strong historical filename and ordered instruction-expression witness (including uncommon spellings); README BSD-3-Clause candidate, Copyright (c) 2013 Nessphoro. Exact initial input revision, full tree/exception review and all-carrier CI pending. No new grant assigned."
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "R5.7d.6c.1: historical BSD-3-Clause source-family attribution; Copyright (c) 2013, Nessphoro. Complete historical notice retained. Historical tree f5cb44311ee38abf3ea8d83de938ea7305f09ba7 inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 5 exact distinct patterns across source/plain/minified. Additional specific 3999-to-4007 character instruction-expression transformation; preserve full README including original disclaimer placeholder. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "named_tree": {
+        "git_tree": "f5cb44311ee38abf3ea8d83de938ea7305f09ba7",
+        "api_tree_entries": 3,
+        "tree_review": "checked-no-additional-exception-candidate",
+        "license_path": "README.md",
+        "license_blob": "67b0b804a9fe6e65f6c415141201d8cb2e0d1dd4",
+        "artifact": 15722212602
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\b(?i)(aaa|aad|aam|aas|adc|add|addpd|addps|addsd|addss|addsubpd|addsubps|aesdec|aesdeclast|aesenc|aesenclast|aesimc|aeskeygenassist|and|andpd|andps|andnpd|andnps|arpl|blendpd|blendps|blendvpd|blendvps|bound|bsf|bsr|bswap|bt|btc|btr|bts|cbw|cwde|cdqe|clc|cld|cflush|clts|cmc|cmov(n?e|ge?|ae?|le?|be?|n?o|n?z)|cmp|cmppd|cmpps|cmps|cnpsb|cmpsw|cmpsd|cmpsq|cmpss|cmpxchg|cmpxchg8b|cmpxchg16b|comisd|comiss|cpuid|crc32|cvtdq2pd|cvtdq2ps|cvtpd2dq|cvtpd2pi|cvtpd2ps|cvtpi2pd|cvtpi2ps|cvtps2dq|cvtps2pd|cvtps2pi|cvtsd2si|cvtsd2ss|cvts2sd|cvtsi2ss|cvtss2sd|cvtss2si|cvttpd2dq|cvtpd2pi|cvttps2dq|cvttps2pi|cvttps2dq|cvttps2pi|cvttsd2si|cvttss2si|cwd|cdq|cqo|daa|das|dec|div|divpd|divps|divsd|divss|dppd|dpps|emms|enter|extractps|f2xm1|fabs|fadd|faddp|fiadd|fbld|fbstp|fchs|fclex|fnclex|fcmov(n?e|ge?|ae?|le?|be?|n?o|n?z)|fcom|fcmop|fcompp|fcomi|fcomip|fucomi|fucomip|fcos|fdecstp|fdiv|fdivp|fidiv|fdivr|fdivrp|fidivr|ffree|ficom|ficomp|fild|fincstp|finit|fnint|fist|fistp|fisttp|fld|fld1|fldl2t|fldl2e|fldpi|fldlg2|fldln2|fldz|fldcw|fldenv|fmul|fmulp|fimul|fnop|fpatan|fprem|fprem1|fptan|frndint|frstor|fsave|fnsave|fscale|fsin|fsincos|fsqrt|fst|fstp|fstcw|fnstcw|fstenv|fnstenv|fsts|fnstsw|fsub|fsubp|fisub|fsubr|fsubrp|fisubr|ftst|fucom|fucomp|fucompp|fxam|fxch|fxrstor|fxsave|fxtract|fyl2x|fyl2xp1|haddpd|haddps|husbpd|hsubps|idiv|imul|in|inc|ins|insb|insw|insd|insertps|int|into|invd|invplg|invpcid|iret|iretd|iretq|lahf|lar|lddqu|ldmxcsr|lds|les|lfs|lgs|lss|lea|leave|lfence|lgdt|lidt|llgdt|lmsw|lock|lods|lodsb|lodsw|lodsd|lodsq|lsl|ltr|maskmovdqu|maskmovq|maxpd|maxps|maxsd|maxss|mfence|minpd|minps|minsd|minss|monitor|mov|movapd|movaps|movbe|movd|movq|movddup|movdqa|movdqu|movq2q|movhlps|movhpd|movhps|movlhps|movlpd|movlps|movmskpd|movmskps|movntdqa|movntdq|movnti|movntpd|movntps|movntq|movq|movq2dq|movs|movsb|movsw|movsd|movsq|movsd|movshdup|movsldup|movss|movsx|movsxd|movupd|movups|movzx|mpsadbw|mul|mulpd|mulps|mulsd|mulss|mwait|neg|not|or|orpd|orps|out|outs|outsb|outsw|outsd|pabsb|pabsw|pabsd|packsswb|packssdw|packusdw|packuswbpaddb|paddw|paddd|paddq|paddsb|paddsw|paddusb|paddusw|palignr|pand|pandn|pause|pavgb|pavgw|pblendvb|pblendw|pclmulqdq|pcmpeqb|pcmpeqw|pcmpeqd|pcmpeqq|pcmpestri|pcmpestrm|pcmptb|pcmptgw|pcmpgtd|pcmpgtq|pcmpistri|pcmpisrm|pextrb|pextrd|pextrq|pextrw|phaddw|phaddd|phaddsw|phinposuw|phsubw|phsubd|phsubsw|pinsrb|pinsrd|pinsrq|pinsrw|pmaddubsw|pmadddwd|pmaxsb|pmaxsd|pmaxsw|pmaxsw|pmaxub|pmaxud|pmaxuw|pminsb|pminsd|pminsw|pminub|pminud|pminuw|pmovmskb|pmovsx|pmovzx|pmuldq|pmulhrsw|pmulhuw|pmulhw|pmulld|pmullw|pmuludw|pop|popa|popad|popcnt|popf|popfd|popfq|por|prefetch|psadbw|pshufb|pshufd|pshufhw|pshuflw|pshufw|psignb|psignw|psignd|pslldq|psllw|pslld|psllq|psraw|psrad|psrldq|psrlw|psrld|psrlq|psubb|psubw|psubd|psubq|psubsb|psubsw|psubusb|psubusw|test|ptest|punpckhbw|punpckhwd|punpckhdq|punpckhddq|punpcklbw|punpcklwd|punpckldq|punpckldqd|push|pusha|pushad|pushf|pushfd|pxor|prcl|rcr|rol|ror|rcpps|rcpss|rdfsbase|rdgsbase|rdmsr|rdpmc|rdrand|rdtsc|rdtscp|rep|repe|repz|repne|repnz|roundpd|roundps|roundsd|roundss|rsm|rsqrps|rsqrtss|sahf|sal|sar|shl|shr|sbb|scas|scasb|scasw|scasd|set(n?e|ge?|ae?|le?|be?|n?o|n?z)|sfence|sgdt|shld|shrd|shufpd|shufps|sidt|sldt|smsw|sqrtpd|sqrtps|sqrtsd|sqrtss|stc|std|stmxcsr|stos|stosb|stosw|stosd|stosq|str|sub|subpd|subps|subsd|subss|swapgs|syscall|sysenter|sysexit|sysret|teset|ucomisd|ucomiss|ud2|unpckhpd|unpckhps|unpcklpd|unpcklps|vbroadcast|vcvtph2ps|vcvtp2sph|verr|verw|vextractf128|vinsertf128|vmaskmov|vpermilpd|vpermilps|vperm2f128|vtestpd|vtestps|vzeroall|vzeroupper|wait|fwait|wbinvd|wrfsbase|wrgsbase|wrmsr|xadd|xchg|xgetbv|xlat|xlatb|xor|xorpd|xorps|xrstor|xsave|xsaveopt|xsetbv|lzcnt|extrq|insertq|movntsd|movntss|vfmaddpd|vfmaddps|vfmaddsd|vfmaddss|vfmaddsubbpd|vfmaddsubps|vfmsubaddpd|vfmsubaddps|vfmsubpd|vfmsubps|vfmsubsd|vfnmaddpd|vfnmaddps|vfnmaddsd|vfnmaddss|vfnmsubpd|vfnmusbps|vfnmusbsd|vfnmusbss|cvt|xor|cli|sti|hlt|nop|lock|wait|enter|leave|ret|loop(n?e|n?z)?|call|j(mp|n?e|ge?|ae?|le?|be?|n?o|n?z))\\b",
+          "current": "\\b(?:aaa|aad|aam|aas|adc|add|addpd|addps|addsd|addss|addsubpd|addsubps|aesdec|aesdeclast|aesenc|aesenclast|aesimc|aeskeygenassist|and|andpd|andps|andnpd|andnps|arpl|blendpd|blendps|blendvpd|blendvps|bound|bsf|bsr|bswap|bt|btc|btr|bts|cbw|cwde|cdqe|clc|cld|cflush|clts|cmc|cmov(?:n?e|ge?|ae?|le?|be?|n?o|n?z)|cmp|cmppd|cmpps|cmps|cnpsb|cmpsw|cmpsd|cmpsq|cmpss|cmpxchg|cmpxchg8b|cmpxchg16b|comisd|comiss|cpuid|crc32|cvtdq2pd|cvtdq2ps|cvtpd2dq|cvtpd2pi|cvtpd2ps|cvtpi2pd|cvtpi2ps|cvtps2dq|cvtps2pd|cvtps2pi|cvtsd2si|cvtsd2ss|cvts2sd|cvtsi2ss|cvtss2sd|cvtss2si|cvttpd2dq|cvtpd2pi|cvttps2dq|cvttps2pi|cvttps2dq|cvttps2pi|cvttsd2si|cvttss2si|cwd|cdq|cqo|daa|das|dec|div|divpd|divps|divsd|divss|dppd|dpps|emms|enter|extractps|f2xm1|fabs|fadd|faddp|fiadd|fbld|fbstp|fchs|fclex|fnclex|fcmov(?:n?e|ge?|ae?|le?|be?|n?o|n?z)|fcom|fcmop|fcompp|fcomi|fcomip|fucomi|fucomip|fcos|fdecstp|fdiv|fdivp|fidiv|fdivr|fdivrp|fidivr|ffree|ficom|ficomp|fild|fincstp|finit|fnint|fist|fistp|fisttp|fld|fld1|fldl2t|fldl2e|fldpi|fldlg2|fldln2|fldz|fldcw|fldenv|fmul|fmulp|fimul|fnop|fpatan|fprem|fprem1|fptan|frndint|frstor|fsave|fnsave|fscale|fsin|fsincos|fsqrt|fst|fstp|fstcw|fnstcw|fstenv|fnstenv|fsts|fnstsw|fsub|fsubp|fisub|fsubr|fsubrp|fisubr|ftst|fucom|fucomp|fucompp|fxam|fxch|fxrstor|fxsave|fxtract|fyl2x|fyl2xp1|haddpd|haddps|husbpd|hsubps|idiv|imul|in|inc|ins|insb|insw|insd|insertps|int|into|invd|invplg|invpcid|iret|iretd|iretq|lahf|lar|lddqu|ldmxcsr|lds|les|lfs|lgs|lss|lea|leave|lfence|lgdt|lidt|llgdt|lmsw|lock|lods|lodsb|lodsw|lodsd|lodsq|lsl|ltr|maskmovdqu|maskmovq|maxpd|maxps|maxsd|maxss|mfence|minpd|minps|minsd|minss|monitor|mov|movapd|movaps|movbe|movd|movq|movddup|movdqa|movdqu|movq2q|movhlps|movhpd|movhps|movlhps|movlpd|movlps|movmskpd|movmskps|movntdqa|movntdq|movnti|movntpd|movntps|movntq|movq|movq2dq|movs|movsb|movsw|movsd|movsq|movsd|movshdup|movsldup|movss|movsx|movsxd|movupd|movups|movzx|mpsadbw|mul|mulpd|mulps|mulsd|mulss|mwait|neg|not|or|orpd|orps|out|outs|outsb|outsw|outsd|pabsb|pabsw|pabsd|packsswb|packssdw|packusdw|packuswbpaddb|paddw|paddd|paddq|paddsb|paddsw|paddusb|paddusw|palignr|pand|pandn|pause|pavgb|pavgw|pblendvb|pblendw|pclmulqdq|pcmpeqb|pcmpeqw|pcmpeqd|pcmpeqq|pcmpestri|pcmpestrm|pcmptb|pcmptgw|pcmpgtd|pcmpgtq|pcmpistri|pcmpisrm|pextrb|pextrd|pextrq|pextrw|phaddw|phaddd|phaddsw|phinposuw|phsubw|phsubd|phsubsw|pinsrb|pinsrd|pinsrq|pinsrw|pmaddubsw|pmadddwd|pmaxsb|pmaxsd|pmaxsw|pmaxsw|pmaxub|pmaxud|pmaxuw|pminsb|pminsd|pminsw|pminub|pminud|pminuw|pmovmskb|pmovsx|pmovzx|pmuldq|pmulhrsw|pmulhuw|pmulhw|pmulld|pmullw|pmuludw|pop|popa|popad|popcnt|popf|popfd|popfq|por|prefetch|psadbw|pshufb|pshufd|pshufhw|pshuflw|pshufw|psignb|psignw|psignd|pslldq|psllw|pslld|psllq|psraw|psrad|psrldq|psrlw|psrld|psrlq|psubb|psubw|psubd|psubq|psubsb|psubsw|psubusb|psubusw|test|ptest|punpckhbw|punpckhwd|punpckhdq|punpckhddq|punpcklbw|punpcklwd|punpckldq|punpckldqd|push|pusha|pushad|pushf|pushfd|pxor|prcl|rcr|rol|ror|rcpps|rcpss|rdfsbase|rdgsbase|rdmsr|rdpmc|rdrand|rdtsc|rdtscp|rep|repe|repz|repne|repnz|roundpd|roundps|roundsd|roundss|rsm|rsqrps|rsqrtss|sahf|sal|sar|shl|shr|sbb|scas|scasb|scasw|scasd|set(?:n?e|ge?|ae?|le?|be?|n?o|n?z)|sfence|sgdt|shld|shrd|shufpd|shufps|sidt|sldt|smsw|sqrtpd|sqrtps|sqrtsd|sqrtss|stc|std|stmxcsr|stos|stosb|stosw|stosd|stosq|str|sub|subpd|subps|subsd|subss|swapgs|syscall|sysenter|sysexit|sysret|teset|ucomisd|ucomiss|ud2|unpckhpd|unpckhps|unpcklpd|unpcklps|vbroadcast|vcvtph2ps|vcvtp2sph|verr|verw|vextractf128|vinsertf128|vmaskmov|vpermilpd|vpermilps|vperm2f128|vtestpd|vtestps|vzeroall|vzeroupper|wait|fwait|wbinvd|wrfsbase|wrgsbase|wrmsr|xadd|xchg|xgetbv|xlat|xlatb|xor|xorpd|xorps|xrstor|xsave|xsaveopt|xsetbv|lzcnt|extrq|insertq|movntsd|movntss|vfmaddpd|vfmaddps|vfmaddsd|vfmaddss|vfmaddsubbpd|vfmaddsubps|vfmsubaddpd|vfmsubaddps|vfmsubpd|vfmsubps|vfmsubsd|vfnmaddpd|vfnmaddps|vfnmaddsd|vfnmaddss|vfnmsubpd|vfnmusbps|vfnmusbsd|vfnmusbss|cvt|xor|cli|sti|hlt|nop|lock|wait|enter|leave|ret|loop(?:n?e|n?z)?|call|j(?:mp|n?e|ge?|ae?|le?|be?|n?o|n?z))\\b",
+          "relation": "assembly-x86-inline-i-and-captures"
+        }
+      ]
     },
     {
       "id": "autohotkey",
@@ -286,8 +301,23 @@
           "git_blob": "3adfbf527070ee0ed408e75f854405f16a0481b2"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "PR #5823 explicitly identifies grammar URL; historical MIT license Copyright (c) 2023 Felice D'Angelo. Exact macro and escape expressions retained. Full tree/exception and exact-HEAD all-carrier gate pending, then scoped attribution; no extension/compiler identity."
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2023 Felice D'Angelo. Complete historical notice retained. Historical tree 5853d5676ddb8a6a65214bb2cda464acc398b65f inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 13 exact distinct patterns across source/plain/minified. Bounded source and retained witnesses. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "named_tree": {
+        "git_tree": "5853d5676ddb8a6a65214bb2cda464acc398b65f",
+        "api_tree_entries": 13,
+        "tree_review": "checked-no-additional-exception-candidate",
+        "license_path": "LICENSE",
+        "license_blob": "5240bfb985197cee09d1ae98c872900beb768631",
+        "artifact": 15722212602
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\$[A-Za-z_][0-9A-Za-z_]*!",
+          "current": "\\$[A-Za-z_][0-9A-Za-z_]*!",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "dart",
@@ -511,8 +541,23 @@
           "git_blob": "61a6c3a0a4cd039d3554ef6ec1629352b67d8fe7"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Historical grammar prior to 2016 switch to Sublime syntax; MIT Copyright (c) 2014 Christian Zangl, same name as Ace import author. Exact filename and retained lexical relation; original revision/other source inputs and all-carrier/exception gate pending."
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2014 Christian Zangl. Complete historical notice retained. Historical tree a90f61334de9ba8ac664567d52d1fc972b60f151 inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 13 exact distinct patterns across source/plain/minified. Bounded source and retained witnesses. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "named_tree": {
+        "git_tree": "a90f61334de9ba8ac664567d52d1fc972b60f151",
+        "api_tree_entries": 5,
+        "tree_review": "checked-no-additional-exception-candidate",
+        "license_path": "LICENSE",
+        "license_blob": "61a6c3a0a4cd039d3554ef6ec1629352b67d8fe7",
+        "artifact": 15722212602
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\b(?:true|false|null)\\b",
+          "current": "\\b(?:true|false|null)\\b",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "ini",
@@ -677,8 +722,30 @@
           "git_blob": "091db71d715e4f221913fa1047c2a27812997602"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Same author John Haugeland/StoneCypher, repository commit about 1h42m before Ace import, MIT Copyright (c) 2017 John Haugeland. Numerous short literal matches and matching file name; examine ordered rule structure, tree/exception and CI before scoped attribution."
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2017 John Haugeland. Complete historical notice retained. Historical tree 8955c522bb17afab87bc091abcfef42145e1b51c inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 23 exact distinct patterns across source/plain/minified. Same contribution author, ordered rule labels and comments substantiate lineage beyond short regex overlap. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "named_tree": {
+        "git_tree": "8955c522bb17afab87bc091abcfef42145e1b51c",
+        "api_tree_entries": 5,
+        "tree_review": "checked-no-additional-exception-candidate",
+        "license_path": "LICENSE",
+        "license_blob": "a9422124822b6838b1917698e17e2efddb39973c",
+        "artifact": 15722212602
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\'[^']*\\'",
+          "current": "\\'[^']*\\'",
+          "relation": "exact"
+        }
+      ],
+      "ordered_markers": [
+        "block comment",
+        "js outcalls",
+        "semver",
+        "jssm language tokens",
+        "transitions"
+      ]
     },
     {
       "id": "julia",
@@ -989,8 +1056,31 @@
           "git_blob": "d4c2b4145f44ee8955ea4fdb4a5fc71d90ad040a"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Pre-import Apache-2.0 candidate, ordered rule/lexical relationship; original local convert.json unavailable, no direct statement in PR #4189. Confirm historical ancestry, NOTICE and modified-file obligations before scope decision."
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "R5.7d.6c.1: historical Apache-2.0 source-family attribution; official Prisma extension grammar; full historical LICENSE and manifest declaration, no separate NOTICE in inspected tree. Apache-2.0 section 4(b) modified-file notice placement remains review-open. Historical tree 8b1bbdcba3485bef93ed63ea885e5af7c36faafd inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 10 exact distinct patterns across source/plain/minified. Ordered six grammar includes support lineage; original convert.json not recovered. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "named_tree": {
+        "git_tree": "8b1bbdcba3485bef93ed63ea885e5af7c36faafd",
+        "api_tree_entries": 21,
+        "tree_review": "checked-no-additional-exception-candidate",
+        "license_path": "LICENSE",
+        "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "artifact": 15722212602
+      },
+      "retained_witnesses": [
+        {
+          "origin": "(@@?[\\w\\.]+)(\\()",
+          "current": "(@@?[\\w\\.]+)(\\()",
+          "relation": "exact"
+        }
+      ],
+      "ordered_markers": [
+        "#triple_comment",
+        "#double_comment",
+        "#model_block_definition",
+        "#config_block_definition",
+        "#enum_block_definition",
+        "#type_definition"
+      ]
     },
     {
       "id": "prolog",

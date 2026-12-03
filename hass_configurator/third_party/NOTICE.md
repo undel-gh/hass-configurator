@@ -679,3 +679,43 @@ Ace import. The later Atom MIT metadata does not establish
 original grammar authorization. Credit these as source leads,
 not license assignments or installed packages.
 Both remain review-only in the local-input review record.
+
+R5.7d.6c.1 — Named/local grammar source-family attribution (partial).
+
+Assembly x86 grammar (Nessphoro/sublimeassembly): Copyright (c)
+2013, Nessphoro. BSD-3-Clause-style terms, full original README
+(including the original disclaimer placeholder) reproduced verbatim in
+third_party/licenses/embedded/assembly-x86-bsd-readme.txt.
+The historical instruction expression was converted/adapted in Ace;
+the source and retained expression have a specific lexical relationship.
+No assembler or CPU runtime is shipped by this record.
+
+Clue grammar (ClueLang/Clue-for-VSCode): Copyright (c) 2023
+Felice D'Angelo. MIT license reproduced verbatim in
+third_party/licenses/embedded/clue-vscode-mit.txt.
+
+Hjson grammar (hjson/sublime-hjson): Copyright (c) 2014
+Christian Zangl. MIT license reproduced verbatim in
+third_party/licenses/embedded/hjson-sublime-mit.txt.
+
+JSSM grammar (StoneCypher/sublime-jssm): Copyright (c) 2017
+John Haugeland. MIT license reproduced verbatim in
+third_party/licenses/embedded/jssm-sublime-mit.txt.
+
+Prisma grammar (historical prisma/language-tools, then prisma/vscode):
+credit the Prisma project and grammar contributors (historical manifest
+publisher Prisma; no invented exclusive copyright statement).
+Complete historical Apache-2.0 LICENSE reproduced verbatim in
+third_party/licenses/embedded/prisma-vscode-apache-2.0.txt.
+Ace converted/adapted the grammar into JavaScript highlighting rules,
+bundled/minified in mode-prisma.js. No separate historical NOTICE found
+in the checked tree; Apache-2.0 modified-file notice placement remains
+review-open. No Prisma extension, compiler or dependencies asserted.
+
+Only the positively mapped grammar-derived material is attributed.
+The Ace BSD parent notice remains applicable to Ace contributions;
+no whole-mode license substitution or package version/PURL/OSV identity.
+Other named/local families remain review-only, including SPARQL/Turtle
+(original Apache-2.0 grant scope), sCrypt (contribution authority),
+Alda, AutoHotkey/AutoIt, Batchfile, MEL, MIPS and Pig.
+See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and machine register.

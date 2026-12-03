@@ -731,3 +731,51 @@ only the exact fixed attribution comment for MEL.tmLanguage,
 retain all existing XML safety gates, test exact and altered
 prefixes. Same handling for additional MEL comparisons.
 No generic relaxation, no change to vendor bytes.
+
+### R5.7d.6c.1 — scoped named/local attribution integration
+
+Research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 all three workflows SUCCESS. Native
+artifact 15722212602 downloaded and inspected, 307597 bytes,
+SHA-256 c993c986e54fcef0c725124692d5600c2b80951823f30e2820f368bde6cb9673,
+six ZIP members, CRC clean, imported-grammars.json exact checkout.
+127 historical pin occurrences / 125 unique repository-revision-path
+tuples; 28 non-null comparison inputs, not 28 proven original imports.
+37-row / 40-container census unchanged. Exact all-carrier observations
+for the five integrated source families: Assembly x86 5/19,
+Clue 13/29, Hjson 13/20, JSSM 23/30, Prisma 10/26.
+Historical Ace intersections match these values. No full converter replay.
+
+Exact historical Git trees inspected via GitHub API, nontruncated:
+- assembly_x86: f5cb44311ee38abf3ea8d83de938ea7305f09ba7, 3 recursive API entries (includes directories); README.md present, no additional root/adjacent rights candidate, selected grammar inline rights marker or external include found.
+- clue: 5853d5676ddb8a6a65214bb2cda464acc398b65f, 13 recursive API entries (includes directories); LICENSE present, no additional root/adjacent rights candidate, selected grammar inline rights marker or external include found.
+- hjson: a90f61334de9ba8ac664567d52d1fc972b60f151, 5 recursive API entries (includes directories); LICENSE present, no additional root/adjacent rights candidate, selected grammar inline rights marker or external include found.
+- jssm: 8955c522bb17afab87bc091abcfef42145e1b51c, 5 recursive API entries (includes directories); LICENSE present, no additional root/adjacent rights candidate, selected grammar inline rights marker or external include found.
+- prisma: 8b1bbdcba3485bef93ed63ea885e5af7c36faafd, 21 recursive API entries (includes directories); LICENSE present, no additional root/adjacent rights candidate, selected grammar inline rights marker or external include found.
+Inspection bounded to selected grammar and relevant sidecars, not
+proof of absence of all earlier contributor rights. Exact blob and
+notice SHA-256 pins taken from actual CI artifact. Assembly x86
+README preserved whole, including literal disclaimer placeholder.
+Directly compared the 3999-character original instruction expression
+with current source and delivered module: removing a single (?i)
+and changing unescaped plain capture opens to noncaptures produces
+the exact 4007-character retained expression. Specific witness
+now required for future plain/minified CI; not a general equivalence
+rule. JSSM exact overlaps are mostly short; matching ordered source
+comments and same author (John Haugeland) are additional witnesses.
+Prisma historical manifest explicitly declares Apache-2.0 and identifies
+the grammar; six ordered includes match origin/current/vendor. Pin
+their order across initial/current/plain/minified in research gate.
+No invented copyright or version; full Apache-2.0 license, no separate
+NOTICE in checked tree, modified-file notice placement remains open.
+
+Five scoped partial records, five exact historical notice files,
+and removal of five review-only mappings. 15 total scoped grammar
+attributions; 22 unresolved: 6 direct, 9 named/local, Soy/LogiQL,
+5 UUID/PLSQL. Expected embedded records 84, notices 100, BOM
+components 79 (unversioned, no PURL). Actual counts pending new CI.
+No runtime edits, profile/manifest/lock changes, package identity,
+outreach, exclusions or issue closure. SPARQL/Turtle original holder
+scope, sCrypt contribution authority and six remaining named/local
+unresolved source families stay review-open. No complete local suite
+or independent review. Exact-HEAD validation and cumulative review
+remain required. PR #36/#32 Draft/HOLD.

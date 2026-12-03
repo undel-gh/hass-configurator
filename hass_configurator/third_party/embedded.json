@@ -4916,25 +4916,7 @@
       "version": null
     },
     {
-      "id": "ace-codemirror-vim",
-      "parent": "ace",
-      "kind": "library",
-      "status": "partial",
-      "name": "CodeMirror-derived Vim keybinding material in Ace",
-      "license": "MIT",
-      "version": null,
       "ecosystem": null,
-      "locations": [
-        {
-          "file": "vendor/ace/keybinding-vim.js",
-          "marker": "ace/keyboard/vim"
-        }
-      ],
-      "notices": [
-        "third_party/licenses/embedded/codemirror-vim-mit-reference.txt",
-        "third_party/licenses/embedded/codemirror-vim-2014-mit.txt",
-        "third_party/licenses/embedded/codemirror-vim-replit-mit.txt"
-      ],
       "evidence": [
         {
           "git_blob": "b7c8884852dfcc201746cc92bc8c3e3616f23cf9",
@@ -5002,26 +4984,28 @@
           "url": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/LICENSE"
         }
       ],
-      "note": "R5.7d: Current Ace source explicitly identifies CodeMirror and MIT; October 2021 CodeMirror and November 2021 Ace update share header and substantial code. Preserve complete pinned 2021 MIT LICENSE; no separate keymap LICENSE found in that tree. Original port revision and full history remain open. No entire CodeMirror editor or package identity; historical Ambiance reference separate. Scoped attribution integrated-review-pending. R5.7d.2: first CodeMirror import f47c3ea8 (2014-10-11, vim2.js) includes MIT header contemporaneous with 2014 root LICENSE; a185414f replaced old handler with same prior vim2.js blob. Historical update_deps.js uses moving CodeMirror master; exact input commit still unknown. CodeMirror 5 removed in-tree Vim in July 2022 and copied cm5-vim during build. Replit codemirror-vim December 2023 source and January 2024 Ace update show additional lineage; current parseLangmap 31-line function equals the historical Replit body after exactly three bounded line substitutions, and minified delivery retains langmap/remapCtrl. Preserve full 2014 CodeMirror and 2018-2021 Replit MIT notices alongside existing 2021 witness. One overlapping source family in one Ace handler, not a second independently installed package. Exact sync revisions, complete history/notice closure and independent review remain open; no separate package/PURL/OSV identity."
-    },
-    {
-      "id": "ace-vscode-diff-bundle",
-      "parent": "ace",
+      "id": "ace-codemirror-vim",
       "kind": "library",
-      "status": "partial",
-      "name": "VS Code diff algorithm via vscode-diff-bundle",
       "license": "MIT",
-      "version": null,
-      "ecosystem": null,
       "locations": [
         {
-          "file": "vendor/ace/ext-diff.js",
-          "marker": "ace/ext/diff/providers/default"
+          "file": "vendor/ace/keybinding-vim.js",
+          "marker": "ace/keyboard/vim"
         }
       ],
+      "name": "CodeMirror-derived Vim keybinding material in Ace",
+      "note": "R5.7d: Current Ace source explicitly identifies CodeMirror and MIT; October 2021 CodeMirror and November 2021 Ace update share header and substantial code. Preserve complete pinned 2021 MIT LICENSE; no separate keymap LICENSE found in that tree. Original port revision and full history remain open. No entire CodeMirror editor or package identity; historical Ambiance reference separate. Scoped attribution integrated-review-pending. R5.7d.2: first CodeMirror import f47c3ea8 (2014-10-11, vim2.js) includes MIT header contemporaneous with 2014 root LICENSE; a185414f replaced old handler with same prior vim2.js blob. Historical update_deps.js uses moving CodeMirror master; exact input commit still unknown. CodeMirror 5 removed in-tree Vim in July 2022 and copied cm5-vim during build. Replit codemirror-vim December 2023 source and January 2024 Ace update show additional lineage; current parseLangmap 31-line function equals the historical Replit body after exactly three bounded line substitutions, and minified delivery retains langmap/remapCtrl. Preserve full 2014 CodeMirror and 2018-2021 Replit MIT notices alongside existing 2021 witness. One overlapping source family in one Ace handler, not a second independently installed package. Exact sync revisions, complete history/notice closure and independent review remain open; no separate package/PURL/OSV identity.",
       "notices": [
-        "third_party/licenses/embedded/vscode-diff-mit.txt"
+        "third_party/licenses/embedded/codemirror-vim-mit-reference.txt",
+        "third_party/licenses/embedded/codemirror-vim-2014-mit.txt",
+        "third_party/licenses/embedded/codemirror-vim-replit-mit.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "ffea1f36e2fad3c537145341732d95b24c5264be",
@@ -5059,26 +5043,26 @@
           "url": "https://github.com/microsoft/vscode/blob/f13577c8148d0e687623f6dea9868d9d57411393/LICENSE.txt"
         }
       ],
-      "note": "R5.7d: Ace generated stamp names vscode-diff-bundle@1.1.1, pinned source package declares MIT and 1.1.1, entire dist/index.js matches first 2362 nonempty trimmed lines of provider through end autogenerated; Ace-specific wrapper follows. Preserve Microsoft MIT src/LICENSE.txt and identify mkslanc bundling source. Exact published npm archive, original Microsoft revision and complete imported-source/third-party notice closure open. Downloader references moving main. No installed VS Code/npm package identity. Scoped attribution integrated-review-pending. R5.7d.2 correction: exact raw CI diagnostic confirmed a one-character transcription error in the original minified evidence pin (fa41 instead of fa81); corrected to actual Git tree/delivered/raw blob, not a byte change or validation bypass. R5.7d.3a exact CI report: public npm registry lists 1.0.1, 1.0.2 and 1.0.3 only; version and tarball 1.1.1 both HTTP 404. Current archive unavailability corroborated, not historical nonpublication. Source-derived 1.1.1 stamp is not a package version assertion. Dated Microsoft witness f13577c8 matches five core algorithm source blobs and two ancillary files; exact original download revision unresolved. Nested lexical census 96 TS paths, 85 declaration names (81 Microsoft-source candidates, four entry-point names); manual checks resolve equals to arrays.ts and short BugIndicatingError/TextLength definitions. Node path/URI and legacy C# port source candidates have zero shared names/windows; no demonstrated retained nested implementation or blanket absence claim. Existing complete Microsoft MIT text retained; dated root LICENSE differs only by All rights reserved. and final newline. See docs/ACE_VSCODE_DIFF_RESEARCH.md. Independent review and exact original revision remain open."
-    },
-    {
-      "id": "ace-emmet-sublime-lineage-review",
-      "parent": "ace",
-      "kind": "review",
-      "status": "partial",
-      "name": "Historical Emmet Sublime tabstop adaptation in Ace",
-      "license": null,
-      "version": null,
-      "ecosystem": null,
+      "id": "ace-vscode-diff-bundle",
+      "kind": "library",
+      "license": "MIT",
       "locations": [
         {
-          "file": "vendor/ace/ext-emmet.js",
-          "marker": "$updateTabstops"
+          "file": "vendor/ace/ext-diff.js",
+          "marker": "ace/ext/diff/providers/default"
         }
       ],
+      "name": "VS Code diff algorithm via vscode-diff-bundle",
+      "note": "R5.7d: Ace generated stamp names vscode-diff-bundle@1.1.1, pinned source package declares MIT and 1.1.1, entire dist/index.js matches first 2362 nonempty trimmed lines of provider through end autogenerated; Ace-specific wrapper follows. Preserve Microsoft MIT src/LICENSE.txt and identify mkslanc bundling source. Exact published npm archive, original Microsoft revision and complete imported-source/third-party notice closure open. Downloader references moving main. No installed VS Code/npm package identity. Scoped attribution integrated-review-pending. R5.7d.2 correction: exact raw CI diagnostic confirmed a one-character transcription error in the original minified evidence pin (fa41 instead of fa81); corrected to actual Git tree/delivered/raw blob, not a byte change or validation bypass. R5.7d.3a exact CI report: public npm registry lists 1.0.1, 1.0.2 and 1.0.3 only; version and tarball 1.1.1 both HTTP 404. Current archive unavailability corroborated, not historical nonpublication. Source-derived 1.1.1 stamp is not a package version assertion. Dated Microsoft witness f13577c8 matches five core algorithm source blobs and two ancillary files; exact original download revision unresolved. Nested lexical census 96 TS paths, 85 declaration names (81 Microsoft-source candidates, four entry-point names); manual checks resolve equals to arrays.ts and short BugIndicatingError/TextLength definitions. Node path/URI and legacy C# port source candidates have zero shared names/windows; no demonstrated retained nested implementation or blanket absence claim. Existing complete Microsoft MIT text retained; dated root LICENSE differs only by All rights reserved. and final newline. See docs/ACE_VSCODE_DIFF_RESEARCH.md. Independent review and exact original revision remain open.",
       "notices": [
-        "third_party/licenses/embedded/emmet-sublime-mit-reference.txt"
+        "third_party/licenses/embedded/vscode-diff-mit.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "4e9b49dce447229045e578081bfee72d702b7762",
@@ -5136,38 +5120,26 @@
           "url": "https://github.com/ajaxorg/ace/blob/55af92676f387a55bcc0351b50395396952b165d/lib/ace/ext/emmet.js"
         }
       ],
-      "note": "R5.7d: Current Ace credits emmet-sublime; July 2013 Ace tabstop method and April 2013 pyPreprocessText share distinctive ordered logic. April tree lacks LICENSE, README no explicit license; root MIT introduced December 22 2013 dd44035ac7c789cf5da46544d080aab1ceed2ddd. Later related source and complete MIT text preserved as review reference, not historical grant or whole-adapter conclusion. External Emmet core loading separate; no package identity. Historical scope and independent review remain open. R5.7d.4: Sergey Chikuyonok (sergeche) authored Oct 2 and Nov 18 2012 tabstop changes and Dec 22 2013 LICENSE addition; exact license-addition tree retains related pyPreprocessText and identical full MIT text. This supports prospective reuse of the surviving source expression, not a contemporaneous July 2013 grant or authority over every contributor. Ordered function comparison and historic March Ace adapter / July adaptation documented. Exact native census maps ext-emmet to Ace adapter and snippets only; historical Emmet core/Underscore not established as delivered. Normal application startup does not configure core; explicit setCore/window.emmet remain library capabilities, not a supported product feature. Browser and static evidence checks pending. Keep review-only scope, no new package identity or whole-adapter clearance."
-    },
-    {
-      "id": "ace-rstudio-mode-contributions",
-      "parent": "ace",
-      "kind": "library",
-      "status": "partial",
-      "name": "RStudio-derived Ace R, RDoc, RHTML and TeX modes",
-      "license": "BSD-3-Clause",
-      "version": null,
-      "ecosystem": null,
+      "id": "ace-emmet-sublime-lineage-review",
+      "kind": "review",
+      "license": null,
       "locations": [
         {
-          "file": "vendor/ace/mode-r.js",
-          "marker": "ace/mode/r"
-        },
-        {
-          "file": "vendor/ace/mode-rdoc.js",
-          "marker": "ace/mode/rdoc"
-        },
-        {
-          "file": "vendor/ace/mode-rhtml.js",
-          "marker": "ace/mode/rhtml"
-        },
-        {
-          "file": "vendor/ace/mode-tex.js",
-          "marker": "ace/mode/tex"
+          "file": "vendor/ace/ext-emmet.js",
+          "marker": "$updateTabstops"
         }
       ],
+      "name": "Historical Emmet Sublime tabstop adaptation in Ace",
+      "note": "R5.7d: Current Ace credits emmet-sublime; July 2013 Ace tabstop method and April 2013 pyPreprocessText share distinctive ordered logic. April tree lacks LICENSE, README no explicit license; root MIT introduced December 22 2013 dd44035ac7c789cf5da46544d080aab1ceed2ddd. Later related source and complete MIT text preserved as review reference, not historical grant or whole-adapter conclusion. External Emmet core loading separate; no package identity. Historical scope and independent review remain open. R5.7d.4: Sergey Chikuyonok (sergeche) authored Oct 2 and Nov 18 2012 tabstop changes and Dec 22 2013 LICENSE addition; exact license-addition tree retains related pyPreprocessText and identical full MIT text. This supports prospective reuse of the surviving source expression, not a contemporaneous July 2013 grant or authority over every contributor. Ordered function comparison and historic March Ace adapter / July adaptation documented. Exact native census maps ext-emmet to Ace adapter and snippets only; historical Emmet core/Underscore not established as delivered. Normal application startup does not configure core; explicit setCore/window.emmet remain library capabilities, not a supported product feature. Browser and static evidence checks pending. Keep review-only scope, no new package identity or whole-adapter clearance.",
       "notices": [
-        "vendor/licenses/ace.txt"
+        "third_party/licenses/embedded/emmet-sublime-mit-reference.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
@@ -5355,26 +5327,38 @@
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-tex.js"
         }
       ],
-      "note": "R5.7d.5a: Eight RStudio mode/rules files imported via Ace PR #1117 (corporate CLA stated by jjallaire); all original headers AGPLv3. Explicit submission-specific BSD permission reported in PR #1622 comment 25126340; direct jjallaire comment 33615974 confirms four missed highlight-rule files. Relicensing commits 18ae7215 and b4418d2f cover all eight, but truncate the same disclaimer. Full historical Ace root BSD text equals existing vendor/licenses/ace.txt (Git blob 4760be2a); NOTICE preserves RStudio 2009-11 and original-source witness 2009-12 plus Ajax.org attribution. Eight bounded header-prefix relationships verify exact normalized terms and missing suffix against the full root LICENSE, not a recreated upstream file. RStudio source snapshot e5745713 supports all eight lineages, not exact original copy revision. Native residual census identifies these modules in four delivered containers only (within 233 inspected mode/extension/keybinding assets). Scoped source-derived BSD contribution, not RStudio product or npm package; no version/PURL/OSV identity. Independent review, current exact source revision and other nested code gates remain open."
-    },
-    {
-      "id": "ace-indent-finder-lineage-review",
-      "parent": "ace",
-      "kind": "review",
-      "status": "partial",
-      "name": "Indent Finder algorithm reference in Ace whitespace extension",
-      "license": null,
-      "version": null,
-      "ecosystem": null,
+      "id": "ace-rstudio-mode-contributions",
+      "kind": "library",
+      "license": "BSD-3-Clause",
       "locations": [
         {
-          "file": "vendor/ace/ext-whitespace.js",
-          "marker": "$detectIndentation"
+          "file": "vendor/ace/mode-r.js",
+          "marker": "ace/mode/r"
+        },
+        {
+          "file": "vendor/ace/mode-rdoc.js",
+          "marker": "ace/mode/rdoc"
+        },
+        {
+          "file": "vendor/ace/mode-rhtml.js",
+          "marker": "ace/mode/rhtml"
+        },
+        {
+          "file": "vendor/ace/mode-tex.js",
+          "marker": "ace/mode/tex"
         }
       ],
+      "name": "RStudio-derived Ace R, RDoc, RHTML and TeX modes",
+      "note": "R5.7d.5a: Eight RStudio mode/rules files imported via Ace PR #1117 (corporate CLA stated by jjallaire); all original headers AGPLv3. Explicit submission-specific BSD permission reported in PR #1622 comment 25126340; direct jjallaire comment 33615974 confirms four missed highlight-rule files. Relicensing commits 18ae7215 and b4418d2f cover all eight, but truncate the same disclaimer. Full historical Ace root BSD text equals existing vendor/licenses/ace.txt (Git blob 4760be2a); NOTICE preserves RStudio 2009-11 and original-source witness 2009-12 plus Ajax.org attribution. Eight bounded header-prefix relationships verify exact normalized terms and missing suffix against the full root LICENSE, not a recreated upstream file. RStudio source snapshot e5745713 supports all eight lineages, not exact original copy revision. Native residual census identifies these modules in four delivered containers only (within 233 inspected mode/extension/keybinding assets). Scoped source-derived BSD contribution, not RStudio product or npm package; no version/PURL/OSV identity. Independent review, current exact source revision and other nested code gates remain open.",
       "notices": [
-        "third_party/licenses/embedded/indent-finder-bsd-reference.txt"
+        "vendor/licenses/ace.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "34dfeca0510dcacf0b98e03e79b0c21e49541d1a",
@@ -5432,31 +5416,26 @@
           "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/ext-whitespace.js"
         }
       ],
-      "note": "R5.7d.5b: Explicit Indent Finder algorithm credit in first March 2013 Ace source and current source. Author archive names Philippe Fremy, BSD and versions 1.0–1.4; 2002 Vim release mirror, imported 2010 source history and 2013 fork independently preserve two-condition BSD text (historical FREEBSD PROJECT OR CONTRIBUTORS wording unchanged). Exact historical download not retrieved. Original Python v1.0 modulo-based counts, continuation filtering and tab/space decision are related algorithmic principles; v1.4 uses typed successive-line transitions, mixed indentation counters and different decision heuristic. Ace has its own JavaScript scoring, limits and result shape; no literal code copy or exact Python version established. Preserve complete historical BSD text and author credit conservatively; review-only license:null does not claim the entire Ace extension is BSD-2-Clause or that a Python dependency is shipped. Exact built/delivered container pin, same module in unminified build. Original author archive describes encouragement of editor reuse. No source reconstruction, historical archive verification or independent legal clearance. See docs/ACE_INDENT_FINDER_RESEARCH.md."
-    },
-    {
-      "id": "ace-php-proto-lineage-review",
-      "parent": "ace",
+      "id": "ace-indent-finder-lineage-review",
       "kind": "review",
-      "status": "partial",
-      "name": "PHP source-derived completion metadata",
       "license": null,
-      "version": null,
-      "ecosystem": null,
       "locations": [
         {
-          "file": "vendor/ace/mode-php.js",
-          "marker": "ace/mode/php_completions"
-        },
-        {
-          "file": "vendor/ace/mode-php_laravel_blade.js",
-          "marker": "ace/mode/php_completions"
+          "file": "vendor/ace/ext-whitespace.js",
+          "marker": "$detectIndentation"
         }
       ],
+      "name": "Indent Finder algorithm reference in Ace whitespace extension",
+      "note": "R5.7d.5b: Explicit Indent Finder algorithm credit in first March 2013 Ace source and current source. Author archive names Philippe Fremy, BSD and versions 1.0–1.4; 2002 Vim release mirror, imported 2010 source history and 2013 fork independently preserve two-condition BSD text (historical FREEBSD PROJECT OR CONTRIBUTORS wording unchanged). Exact historical download not retrieved. Original Python v1.0 modulo-based counts, continuation filtering and tab/space decision are related algorithmic principles; v1.4 uses typed successive-line transitions, mixed indentation counters and different decision heuristic. Ace has its own JavaScript scoring, limits and result shape; no literal code copy or exact Python version established. Preserve complete historical BSD text and author credit conservatively; review-only license:null does not claim the entire Ace extension is BSD-2-Clause or that a Python dependency is shipped. Exact built/delivered container pin, same module in unminified build. Original author archive describes encouragement of editor reuse. No source reconstruction, historical archive verification or independent legal clearance. See docs/ACE_INDENT_FINDER_RESEARCH.md.",
       "notices": [
-        "third_party/licenses/embedded/php-source-3.01-reference.txt",
-        "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt"
+        "third_party/licenses/embedded/indent-finder-bsd-reference.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
@@ -5569,17 +5548,9 @@
           "url": "https://github.com/php/web-php/blob/b24d3106d45cc39e34ae0055386a1ae387019a20/public/license/3_0.txt"
         }
       ],
-      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open. R5.7d.5c.1 corpus 2399/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 manually confirmed PHP-3.0 Enchant/Fileinfo name+description candidates (one overlaps PHP-3.01). All seven distinct Enchant/Fileinfo blobs opened and header verified. Four exact normalized accidental C-body strings and signature with boolean-to-bool change mapped to ext/dom/document.c. Template confirm_extname_compiled has placeholder header, unresolved. Recommend scoped downstream PHP v4/BSD-3-Clause election ONLY for positively established covered expressions after final evidence reconciliation; historical text remains preserved, no blanket license or package identity. No runtime edits; explicit remediation proposal for malformed entries. R5.7d.5c.1 final checkpoint: exact 9ce3ff89 artifact 15612382382 inspected, 2447/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 PHP-3.0 (one overlap), still candidate counts, not license clearance. For positively established PHP-source expressions in the pinned, manually examined PHP-licensed witnesses, the downstream disposition elects PHP License v4 (BSD-3-Clause) under historical upgrade clauses; includes the directly mapped four DOM C fragments while retained. Historical notices remain as provenance, not additional operative requirements for the elected portion. No election for merely suggested/unmatched source, independent third-party material, Manual, signatures without established origin or the whole map. Record stays review-only/partial. R5.7d.5c.3: four erroneous C descriptions physically removed in R5.7d.5c.2, and skeleton placeholder removed; historical evidence retained. Two locale entries retain keys and signatures with stray brace removed, but malformed descriptions are emptied. Exact upstream C signature census artifact 15616891517 has 2068/2564 candidate rows (including skeleton), not clearance. No extension of scoped election to candidate-only signatures."
-    },
-    {
-      "id": "ace-zend-proto-lineage-review",
-      "parent": "ace",
+      "id": "ace-php-proto-lineage-review",
       "kind": "review",
-      "status": "partial",
-      "name": "Zend source-derived completion metadata",
       "license": null,
-      "version": null,
-      "ecosystem": null,
       "locations": [
         {
           "file": "vendor/ace/mode-php.js",
@@ -5590,10 +5561,18 @@
           "marker": "ace/mode/php_completions"
         }
       ],
+      "name": "PHP source-derived completion metadata",
+      "note": "R5.7d.5c: Exact historical PHP 5.3.29 proto descriptions/signatures, including distinctive typo and class-prefix removal, support source-derived lineage, not blanket PHP Manual origin. PHP-3.01 source headers and full historical text preserved; 2026 PHP License v4 upgrade route documented but not elected for this downstream scope pending complete census/review. No PHP interpreter/package asserted. Corpus job pending; unresolved extensions and C-fragment leads remain open. R5.7d.5c.1 corpus 2399/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 manually confirmed PHP-3.0 Enchant/Fileinfo name+description candidates (one overlaps PHP-3.01). All seven distinct Enchant/Fileinfo blobs opened and header verified. Four exact normalized accidental C-body strings and signature with boolean-to-bool change mapped to ext/dom/document.c. Template confirm_extname_compiled has placeholder header, unresolved. Recommend scoped downstream PHP v4/BSD-3-Clause election ONLY for positively established covered expressions after final evidence reconciliation; historical text remains preserved, no blanket license or package identity. No runtime edits; explicit remediation proposal for malformed entries. R5.7d.5c.1 final checkpoint: exact 9ce3ff89 artifact 15612382382 inspected, 2447/2478 nonempty rows have candidates; 2149 PHP-3.01 and 27 PHP-3.0 (one overlap), still candidate counts, not license clearance. For positively established PHP-source expressions in the pinned, manually examined PHP-licensed witnesses, the downstream disposition elects PHP License v4 (BSD-3-Clause) under historical upgrade clauses; includes the directly mapped four DOM C fragments while retained. Historical notices remain as provenance, not additional operative requirements for the elected portion. No election for merely suggested/unmatched source, independent third-party material, Manual, signatures without established origin or the whole map. Record stays review-only/partial. R5.7d.5c.3: four erroneous C descriptions physically removed in R5.7d.5c.2, and skeleton placeholder removed; historical evidence retained. Two locale entries retain keys and signatures with stray brace removed, but malformed descriptions are emptied. Exact upstream C signature census artifact 15616891517 has 2068/2564 candidate rows (including skeleton), not clearance. No extension of scoped election to candidate-only signatures.",
       "notices": [
-        "third_party/licenses/embedded/zend-engine-2.00-reference.txt",
+        "third_party/licenses/embedded/php-source-3.01-reference.txt",
         "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
@@ -5641,17 +5620,9 @@
           "url": "https://github.com/php/php-src/blob/babeca356b657f2fe14a8be21d31eadadc5a971a/Zend/zend_builtin_functions.c"
         }
       ],
-      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references. R5.7d.5c.1: 50 current rows have Zend-2.0-header candidate (12 also Manual). Recommend scoped Zend v3/BSD-3-Clause election for positively established covered expressions after final evidence reconciliation, not a blanket assignment; old reference retained. Header hints alone insufficient for each row. R5.7d.5c.1 final checkpoint: choose Zend Engine License v3 (BSD-3-Clause) via section 4 of v2.00 for positively established Zend-source expressions in the pinned manually examined zend_builtin_functions.c witness. Preserve historical notice and copyright; no blanket assignment to all 50 candidate rows, entire engine, Manual or other code. Record stays review-only/partial. R5.7d.5c.3: exact artifact 15616891517 independently maps 36 signatures to Zend-2.0-header candidates. These are candidate matches, not new license-election scope."
-    },
-    {
-      "id": "ace-php-manual-lineage-review",
-      "parent": "ace",
+      "id": "ace-zend-proto-lineage-review",
       "kind": "review",
-      "status": "partial",
-      "name": "PHP Manual-derived completion descriptions",
       "license": null,
-      "version": null,
-      "ecosystem": null,
       "locations": [
         {
           "file": "vendor/ace/mode-php.js",
@@ -5662,9 +5633,18 @@
           "marker": "ace/mode/php_completions"
         }
       ],
+      "name": "Zend source-derived completion metadata",
+      "note": "R5.7d.5c: 47 name+normalized-description matches in historical Zend builtin source, including exact func_get_args signature; Zend-2.0 historical header, separate from PHP root. 2026 Zend License v3 upgrade route supported by upstream policy; election and full file scope pending. No Zend interpreter or package included by this record. Historical license and later BSD text retained as references. R5.7d.5c.1: 50 current rows have Zend-2.0-header candidate (12 also Manual). Recommend scoped Zend v3/BSD-3-Clause election for positively established covered expressions after final evidence reconciliation, not a blanket assignment; old reference retained. Header hints alone insufficient for each row. R5.7d.5c.1 final checkpoint: choose Zend Engine License v3 (BSD-3-Clause) via section 4 of v2.00 for positively established Zend-source expressions in the pinned manually examined zend_builtin_functions.c witness. Preserve historical notice and copyright; no blanket assignment to all 50 candidate rows, entire engine, Manual or other code. Record stays review-only/partial. R5.7d.5c.3: exact artifact 15616891517 independently maps 36 signatures to Zend-2.0-header candidates. These are candidate matches, not new license-election scope.",
       "notices": [
-        "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt"
+        "third_party/licenses/embedded/zend-engine-2.00-reference.txt",
+        "third_party/licenses/embedded/php-zend-2026-bsd-reference.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "cb6f82e0189c84fd1bb0e00e42f4dbf575d591f2",
@@ -5787,26 +5767,30 @@
           "url": "https://github.com/php/doc-en/blob/d7a244ba75f1e8c7a5be8ec229b02190c4c68f58/reference/strings/functions/lcfirst.xml"
         }
       ],
-      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open. R5.7d.5c.1 final checkpoint: actual artifact 15612382382 inspected, 689 rows have Manual candidate (overlap with source), 227 of 232 nonempty 2022 additions have Manual candidate. Bounded display transform contributed 48 new 2022 rows and one additional witness on an already matched original row. Maintain CC BY 3.0 on positively established Manual-derived material, including extracted/reformatted descriptions; no conversion to BSD, no blanket assignment by date/name, record remains review-only/partial. R5.7d.5c.3: exact 2022 X DevAPI namespaced methodsynopsis/refpurpose witnesses and both GD entity-based descriptions established. These additional Manual-derived descriptions are covered by existing CC BY attribution; no MySQL or GD component asserted. The non-function delete completion removed, ucfirst description rewritten independently to correct false lowercase claim. Manual signature census remains bounded and review-open."
-    },
-    {
-      "id": "ace-vim-abap-lineage-review",
-      "parent": "ace",
+      "id": "ace-php-manual-lineage-review",
       "kind": "review",
-      "status": "partial",
-      "name": "Vim ABAP syntax-derived rules in Ace",
       "license": null,
-      "version": null,
-      "ecosystem": null,
       "locations": [
         {
-          "file": "vendor/ace/mode-abap.js",
-          "marker": "ace/mode/abap_highlight_rules"
+          "file": "vendor/ace/mode-php.js",
+          "marker": "ace/mode/php_completions"
+        },
+        {
+          "file": "vendor/ace/mode-php_laravel_blade.js",
+          "marker": "ace/mode/php_completions"
         }
       ],
+      "name": "PHP Manual-derived completion descriptions",
+      "note": "R5.7d.5c: 2022 additions contain exact same-name refpurpose prose in pinned English PHP Manual; bookinfo states CC BY 3.0 or later, preserve full original DocBook legal appendix and attribution. Extracted/reformatted descriptions in Ace are distinct from source-code license. Corpus scope and possible PECL/other origins open; no package identity or blanket assignment. R5.7d.5c.1: 640 current rows have literal normalized Manual refpurpose candidate, including 179 2022 additions (11 also source candidates). 44 initially unmatched entries have Alias of wording; exact 2022 language-defs.ent and sample alias/inline function XML establish bounded display transform, comparator extended pending new CI. CC BY 3.0 remains separate, preserve existing full notice and credit. Unmatched/ambiguous rows and final license election review-open. R5.7d.5c.1 final checkpoint: actual artifact 15612382382 inspected, 689 rows have Manual candidate (overlap with source), 227 of 232 nonempty 2022 additions have Manual candidate. Bounded display transform contributed 48 new 2022 rows and one additional witness on an already matched original row. Maintain CC BY 3.0 on positively established Manual-derived material, including extracted/reformatted descriptions; no conversion to BSD, no blanket assignment by date/name, record remains review-only/partial. R5.7d.5c.3: exact 2022 X DevAPI namespaced methodsynopsis/refpurpose witnesses and both GD entity-based descriptions established. These additional Manual-derived descriptions are covered by existing CC BY attribution; no MySQL or GD component asserted. The non-function delete completion removed, ucfirst description rewritten independently to correct false lowercase claim. Manual signature census remains bounded and review-open.",
       "notices": [
-        "third_party/licenses/embedded/vim-abap-2012-license-reference.txt"
+        "third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt"
       ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
       "evidence": [
         {
           "git_blob": "fd4b48003455ac7454c29b3040a04bb8ebd81d83",
@@ -5854,17 +5838,46 @@
           "url": "https://github.com/vim-scripts/abap.vim--Piedallu-van-Wyk/blob/8d921f03df56997fa56c3fff278cbd05ee7e085b/syntax/abap.vim"
         }
       ],
-      "note": "R5.7d.5d: Ace first import dated 2012-11-24 credits Vim ABAP syntax revision 2.1, Marius Piedallu van Wyk, 2012-10-23. Contemporaneous Vim 7.3.720 (2012-11-20) exact file and Vim License / runtime README inspected; standalone vim.org script download not acquired. Historical 0.6 mirror is distinct, not asserted as exact input. Current source and published plain build carry identical static keyword/compound expressions; 255/266 mapper positions occur in historical Vim vocabulary, 45/55 compound alternatives match after bounded regex syntax normalization; compound string unchanged since first import. Retained minified carrier has same Git blob as build; dedicated CI validates npm and source closure. Preserve author credit and complete historical Vim License excerpt as conservative reference; original Ace BSD header does not prove a separate grant from Vim rightsholders. 2025 Vim documentation clarification corroborates general license with file-specific exceptions, not retroactive separate grant. Modified-port obligations and rightsholder scope remain unresolved; no election of Vim II(c)/GPL or assertion that minified-only package meets them. No Vim editor/package/PURL/OSV identity. No runtime change; recommend scoped permission or separately approved physical exclusion before public release. See docs/ACE_VIM_ABAP_RESEARCH.md."
+      "id": "ace-vim-abap-lineage-review",
+      "kind": "review",
+      "license": null,
+      "locations": [
+        {
+          "file": "vendor/ace/mode-abap.js",
+          "marker": "ace/mode/abap_highlight_rules"
+        }
+      ],
+      "name": "Vim ABAP syntax-derived rules in Ace",
+      "note": "R5.7d.5d: Ace first import dated 2012-11-24 credits Vim ABAP syntax revision 2.1, Marius Piedallu van Wyk, 2012-10-23. Contemporaneous Vim 7.3.720 (2012-11-20) exact file and Vim License / runtime README inspected; standalone vim.org script download not acquired. Historical 0.6 mirror is distinct, not asserted as exact input. Current source and published plain build carry identical static keyword/compound expressions; 255/266 mapper positions occur in historical Vim vocabulary, 45/55 compound alternatives match after bounded regex syntax normalization; compound string unchanged since first import. Retained minified carrier has same Git blob as build; dedicated CI validates npm and source closure. Preserve author credit and complete historical Vim License excerpt as conservative reference; original Ace BSD header does not prove a separate grant from Vim rightsholders. 2025 Vim documentation clarification corroborates general license with file-specific exceptions, not retroactive separate grant. Modified-port obligations and rightsholder scope remain unresolved; no election of Vim II(c)/GPL or assertion that minified-only package meets them. No Vim editor/package/PURL/OSV identity. No runtime change; recommend scoped permission or separately approved physical exclusion before public release. See docs/ACE_VIM_ABAP_RESEARCH.md.",
+      "notices": [
+        "third_party/licenses/embedded/vim-abap-2012-license-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     },
     {
-      "id": "ace-xml-specification-lineage-review",
-      "parent": "ace",
-      "kind": "review",
-      "status": "partial",
-      "name": "XML 1.0 Name productions and Ace highlighter lineage",
-      "license": null,
-      "version": null,
       "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "c8d733b4c2488050d9e8b31dbb7affc298190291",
+          "marker": "http://www.w3.org/TR/REC-xml/#NT-NameChar",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/xml_highlight_rules.js"
+        },
+        {
+          "git_blob": "fb1c1619a6e45c36b4654ddf0bc8adb963dce5ed",
+          "marker": "var tagRegex",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-xml.js"
+        },
+        {
+          "git_blob": "9b7f9c8880e70987ab9b17c52beea71115cc775b",
+          "marker": "ace/mode/xml_highlight_rules",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xml.js"
+        }
+      ],
+      "id": "ace-xml-specification-lineage-review",
+      "kind": "review",
+      "license": null,
       "locations": [
         {
           "file": "vendor/ace/mode-astro.js",
@@ -5999,35 +6012,110 @@
           "marker": "ace/mode/xml_highlight_rules"
         }
       ],
+      "name": "XML 1.0 Name productions and Ace highlighter lineage",
+      "note": "R5.7d.5e: current Ace source quotes W3C XML 1.0 Fifth Edition (2008-11-26) NameStartChar/NameChar productions and direct URL. The two production comments are not present in the published plain mode-xml build or minified vendor. The retained tagRegex is a simplified editor heuristic, not literal productions or standards-compliant validation; BMP comparison has 11396/11282 extra code points and misses U+00B7 for subsequent chars. 33 XML highlighter carriers mapped using inspected baseline residual artifact 15623986315. Dedicated exact-HEAD comparison covers all copies and published plain payloads. Conservative dated document attribution in NOTICE, W3C Document License 2015 implementation route (retroactively extended to prior publications) distinct from Software License. Original specific import revision and full offline license text remain open; no new XML library, PURL or OSV identity, no worker-xml reintroduction. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md.",
       "notices": [],
-      "evidence": [
-        {
-          "git_blob": "c8d733b4c2488050d9e8b31dbb7affc298190291",
-          "marker": "http://www.w3.org/TR/REC-xml/#NT-NameChar",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/xml_highlight_rules.js"
-        },
-        {
-          "git_blob": "fb1c1619a6e45c36b4654ddf0bc8adb963dce5ed",
-          "marker": "var tagRegex",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-xml.js"
-        },
-        {
-          "git_blob": "9b7f9c8880e70987ab9b17c52beea71115cc775b",
-          "marker": "ace/mode/xml_highlight_rules",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-xml.js"
-        }
-      ],
-      "note": "R5.7d.5e: current Ace source quotes W3C XML 1.0 Fifth Edition (2008-11-26) NameStartChar/NameChar productions and direct URL. The two production comments are not present in the published plain mode-xml build or minified vendor. The retained tagRegex is a simplified editor heuristic, not literal productions or standards-compliant validation; BMP comparison has 11396/11282 extra code points and misses U+00B7 for subsequent chars. 33 XML highlighter carriers mapped using inspected baseline residual artifact 15623986315. Dedicated exact-HEAD comparison covers all copies and published plain payloads. Conservative dated document attribution in NOTICE, W3C Document License 2015 implementation route (retroactively extended to prior publications) distinct from Software License. Original specific import revision and full offline license text remain open; no new XML library, PURL or OSV identity, no worker-xml reintroduction. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md."
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     },
     {
-      "id": "ace-html-specification-lineage-review",
-      "parent": "ace",
-      "kind": "review",
-      "status": "partial",
-      "name": "HTML element, attribute and entity metadata in Ace",
-      "license": null,
-      "version": null,
       "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "3dce105650e15424d964b6e2e14421109cfa3ac8",
+          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html.js"
+        },
+        {
+          "git_blob": "d2b4531232377b29680f6f967e63906976c5e4bd",
+          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/nunjucks.js"
+        },
+        {
+          "git_blob": "a8d47e2039851539abae4c7d68098a159a5b963b",
+          "marker": "getHTMLEntityCompletions",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html_completions.js"
+        },
+        {
+          "git_blob": "0eaf0c1cf36fbb734e415e08b0c542855c4dfccd",
+          "marker": "var attributeMap",
+          "url": "https://github.com/ajaxorg/ace/blob/e1c86f453fd82fa84f3ef49eb2719c8a779e82e9/lib/ace/mode/html.js"
+        },
+        {
+          "git_blob": "77c3a98a360578941c19c3b3b014e9f522f448e3",
+          "marker": "var attributeMap",
+          "url": "https://github.com/ajaxorg/ace/blob/4cb699c9d0de54161fab7aa37a229c18b0acf4f0/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "8bddf57a1f24e8fe4b73abd2f5dc706ba298524c",
+          "marker": "&Aacute;",
+          "url": "https://github.com/ajaxorg/ace/blob/f972ecf85b34d676c8e8136bd24dcad827296b25/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "df5d4fda1979f1989a80d6694f1c70dd9944b7f8",
+          "marker": "'Aacute;'",
+          "url": "https://github.com/ajaxorg/ace/blob/dae68f0d395cbde42d823fd6dc0d47c8e040c2b8/lib/ace/mode/html_completions.js"
+        },
+        {
+          "git_blob": "170a82e45c2bb05f2dc79ca17d9847f60ae6ee46",
+          "marker": "http://dev.w3.org/html5/spec/syntax.html#optional-tags",
+          "url": "https://github.com/ajaxorg/ace/blob/285afeb4f2969596d0ebae7f50ce8b6731a50583/lib/ace/edit_session/folding.js"
+        },
+        {
+          "git_blob": "a74ee3ded0fd1188f62356efd1d45e5e2cc04caa",
+          "marker": "menuitem",
+          "url": "https://github.com/ajaxorg/ace/blob/121835bed8f09571c1ab8364fc9cd5225c4e0849/lib/ace/mode/html.js"
+        },
+        {
+          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
+        },
+        {
+          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
+        },
+        {
+          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
+        },
+        {
+          "git_blob": "a6e150346ac7e4bc3dab236b5287d2ec3c5b8f9f",
+          "marker": "getHTMLEntityCompletions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-html.js"
+        },
+        {
+          "git_blob": "960a324849becdc9596d57e5efa3fdcea7a06d21",
+          "marker": "ace/mode/html_completions",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-html.js"
+        },
+        {
+          "git_blob": "c426bca98c0cb0ce93a2730d708bdd36ed4f34cf",
+          "marker": "ace/mode/nunjucks",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-nunjucks.js"
+        },
+        {
+          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
+        },
+        {
+          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
+        },
+        {
+          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
+          "marker": "International Organization for Standardization 1986",
+          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
+        }
+      ],
+      "id": "ace-html-specification-lineage-review",
+      "kind": "review",
+      "license": null,
       "locations": [
         {
           "file": "vendor/ace/mode-astro.js",
@@ -6134,102 +6222,14 @@
           "marker": "ace/mode/nunjucks"
         }
       ],
+      "name": "HTML element, attribute and entity metadata in Ace",
+      "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md. Follow-up: W3C validator original 2000-01-26 import b16964a9 explicitly identifies the dated HTML4.01 publication as its source; all three .ent files have identical Git blobs to pinned 2025 witnesses, verified by fetching exact historical files. This strengthens W3C publication lineage, not the unique original Ace input. Research artifact 15627480291 from implementation HEAD 592d7e90 inspected, all payload comparisons PASS; follow-up exact-HEAD CI pending.",
       "notices": [
         "third_party/licenses/embedded/html4-iso-entity-notice-reference.txt"
       ],
-      "evidence": [
-        {
-          "git_blob": "3dce105650e15424d964b6e2e14421109cfa3ac8",
-          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html.js"
-        },
-        {
-          "git_blob": "d2b4531232377b29680f6f967e63906976c5e4bd",
-          "marker": "http://www.w3.org/TR/html5/syntax.html#void-elements",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/nunjucks.js"
-        },
-        {
-          "git_blob": "a8d47e2039851539abae4c7d68098a159a5b963b",
-          "marker": "getHTMLEntityCompletions",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/html_completions.js"
-        },
-        {
-          "git_blob": "0eaf0c1cf36fbb734e415e08b0c542855c4dfccd",
-          "marker": "var attributeMap",
-          "url": "https://github.com/ajaxorg/ace/blob/e1c86f453fd82fa84f3ef49eb2719c8a779e82e9/lib/ace/mode/html.js"
-        },
-        {
-          "git_blob": "77c3a98a360578941c19c3b3b014e9f522f448e3",
-          "marker": "var attributeMap",
-          "url": "https://github.com/ajaxorg/ace/blob/4cb699c9d0de54161fab7aa37a229c18b0acf4f0/lib/ace/mode/html_completions.js"
-        },
-        {
-          "git_blob": "8bddf57a1f24e8fe4b73abd2f5dc706ba298524c",
-          "marker": "&Aacute;",
-          "url": "https://github.com/ajaxorg/ace/blob/f972ecf85b34d676c8e8136bd24dcad827296b25/lib/ace/mode/html_completions.js"
-        },
-        {
-          "git_blob": "df5d4fda1979f1989a80d6694f1c70dd9944b7f8",
-          "marker": "'Aacute;'",
-          "url": "https://github.com/ajaxorg/ace/blob/dae68f0d395cbde42d823fd6dc0d47c8e040c2b8/lib/ace/mode/html_completions.js"
-        },
-        {
-          "git_blob": "170a82e45c2bb05f2dc79ca17d9847f60ae6ee46",
-          "marker": "http://dev.w3.org/html5/spec/syntax.html#optional-tags",
-          "url": "https://github.com/ajaxorg/ace/blob/285afeb4f2969596d0ebae7f50ce8b6731a50583/lib/ace/edit_session/folding.js"
-        },
-        {
-          "git_blob": "a74ee3ded0fd1188f62356efd1d45e5e2cc04caa",
-          "marker": "menuitem",
-          "url": "https://github.com/ajaxorg/ace/blob/121835bed8f09571c1ab8364fc9cd5225c4e0849/lib/ace/mode/html.js"
-        },
-        {
-          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
-        },
-        {
-          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
-        },
-        {
-          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/724a15b0dd40841b03a7a8bc4abde8bdb16c0385/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
-        },
-        {
-          "git_blob": "a6e150346ac7e4bc3dab236b5287d2ec3c5b8f9f",
-          "marker": "getHTMLEntityCompletions",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/mode-html.js"
-        },
-        {
-          "git_blob": "960a324849becdc9596d57e5efa3fdcea7a06d21",
-          "marker": "ace/mode/html_completions",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-html.js"
-        },
-        {
-          "git_blob": "c426bca98c0cb0ce93a2730d708bdd36ed4f34cf",
-          "marker": "ace/mode/nunjucks",
-          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/mode-nunjucks.js"
-        },
-        {
-          "git_blob": "c6444860477c043b037294ac40566c753124e4d5",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLlat1.ent"
-        },
-        {
-          "git_blob": "524bfe11bc4ff64229939c4f2ed7ee003848f2d1",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLsymbol.ent"
-        },
-        {
-          "git_blob": "5ce5c6ad01f0e8c861559e619491d39b8feb677d",
-          "marker": "International Organization for Standardization 1986",
-          "url": "https://github.com/w3c/markup-validator/blob/b16964a98f53785ef9d19800f42f627aa0b1e303/htdocs/sgml-lib/REC-html401-19991224/HTMLspecial.ent"
-        }
-      ],
-      "note": "R5.7d.5e: first HTML folding void list (2011-12-01) equals W3C 2011-05-25 HTML5 WD list in order. 2014-09-20 menuitem addition; current HTML/Nunjucks 16-element sets match dated HTML 5.1 WD 2014-06-17 with meta/menuitem order swapped. Optional end list is 11 of the historical 18 names, not implementation of all normative conditions. HTML completions 2013/2014/current 112 elements, 226/232/233 pairs, all 226 initial pairs retained; current 21 global and 55 event names, 49 enum maps/115 values. 252 entity names introduced 2014, unchanged order after leading ampersand removal; exact set equality to three pinned W3C validator HTML4.01 DTD copies (96/124/32), not DTD order or prose/character-value copying. Preserve the exact ISO 1986 notice excerpt conservatively as a provenance reference, not blanket license/election or proof of DTD distribution. Exact original HTML completion/DTD acquisition route not established. W3C dated document attribution in NOTICE; no inference of current WHATWG license on old contributions. 25 completion carriers plus separate Nunjucks arrays, no new library or OSV identity. No runtime changes. Dedicated comparison pending current CI. See docs/ACE_XML_HTML_SPECIFICATION_RESEARCH.md. Follow-up: W3C validator original 2000-01-26 import b16964a9 explicitly identifies the dated HTML4.01 publication as its source; all three .ent files have identical Git blobs to pinned 2025 witnesses, verified by fetching exact historical files. This strengthens W3C publication lineage, not the unique original Ace input. Research artifact 15627480291 from implementation HEAD 592d7e90 inspected, all payload comparisons PASS; follow-up exact-HEAD CI pending."
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     },
     {
       "ecosystem": null,
@@ -6592,11 +6592,6 @@
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/alda_highlight_rules.js"
         },
         {
-          "git_blob": "ac97ae89321850b65b90af3b258529c7cc1c33a2",
-          "marker": "autogenerated from",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/assembly_x86_highlight_rules.js"
-        },
-        {
           "git_blob": "fecaa360044dfd651409f143f51782799d5e9406",
           "marker": "autogenerated from",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/autohotkey_highlight_rules.js"
@@ -6607,29 +6602,14 @@
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/batchfile_highlight_rules.js"
         },
         {
-          "git_blob": "e87e994199b42b4c6f2b7777485f1239394324f5",
-          "marker": "autogenerated from",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/clue_highlight_rules.js"
-        },
-        {
           "git_blob": "749296fee607902cffda5a95a710112df45441de",
           "marker": "AUTOGENERATED",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/dart_highlight_rules.js"
         },
         {
-          "git_blob": "c0316f1a911352c651fafaddd56cf4de75490210",
-          "marker": "autogenerated from",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/hjson_highlight_rules.js"
-        },
-        {
           "git_blob": "c6166d6f6e80daed36c2cd78e8d175a89efaaf82",
           "marker": "AUTOGENERATED",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jade_highlight_rules.js"
-        },
-        {
-          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
-          "marker": "autogenerated from",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
         },
         {
           "git_blob": "390a1c7d9adc1a416bc6eef75b8c467586f62548",
@@ -6655,11 +6635,6 @@
           "git_blob": "591a820473e379db963ba57cba55e889941cc3ed",
           "marker": "autogenerated from",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/plsql_highlight_rules.js"
-        },
-        {
-          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
-          "marker": "autogenerated from",
-          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
         },
         {
           "git_blob": "161f5ab437db15e1f5b93a66fb822927556053ac",
@@ -6736,10 +6711,6 @@
           "marker": "ace/mode/alda_highlight_rules"
         },
         {
-          "file": "vendor/ace/mode-assembly_x86.js",
-          "marker": "ace/mode/assembly_x86_highlight_rules"
-        },
-        {
           "file": "vendor/ace/mode-autohotkey.js",
           "marker": "ace/mode/autohotkey_highlight_rules"
         },
@@ -6748,16 +6719,8 @@
           "marker": "ace/mode/batchfile_highlight_rules"
         },
         {
-          "file": "vendor/ace/mode-clue.js",
-          "marker": "ace/mode/clue_highlight_rules"
-        },
-        {
           "file": "vendor/ace/mode-dart.js",
           "marker": "ace/mode/dart_highlight_rules"
-        },
-        {
-          "file": "vendor/ace/mode-hjson.js",
-          "marker": "ace/mode/hjson_highlight_rules"
         },
         {
           "file": "vendor/ace/mode-jade.js",
@@ -6766,10 +6729,6 @@
         {
           "file": "vendor/ace/mode-vue.js",
           "marker": "ace/mode/jade_highlight_rules"
-        },
-        {
-          "file": "vendor/ace/mode-jssm.js",
-          "marker": "ace/mode/jssm_highlight_rules"
         },
         {
           "file": "vendor/ace/mode-logiql.js",
@@ -6790,10 +6749,6 @@
         {
           "file": "vendor/ace/mode-plsql.js",
           "marker": "ace/mode/plsql_highlight_rules"
-        },
-        {
-          "file": "vendor/ace/mode-prisma.js",
-          "marker": "ace/mode/prisma_highlight_rules"
         },
         {
           "file": "vendor/ace/mode-scrypt.js",
@@ -6829,7 +6784,7 @@
         }
       ],
       "name": "Generated grammar local/UUID input provenance",
-      "note": "R5.7d.6b: five official TextMate grammar scopes moved to separate partial source-family attributions; 21 local/UUID/blank candidates remain review-only (19 further inputs, SoyTemplate original rights open, LogiQL descendant lineage but original source/rights open). Later Soy Apache-2.0 and LogiQL Atom MIT metadata are evidence only, not original grants. No new package identity or exclusions.",
+      "note": "R5.7d.6c.1: 16 local/UUID/blank candidates remain review-only (nine named/local, five UUID/PLSQL, SoyTemplate and LogiQL). See machine register for exact historical input candidates and rights boundaries; no package identity or exclusions.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -7079,6 +7034,331 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "0af1c093cb077b93e40808f355ad55ef26b89a95",
+          "marker": "packuswbpaddb",
+          "url": "https://github.com/Nessphoro/sublimeassembly/blob/b65bde9a7ea9456ca4181cb1b2845672214d32e6/Assembly%20x86.tmLanguage"
+        },
+        {
+          "git_blob": "67b0b804a9fe6e65f6c415141201d8cb2e0d1dd4",
+          "marker": "Copyright (c) 2013, Nessphoro",
+          "url": "https://github.com/Nessphoro/sublimeassembly/blob/b65bde9a7ea9456ca4181cb1b2845672214d32e6/README.md"
+        },
+        {
+          "git_blob": "247d1d0cc17a2101355fa71715c968dcfdae2da7",
+          "marker": "autogenerated from",
+          "url": "https://github.com/ajaxorg/ace/blob/8fe616edb13b7c47e39abda94fd670299716892b/lib/ace/mode/assembly_x86_highlight_rules.js"
+        },
+        {
+          "git_blob": "ac97ae89321850b65b90af3b258529c7cc1c33a2",
+          "marker": "packuswbpaddb",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/assembly_x86_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-assembly-x86",
+      "kind": "library",
+      "license": "BSD-3-Clause",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-assembly_x86.js",
+          "marker": "packuswbpaddb"
+        }
+      ],
+      "name": "Retained assembly_x86 grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6c.1: historical BSD-3-Clause source-family attribution; Copyright (c) 2013, Nessphoro. Complete historical notice retained. Historical tree f5cb44311ee38abf3ea8d83de938ea7305f09ba7 inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 5 exact distinct patterns across source/plain/minified. Additional specific 3999-to-4007 character instruction-expression transformation; preserve full README including original disclaimer placeholder. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "notices": [
+        "third_party/licenses/embedded/assembly-x86-bsd-readme.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "5631bf3d6e1557a636d81a6d0468157fa9be4ca4",
+          "marker": "\\\\$[A-Za-z_][0-9A-Za-z_]*!",
+          "url": "https://github.com/ClueLang/Clue-for-VSCode/blob/340e027aaffd1894a2bbdf567467424002fbeadf/syntaxes/clue.json"
+        },
+        {
+          "git_blob": "5240bfb985197cee09d1ae98c872900beb768631",
+          "marker": "Copyright (c) 2023 Felice D'Angelo",
+          "url": "https://github.com/ClueLang/Clue-for-VSCode/blob/340e027aaffd1894a2bbdf567467424002fbeadf/LICENSE"
+        },
+        {
+          "git_blob": "e87e994199b42b4c6f2b7777485f1239394324f5",
+          "marker": "autogenerated from",
+          "url": "https://github.com/ajaxorg/ace/blob/b4748041d889274acc52e10a601729917b3fb10a/src/mode/clue_highlight_rules.js"
+        },
+        {
+          "git_blob": "e87e994199b42b4c6f2b7777485f1239394324f5",
+          "marker": "regex: /\\$[A-Za-z_][0-9A-Za-z_]*!/",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/clue_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-clue-vscode",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-clue.js",
+          "marker": "regex:/\\$[A-Za-z_][0-9A-Za-z_]*!/"
+        }
+      ],
+      "name": "Retained clue grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2023 Felice D'Angelo. Complete historical notice retained. Historical tree 5853d5676ddb8a6a65214bb2cda464acc398b65f inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 13 exact distinct patterns across source/plain/minified. Bounded source and retained witnesses. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "notices": [
+        "third_party/licenses/embedded/clue-vscode-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "8cdd2889d0f7e88441fd553d718e372f0b572f09",
+          "marker": "\\b(?:true|false|null)\\b",
+          "url": "https://github.com/hjson/sublime-hjson/blob/f90d3921a8786c60f2e4772a50d552a5529ab5cc/Hjson.tmLanguage"
+        },
+        {
+          "git_blob": "61a6c3a0a4cd039d3554ef6ec1629352b67d8fe7",
+          "marker": "Copyright (c) 2014 Christian Zangl",
+          "url": "https://github.com/hjson/sublime-hjson/blob/f90d3921a8786c60f2e4772a50d552a5529ab5cc/LICENSE"
+        },
+        {
+          "git_blob": "99571483b6acd52c438f31a0c189703612296f6f",
+          "marker": "autogenerated from",
+          "url": "https://github.com/ajaxorg/ace/blob/a66f7de10c5804a775db34719863f111355959bf/lib/ace/mode/hjson_highlight_rules.js"
+        },
+        {
+          "git_blob": "c0316f1a911352c651fafaddd56cf4de75490210",
+          "marker": "regex: /\\b(?:true|false|null)\\b/",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/hjson_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-hjson",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-hjson.js",
+          "marker": "regex:/\\b(?:true|false|null)\\b/"
+        }
+      ],
+      "name": "Retained hjson grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2014 Christian Zangl. Complete historical notice retained. Historical tree a90f61334de9ba8ac664567d52d1fc972b60f151 inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 13 exact distinct patterns across source/plain/minified. Bounded source and retained witnesses. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "notices": [
+        "third_party/licenses/embedded/hjson-sublime-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "\\'[^']*\\'",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "a9422124822b6838b1917698e17e2efddb39973c",
+          "marker": "Copyright (c) 2017 John Haugeland",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/LICENSE"
+        },
+        {
+          "git_blob": "8cce12fffaa50f1e398b053669eb00a0a375c2f5",
+          "marker": "autogenerated from",
+          "url": "https://github.com/ajaxorg/ace/blob/5e68e33dcff7196c2d092808c725293b9d8f0100/lib/ace/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "regex: /\\'[^']*\\'/",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "block comment",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "block comment",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "js outcalls",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "js outcalls",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "semver",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "semver",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "jssm language tokens",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "jssm language tokens",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        },
+        {
+          "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf",
+          "marker": "transitions",
+          "url": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/jssm.tmLanguage"
+        },
+        {
+          "git_blob": "9dd3fe279176d132fdc3f6ecc1800c1c7112fb0c",
+          "marker": "transitions",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/jssm_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-jssm",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-jssm.js",
+          "marker": "regex:/\\'[^']*\\'/"
+        }
+      ],
+      "name": "Retained jssm grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6c.1: historical MIT source-family attribution; Copyright (c) 2017 John Haugeland. Complete historical notice retained. Historical tree 8955c522bb17afab87bc091abcfef42145e1b51c inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 23 exact distinct patterns across source/plain/minified. Same contribution author, ordered rule labels and comments substantiate lineage beyond short regex overlap. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "notices": [
+        "third_party/licenses/embedded/jssm-sublime-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "(@@?[\\\\w\\\\.]+)(\\\\()",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "marker": "Apache License",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/LICENSE"
+        },
+        {
+          "git_blob": "15d68b42f6a6df1031d3eb7c716cbf05e74df1a4",
+          "marker": "autogenerated from",
+          "url": "https://github.com/ajaxorg/ace/blob/9a22e71c88834fe34c0de5dfc2bfe318f7911522/lib/ace/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "regex: /(@@?[\\w\\.]+)(\\()/",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#triple_comment",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#triple_comment",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#double_comment",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#double_comment",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#model_block_definition",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#model_block_definition",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#config_block_definition",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#config_block_definition",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#enum_block_definition",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#enum_block_definition",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6",
+          "marker": "#type_definition",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/syntaxes/prisma.tmLanguage.json"
+        },
+        {
+          "git_blob": "e664d69a024e767047bbe37fbc9b3ce83c3ea296",
+          "marker": "#type_definition",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/prisma_highlight_rules.js"
+        },
+        {
+          "git_blob": "d4c2b4145f44ee8955ea4fdb4a5fc71d90ad040a",
+          "marker": "\"license\": \"Apache-2.0\"",
+          "url": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/package.json"
+        }
+      ],
+      "id": "ace-grammar-prisma-vscode",
+      "kind": "library",
+      "license": "Apache-2.0",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-prisma.js",
+          "marker": "regex:/(@@?[\\w\\.]+)(\\()/"
+        }
+      ],
+      "name": "Retained prisma grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6c.1: historical Apache-2.0 source-family attribution; official Prisma extension grammar; full historical LICENSE and manifest declaration, no separate NOTICE in inspected tree. Apache-2.0 section 4(b) modified-file notice placement remains review-open. Historical tree 8b1bbdcba3485bef93ed63ea885e5af7c36faafd inspected via GitHub API, nontruncated; no additional rights sidecars, inline rights markers or external grammar includes identified in selected file. Artifact 15722212602 at exact research HEAD 6379f8b1b55e932380d734153a6f33f1d810ba92 confirms 10 exact distinct patterns across source/plain/minified. Ordered six grammar includes support lineage; original convert.json not recovered. Partial source-family material only, not whole mode, language runtime, extension package or later Ace contributions. Exact initial input revision, full converter replay, prior contributors and overall license clearance remain review-open. No version, PURL or OSV identity.",
+      "notices": [
+        "third_party/licenses/embedded/prisma-vscode-apache-2.0.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -7149,6 +7429,12 @@
       "source": "https://github.com/colinta/ApacheConf.tmLanguage/blob/531a2cca6a0533205dce65ddf21e5c11a27bb916/LICENSE",
       "source_blob": "8da8c54ab739186d54698fed6e99231eb95db7a1"
     },
+    "third_party/licenses/embedded/assembly-x86-bsd-readme.txt": {
+      "kind": "whole-file",
+      "sha256": "05fe21fe617ee04ea23cf7f6b8ea536389f0180cba583c7ec95c94226968b4e6",
+      "source": "https://github.com/Nessphoro/sublimeassembly/blob/b65bde9a7ea9456ca4181cb1b2845672214d32e6/README.md",
+      "source_blob": "67b0b804a9fe6e65f6c415141201d8cb2e0d1dd4"
+    },
     "third_party/licenses/embedded/browser-pack-prelude-reference.txt": {
       "kind": "whole-file",
       "sha256": "435a6722c786b0a56fbe7387028f1d9d3f3a2d0fb615bb8fee118727c3f59b7b",
@@ -7166,6 +7452,12 @@
       "sha256": "6c3bfb01afb9198f783778ca94966a72bc32d1723e8fc4e464aa04eed50ba8cb",
       "source": "https://github.com/weareoutman/clockpicker/blob/d1bf8afdc29976c016215a3159c5dfee254e930b/LICENSE",
       "source_blob": "69040dfcbdfe84707250c6d0fb1587331e721469"
+    },
+    "third_party/licenses/embedded/clue-vscode-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "fa37906b210b6b2592cfa744402cc641904c0d5cb28d91e0a56746dcba0b137d",
+      "source": "https://github.com/ClueLang/Clue-for-VSCode/blob/340e027aaffd1894a2bbdf567467424002fbeadf/LICENSE",
+      "source_blob": "5240bfb985197cee09d1ae98c872900beb768631"
     },
     "third_party/licenses/embedded/codemirror-ambiance-mit-reference.txt": {
       "kind": "whole-file",
@@ -7275,6 +7567,12 @@
       "source": "https://github.com/hammerjs/hammer.js/blob/702e675f1bab25d5f6997989d43aaa5eae384f54/LICENSE.md",
       "source_blob": "e067655d694c1341ea3fb268301facb61c645d88"
     },
+    "third_party/licenses/embedded/hjson-sublime-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "2164c7b23ede004282e53a7cda37ce11de5d74dbd807199a411b34420645bd91",
+      "source": "https://github.com/hjson/sublime-hjson/blob/f90d3921a8786c60f2e4772a50d552a5529ab5cc/LICENSE",
+      "source_blob": "61a6c3a0a4cd039d3554ef6ec1629352b67d8fe7"
+    },
     "third_party/licenses/embedded/html4-iso-entity-notice-reference.txt": {
       "kind": "source-excerpt",
       "sha256": "1c4081ca6bfb1eeb8d34debfb6db33a72fb114eb2a41ddc993b4464324a664e3",
@@ -7322,6 +7620,12 @@
       "sha256": "fba0843b53ed467356fa5565acfd43ebe0d8f60c559c751a73259ac68ff74ae6",
       "source": "https://github.com/ajaxorg/ace/blob/238b88ed1773005fd2b81eccacf6cf4ef5e7334d/lib/ace/mode/json/json_parse.js",
       "source_blob": "051ec7fae95bb0c6537ccf0d79424f3fb11c0621"
+    },
+    "third_party/licenses/embedded/jssm-sublime-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "caadb5579d76ac4d78aa39cae09b93d0c4f1c1429bccc0a52069a13b69dc1859",
+      "source": "https://github.com/StoneCypher/sublime-jssm/blob/2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef/LICENSE",
+      "source_blob": "a9422124822b6838b1917698e17e2efddb39973c"
     },
     "third_party/licenses/embedded/julia-textmate-mit-reference.txt": {
       "kind": "source-excerpt",
@@ -7568,6 +7872,12 @@
       "sha256": "8e82037b93f02ede7bfebbdfbd16391764c2c5f0824e0adfc84f20696f80281d",
       "source": "https://github.com/amsul/pickadate.js/blob/a685590fcffdb32569cb6ad159061b93d75fa399/LICENSE.md",
       "source_blob": "392609196eac3b21cb080aa6552c6eef56486bf7"
+    },
+    "third_party/licenses/embedded/prisma-vscode-apache-2.0.txt": {
+      "kind": "whole-file",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "source": "https://github.com/prisma/language-tools/blob/42c679136e6002c3687bf1e6ee8eda44703c95db/LICENSE",
+      "source_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
     },
     "third_party/licenses/embedded/raf.txt": {
       "kind": "whole-file",
@@ -8441,133 +8751,133 @@
       }
     },
     {
+      "container": {
+        "git_blob": "a133bfc925cb7feeb3ba578b23021eea15d7eeb5",
+        "marker": "// autogenerated from vscode-diff-bundle@1.1.1 with command build",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/ext/diff/providers/default.js"
+      },
       "relation": "ace-vscode-diff-generated-prefix",
       "upstream": {
         "git_blob": "ffea1f36e2fad3c537145341732d95b24c5264be",
         "marker": "// autogenerated from vscode-diff-bundle@1.1.1 with command build",
         "url": "https://github.com/mkslanc/vscode-diff-bundle/blob/e73a15d96c77c9dde7fd242466b2b439845a6cf7/dist/index.js"
-      },
-      "container": {
-        "git_blob": "a133bfc925cb7feeb3ba578b23021eea15d7eeb5",
-        "marker": "// autogenerated from vscode-diff-bundle@1.1.1 with command build",
-        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/ext/diff/providers/default.js"
       }
     },
     {
+      "container": {
+        "git_blob": "b0c829fd3164ebdfb075333b7b53793ee6ac47f2",
+        "marker": "function parseLangmap(langmapString)",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/keyboard/vim.js"
+      },
       "relation": "ace-vim-parse-langmap-three-lines",
       "upstream": {
         "git_blob": "9d243cc702e198ff40046960a43b00c98606fc83",
         "marker": "function parseLangmap(langmapString, remapCtrl)",
         "url": "https://github.com/replit/codemirror-vim/blob/22f620c4665dbad2cb69cf5426846596ebee6a34/src/vim.js"
-      },
-      "container": {
-        "git_blob": "b0c829fd3164ebdfb075333b7b53793ee6ac47f2",
-        "marker": "function parseLangmap(langmapString)",
-        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/keyboard/vim.js"
       }
     },
     {
-      "relation": "ace-rstudio-bsd-truncated-header",
-      "upstream": {
-        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
-        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
-        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
       "container": {
         "git_blob": "63e1b71f933835d3550e4faa98a81a5275313174",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "f4c6df854095001939a45e5d57595584600c6855",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/r_highlight_rules.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "f1b082a4018f9cf1d997f23970644560e80914bb",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "0236e734d53495c1dd0d32398186bf28bcc0b850",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rdoc_highlight_rules.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "e9f788af458c75398cdd50a81808c7f794f07df7",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "f85220ebdfd9b7f62c99e24daf3a915eb66e75a2",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/rhtml_highlight_rules.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "768f1d4a5718ce2f52216958b6879b0a7d1a99c4",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex.js"
-      }
-    },
-    {
+      },
       "relation": "ace-rstudio-bsd-truncated-header",
       "upstream": {
         "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
         "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
         "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
-      },
+      }
+    },
+    {
       "container": {
         "git_blob": "008bb7ac925729dfc3981cbd89e85c8b6a70f825",
         "marker": "Copyright (C) 2009-11 by RStudio, Inc.",
         "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/tex_highlight_rules.js"
+      },
+      "relation": "ace-rstudio-bsd-truncated-header",
+      "upstream": {
+        "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+        "marker": "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+        "url": "https://github.com/ajaxorg/ace/blob/18ae721541307a5ff2b5f6e98419ad3a06051d4e/LICENSE"
       }
     }
   ],

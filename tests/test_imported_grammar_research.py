@@ -89,3 +89,12 @@ class ImportedGrammarResearchTests(unittest.TestCase):
         for raw in (b"nothing", module+module):
             with self.assertRaises(ValueError):
                 audit.module_bytes(raw, "ace/mode/x_highlight_rules")
+
+    def test_assembly_x86_conversion_rejects_unrelated_witness(self):
+        witness = {"origin": r"\b(?i)(aaa|aad|aam|x)\b",
+                   "current": r"\b(?:aaa|aad|aam|x)\b",
+                   "relation": "assembly-x86-inline-i-and-captures"}
+        with self.assertRaises(ValueError):
+            audit.validate_retained_witnesses([witness], [witness["origin"]],
+                                               [witness["current"]],
+                                               {"one": ([witness["current"]], [witness["current"]])})

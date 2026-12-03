@@ -273,6 +273,13 @@ def validate_retained_witnesses(witnesses, grammar, sources, carriers):
         elif relation == "one-capture-to-noncapture":
             valid = (origin.count("(") == 1 and "(?" not in origin
                      and current == origin.replace("(", "(?:", 1))
+        elif relation == "assembly-x86-inline-i-and-captures":
+            valid = (len(origin) == 3999 and len(current) == 4007
+                     and origin.startswith(r"\b(?i)(aaa|aad|aam|")
+                     and origin.count("(?i)") == 1
+                     and "packuswbpaddb" in origin
+                     and current == re.sub(r"(?<!\\)\((?!\?)", "(?:",
+                                           origin.replace("(?i)", "", 1)))
         else:
             raise ValueError("Unknown retained grammar witness relation")
         if (not valid or origin not in grammar or current not in sources
@@ -448,6 +455,22 @@ def run(source, archive, residual_path, output):
                 result["comparison"] = stats(origin, current, copies)
                 result["retained_witnesses"] = validate_retained_witnesses(
                     row.get("retained_witnesses", []), origin, current, copies)
+                if row.get("ordered_markers"):
+                    marker_bytes = [m.encode("utf-8") for m in row["ordered_markers"]]
+                    h = row["ace_history"]
+                    inputs = [cache[(pin["repository"], pin["revision"], pin["path"])],
+                              cache[(h["repository"], h["revision"], h["path"])], current_raw]
+                    for filename in row["carriers"]:
+                        inputs.extend([module_bytes(members[plain_prefix+filename], target),
+                                       module_bytes(delivered[filename], target)])
+                    for raw in inputs:
+                        position = 0
+                        for marker in marker_bytes:
+                            found = raw.find(marker, position)
+                            if found < 0:
+                                raise ValueError("Missing or reordered grammar marker: " + name)
+                            position = found + len(marker)
+                    result["ordered_markers"] = row["ordered_markers"]
                 if "minimum_common" in row:
                     comparison = result["comparison"]
                     if (comparison["exact_all_carriers"] < row["minimum_common"]

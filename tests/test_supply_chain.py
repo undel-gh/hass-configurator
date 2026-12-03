@@ -836,6 +836,11 @@ class SupplyChainTests(unittest.TestCase):
             "haskell": ("ace-grammar-textmate-haskell", "LicenseRef-TextMate-Bundle"),
             "ini": ("ace-grammar-textmate-ini", "LicenseRef-TextMate-Bundle"),
             "io": ("ace-grammar-textmate-io", "LicenseRef-TextMate-Bundle"),
+            "assembly_x86": ("ace-grammar-assembly-x86", "BSD-3-Clause"),
+            "clue": ("ace-grammar-clue-vscode", "MIT"),
+            "hjson": ("ace-grammar-hjson", "MIT"),
+            "jssm": ("ace-grammar-jssm", "MIT"),
+            "prisma": ("ace-grammar-prisma-vscode", "Apache-2.0"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -886,10 +891,26 @@ class SupplyChainTests(unittest.TestCase):
                 ("julia-textmate-mit-reference.txt", "43a7508f30e97ef1c0b4478879987ec4c634a4312205c8f92c8dd3d0283c99fe"),
                 ("nasal-tmbundle-mit.txt", "5811825d4b24dee2f3db06e4f02e74b232d0440b910ec41a71cc7b4a5a6428ff"),
                 ("smithy-vscode-apache-2.0.txt", "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"),
-                ("smithy-vscode-notice.txt", "71665c7032b8c9335ce2789f975a905c0d9d5be010d4f7f33523dc9701014bd1")):
+                ("smithy-vscode-notice.txt", "71665c7032b8c9335ce2789f975a905c0d9d5be010d4f7f33523dc9701014bd1",
+                ("assembly-x86-bsd-readme.txt", "05fe21fe617ee04ea23cf7f6b8ea536389f0180cba583c7ec95c94226968b4e6"),
+                ("clue-vscode-mit.txt", "fa37906b210b6b2592cfa744402cc641904c0d5cb28d91e0a56746dcba0b137d"),
+                ("hjson-sublime-mit.txt", "2164c7b23ede004282e53a7cda37ce11de5d74dbd807199a411b34420645bd91"),
+                ("jssm-sublime-mit.txt", "caadb5579d76ac4d78aa39cae09b93d0c4f1c1429bccc0a52069a13b69dc1859"),
+                ("prisma-vscode-apache-2.0.txt", "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4")):
             path = "third_party/licenses/embedded/" + filename
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
+
+    def test_named_grammar_encoded_path_is_exact(self):
+        url = ("https://github.com/Nessphoro/sublimeassembly/blob/"
+               "b65bde9a7ea9456ca4181cb1b2845672214d32e6/Assembly%20x86.tmLanguage")
+        self.assertEqual(immutable_raw_url(url),
+                         url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))
+        for bad in (url.replace("b65bde9a", "00000000"),
+                    url.replace("Assembly%20x86", "Other%20x86"),
+                    url.replace("%20", "%2520")):
+            with self.assertRaises(ValueError):
+                immutable_raw_url(bad)
 
     def test_slate_scoped_mit_attribution(self):
         inv, vendor = source_inventory()
