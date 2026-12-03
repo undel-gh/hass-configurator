@@ -1538,7 +1538,7 @@
           "repository": "contradictioned/mips-syntax",
           "revision": "e32fb715f523f63c52c77e81c28fd660c516d855",
           "path": "mips.tmLanguage",
-          "git_blob": "3a359d0aa8c3c825f7bf3f967f863ebfac3b6"
+          "git_blob": "3a359d0aa8c3c825f7bf7cf3f967f863ebfac3b6"
         },
         {
           "repository": "contradictioned/mips-syntax",
