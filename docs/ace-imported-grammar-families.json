@@ -1473,7 +1473,7 @@
         }
       ],
       "disposition": "ace-derived-rules-vocabulary-review-open",
-      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136/136 initial function identifiers exactly same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment.",
+      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136/136 initial function identifiers exactly same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment. R5.7d.6e.3: all twelve extra keywords occur in pinned parent Ace SQL; initial/current functions are unique and lexicographically sorted. Document prose is not in the four dictionary strings. Oracle 10g documentary lineage is strong; TechOnTheNet historical snapshot and selection rights remain open. No open document grant established; functional identifiers and mechanical order are distinct from creative selection, contract and database rights. Retain pending consolidated review; no new notice, component, runtime overlay or license assignment.",
       "ace_sql_lineage": {
         "pin": {
           "repository": "ajaxorg/ace",
@@ -1489,7 +1489,49 @@
           "builtinConstants",
           "builtinFunctions",
           "dataTypes"
-        ]
+        ],
+        "vocabulary_witness": {
+          "parent_overlap": {
+            "keywords": [
+              46,
+              43,
+              44
+            ],
+            "builtinConstants": [
+              2,
+              2,
+              2
+            ],
+            "builtinFunctions": [
+              19,
+              9,
+              9
+            ],
+            "dataTypes": [
+              18,
+              11,
+              11
+            ]
+          },
+          "parent_keyword_additions": [
+            "cross",
+            "database",
+            "foreign",
+            "inner",
+            "join",
+            "key",
+            "left",
+            "natural",
+            "outer",
+            "primary",
+            "references",
+            "right"
+          ],
+          "function_counts": [
+            136,
+            137
+          ]
+        }
       }
     },
     {

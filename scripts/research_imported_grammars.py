@@ -635,6 +635,36 @@ def plsql_dictionary(raw, name):
     return value
 
 
+def plsql_vocabulary_witness(spec, sql, early, current):
+    """Bounded Ace-only lexical evidence, not a document license or rights test."""
+    overlaps = {}
+    for name in PLSQL_DICTIONARIES:
+        parent = plsql_dictionary(sql, name).split("|")
+        before = plsql_dictionary(early, name).split("|")
+        after = plsql_dictionary(current, name).split("|")
+        overlaps[name] = [len(parent), len(set(parent) & set(before)),
+                          len(set(parent) & set(after))]
+    if overlaps != spec["parent_overlap"]:
+        raise ValueError("PL/SQL parent vocabulary overlap drift")
+    additions = spec["parent_keyword_additions"]
+    parent_keywords = set(plsql_dictionary(sql, "keywords").split("|"))
+    first_keywords = set(plsql_dictionary(early, "keywords").split("|"))
+    current_keywords = set(plsql_dictionary(current, "keywords").split("|"))
+    if (not additions or len(additions) != len(set(additions))
+            or not set(additions) <= parent_keywords & first_keywords & current_keywords):
+        raise ValueError("PL/SQL parent keyword additions drift")
+    counts = []
+    for raw in (early, current):
+        functions = plsql_dictionary(raw, "builtinFunctions").split("|")
+        if functions != sorted(set(functions)):
+            raise ValueError("PL/SQL function uniqueness or lexical order drift")
+        counts.append(len(functions))
+    if counts != spec["function_counts"]:
+        raise ValueError("PL/SQL function count drift")
+    return {"parent_overlap": overlaps, "parent_keyword_additions": len(additions),
+            "function_counts": counts, "functions_unique_and_sorted": True}
+
+
 def compare_plsql(row, sql, early, current, carrier_raw):
     """Exact common Ace SQL rule sequence and reviewed vocabulary deltas."""
     spec = row["ace_sql_lineage"]
@@ -675,10 +705,16 @@ def compare_plsql(row, sql, early, current, carrier_raw):
                               "current_positions": len(after.split("|")),
                               "initial_sha256": pattern_digest(before),
                               "current_sha256": pattern_digest(after)}
-    return {"sql_unique": len(set(base)), "initial_unique": len(set(first)),
-            "current_unique": len(set(latest)), "exact_ordered_retained": len(latest),
-            "removed_sql_rule": removed, "dictionaries": observations,
-            "witnesses": [pattern_digest(p) for p in latest]}
+    result = {"sql_unique": len(set(base)), "initial_unique": len(set(first)),
+              "current_unique": len(set(latest)), "exact_ordered_retained": len(latest),
+              "removed_sql_rule": removed, "dictionaries": observations,
+              "witnesses": [pattern_digest(p) for p in latest]}
+    if row.get("id") == "plsql" or "vocabulary_witness" in spec:
+        if "vocabulary_witness" not in spec:
+            raise ValueError("Missing PL/SQL vocabulary witness specification")
+        result["vocabulary_witness"] = plsql_vocabulary_witness(
+            spec["vocabulary_witness"], sql, early, current)
+    return result
 
 
 def descendant_json_body(raw):

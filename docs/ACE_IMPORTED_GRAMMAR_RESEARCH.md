@@ -1299,3 +1299,78 @@ retained literals (one also in initial Ace), three TypeScript exact
 mirrors, two transformed keyword/type witnesses and all carriers
 PASS. This follow-up adds documentation/register context only;
 new exact HEAD CI remains to be verified separately.
+
+### R5.7d.6e.3 — PLSQL document-vocabulary rights
+
+Exact baseline 52bb2a270ce4d7eba86318b92cbfd625307765d2:
+offline 47135054610, rehearsal 47135054728, research 47135054593
+all SUCCESS. Research artifact 15738307421 and supply-chain-source
+15739843537 identified by GitHub metadata. New exact-HEAD CI required.
+
+**Document leads, not a license grant.** Oracle 10g R2 Appendix D
+(B14261-01) and XE Table B-2 retain the distinctive ORDER,OVERLAPS
+boundary and nonlexical ordering; see original links above and
+https://pages.di.unipi.it/ghelli/didattica/bdldoc/B19306_01/appdev.102/b14261/reservewords.htm .
+11g tables differ. Initial 92/93 displayed positions and current
+93/94 split identifiers in relative order were observed; DECIMAL
+is absent from the keyword list (present as a data type).
+No open document redistribution grant established. Oracle database
+licensing is not a license for the Ace mode.
+
+TechOnTheNet alphabetical index
+https://www.techonthenet.com/oracle/functions/index_alpha.php
+is a current indexed comparison lead (136/136 under the previously
+recorded normalization); category index and copyright policy:
+https://www.techonthenet.com/oracle/functions/index.php ,
+https://www.techonthenet.com/copyright.php .
+Pre-2023 index bytes and contemporaneous terms not acquired;
+no immutable document pin or historical permission inferred.
+No documentation prose, examples or category descriptions occur
+in the four bounded dictionary strings.
+
+**New independently reproducible Ace-only witnesses.** Initial
+and current dictionaries against the already pinned parent SQL:
+
+| Field | Parent positions | Initial shared | Current shared |
+| --- | ---: | ---: | ---: |
+| keywords | 46 | 43 | 44 |
+| builtinConstants | 2 | 2 | 2 |
+| builtinFunctions | 19 | 9 | 9 |
+| dataTypes | 18 | 11 | 11 |
+
+All twelve extra keywords identified in the earlier Oracle comparison
+occur in the parent SQL and both PLSQL dictionaries. Initial 136 and
+current 137 function identifiers are individually unique and in
+ASCII lexical order. This corroborates an internal SQL vocabulary
+contribution alongside the documentary lineage, not independent
+recreation of the complete external selection. The checks use
+existing Git pins, literal extraction and existing carrier equality
+gates; no external web scraping, JS execution or document text
+added to distribution. Regression cases cover overlap, missing
+additions, duplicate, reordered and missing functions. The external
+document comparison is not itself a CI assertion.
+
+**Rights assessment, review-open.** Individual language identifiers
+have strong functional grounds for retention; mechanical alphabetical
+ordering is distinct from original selection/arrangement. EU
+C-406/10 SAS Institute, paras 66–67
+(https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62010CJ0406)
+distinguishes individual elements from their creative combination.
+Feist, 499 U.S. 340 (1991)
+(https://www.law.cornell.edu/supremecourt/text/499/340),
+CCH Canadian Ltd. v Law Society of Upper Canada, 2004 SCC 13,
+and Directive 96/9/EC / C-604/10 are relevant comparative leads;
+selection, contractual restrictions, applicable jurisdiction and
+database rights are not resolved by these lexical facts. No
+jurisdiction-wide clearance or infringement finding. The Ace
+PR #5037 contribution grant covers contributor authority, not
+unknown third-party rights.
+
+Retain ace-derived-rules-vocabulary-review-open pending consolidated
+review. No new NOTICE, embedded record, SBOM component, package
+identity, runtime change or outreach. If necessary investigate
+independent vocabulary extraction from documented Oracle metadata
+(V$RESERVED_WORDS, V$SQLFN_METADATA, STANDARD package); coverage,
+applicable terms and reproducibility must be checked before approval.
+Sorting alone would not resolve selection rights. No overlay or
+exclusion authorized. PR #36/#32 remain Draft/HOLD.

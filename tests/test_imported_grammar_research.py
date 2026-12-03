@@ -178,6 +178,34 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 audit.compare_plsql(row, sql, first, current, {"one": (current, bad)})
 
+    def test_plsql_parent_vocabulary_witness(self):
+        def raw(keywords, functions):
+            return (f'var keywords = ("{keywords}");'
+                    f'var builtinFunctions = ("{functions}");'
+                    'var builtinConstants = ("true|false");'
+                    'var dataTypes = ("int");').encode("ascii")
+        parent = raw("a|join|order", "abs|sum")
+        first = raw("a|join|order,overlaps", "abs|sum")
+        current = raw("a|join|order|overlaps", "abs|round|sum")
+        spec = {"parent_overlap": {"keywords": [3, 2, 3],
+                                   "builtinConstants": [2, 2, 2],
+                                   "builtinFunctions": [2, 2, 2],
+                                   "dataTypes": [1, 1, 1]},
+                "parent_keyword_additions": ["join"],
+                "function_counts": [2, 3]}
+        report = audit.plsql_vocabulary_witness(spec, parent, first, current)
+        self.assertEqual(report["parent_keyword_additions"], 1)
+        self.assertTrue(report["functions_unique_and_sorted"])
+        for bad in (raw("a|join|order|overlaps", "sum|round|abs"),
+                    raw("a|join|order|overlaps", "abs|abs|sum"),
+                    raw("a|join|order|overlaps", "abs|sum"),
+                    raw("a|other|order|overlaps", "abs|round|sum")):
+            with self.assertRaises(ValueError):
+                audit.plsql_vocabulary_witness(spec, parent, first, bad)
+        with self.assertRaisesRegex(ValueError, "keyword additions drift"):
+            audit.plsql_vocabulary_witness(
+                dict(spec, parent_keyword_additions=["missing"]), parent, first, current)
+
     def test_vbscript_inherited_rejects_missing_legacy_witness(self):
         row = {"vbscript_inherited": {"php_2005": "php", "asp_2005": "asp",
                                       "legacy_markers": ['match = "a"', 'match = "b"']}}
