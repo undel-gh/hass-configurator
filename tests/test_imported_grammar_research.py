@@ -18,6 +18,23 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             with self.assertRaises((ValueError, UnicodeError)):
                 audit.plist_patterns(bad)
 
+    def test_json_grammar_patterns_and_fail_closed(self):
+        raw = (b'{"scopeName":"source.example","patterns":[{"match":"a"},'
+               b'{"begin":"b","end":"b"}],"repository":{"nested":'
+               b'{"patterns":[{"while":"c"}]}}}')
+        self.assertEqual(audit.grammar_patterns(raw, "example.json"),
+                         ["a", "b", "b", "c"])
+        self.assertEqual(audit.grammar_patterns(raw, "example.JSON-tmLanguage"),
+                         ["a", "b", "b", "c"])
+        for bad in (b'{"scopeName":"source.x","patterns":[{"match":"a","match":"b"}]}',
+                    b'{"scopeName":"source.x","patterns":[{"match":3}]}',
+                    b'{"scopeName":"source.x","patterns":[],"repository":[]}',
+                    b'{"scopeName":"source.x","patterns":[{"match":NaN}]}',
+                    b'{"scopeName":"source.x","patterns":{}}',
+                    b'{"scopeName":"source.x","patterns":[' + b'['*65 + b'0' + b']'*65 + b']}'):
+            with self.assertRaises((ValueError, UnicodeError)):
+                audit.json_grammar_patterns(bad)
+
     def test_lexical_literals_only_and_bounded_normalization(self):
         raw = br'''{regex: 'a\\b'}, {regex: /a\/b/i}, {regex: "\\x"}, {regex: run()},
                    {regex: "one" + "two"}, {regex: "\u0041"}, {regex: "\123"}'''

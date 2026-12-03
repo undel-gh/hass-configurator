@@ -588,3 +588,122 @@ artifacts. Expected 79 embedded records, 95 notices, 74
 SBOM components, 472 retained Ace / 492 vendor. All prior
 research limitations, real HAOS and cumulative independent
 review gates remain. PR #36/#32 Draft/HOLD.
+
+### R5.7d.6c — Named/local input research checkpoint
+
+Baseline 4bb6097929dbbcc79e5a4cae89eb860e88d40784:
+all three pull_request workflows SUCCESS (47104024720,
+47104024806, 47104024822). Draft/HOLD. This is a research-only
+increment, not new license attribution. All 14 local rows have
+historical Ace commit/blob/path pins; 12 have historical input
+candidates (including direct input recovered from an unmerged
+PR commit and uncertain candidates). Pig has only a weak alternate
+and Batchfile has no recovered external source. The existing
+source_grammar_recovered counter counts non-null comparison inputs,
+not proven original imports. No new license record or runtime,
+profile, notice, inventory, manifest, or dependency change.
+
+| ID | Ace historical source | Historical source candidate | License observation |
+| --- | --- | --- | --- |
+| Alda | 185daa17 / PR #4216 | abhi18av/Alda-VsCode fb07b31d | no express historical grant in checked tree/README/manifest |
+| Assembly x86 | 8fe616ed / PR #1445 | Nessphoro/sublimeassembly b65bde9a | historical BSD-3-Clause candidate in README |
+| AutoHotkey | 743aad3a / PR #1355 | ahkscript/SublimeAutoHotkey 34f34d2a | weak historical candidate; GeSHi lead separate |
+| Batchfile | 73ad918a / PR #1355 | unavailable Sublime Text 2 input | original license unresolved |
+| Clue | b4748041 / PR #5823 | ClueLang/Clue-for-VSCode 340e027a | MIT, Felice D'Angelo 2023 |
+| Hjson | a66f7de1 / PR #3077 | hjson/sublime-hjson f90d3921 | MIT, Christian Zangl 2014 |
+| JSSM | 5e68e33d / PR #3389 | StoneCypher/sublime-jssm 2be02a59 | MIT, John Haugeland 2017 |
+| MEL | c2f1838d / PR #1719 | justinfx/MayaSublime 071f0165 | original grant unresolved; CLA evidence for Ace contribution |
+| MIPS | 7f91b039 / PR #4386 | contradictioned/mips-syntax 65d6dbc8 | original grant unresolved |
+| Pig | 4ec64bee / PR #3244 | chrislongo/Pig unavailable | Ace contributor BSD confirmation only |
+| Prisma | 9a22e71c / PR #4189 | prisma/language-tools 42c67913 | Apache-2.0 candidate |
+| sCrypt | f87ac030 / PR #4563 | initial PR 695ed8e1 tool/tmthemes/tmscrypt.tmLanguage | contribution grant and author statement; nested lineage review |
+| SPARQL | 5c19272a / PR #3283 | abcoates/sublime-text-turtle-sparql 075bde4f | Apache-2.0 boilerplate, holder scope unresolved |
+| Turtle | 5c19272a / PR #3283 | same paired source | same open grant scope |
+
+Primary evidence links: https://github.com/ajaxorg/ace/pull/4216,
+https://github.com/ajaxorg/ace/pull/5823,
+https://github.com/ajaxorg/ace/pull/4386,
+https://github.com/ajaxorg/ace/pull/3244 explicitly identify
+external sources. Original Pig URL returned 404 for historical
+commits. goblindegook/sublime-text-pig-latin 655bd8b1 is an
+alternate with only six short generic overlaps (longest five
+characters), not assigned as the original input. Contributor
+publicly confirmed BSD terms for the Ace PR, which does not
+establish rights over chrislongo's material.
+
+Historical Hjson file f90d3921 recovered before removal in
+9979923a (2016-08-22). JSSM upstream commit author timestamp
+2017-08-20 01:05:35Z precedes Ace timestamp 02:47:45Z;
+same contributor, matching filename, 23 exact lexical matches.
+Clue historical tree 5853d5676ddb8a6a65214bb2cda464acc398b65f
+contains full MIT LICENSE. Assembly x86 alternative ljgago
+grammar differs in organization by processor generation;
+Nessphoro source contains the distinctive long ordered
+instruction expression, with inline (?i) and capturing groups
+converted by Ace. Historical README contains the complete
+BSD-3-Clause-style notice with literal <COPYRIGHT HOLDER>
+placeholder in disclaimer; preserve the actual text if integrated.
+MEL exact UUID and two exact expression witnesses (13,865 and
+5,703 characters), found in MayaSublime tree
+2181ed94d4b06f31ce10f1a3e54f5542f99199ff. Original grant
+not located. https://github.com/ajaxorg/ace/pull/1719
+maintainer requested CLA; contributor explicitly reported
+signed and sent; no original third-party grant inferred.
+AutoHotkey candidate matches a 31-character operator pattern,
+but includes separate AutoIt keyword source questions from
+https://github.com/ajaxorg/ace/issues/886 (modified GeSHi
+PHP file suggested; acquisition and actual payload unresolved).
+MIPS source expressly acknowledged, unusual comment spelling
+and ordered instruction patterns persist. Alda candidate has
+external source.clojure include; exact scope of retained
+external grammar still open. SPARQL/Turtle candidate contains
+both files and matching QName rule and ordered vocabulary
+scopes; LICENSE is Apache-2.0 boilerplate naming Typesafe,
+Inc. rather than evidence of all underlying authorship.
+Prisma historic extension predates Ace import; convert.json
+not recovered; full Apache-2.0 text pinned.
+sCrypt initial PR source file 0358a0504180f85263ec0ca2171c7597d956cf9d
+at 695ed8e130c786699326c7d2533505f75a8e41fe is the exact
+named path. Later PR commit bf948b9b removes a file (commit
+subject); initial grammar and initial Ace highlighter pinned
+separately from squash. PR author reports their tmlanguage
+and provides standard contribution grant. Do not equate
+contribution permission with third-party rights.
+
+Preliminary literal field comparisons across candidate,
+current Ace source and delivered module (not plain npm
+artifact or independent CI; lexical scan, no expression
+execution; exact distinct sets):
+
+| ID | Candidate unique | Exact shared across three |
+| --- | ---: | ---: |
+| Alda | 19 | 10 |
+| Assembly x86 | 19 | 5 |
+| AutoHotkey | 15 | 4 |
+| Clue | 29 | 13 |
+| Hjson | 20 | 13 |
+| JSSM | 30 | 23 |
+| MEL | 20 | 16 |
+| MIPS | 13 | 3 |
+| Prisma | 26 | 10 |
+| sCrypt | 76 | 1 |
+| SPARQL | 19 | 8 |
+| Turtle | 15 | 8 |
+
+These counts are preliminary because XML/JSON scanning and JS
+literal handling differ from the repository comparator. sCrypt
+has extensive subsequent rewriting; a 104-character ordered
+class pattern matches after grouping normalization, not exact
+equality. Normalization is a lead, not semantics or legal
+clearance. Assembly x86 preliminary normalized candidate
+includes a 3,999-character expression. No minimum_common
+threshold added before exact CI. New full JSON parser is
+inert, bounded and rejects duplicate keys, nonliteral
+patterns and non-JSON constants; no general executable
+grammar format. Existing strict pin checks, XML behavior and
+census unchanged. Exact-HEAD native workflow must inspect
+all candidate source blobs, early/current source, plain npm
+and delivered modules. Full tree/exception, nested source
+review, license notices and eventual scoped integration
+remain open. No complete local suite: container DNS to
+GitHub unavailable. PR #36/#32 Draft/HOLD.

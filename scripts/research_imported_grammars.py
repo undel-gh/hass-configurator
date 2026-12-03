@@ -87,6 +87,59 @@ def plist_patterns(raw):
     return result
 
 
+def json_grammar_patterns(raw):
+    """Inert full JSON grammar: reject ambiguous or executable input."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Oversized or empty JSON grammar")
+
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate JSON grammar key")
+            result[key] = value
+        return result
+
+    def reject_constant(value):
+        raise ValueError("Non-JSON grammar constant")
+
+    body = json.loads(raw.decode("utf-8-sig"), object_pairs_hook=unique,
+                      parse_constant=reject_constant)
+    if (not isinstance(body, dict)
+            or not isinstance(body.get("patterns"), list)
+            or not isinstance(body.get("scopeName"), str)):
+        raise ValueError("Unexpected JSON grammar shape")
+    patterns = []
+
+    def walk(node, depth=0):
+        if depth > 64:
+            raise ValueError("JSON grammar nesting bound")
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key in {"match", "begin", "end", "while"}:
+                    if not isinstance(value, str):
+                        raise ValueError("Nonliteral JSON grammar pattern")
+                    patterns.append(value)
+                elif isinstance(value, (dict, list)):
+                    walk(value, depth + 1)
+        elif isinstance(node, list):
+            for child in node:
+                walk(child, depth + 1)
+
+    walk(body["patterns"])
+    if "repository" in body:
+        if not isinstance(body["repository"], dict):
+            raise ValueError("Unexpected JSON grammar repository")
+        walk(body["repository"])
+    return patterns
+
+
+def grammar_patterns(raw, path):
+    if path.endswith(".json") or path.endswith(".JSON-tmLanguage"):
+        return json_grammar_patterns(raw)
+    return plist_patterns(raw)
+
+
 def unquote_js(body):
     """Decode static JS string escapes only; never evaluate JS."""
     substitutions = {"n": "\n", "r": "\r", "t": "\t", "b": "\b",
@@ -380,7 +433,7 @@ def run(source, archive, residual_path, output):
                         "byte_exact_current": raw == current_raw, "unsupported_escapes": es}
             if row["grammar"]:
                 pin = row["grammar"]
-                origin = plist_patterns(cache[(pin["repository"], pin["revision"], pin["path"])])
+                origin = grammar_patterns(cache[(pin["repository"], pin["revision"], pin["path"])], pin["path"])
                 result["comparison"] = stats(origin, current, copies)
                 result["retained_witnesses"] = validate_retained_witnesses(
                     row.get("retained_witnesses", []), origin, current, copies)
@@ -420,7 +473,7 @@ def run(source, archive, residual_path, output):
                            "Census is bounded to explicit generator markers in current linked highlighter source, not all imported grammars.",
                            "Source and module placement verified, not a reproducible full converter build.",
                            "Lexical JS regex-field scan may include comments/todo/inactive rules and misses dynamic/concatenated or unsupported literals; not AST/behavior.",
-                           "XML plist literal match/begin/end/while fields only; positions include repeated patterns; decoded line endings are XML-normalized.",
+                           "XML plist and full JSON literal match/begin/end/while fields only; positions include repeated patterns; decoded XML line endings are normalized. Historical candidate files are not proof of exact import identity.",
                            "Normalized candidate keys deliberately collapse some grouping/flag/boundary differences; not regex semantic equivalence.",
                            "Set equality and shared lengths/hashes are provenance observations, not copyrightability percentages or full license scope.",
                            "Recovered grammar witnesses and remaining acquisition/rights gaps are tracked per row; not a blanket license conclusion."

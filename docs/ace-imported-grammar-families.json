@@ -99,11 +99,34 @@
       "carriers": [
         "mode-alda.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "abhi18av/Alda-VsCode",
+        "revision": "fb07b31de613aaecc5c2c5c4cbf5fadb872ca164",
+        "path": "syntaxes/alda.tmLanguage.json",
+        "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "185daa178cefc01496d65d930a251ee955ce1792",
+        "path": "lib/ace/mode/alda_highlight_rules.js",
+        "git_blob": "2f371ded7dd8afabe6eb597a76e3e4de33393d41"
+      },
+      "other": [
+        {
+          "repository": "abhi18av/Alda-VsCode",
+          "revision": "fb07b31de613aaecc5c2c5c4cbf5fadb872ca164",
+          "path": "README.md",
+          "git_blob": "561f26d6707e6137d545bd9a60c5c67e5ffc9dec"
+        },
+        {
+          "repository": "abhi18av/Alda-VsCode",
+          "revision": "fb07b31de613aaecc5c2c5c4cbf5fadb872ca164",
+          "path": "package.json",
+          "git_blob": "6eacafe36c793f80b8d6aa60b3def33b41dca617"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "PR #4216 explicitly identifies this repository; historical tree has no license filename, README and manifest have no express grant. Contribution grant is limited to contributor authority. External source.clojure include and original Alda grammar lineage review-open."
     },
     {
       "id": "apache_conf",
@@ -147,11 +170,34 @@
       "carriers": [
         "mode-assembly_x86.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "Nessphoro/sublimeassembly",
+        "revision": "b65bde9a7ea9456ca4181cb1b2845672214d32e6",
+        "path": "Assembly x86.tmLanguage",
+        "git_blob": "0af1c093cb077b93e40808f355ad55ef26b89a95"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "8fe616edb13b7c47e39abda94fd670299716892b",
+        "path": "lib/ace/mode/assembly_x86_highlight_rules.js",
+        "git_blob": "247d1d0cc17a2101355fa71715c968dcfdae2da7"
+      },
+      "other": [
+        {
+          "repository": "Nessphoro/sublimeassembly",
+          "revision": "b65bde9a7ea9456ca4181cb1b2845672214d32e6",
+          "path": "README.md",
+          "git_blob": "67b0b804a9fe6e65f6c415141201d8cb2e0d1dd4"
+        },
+        {
+          "repository": "Nessphoro/sublimeassembly",
+          "revision": "b65bde9a7ea9456ca4181cb1b2845672214d32e6",
+          "path": "Assembly x86.JSON-tmLanguage",
+          "git_blob": "2277611611d45280f49bf49e7205983de80659f8"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Strong historical filename and ordered instruction-expression witness (including uncommon spellings); README BSD-3-Clause candidate, Copyright (c) 2013 Nessphoro. Exact initial input revision, full tree/exception review and all-carrier CI pending. No new grant assigned."
     },
     {
       "id": "autohotkey",
@@ -162,11 +208,28 @@
       "carriers": [
         "mode-autohotkey.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "ahkscript/SublimeAutoHotkey",
+        "revision": "34f34d2a2da14bbd191f1fb77fd6ba06c25e6806",
+        "path": "AutoHotkey.tmLanguage",
+        "git_blob": "958f16cd702dbc8b3ab3b44fc4e730890f1c9030"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "743aad3ad48f69f75596cc32eee819e67ad61303",
+        "path": "lib/ace/mode/autohotkey_highlight_rules.js",
+        "git_blob": "45193996a90ec0ddd3bb865084d6236034db1a62"
+      },
+      "other": [
+        {
+          "repository": "ahkscript/SublimeAutoHotkey",
+          "revision": "34f34d2a2da14bbd191f1fb77fd6ba06c25e6806",
+          "path": "README.md",
+          "git_blob": "af53e1ff2988baedf566eb4abafc6fea600d7b0c"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Pre-import candidate only: matching operator and label expressions, not exact source identity. Historical checked tree has no separate license filename. Ace issue #886 separately suggests modified GeSHi PHP word list for AutoIt; acquisition and license scope unresolved, do not infer entire highlighter from this candidate."
     },
     {
       "id": "batchfile",
@@ -178,10 +241,15 @@
         "mode-batchfile.js"
       ],
       "grammar": null,
-      "ace_history": null,
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "73ad918a6bf3c0c32d88623151da8387f7eb5620",
+        "path": "lib/ace/mode/batch_file_highlight_rules.js",
+        "git_blob": "488edbb93588bd836fde3c94afe212d915b1dc8e"
+      },
       "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "disposition": "historical-input-unrecovered-review-open",
+      "rights": "PR #1355 first import 73ad918a, later rename 35563c5e preserves blob. Marker names bundled Sublime Text 2 Batch File grammar. Current sublimehq/Packages default-branch history did not yield pre-import snapshot. Exact original input/grant unresolved."
     },
     {
       "id": "clue",
@@ -192,11 +260,34 @@
       "carriers": [
         "mode-clue.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "ClueLang/Clue-for-VSCode",
+        "revision": "340e027aaffd1894a2bbdf567467424002fbeadf",
+        "path": "syntaxes/clue.json",
+        "git_blob": "5631bf3d6e1557a636d81a6d0468157fa9be4ca4"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "b4748041d889274acc52e10a601729917b3fb10a",
+        "path": "src/mode/clue_highlight_rules.js",
+        "git_blob": "e87e994199b42b4c6f2b7777485f1239394324f5"
+      },
+      "other": [
+        {
+          "repository": "ClueLang/Clue-for-VSCode",
+          "revision": "340e027aaffd1894a2bbdf567467424002fbeadf",
+          "path": "LICENSE",
+          "git_blob": "5240bfb985197cee09d1ae98c872900beb768631"
+        },
+        {
+          "repository": "ClueLang/Clue-for-VSCode",
+          "revision": "340e027aaffd1894a2bbdf567467424002fbeadf",
+          "path": "README.md",
+          "git_blob": "3adfbf527070ee0ed408e75f854405f16a0481b2"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "PR #5823 explicitly identifies grammar URL; historical MIT license Copyright (c) 2023 Felice D'Angelo. Exact macro and escape expressions retained. Full tree/exception and exact-HEAD all-carrier gate pending, then scoped attribution; no extension/compiler identity."
     },
     {
       "id": "dart",
@@ -400,11 +491,28 @@
       "carriers": [
         "mode-hjson.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "hjson/sublime-hjson",
+        "revision": "f90d3921a8786c60f2e4772a50d552a5529ab5cc",
+        "path": "Hjson.tmLanguage",
+        "git_blob": "8cdd2889d0f7e88441fd553d718e372f0b572f09"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "a66f7de10c5804a775db34719863f111355959bf",
+        "path": "lib/ace/mode/hjson_highlight_rules.js",
+        "git_blob": "99571483b6acd52c438f31a0c189703612296f6f"
+      },
+      "other": [
+        {
+          "repository": "hjson/sublime-hjson",
+          "revision": "f90d3921a8786c60f2e4772a50d552a5529ab5cc",
+          "path": "LICENSE",
+          "git_blob": "61a6c3a0a4cd039d3554ef6ec1629352b67d8fe7"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Historical grammar prior to 2016 switch to Sublime syntax; MIT Copyright (c) 2014 Christian Zangl, same name as Ace import author. Exact filename and retained lexical relation; original revision/other source inputs and all-carrier/exception gate pending."
     },
     {
       "id": "ini",
@@ -537,11 +645,40 @@
       "carriers": [
         "mode-jssm.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "StoneCypher/sublime-jssm",
+        "revision": "2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef",
+        "path": "jssm.tmLanguage",
+        "git_blob": "90962f5f18efc1265470f98f92189a7b0b002fbf"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "5e68e33dcff7196c2d092808c725293b9d8f0100",
+        "path": "lib/ace/mode/jssm_highlight_rules.js",
+        "git_blob": "8cce12fffaa50f1e398b053669eb00a0a375c2f5"
+      },
+      "other": [
+        {
+          "repository": "StoneCypher/sublime-jssm",
+          "revision": "2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef",
+          "path": "LICENSE",
+          "git_blob": "a9422124822b6838b1917698e17e2efddb39973c"
+        },
+        {
+          "repository": "StoneCypher/sublime-jssm",
+          "revision": "2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef",
+          "path": "README.md",
+          "git_blob": "125c6fcf7359dca503097c418cc99da86510351d"
+        },
+        {
+          "repository": "StoneCypher/sublime-jssm",
+          "revision": "2be02a59d284229bbbfb3dc6c2bdcec9b2c263ef",
+          "path": "jssm.YAML-tmLanguage",
+          "git_blob": "091db71d715e4f221913fa1047c2a27812997602"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Same author John Haugeland/StoneCypher, repository commit about 1h42m before Ace import, MIT Copyright (c) 2017 John Haugeland. Numerous short literal matches and matching file name; examine ordered rule structure, tree/exception and CI before scoped attribution."
     },
     {
       "id": "julia",
@@ -645,11 +782,28 @@
       "carriers": [
         "mode-mel.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "justinfx/MayaSublime",
+        "revision": "071f0165ed380ebf26cf3c99b96fd86e40793411",
+        "path": "MEL.tmLanguage",
+        "git_blob": "b3a219c3db30f358a9c7b844884988937b7fd233"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "c2f1838dca876ad1c2fc4453a12ee78d0a34f435",
+        "path": "lib/ace/mode/mel_highlight_rules.js",
+        "git_blob": "360e6eb53ec87a08ba75205ded988c1926d1a676"
+      },
+      "other": [
+        {
+          "repository": "justinfx/MayaSublime",
+          "revision": "071f0165ed380ebf26cf3c99b96fd86e40793411",
+          "path": "README.md",
+          "git_blob": "c210c3cf11440e63b0c4a6bef4a42cb3b7c82424"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open."
     },
     {
       "id": "mips",
@@ -660,11 +814,34 @@
       "carriers": [
         "mode-mips.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "contradictioned/mips-syntax",
+        "revision": "65d6dbc8c361037708845a0611ebcb2e256f7018",
+        "path": "mips.tmLanguage",
+        "git_blob": "ecfd6bfe59bb239b782474053be3490248be61a6"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "7f91b039fe638e2da1db8c21bfc3f124778dc72a",
+        "path": "lib/ace/mode/mips_highlight_rules.js",
+        "git_blob": "dd1e64b99e4b21cb61633e24764476c256434b6f"
+      },
+      "other": [
+        {
+          "repository": "contradictioned/mips-syntax",
+          "revision": "65d6dbc8c361037708845a0611ebcb2e256f7018",
+          "path": "README.md",
+          "git_blob": "c19476de40d087edcf1e1e40ffc2a31957018ace"
+        },
+        {
+          "repository": "contradictioned/mips-syntax",
+          "revision": "65d6dbc8c361037708845a0611ebcb2e256f7018",
+          "path": "mips.JSON-tmLanguage",
+          "git_blob": "ba7188a0ad1628522760d9f63798644640ff8df0"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "PR #4386 explicitly identifies source and borrowed Ace C/C++ code. Historical tree no separate license filename, README invites merges but no express grant. Matching unusual comment spelling and ordered rules (capture changes). No new license assignment."
     },
     {
       "id": "nasal",
@@ -715,10 +892,28 @@
         "mode-pig.js"
       ],
       "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "4ec64bee03158340122be4e91964d3664ea7d888",
+        "path": "lib/ace/mode/pig_highlight_rules.js",
+        "git_blob": "57732410469580067af8b64f783d6bccf38e28e1"
+      },
+      "other": [
+        {
+          "repository": "goblindegook/sublime-text-pig-latin",
+          "revision": "655bd8b1887d040fe7a0c691c6aa10c279a758b2",
+          "path": "Pig Latin.tmLanguage",
+          "git_blob": "27d90fb2df29bec528e1a9c289d51fbf3438c789"
+        },
+        {
+          "repository": "goblindegook/sublime-text-pig-latin",
+          "revision": "655bd8b1887d040fe7a0c691c6aa10c279a758b2",
+          "path": "LICENSE",
+          "git_blob": "ec006cbc62ec3de5bf64b171764720152a8534aa"
+        }
+      ],
+      "disposition": "historical-input-unrecovered-review-open",
+      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only."
     },
     {
       "id": "plsql",
@@ -744,11 +939,40 @@
       "carriers": [
         "mode-prisma.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "prisma/language-tools",
+        "revision": "42c679136e6002c3687bf1e6ee8eda44703c95db",
+        "path": "syntaxes/prisma.tmLanguage.json",
+        "git_blob": "48bf565c53f69892b62d8a8f822e28dc246488a6"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "9a22e71c88834fe34c0de5dfc2bfe318f7911522",
+        "path": "lib/ace/mode/prisma_highlight_rules.js",
+        "git_blob": "15d68b42f6a6df1031d3eb7c716cbf05e74df1a4"
+      },
+      "other": [
+        {
+          "repository": "prisma/language-tools",
+          "revision": "42c679136e6002c3687bf1e6ee8eda44703c95db",
+          "path": "LICENSE",
+          "git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "repository": "prisma/language-tools",
+          "revision": "42c679136e6002c3687bf1e6ee8eda44703c95db",
+          "path": "Readme.md",
+          "git_blob": "bc553c46c63bb21f79bd7d3bb94bfc70592e0b7a"
+        },
+        {
+          "repository": "prisma/language-tools",
+          "revision": "42c679136e6002c3687bf1e6ee8eda44703c95db",
+          "path": "package.json",
+          "git_blob": "d4c2b4145f44ee8955ea4fdb4a5fc71d90ad040a"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Pre-import Apache-2.0 candidate, ordered rule/lexical relationship; original local convert.json unavailable, no direct statement in PR #4189. Confirm historical ancestry, NOTICE and modified-file obligations before scope decision."
     },
     {
       "id": "prolog",
@@ -811,11 +1035,28 @@
       "carriers": [
         "mode-scrypt.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "ajaxorg/ace",
+        "revision": "695ed8e130c786699326c7d2533505f75a8e41fe",
+        "path": "tool/tmthemes/tmscrypt.tmLanguage",
+        "git_blob": "0358a0504180f85263ec0ca2171c7597d956cf9d"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "f87ac0302325cfb30d20ee48b9569e5bf0ce3cba",
+        "path": "lib/ace/mode/scrypt_highlight_rules.js",
+        "git_blob": "0b0efeda4e13f1dfbf6bce2cc603727153d1921f"
+      },
+      "other": [
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "695ed8e130c786699326c7d2533505f75a8e41fe",
+          "path": "lib/ace/mode/scrypt_highlight_rules.js",
+          "git_blob": "73c3f5cbdd0afa466880182d80ecbc82100786e2"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Exact local input path recovered from initial PR #4563 commit, removed before squash; author says my tmlanguage and submitted contribution grant. Substantial later rewriting; exact current lexical overlap weak; inspect initial versus final and author authority/nested lineage, not blanket license."
     },
     {
       "id": "smarty",
@@ -990,11 +1231,34 @@
       "carriers": [
         "mode-sparql.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "abcoates/sublime-text-turtle-sparql",
+        "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+        "path": "SPARQL/sparql.tmLanguage",
+        "git_blob": "688ecf1e25a2853b4cf9eb44c33d51ac0b421a7c"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "5c19272a7998969b7a384533a3fc765ba3915198",
+        "path": "lib/ace/mode/sparql_highlight_rules.js",
+        "git_blob": "069f5a531809e0aa9ab36db1f605d2f60705ba95"
+      },
+      "other": [
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "LICENSE",
+          "git_blob": "a02154466bed0997860b7c64dde7892573e70e7b"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "README.md",
+          "git_blob": "ee78f3c50088b9200e8631fafbe309cec0037f2f"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Strong paired source candidate, same named file and unusual ordered XML/RDF/OWL/QName rules. LICENSE Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; trace holder and inherited source, not automatic Apache assignment."
     },
     {
       "id": "turtle",
@@ -1005,11 +1269,34 @@
       "carriers": [
         "mode-turtle.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "abcoates/sublime-text-turtle-sparql",
+        "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+        "path": "Turtle/turtle.tmLanguage",
+        "git_blob": "5a6cc65e79e582e4f7d3cfe8132bbfeccdf715e1"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "5c19272a7998969b7a384533a3fc765ba3915198",
+        "path": "lib/ace/mode/turtle_highlight_rules.js",
+        "git_blob": "f28f337beeeb6b62946cfa2ec6854449671d385b"
+      },
+      "other": [
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "LICENSE",
+          "git_blob": "a02154466bed0997860b7c64dde7892573e70e7b"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "README.md",
+          "git_blob": "ee78f3c50088b9200e8631fafbe309cec0037f2f"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Paired with SPARQL in same original Ace commit; same named file and distinctive ordered token/rule structure. Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; review actual grant scope and inherited sources."
     },
     {
       "id": "typescript",
