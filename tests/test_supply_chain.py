@@ -842,6 +842,7 @@ class SupplyChainTests(unittest.TestCase):
             "jssm": ("ace-grammar-jssm", "MIT"),
             "prisma": ("ace-grammar-prisma-vscode", "Apache-2.0"),
             "dart": ("ace-grammar-dart-tmbundle", "BSD-3-Clause"),
+            "vbscript": ("ace-grammar-vbscript-textmate-asp", "LicenseRef-TextMate-Bundle"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -858,9 +859,15 @@ class SupplyChainTests(unittest.TestCase):
                 if license_id == "LicenseRef-TextMate-Bundle":
                     self.assertEqual(record["notices"],
                                      ["third_party/licenses/embedded/textmate-io-bundle-license.txt"])
-                    self.assertEqual(rows[name]["bundle"]["tree_review"],
-                                     "checked-no-exception-candidate")
-                    self.assertEqual(len(rows[name]["bundle"]["git_tree"]), 40)
+                    if name == "vbscript":
+                        self.assertEqual(rows[name]["vbscript_asp_scope"]["record_id"], cid)
+                        self.assertEqual(len(rows[name]["vbscript_asp_scope"]["groups"]), 4)
+                        self.assertIn("PHP-derived numeric expression",
+                                      rows[name]["vbscript_asp_scope"]["excluded"])
+                    else:
+                        self.assertEqual(rows[name]["bundle"]["tree_review"],
+                                         "checked-no-exception-candidate")
+                        self.assertEqual(len(rows[name]["bundle"]["git_tree"]), 40)
                     self.assertTrue(any(e["url"].endswith("/README.mdown")
                                         and e["marker"] == "Permission to copy, use, modify, sell and distribute"
                                         for e in record["evidence"]))
@@ -875,7 +882,7 @@ class SupplyChainTests(unittest.TestCase):
                  {"abc", "forth", "prolog", "rust", "smarty", "vala"}),
                 ("ace-generated-grammar-local-input-review",
                  {n for n, r in rows.items() if r["lead_kind"] == "local"
-                  and n not in scoped})):
+                  and (n not in scoped or n == "vbscript")})):
             record = records[cid]
             self.assertEqual((record["kind"], record["status"], record["license"],
                               record["version"], record["ecosystem"]),
@@ -917,6 +924,15 @@ class SupplyChainTests(unittest.TestCase):
                        "marker": "ace/mode/vbscript_highlight_rules"}, review["locations"])
         self.assertNotIn("ace-grammar-vbscript", records)
         self.assertNotIn("ace-grammar-vbscript-textmate", records)
+        asp = records["ace-grammar-vbscript-textmate-asp"]
+        self.assertEqual(asp["license"], "LicenseRef-TextMate-Bundle")
+        self.assertEqual(asp["notices"], ["third_party/licenses/embedded/textmate-io-bundle-license.txt"])
+        self.assertEqual(len(asp["locations"]), 4)
+        self.assertTrue(all(l["marker"].startswith('"support.') for l in asp["locations"]))
+        self.assertFalse(any("php.tmbundle" in e["url"] for e in asp["evidence"]))
+        self.assertTrue(any("php.tmbundle" in e["url"] for e in review["evidence"]))
+        self.assertNotIn("embedded:" + review["id"],
+                         {c["bom-ref"] for c in sbom(inv, vendor)["components"]})
 
     def test_named_grammar_encoded_path_is_exact(self):
         url = ("https://github.com/Nessphoro/sublimeassembly/blob/"

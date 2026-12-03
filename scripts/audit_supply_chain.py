@@ -213,6 +213,8 @@ THEME_REFERENCE_PATHS = {
 # Exact historical Assembly x86 grammar path; no general encoded-path allowance.
 GRAMMAR_REFERENCE_PATHS = {
     ("Nessphoro", "sublimeassembly", "b65bde9a7ea9456ca4181cb1b2845672214d32e6", "Assembly x86.tmLanguage"),
+    ("textmate", "asp.vb.net.tmbundle", "b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783", "Syntaxes/ASP VB.net.plist"),
+    ("textmate", "asp.vb.net.tmbundle", "037cb3e850b3023cbd5be90ecba121eddb865a76", "Syntaxes/ASP VB.net.plist"),
 }
 
 

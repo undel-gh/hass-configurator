@@ -6795,7 +6795,7 @@
         }
       ],
       "name": "Generated grammar local/UUID input provenance",
-      "note": "R5.7d.6d.1: 15 local/UUID/blank candidates remain review-only (nine named/local, four UUID/PLSQL, SoyTemplate and LogiQL). VBScript official ASP-specific material and inherited PHP/Sublime rights separately assessed; no blanket grant or package identity. See machine register; no exclusions.",
+      "note": "R5.7d.6e.1: 14 local/UUID/blank families without scoped attribution plus VBScript residual material. VBScript four ASP identifier groups separately attributed; this review retains PHP-derived numeric/variable expressions, Sublime REM change, other unmapped material and original contributor-authority questions. No blanket grant, package identity or exclusions.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -7438,6 +7438,190 @@
       "note": "R5.7d.6d.1: partial historical Dart grammar material only. Ace PR #1094 explicitly identifies official Google SVN input. Byte-identical 2012-10-31 separate bundle, published by Seth Ladd before Ace import, includes complete BSD-3-Clause LICENSE/README and AUTHORS (Google Inc.). Historical tree 8a83478224c17fc6d72e65e1b4baaa78e803d745 nontruncated, 10 entries; AUTHORS and LICENSE inspected, no further root/adjacent rights candidates or inline rights statement in selected grammar. Artifact 15731036488 at b76bad83 confirms 12 distinct retained patterns in current/plain/minified, 11 also first Ace. Exact bitwise and arithmetic operator witnesses. External text.html.javadoc include excluded from this attribution: first Ace import does not reference Javadoc or DocCommentHighlightRules; current uses separate Ace DocCommentHighlightRules. No whole-mode license substitution, SDK, compiler or runtime package identity. No version/PURL/OSV. Exact converter replay, earlier contributor authority and nested doc-comment lineage remain review-open.",
       "notices": [
         "third_party/licenses/embedded/dart-tmbundle-bsd-3-clause.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/574f1bfa4862bc1ba9defc6297069cf922eb4b17/README.mdown"
+        },
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/9ff5e7eddae5d8b35b77895f7518ce9614d83145/README.mdown"
+        },
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/README.mdown"
+        },
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/037cb3e850b3023cbd5be90ecba121eddb865a76/README.mdown"
+        },
+        {
+          "git_blob": "7e1a96e2c4f3a44f0501dd594453fa5c4d335eff",
+          "marker": "By Rich Barton",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/1ea1cbb5b3045314f90614709466bdbd73b3b90d/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b",
+          "marker": "Originally modified by Thomas Aylott",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/037cb3e850b3023cbd5be90ecba121eddb865a76/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "01770494a6bac2f8712628e7af6b91d348a10619",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/SublimeText/VBScript/blob/7bbefa85f32de362d85d9247d7cc942fc8744704/VBScript.tmLanguage"
+        },
+        {
+          "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/ajaxorg/ace/blob/ce2638c10b2606965e2bbf5a3302b66fa12e1c1a/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+          "marker": "support.class.asp",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245",
+          "marker": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b",
+          "marker": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391",
+          "marker": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/037cb3e850b3023cbd5be90ecba121eddb865a76/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "01770494a6bac2f8712628e7af6b91d348a10619",
+          "marker": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+          "url": "https://github.com/SublimeText/VBScript/blob/7bbefa85f32de362d85d9247d7cc942fc8744704/VBScript.tmLanguage"
+        },
+        {
+          "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f",
+          "marker": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+          "url": "https://github.com/ajaxorg/ace/blob/ce2638c10b2606965e2bbf5a3302b66fa12e1c1a/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+          "marker": "support.class.collection.asp",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245",
+          "marker": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b",
+          "marker": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391",
+          "marker": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/037cb3e850b3023cbd5be90ecba121eddb865a76/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "01770494a6bac2f8712628e7af6b91d348a10619",
+          "marker": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+          "url": "https://github.com/SublimeText/VBScript/blob/7bbefa85f32de362d85d9247d7cc942fc8744704/VBScript.tmLanguage"
+        },
+        {
+          "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f",
+          "marker": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+          "url": "https://github.com/ajaxorg/ace/blob/ce2638c10b2606965e2bbf5a3302b66fa12e1c1a/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+          "marker": "support.constant.asp",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245",
+          "marker": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "9d660b92dab2e857a61811172c7a31f8fd0dce0b",
+          "marker": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/b38897ab76f881a31c2c3e1cd4b7ad55a6a8a783/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391",
+          "marker": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+          "url": "https://github.com/textmate/asp.vb.net.tmbundle/blob/037cb3e850b3023cbd5be90ecba121eddb865a76/Syntaxes/ASP%20VB.net.plist"
+        },
+        {
+          "git_blob": "01770494a6bac2f8712628e7af6b91d348a10619",
+          "marker": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+          "url": "https://github.com/SublimeText/VBScript/blob/7bbefa85f32de362d85d9247d7cc942fc8744704/VBScript.tmLanguage"
+        },
+        {
+          "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f",
+          "marker": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+          "url": "https://github.com/ajaxorg/ace/blob/ce2638c10b2606965e2bbf5a3302b66fa12e1c1a/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+          "marker": "support.function.event.asp",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/vbscript_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-vbscript-textmate-asp",
+      "kind": "library",
+      "license": "LicenseRef-TextMate-Bundle",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-vbscript.js",
+          "marker": "\"support.class.asp\":\"Application|ObjectContext|Request|Response|Server|Session\""
+        },
+        {
+          "file": "vendor/ace/mode-vbscript.js",
+          "marker": "\"support.class.collection.asp\":\"Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables\""
+        },
+        {
+          "file": "vendor/ace/mode-vbscript.js",
+          "marker": "\"support.constant.asp\":\"TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout\""
+        },
+        {
+          "file": "vendor/ace/mode-vbscript.js",
+          "marker": "\"support.function.event.asp\":\"Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart\""
+        }
+      ],
+      "name": "Retained ASP-specific TextMate grammar identifier groups (Ace VBScript)",
+      "note": "R5.7d.6e.1: scoped ASP-specific material ONLY: four ordered object/collection/property/event identifier groups, traced from 2005 Rich Barton ASP Scripting Dictionary through official ASP and Thomas Aylott ASP vb.NET, initial and 2012 Sublime and Ace. Historical official ASP/ASP vb.NET repository grants (including exceptions) match existing shared TextMate notice. Historical tree reviews documented in register; inline PHP ancestry explicitly excluded, not treated as cleared. Event group is original six-entry group, not later official ASP Class_Initialize/Class_Terminate extension. Reuse shared notice; no new notice bytes. The entire highlighter is NOT licensed by this record. PHP-derived numeric/variable expressions, Sublime REM change, other unmapped material and contributor authority remain in residual review. No complete TextMate bundle, language runtime, version/PURL/OSV identity. Ace parent BSD remains.",
+      "notices": [
+        "third_party/licenses/embedded/textmate-io-bundle-license.txt"
       ],
       "parent": "ace",
       "status": "partial",

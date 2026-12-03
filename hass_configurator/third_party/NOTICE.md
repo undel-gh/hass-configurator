@@ -743,3 +743,20 @@ rules are traced to the January 2005 PHP and ASP sources; original
 rights and intermediate Sublime adaptation are not yet cleared.
 No new VBScript license assignment or whole-mode grant in this
 increment. See research report and machine register.
+
+R5.7d.6e.1 — ASP-specific TextMate grammar material in VBScript (partial).
+
+Credit Rich Barton (ASP Scripting Dictionary), Thomas Aylott
+(ASP vb.NET) and subsequent TextMate bundle contributors.
+Four positively mapped identifier groups only: ASP objects,
+collections, properties and the original six event names.
+The official historical ASP and ASP vb.NET repository grants and
+exceptions are reproduced verbatim in the existing shared
+third_party/licenses/embedded/textmate-io-bundle-license.txt
+(LicenseRef-TextMate-Bundle); both README grants match this notice.
+Ace adapted these groups into keywordMapper fields in mode-vbscript.js.
+No complete bundle or language runtime is asserted, and the Ace BSD
+parent remains. The later official ASP Class_Initialize/Class_Terminate
+extension is not included in this attribution.
+Separate residual review: two PHP-derived numeric/variable expressions,
+Sublime REM adaptation and other unmapped material remain open.

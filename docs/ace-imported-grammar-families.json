@@ -1818,10 +1818,22 @@
           "revision": "bb4e26afbffc3964ce02a04fc0cdc8d0c7853268",
           "path": "README.markdown",
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "574f1bfa4862bc1ba9defc6297069cf922eb4b17",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "9ff5e7eddae5d8b35b77895f7518ce9614d83145",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript. R5.7d.6d.1: 2005-01-03 PHP Scripting Dictionary and 2005-01-13 initial ASP source share exact old OpenStep numeric and dollar-variable match fields; later ASP XML has word boundaries and captured dollar, VB.NET adds optional sign/whitespace, Ace converts numeric groups to noncaptures. Both persist in vendor. 2006-09-10 official ASP vb.NET pre-clone and 2011-11-17 initial Sublime share 33 distinct literal patterns; 2012 Sublime delta adds REM alternative, no other unique pattern delta. 2011 official ASP vb.NET/ASP and 2012 PHP README grant is exact existing TextMate license excerpt; 2005 PHP checked tree has no express grant, later grant not proof of original contributor authority. Positively mapped ASP-specific groups and VB.NET-only material support a future narrowly scoped TextMate attribution; do not extend to PHP-derived patterns, intermediate REM adaptation or whole mode. This tranche is assessment only for VBScript; no record promotion or new license assignment.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript. R5.7d.6d.1: 2005-01-03 PHP Scripting Dictionary and 2005-01-13 initial ASP source share exact old OpenStep numeric and dollar-variable match fields; later ASP XML has word boundaries and captured dollar, VB.NET adds optional sign/whitespace, Ace converts numeric groups to noncaptures. Both persist in vendor. 2006-09-10 official ASP vb.NET pre-clone and 2011-11-17 initial Sublime share 33 distinct literal patterns; 2012 Sublime delta adds REM alternative, no other unique pattern delta. 2011 official ASP vb.NET/ASP and 2012 PHP README grant is exact existing TextMate license excerpt; 2005 PHP checked tree has no express grant, later grant not proof of original contributor authority. Positively mapped ASP-specific groups and VB.NET-only material support a future narrowly scoped TextMate attribution; do not extend to PHP-derived patterns, intermediate REM adaptation or whole mode. R5.7d.6e.1 integrates only four verified ASP identifier groups under the shared TextMate grant; residual PHP-derived expressions, Sublime REM adaptation and all other unmapped material remain review-open.",
       "uuid_provenance": {
         "uuid": "7F9C9343-D48E-4E7D-BFE8-F680714DCD3E",
         "uuid_ace": {
@@ -1958,6 +1970,67 @@
           "path": "README.markdown",
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
         }
+      },
+      "vbscript_asp_scope": {
+        "record_id": "ace-grammar-vbscript-textmate-asp",
+        "license": "LicenseRef-TextMate-Bundle",
+        "notice": "third_party/licenses/embedded/textmate-io-bundle-license.txt",
+        "groups": [
+          {
+            "token": "support.class.asp",
+            "value": "Application|ObjectContext|Request|Response|Server|Session",
+            "asp_2011_suffix": ""
+          },
+          {
+            "token": "support.class.collection.asp",
+            "value": "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables",
+            "asp_2011_suffix": ""
+          },
+          {
+            "token": "support.constant.asp",
+            "value": "TotalBytes|Buffer|CacheControl|Charset|ContentType|Expires|ExpiresAbsolute|IsClientConnected|PICS|Status|ScriptTimeout|CodePage|LCID|SessionID|Timeout",
+            "asp_2011_suffix": ""
+          },
+          {
+            "token": "support.function.event.asp",
+            "value": "Application_OnEnd|Application_OnStart|OnTransactionAbort|OnTransactionCommit|Session_OnEnd|Session_OnStart",
+            "asp_2011_suffix": "|Class_Initialize|Class_Terminate"
+          }
+        ],
+        "grant_pins": [
+          {
+            "repository": "textmate/asp.tmbundle",
+            "revision": "574f1bfa4862bc1ba9defc6297069cf922eb4b17",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          {
+            "repository": "textmate/asp.vb.net.tmbundle",
+            "revision": "9ff5e7eddae5d8b35b77895f7518ce9614d83145",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          {
+            "repository": "textmate/asp.tmbundle",
+            "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          {
+            "repository": "textmate/asp.vb.net.tmbundle",
+            "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          }
+        ],
+        "excluded": [
+          "PHP-derived numeric expression",
+          "PHP-derived variable expression",
+          "Sublime REM adaptation",
+          "all other unmapped grammar material",
+          "later Ace contributions",
+          "complete ASP and ASP vb.NET bundles"
+        ]
       }
     }
   ]
