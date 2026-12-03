@@ -293,3 +293,20 @@ Both supplied reviews of fd837e79b2546e1b779bed57d8ed143dcdabbc2b
 identified missing Palmer integration (P2 in reviewer 1,
 P3 in reviewer 2); treat as P2 correction. No new independent
 approval is inferred for the corrective HEAD. PR #36/#32 Draft/HOLD.
+
+### Corrective URL pin gate
+
+Initial integration HEAD 1565da29bc75cb53b1167ee6a40d7c9d7a976a96:
+research 47068316511 and rehearsal 47068316505 SUCCESS; offline
+47068316320 FAIL in source SBOM/evidence and installed browser
+wheel/sdist verification with "Unsafe encoded embedded evidence URL"
+for the initial Vibrant%20Ink.tmTheme path. The validator correctly
+rejected an encoded path absent from its exact allowlist. Correct by
+adding only the two immutable owner/repository/revision/decoded-path
+tuples already pinned above (2011 original input and current Ace
+input); existing canonical quote check and all other rejection rules
+unchanged. Regression checks exact encoded URLs and Git blobs,
+wrong revision including swapped valid revision/path, other path,
+owner/repo, aliases, encoded separators/control/dot/query, raw spaces,
+double encoding and query/fragment rejection. No runtime change or
+reduced provenance validation; new exact HEAD CI required.

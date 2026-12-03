@@ -1292,6 +1292,41 @@ class SupplyChainTests(unittest.TestCase):
                 with self.subTest(bad=bad), self.assertRaises(ValueError):
                     immutable_raw_url(bad)
 
+    def test_vibrant_ink_encoded_paths_are_exact_and_canonical(self):
+        # Independent literal pins, not generated from the validator allowlist.
+        expected = {
+            "https://github.com/ajaxorg/ace/blob/2eea795ed9d70a8126c6527621b00040d32d32f4/lib/ace/theme/textmate/Vibrant%20Ink.tmTheme":
+                "67d774a6bf8369d6810a2fcdd7543568e5a5f0f1",
+            "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/tool/tmthemes/Vibrant%20Ink.tmTheme":
+                "a1e5cf288b8fb82ef8a6d2182feef521d886aa4b",
+        }
+        embedded = json.loads(read_file(PACKAGE, EMBEDDED))
+        record = next(c for c in embedded["components"]
+                      if c["id"] == "ace-theme-vibrant-ink-original")
+        self.assertEqual({e["url"]: e["git_blob"] for e in record["evidence"]
+                          if "%" in e["url"]}, expected)
+        for url in expected:
+            self.assertEqual(immutable_raw_url(url),
+                             url.replace("github.com/", "raw.githubusercontent.com/").replace("/blob/", "/"))
+            owner, repo, _, rev, *parts = url.removeprefix("https://github.com/").split("/")
+            parent, filename = url.rsplit("/", 1)
+            other_revision = next(x.split("/blob/")[1].split("/")[0]
+                                  for x in expected if x != url)
+            bad = [
+                url.replace(rev, other_revision), url.replace(rev, "a" * 40),
+                url.replace(rev, "master"), url.replace("/ajaxorg/", "/other/"),
+                url.replace("/ace/blob/", "/other/blob/"),
+                parent + "/Other%20Theme.tmTheme", parent + "/dir/" + filename,
+                parent + "/../" + filename,
+                url.replace("Vibrant", "%56ibrant"), url + "?raw=1", url + "#x",
+            ]
+            bad.extend(url.replace("%20", alias) for alias in
+                       (" ", "%2520", "%2F", "%5C", "%00", "%0A",
+                        "%2E%2E%2F", "%3F", "%23"))
+            for candidate in bad:
+                with self.subTest(candidate=candidate), self.assertRaises(ValueError):
+                    immutable_raw_url(candidate)
+
     def test_textmate_encoded_paths_are_scoped_and_canonical(self):
         base = "https://github.com/textmate/io.tmbundle/blob/e8f7b3773544cfc14a7ede7344ed94683f7ed602/Snippets/"
         vala = "https://github.com/technosophos/Vala-TMBundle/blob/2fd9373f90bf74eef0b15f43c7240c28d55bebaa/Snippets/"

@@ -197,7 +197,7 @@ SQLSERVER_REFERENCE_PATHS = {
 }
 
 
-# R5.6a: only these five immutable external theme sources have spaced filenames.
+# R5.6a/R5.6e.4c: exact reviewed immutable theme sources with spaced filenames.
 # Do not allow arbitrary encoded paths, revisions or repositories.
 THEME_REFERENCE_PATHS = {
     ("MarioRicalde", "TextMate-Kuroir-Theme", "9898a1f309e2790a2bdfaf7fa8b3402868f5fbbd", "Kuroir Theme.tmTheme"),
@@ -205,6 +205,8 @@ THEME_REFERENCE_PATHS = {
     ("MarioRicalde", "TextMate-Kuroir-Theme", "beedeed405a6893ded94cfcd348faf5cdaef5fbf", "Kuroir Theme.tmTheme"),
     ("MarioRicalde", "TextMate-Kuroir-Theme", "142d089b8c09948cbb5bfb1e5ae23490816c471f", "Kuroir Theme.tmTheme"),
     ("crmne", "xcode-default.tmtheme", "88df84daf46d6d5e57742f5c9e82ac0a408cbd67", "Xcode default.tmTheme"),
+    ("ajaxorg", "ace", "2eea795ed9d70a8126c6527621b00040d32d32f4", "lib/ace/theme/textmate/Vibrant Ink.tmTheme"),
+    ("ajaxorg", "ace", "68d7fd1c0f5ac50cdb610bf06b86074eab3be652", "tool/tmthemes/Vibrant Ink.tmTheme"),
 }
 
 
