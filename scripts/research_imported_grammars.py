@@ -282,6 +282,21 @@ def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
             "external_includes": includes, "alternates": alt_results}
 
 
+def vbscript_legacy_variable(marker):
+    """Only the observed PHP->ASP textual spelling transformation."""
+    if not marker.startswith('match = "') or not marker.endswith('"'):
+        raise ValueError("Invalid inherited variable field")
+    body = marker[len('match = "'):-1]
+    if (not body.startswith(r"\\$") or not body.endswith(r"\\>")
+            or body.count(r"\\$") != 1 or body.count(r"\x7f") != 2
+            or body.count(r"\xff") != 2):
+        raise ValueError("Unexpected inherited variable boundary")
+    # The historical XML conversion removed the backslashes preceding x7f/xff;
+    # preserve the observed spelling, not decoded code points or regex semantics.
+    return (body[:-3].replace(r"\\$", r"(\$)", 1)
+            .replace(r"\x7f", "x7f").replace(r"\xff", "xff") + r"\b")
+
+
 def check_vbscript_inherited(row, cached, current, carrier_raw):
     """Bounded PHP/ASP/VB lineage, not a general OpenStep parser or license grant."""
     spec = row["vbscript_inherited"]
@@ -311,7 +326,8 @@ def check_vbscript_inherited(row, cached, current, carrier_raw):
             or num not in a or spec["vb_numeric"] != "-?" + num
             or spec["ace_numeric"] != re.sub(r"(?<!\\)\((?!\?)", "(?:", spec["vb_numeric"])):
         raise ValueError("PHP numeric lineage transformation differs")
-    if (spec["asp_variable"] not in a
+    if (vbscript_legacy_variable(markers[1]) != spec["asp_variable"]
+            or spec["asp_variable"] not in a
             or spec["vb_variable"] != spec["asp_variable"] + r"\s*"
             or any(spec["vb_numeric"] not in layer or spec["vb_variable"] not in layer
                    for layer in (b, c, initial_clone, later_clone))):
@@ -330,7 +346,7 @@ def check_vbscript_inherited(row, cached, current, carrier_raw):
             raise ValueError("ASP-specific marker unexpectedly in historical PHP")
     grant = cached(spec["php_grant"])
     notice = read_file(PACKAGE, "third_party/licenses/embedded/textmate-io-bundle-license.txt")
-    if notice not in grant:
+    if notice not in grant or cached(spec["php_grant_first"]) != grant:
         raise ValueError("Historical PHP grant excerpt mismatch")
     return {"preclone_unique": len(b), "initial_sublime_unique": len(initial_clone),
             "preclone_exact_to_initial_sublime": len(b & initial_clone),

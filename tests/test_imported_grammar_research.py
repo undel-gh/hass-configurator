@@ -184,3 +184,13 @@ class ImportedGrammarResearchTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "original literal witness"):
             audit.check_vbscript_inherited(
                 row, lambda pin: b'match = "a"', b"", {})
+
+    def test_vbscript_legacy_variable_observed_conversion(self):
+        old = r'match = "\\$[a-zA-Z_\x7f-\xff][a-zA-Z0-9_\x7f-\xff]*?\\>"'
+        expected = r"(\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\b"
+        self.assertEqual(audit.vbscript_legacy_variable(old), expected)
+        for bad in (old.replace(r"\\>", r"\\<"),
+                    old.replace(r"\x7f", "x7f", 1),
+                    old.replace(r"\\$", r"\\%")):
+            with self.assertRaises(ValueError):
+                audit.vbscript_legacy_variable(bad)

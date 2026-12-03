@@ -1047,9 +1047,9 @@ New precise lineage witnesses:
   comment matching. In 2012 Sublime, the only distinct pattern
   delta versus first clone is apostrophe -> apostrophe or REM;
   scopeName/bracket/folding/snippet edits are not covered by
-  this literal field observation. Current Ace independently
-  recognizes REM, so intermediate contribution rights not
-  automatically cleared. No assertion of full file equivalence.
+  this literal field observation. Current Ace recognizes REM, but independent authorship of that
+  behavior is not established; intermediate contribution rights
+  are not automatically cleared. No assertion of full file equivalence.
 
 Disposition: scoped ASP-specific TextMate attribution is a
 candidate; identify precise retained-only scope and preserve PHP
@@ -1064,3 +1064,13 @@ PHP grant excerpt. Exact HEAD CI pending, no full local suite.
 Dart one new record/notice, expected inventory 85, notices 101,
 BOM 80, 16 scoped grammar families / 21 rights-review-open.
 No vendor, profile, lock, manifest or runtime changes.
+
+Follow-up: exact historical PHP grant addition on 2011-11-18
+(bb4e26af, README.markdown) is pinned; it is byte-identical to
+the 2012 PHP README.mdown and official ASP/ASP vb.NET grants.
+The variable lineage gate now checks the specific observed
+old literal dollar/boundary/hex-escape spelling transformation
+to the later ASP XML field, not just independent pattern presence.
+Review-only inventory evidence includes primary PHP and ASP
+sources plus the historical PHP grant. No additional VB license
+record; Dart candidate wording updated to integrated scope.

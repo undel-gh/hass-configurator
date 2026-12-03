@@ -6695,6 +6695,26 @@
           "git_blob": "67eb34f5ee8942d4e06d3ca1c50c1f99b9879e7f",
           "marker": "\"license\": \"MIT\"",
           "url": "https://github.com/angie/language-logicblox/blob/8c450ea2c95e12236f08d0b3868cea1f76c24256/package.json"
+        },
+        {
+          "git_blob": "bec46ce0f27db560f18f0262be6ef6df1e78082f",
+          "marker": "PHP SCRIPTING DICTIONARY",
+          "url": "https://github.com/textmate/php.tmbundle/blob/95a6eb519f5f8670d1a34a59fa8f4036ebabbcd8/Syntaxes/PHP.plist"
+        },
+        {
+          "git_blob": "7e1a96e2c4f3a44f0501dd594453fa5c4d335eff",
+          "marker": "ASP SCRIPTING DICTIONARY",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/1ea1cbb5b3045314f90614709466bdbd73b3b90d/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245",
+          "marker": "Application|ObjectContext|Request|Response|Server|Session",
+          "url": "https://github.com/textmate/asp.tmbundle/blob/ecadf10034e288187635a1a3251ca626d8a10d76/Syntaxes/ASP.plist"
+        },
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/php.tmbundle/blob/bb4e26afbffc3964ce02a04fc0cdc8d0c7853268/README.markdown"
         }
       ],
       "id": "ace-generated-grammar-local-input-review",
