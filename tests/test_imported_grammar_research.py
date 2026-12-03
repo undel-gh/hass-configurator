@@ -98,3 +98,31 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             audit.validate_retained_witnesses([witness], [witness["origin"]],
                                                [witness["current"]],
                                                {"one": ([witness["current"]], [witness["current"]])})
+
+    def test_quoted_historical_regex_keys_opt_in(self):
+        raw = br'''{"regex":"a\\b"}, {'regex': 'c'}, {regex: /d/}'''
+        self.assertEqual(audit.lexical_patterns(raw), (["d"], 0))
+        self.assertEqual(audit.lexical_patterns(raw, quoted_keys=True),
+                         ([r"a\b", "c", "d"], 0))
+        self.assertEqual(audit.lexical_patterns(
+            b'{"regex":"a" // note\n}', quoted_keys=True, line_comments=True), (["a"], 0))
+
+    def test_plist_uuid_rejects_missing_or_ambiguous(self):
+        field = b'<key>uuid</key><string>12345678-1234-1234-1234-123456789abc</string>'
+        raw = b'<plist version="1.0"><dict>' + field + b'</dict></plist>'
+        self.assertEqual(audit.plist_uuid(raw), "12345678-1234-1234-1234-123456789abc")
+        for bad in (raw.replace(field, b""), raw.replace(field, field+field),
+                    raw.replace(b"12345678-", b"xyz-")):
+            with self.assertRaises(ValueError):
+                audit.plist_uuid(bad)
+
+    def test_plsql_dictionary_literal_only(self):
+        self.assertEqual(audit.plsql_dictionary(
+            b'var keywords = ("a|b|" + "c");', "keywords"), "a|b|c")
+        for bad in (b'var keywords = ("a" + call());',
+                    b'var keywords = ("a||b");',
+                    b'var keywords = ("a"); var keywords = ("b");'):
+            with self.assertRaises(ValueError):
+                audit.plsql_dictionary(bad, "keywords")
+        with self.assertRaises(ValueError):
+            audit.plsql_dictionary(b'var unknown = ("a");', "unknown")

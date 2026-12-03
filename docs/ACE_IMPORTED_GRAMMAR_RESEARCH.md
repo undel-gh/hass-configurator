@@ -779,3 +779,149 @@ scope, sCrypt contribution authority and six remaining named/local
 unresolved source families stay review-open. No complete local suite
 or independent review. Exact-HEAD validation and cumulative review
 remain required. PR #36/#32 Draft/HOLD.
+
+### R5.7d.6d — UUID provenance and PLSQL
+
+Research baseline eedd693845c7ac45e58a4e6c9b148fd8ad4a441c:
+three pull_request workflows SUCCESS (47115322787 / 47115322791 /
+47115322735). No new attribution, notice, inventory, runtime or
+dependency change. Five final pending rows researched; all 37 rows
+have now received initial research, not full rights clearance.
+
+| ID | First Ace commit | Primary input / lineage | Scope |
+| --- | --- | --- | --- |
+| Dart | 5f788465 (2012-11-10), PR #1094 | official dart-lang/sdk 2d8076e7 | same UUID, pre-import BSD license candidate |
+| Jade | 83e0a6b8 (2012-07-24) | miksago / ThisIsMissEm/jade-tmbundle 367ef78a | same UUID; September generated rewrite; early MPL/GPL/LGPL header and inherited rights unresolved |
+| TypeScript | 182542a7 (2012-10-02), PR #1001 | tool/typescript.tmlanguage in same commit | exact input recovered; original authority and remaining material review-open |
+| VBScript | ce2638c1 (2012-11-22), PR #1111 | SublimeText/VBScript 7bbefa85; ASP vb.NET | same UUID and earlier ASP/PHP lineage, intermediate grant unresolved |
+| PLSQL | 159aa70d (2023-01-30), PR #5037 | previous Ace SQL highlighter at 95e9664a | internal rule reuse, external vocabulary review; no recovered independent grammar |
+
+Dart: PR https://github.com/ajaxorg/ace/pull/1094 directly points
+to official Dart SVN tools/utils/textmate. The historical Git SDK
+tree 2b7cece4a0193a90ab41e0676489c8eaee619e1f (3931 recursive
+entries) has no root LICENSE; README points to LICENSE.
+2014-02-10 commit ffa9d874 moves LICENSE, AUTHORS and PATENTS
+into the dart directory, explaining the Git history boundary.
+Contemporaneous separate bundle published by Seth Ladd
+(2012-10-31 first commit a9ec2e17 and follow-up 169ae9ca,
+currently guillermooo/dart-sublime-bundle) contains byte-identical
+Dart.tmLanguage blob 2d6304a6fa101bf47bf752159a3c1e2b63010dc0,
+complete BSD-3-Clause LICENSE and same license in README.
+Historical copyright 2012 the Dart project authors, Google Inc.
+2014 SDK license corroborates scope and lists externally maintained
+libraries excluded from the project grant. 2011-10-17 source
+creation 0266184e by dcarlson; 2012-08 updates include a user
+submitted patch and Google contributor changes. External
+text.html.javadoc include in XML is not a direct import in first
+Ace highlighter; later current Ace embeds DocCommentHighlightRules.
+Keep that nested lineage separate. Candidate for scoped notice,
+not Dart SDK package/whole-mode grant.
+
+Jade: 2010-07-16 Micheil Smith first grammar (648fadc3) and
+2011 andrewschaaf witness share UUID C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B.
+Historical original miksago repository now ThisIsMissEm/jade-tmbundle.
+July tree 4a15075f and August tree 57d6d6b0 have README crediting
+miksago and later maintainer TJ Holowaychuk, no express LICENSE.
+davidrios 007204b4 has different UUID and is a negative identity
+comparison, not the primary source. First Ace July commit
+contains MPL 1.1/GPL 2.0+/LGPL 2.1+ header and names Garen J.
+Torikian and Alexander Hanhikoski. September 7 generated rewrite
+8e199d4b bears BSD header; September 9 779c00e attaches exact
+UUID. Current source retains UUID and embeds Ace Markdown,
+SCSS, Less, Coffee and JavaScript modes, corresponding to
+external include families in XML. Need separate proof of
+relicensing authority and retained original July material;
+header transition alone cannot establish source-family BSD.
+Inspect both Jade and Vue carrier copies.
+
+TypeScript: first Ace PR https://github.com/ajaxorg/ace/pull/1001
+includes tool/typescript.tmlanguage (CRLF blob 08cf29bd...), seven
+literal patterns, UUID 21e323af-f665-4161-96e7-5087d262557e,
+source.js include. Garen J. Torikian contributed both files;
+original XML contains no express grant or author; Ace BSD
+header names contributor and PR refers to an email whose
+contents are unavailable. External source acquisition unknown;
+do not infer Microsoft compiler or modern TypeScript grammar
+license from language name. No exact current regex matches
+in preliminary scan; retained constructor keyword prefix and
+storage token name persist in source/initial/current and all
+three runtime copies. Later changes expand keyword groups and
+JavaScript inheritance; no full converter replay.
+
+VBScript: 2011-11-17 SublimeText/VBScript initial import
+d7749e79 explicitly clones original TextMate ASP_vb_NET bundle.
+2012-07-29 witness 7bbefa85 (tree 2c02a8c2) contains no
+LICENSE; readme credits Thomas Aylott. Same UUID in
+official textmate/asp.vb.net.tmbundle 037cb3e8, with explicit
+comment modified from original ASP bundle. Original TextMate
+ASP.plist (ecadf100) has different UUID 291022B4-6B1D-11D9-90EB-000D93589AF6,
+credits Rich Barton and PHP Scripting Dictionary (Justin French,
+Sune Foldager, Allan Odgaard). Both official 2011 trees have
+the same README grant with exception clause (already shipped
+shared LicenseRef-TextMate-Bundle text). Specific ASP object and
+collection identifier groups, unusual BianryRead and
+vbtextcomparevbsunday spellings match original ASP / ASP vb.NET /
+Sublime / first Ace. Later Ace converts groups to keywordMapper
+and fixes some typos. Distinguish original TextMate material,
+Sublime adaptation and later Ace changes. No new notice until
+source-specific retained scope, nested PHP lineage and intermediate
+rights disposition completed. No whole-mode grant.
+
+PLSQL: first Ace PR https://github.com/ajaxorg/ace/pull/5037
+contains explicit contribution grant; generator marker has empty
+source and UUID, not evidence of an independent grammar. Parent
+95e9664a SQL highlighter has 10 literal regex rules; first PLSQL
+has identical nine in the same order, omits only backtick-string
+rule, same block comment boundaries. Current source/minified
+keep all nine. Separate four word lists: initial keyword 104
+pipe positions (one comma-joined pair), constants 2, functions
+136, types 28. 2025 7c35a89a corrects delimiter and 0ff33c16
+adds qualify and row_number. Explicit current expected
+dictionary transformations verified in research tool.
+External document leads:
+- Oracle 10g R2 PL/SQL User's Guide and Reference Appendix D,
+  Table D-1 https://docs.oracle.com/cd/B19306_01/appdev.102/b14261/reservewords.htm
+  and Oracle XE 10g R2 Table B-2
+  https://docs.oracle.com/cd/B25329_01/doc/appdev.102/b25108/xedev_reswords.htm
+  contain 93 displayed positions when ORDER,OVERLAPS is treated
+  as one; 92 occur in initial Ace list in exactly the same
+  relative order, including that distinctive comma. DECIMAL
+  absent, twelve additional identifiers inserted. Later 11g
+  and newer tables differ. This is strong document-vocabulary
+  lineage evidence, not proof which page was copied, nor a
+  license conclusion. No documentation prose copied into code
+  by this observation.
+- https://www.techonthenet.com/oracle/functions/index_alpha.php
+  current indexed alphabetical list closely matches initial 136
+  function names and order, including ROWNUM, excluding
+  additional misc section; duplicate ROUND/TRUNC display variants
+  collapse and CONCAT operator link is not a function name.
+  Current search witness, historical pre-2023 exact list not
+  independently acquired (direct page fetch unavailable).
+  Do not assign third-party code license or package identity.
+- SQL skeleton reuse is within Ace; document/word-list rights
+  and any selection/arrangement issue remain distinct. Do not
+  assign Oracle DB license to Ace highlighter.
+
+Preliminary inert historical/current/delivered distinct literal
+overlaps (before plain npm CI; includes quoted historical keys):
+Dart 40 unique origin, 11 initial overlap, 12 current/all vendor
+(11 shared also initial); Jade July 34 unique, 2 initial,
+4 shared current/vendor, one also initial, 2012 September
+UUID-generation witness and August alternate checked separately;
+TypeScript 7 unique, zero exact initial/current, retained
+fragments; VBScript 33 unique, 10 initial, 9 exact current/vendor
+and initial. PLSQL nine ordered rules common with Ace SQL.
+Counts may differ under canonical strict Python parser and
+artifact. New optional quoted-key scan for UUID rows fixes
+historical JSON-style property omission without changing previous
+tranches. UUID verification, alternate-source comparison, actual
+carrier coverage, specific Dart/VBScript witnesses and
+TypeScript retained fragments are deterministic gates. PLSQL
+rule sequence and dictionary deltas verify initial/current/plain
+and delivered minified bytes after existing immutable pins; not
+full AST or semantic equivalence, no JS/regex execution.
+All source and candidate pins use immutable commits and Git
+blobs. No external dynamic document content fetched by CI.
+Full local suite unavailable (container DNS). Exact-HEAD CI
+and artifact inspection pending; no public release signoff.

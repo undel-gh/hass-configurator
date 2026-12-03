@@ -328,11 +328,86 @@
       "carriers": [
         "mode-dart.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "dart-lang/sdk",
+        "revision": "2d8076e725d37943a2ec70d07f965134f82c1697",
+        "path": "tools/utils/textmate/Dart.tmbundle/Syntaxes/Dart.tmLanguage",
+        "git_blob": "2d6304a6fa101bf47bf752159a3c1e2b63010dc0"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "5f7884657a76db6ca98fbdd891c6ee05654b1953",
+        "path": "lib/ace/mode/dart_highlight_rules.js",
+        "git_blob": "4d618086c8d7af4e5ca007bd82bc4cad30ff92ea"
+      },
+      "other": [
+        {
+          "repository": "dart-lang/sdk",
+          "revision": "2d8076e725d37943a2ec70d07f965134f82c1697",
+          "path": "README",
+          "git_blob": "3619ce65586d3f75eff0572d3b5ed714cae34947"
+        },
+        {
+          "repository": "dart-lang/sdk",
+          "revision": "2d8076e725d37943a2ec70d07f965134f82c1697",
+          "path": "tools/utils/textmate/README",
+          "git_blob": "96be5f8c15ffd78884f60d5fc0a9a150850690eb"
+        },
+        {
+          "repository": "guillermooo/dart-sublime-bundle",
+          "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+          "path": "Dart.tmbundle/Syntaxes/Dart.tmLanguage",
+          "git_blob": "2d6304a6fa101bf47bf752159a3c1e2b63010dc0"
+        },
+        {
+          "repository": "guillermooo/dart-sublime-bundle",
+          "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+          "path": "LICENSE",
+          "git_blob": "81764fd4e9a6456569ec5f618a562b9881e95e4c"
+        },
+        {
+          "repository": "guillermooo/dart-sublime-bundle",
+          "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+          "path": "README.md",
+          "git_blob": "a10f1b004d85d0a8032bb2ba7a05a0d360d4fdea"
+        },
+        {
+          "repository": "dart-lang/sdk",
+          "revision": "ffa9d874c4bf123646467eab8844f51bb77fc7e4",
+          "path": "LICENSE",
+          "git_blob": "7af3211cf800031d2defd80d7bac4a1a83d5053f"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "PR #1094 expressly identifies official Google SVN grammar. Same UUID and byte-identical historical 2012-10-31 separate bundle published by Seth Ladd (current repository guillermooo/dart-sublime-bundle); complete contemporaneous BSD-3-Clause LICENSE Copyright 2012 the Dart project authors, Google Inc., duplicated in README. SDK historical root LICENSE absent because SVN LICENSE moved into dart directory in 2014-02-10 commit; later license confirms project grant and external library exception. External text.html.javadoc include: first Ace import has no external Javadoc dependency, current imports Ace DocCommentHighlightRules; separate embedded doc-comment lineage remains open. Scoped Dart grammar notice candidate pending exact CI and integration; no SDK or runtime identity.",
+      "uuid_provenance": {
+        "uuid": "958518BC-799F-477A-99F9-5B28EBF230F6",
+        "uuid_ace": {
+          "repository": "ajaxorg/ace",
+          "revision": "5f7884657a76db6ca98fbdd891c6ee05654b1953",
+          "path": "lib/ace/mode/dart_highlight_rules.js",
+          "git_blob": "4d618086c8d7af4e5ca007bd82bc4cad30ff92ea"
+        },
+        "alternate_grammars": [
+          {
+            "repository": "guillermooo/dart-sublime-bundle",
+            "revision": "169ae9cabf3b6a138e67609bba57b9de788dfcc4",
+            "path": "Dart.tmbundle/Syntaxes/Dart.tmLanguage",
+            "git_blob": "2d6304a6fa101bf47bf752159a3c1e2b63010dc0"
+          }
+        ],
+        "byte_identical_alternate": true,
+        "external_includes": [
+          "text.html.javadoc"
+        ]
+      },
+      "retained_witnesses": [
+        {
+          "origin": "(<<|>>>?|~|\\^|\\||&)",
+          "current": "(<<|>>>?|~|\\^|\\||&)",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "elixir",
@@ -675,11 +750,94 @@
         "mode-jade.js",
         "mode-vue.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "ThisIsMissEm/jade-tmbundle",
+        "revision": "367ef78a5d047829b435c78a6ff9fdf833c9516a",
+        "path": "Syntaxes/Jade.tmLanguage",
+        "git_blob": "819bf6864c81872a6e6a48fefaf3d8d6eaf13f6a"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "83e0a6b80b9cf2d4e251ae4b8fb24b1a6c9a3b2a",
+        "path": "lib/ace/mode/jade_highlight_rules.js",
+        "git_blob": "781b85f5999e303d4cde4041134a6f2a6b9c2e82"
+      },
+      "other": [
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "779c00eaceb684b0e160ead21ec3cb6a3ec87944",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "410420380407cdd8a54311f650450de267518666"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "8e199d4b24703dec6863607676544b748dd062cc",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "3c81f747d63e2dd62b012c517a4db1d5012fda44"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "2558ee0c78557f7b311d55d5c6ebe2e807ca199b",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "648fadc3c69ebf55af15523381d205f36fd65ad6",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "4d1f047226453afe534bfc340ef2fce563195116"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "367ef78a5d047829b435c78a6ff9fdf833c9516a",
+          "path": "README.md",
+          "git_blob": "54631c4ab447895fad2b0accf9069fa0985fbf86"
+        },
+        {
+          "repository": "andrewschaaf/jade-tmbundle",
+          "revision": "5cba88d3cf6c8a86414dc0bf43ee0bd9a873879e",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+        },
+        {
+          "repository": "davidrios/jade-tmbundle",
+          "revision": "007204b4e2c4610db4b6c5b236973189d8ac1b7e",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "8bac491d065760d514461412c95af5084df0c0c7"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Historical source family miksago/jade-tmbundle now ThisIsMissEm/jade-tmbundle; first 2010 Micheil Smith grammar, 2012 July and August snapshots share UUID; README names original maintainer and TJ Holowaychuk, no express grant in inspected trees. First Ace July 2012 highlighter has MPL 1.1/GPL 2.0+/LGPL 2.1+ header, credits Torikian and Hanhikoski; September generated rewrite has BSD header, UUID attached 2012-09-09. Header replacement is not proof of upstream license; trace retained July material and source-family contributor authority. davidrios snapshot has different UUID; comparison candidate only, not primary source. Current embeds Ace Markdown/SCSS/Less/Coffee/JavaScript modes; external grammar input scope remains open. No new license assignment.",
+      "uuid_provenance": {
+        "uuid": "C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B",
+        "uuid_ace": {
+          "repository": "ajaxorg/ace",
+          "revision": "779c00eaceb684b0e160ead21ec3cb6a3ec87944",
+          "path": "lib/ace/mode/jade_highlight_rules.js",
+          "git_blob": "410420380407cdd8a54311f650450de267518666"
+        },
+        "alternate_grammars": [
+          {
+            "repository": "ThisIsMissEm/jade-tmbundle",
+            "revision": "2558ee0c78557f7b311d55d5c6ebe2e807ca199b",
+            "path": "Syntaxes/Jade.tmLanguage",
+            "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+          },
+          {
+            "repository": "ThisIsMissEm/jade-tmbundle",
+            "revision": "648fadc3c69ebf55af15523381d205f36fd65ad6",
+            "path": "Syntaxes/Jade.tmLanguage",
+            "git_blob": "4d1f047226453afe534bfc340ef2fce563195116"
+          }
+        ],
+        "external_includes": [
+          "text.html.markdown",
+          "source.sass",
+          "source.css.less",
+          "source.coffee",
+          "source.js"
+        ]
+      }
     },
     {
       "id": "jssm",
@@ -1010,10 +1168,39 @@
         "mode-plsql.js"
       ],
       "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "159aa70d551530f2866fb0006fad37bd75e60dda",
+        "path": "src/mode/plsql_highlight_rules.js",
+        "git_blob": "e411fcde024d6661a3629d9148fbee507d0d547e"
+      },
+      "other": [
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "95e9664a28096606c77cc0569260550b705623e0",
+          "path": "src/mode/sql_highlight_rules.js",
+          "git_blob": "25abee028d2566f1bf826821cf3e7395c6ef17ec"
+        }
+      ],
+      "disposition": "ace-derived-rules-vocabulary-review-open",
+      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136 initial function identifiers apparently same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment.",
+      "ace_sql_lineage": {
+        "pin": {
+          "repository": "ajaxorg/ace",
+          "revision": "95e9664a28096606c77cc0569260550b705623e0",
+          "path": "src/mode/sql_highlight_rules.js",
+          "git_blob": "25abee028d2566f1bf826821cf3e7395c6ef17ec"
+        },
+        "original_regex_count": 9,
+        "sql_regex_count": 10,
+        "removed_sql_rule": "`.*?`",
+        "dictionary_names": [
+          "keywords",
+          "builtinConstants",
+          "builtinFunctions",
+          "dataTypes"
+        ]
+      }
     },
     {
       "id": "prisma",
@@ -1417,11 +1604,38 @@
         "mode-typescript.js",
         "mode-vue.js"
       ],
-      "grammar": null,
-      "ace_history": null,
+      "grammar": {
+        "repository": "ajaxorg/ace",
+        "revision": "182542a77c7a3cda58b50ae1bc21b97658f40fca",
+        "path": "tool/typescript.tmlanguage",
+        "git_blob": "08cf29bd08272f26de351dda09d7f6c1d47859cb"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "182542a77c7a3cda58b50ae1bc21b97658f40fca",
+        "path": "lib/ace/mode/typescript_highlight_rules.js",
+        "git_blob": "5065e473e8b1ee6bd0407adc45233ae27f21a210"
+      },
       "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "Exact original grammar tool/typescript.tmlanguage added alongside highlighter by Garen J. Torikian in PR #1001, matching UUID. Seven source regexes, no exact current literal equality; preserved ordered constructor keyword fragment and storage token name with substantial later edits. Original XML has no explicit license/author; Ace highlighter BSD header credits Torikian, PR refers to email not public text. No external Microsoft grammar/compiler identity or license inferred; initial grammar acquisition/authority remains review-open. JavaScript inheritance is Ace-specific; all three retained copies required.",
+      "uuid_provenance": {
+        "uuid": "21e323af-f665-4161-96e7-5087d262557e",
+        "uuid_ace": {
+          "repository": "ajaxorg/ace",
+          "revision": "182542a77c7a3cda58b50ae1bc21b97658f40fca",
+          "path": "lib/ace/mode/typescript_highlight_rules.js",
+          "git_blob": "5065e473e8b1ee6bd0407adc45233ae27f21a210"
+        },
+        "alternate_grammars": [],
+        "external_includes": [
+          "source.js"
+        ],
+        "retained_fragments": [
+          "constructor|declare|interface|as|AS",
+          "storage.type.variable.ts"
+        ]
+      }
     },
     {
       "id": "vala",
@@ -1476,11 +1690,95 @@
       "carriers": [
         "mode-vbscript.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "SublimeText/VBScript",
+        "revision": "7bbefa85f32de362d85d9247d7cc942fc8744704",
+        "path": "VBScript.tmLanguage",
+        "git_blob": "01770494a6bac2f8712628e7af6b91d348a10619"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "ce2638c10b2606965e2bbf5a3302b66fa12e1c1a",
+        "path": "lib/ace/mode/vbscript_highlight_rules.js",
+        "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f"
+      },
+      "other": [
+        {
+          "repository": "SublimeText/VBScript",
+          "revision": "d7749e799df7b14ee0f61b8589dcb12dbb56bf3e",
+          "path": "VBScript.tmLanguage",
+          "git_blob": "4a8ab1afb3c00ecb3140928e6b15ba33755a2079"
+        },
+        {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+          "path": "Syntaxes/ASP VB.net.plist",
+          "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391"
+        },
+        {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
+          "path": "Syntaxes/ASP.plist",
+          "git_blob": "af4e4f8f558787b80764df7c3700979ecbfc2245"
+        },
+        {
+          "repository": "SublimeText/VBScript",
+          "revision": "7bbefa85f32de362d85d9247d7cc942fc8744704",
+          "path": "readme.md",
+          "git_blob": "afbbcb0931a70cdb1c8c34e2f034a3bd47f31e74"
+        },
+        {
+          "repository": "textmate/asp.vb.net.tmbundle",
+          "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/asp.tmbundle",
+          "revision": "ecadf10034e288187635a1a3251ca626d8a10d76",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript.",
+      "uuid_provenance": {
+        "uuid": "7F9C9343-D48E-4E7D-BFE8-F680714DCD3E",
+        "uuid_ace": {
+          "repository": "ajaxorg/ace",
+          "revision": "ce2638c10b2606965e2bbf5a3302b66fa12e1c1a",
+          "path": "lib/ace/mode/vbscript_highlight_rules.js",
+          "git_blob": "b7e1a3ba679c33c6c84a7fe50de052eee9713d4f"
+        },
+        "alternate_grammars": [
+          {
+            "repository": "SublimeText/VBScript",
+            "revision": "d7749e799df7b14ee0f61b8589dcb12dbb56bf3e",
+            "path": "VBScript.tmLanguage",
+            "git_blob": "4a8ab1afb3c00ecb3140928e6b15ba33755a2079"
+          },
+          {
+            "repository": "textmate/asp.vb.net.tmbundle",
+            "revision": "037cb3e850b3023cbd5be90ecba121eddb865a76",
+            "path": "Syntaxes/ASP VB.net.plist",
+            "git_blob": "e40825bee62e8aa733bada49e9a0b15ea9bf3391"
+          }
+        ],
+        "external_includes": [
+          "source.vbs"
+        ],
+        "retained_fragments": [
+          "Application|ObjectContext|Request|Response|Server|Session",
+          "Contents|StaticObjects|ClientCertificate|Cookies|Form|QueryString|ServerVariables"
+        ]
+      },
+      "retained_witnesses": [
+        {
+          "origin": "(\\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\\b\\s*",
+          "current": "(\\$)[a-zA-Z_x7f-xff][a-zA-Z0-9_x7f-xff]*?\\b\\s*",
+          "relation": "exact"
+        }
+      ]
     }
   ]
 }

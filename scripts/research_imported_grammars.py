@@ -173,12 +173,25 @@ LITERAL_LINE_COMMENTS = re.compile(
 )
 
 
-def lexical_patterns(raw, *, line_comments=False):
+# Older generated Ace sources use quoted literal property names. Keep the
+# existing scanner unchanged for earlier tranches; opt in for UUID research.
+QUOTED_LITERAL = re.compile(LITERAL.pattern.replace(
+    r"(?<![\w$])regex", r"""(?<![\w$])(?:regex|"regex"|'regex')""", 1))
+QUOTED_LITERAL_LINE_COMMENTS = re.compile(
+    QUOTED_LITERAL.pattern.removesuffix(r"\s*(?=[,}])")
+    + r"(?:[ \t\r\n]+//[^\r\n]*)*\s*(?=[,}])"
+)
+
+
+def lexical_patterns(raw, *, line_comments=False, quoted_keys=False):
     """Bounded literal regex-field scan, not JS AST or active-rule analysis."""
     if len(raw) > MAX_CONTAINER:
         raise ValueError("Oversized regex carrier")
     values, skipped = [], 0
-    scanner = LITERAL_LINE_COMMENTS if line_comments else LITERAL
+    if quoted_keys:
+        scanner = QUOTED_LITERAL_LINE_COMMENTS if line_comments else QUOTED_LITERAL
+    else:
+        scanner = LITERAL_LINE_COMMENTS if line_comments else LITERAL
     for m in scanner.finditer(raw.decode("utf-8")):
         try:
             if m[3] is not None:
@@ -190,6 +203,128 @@ def lexical_patterns(raw, *, line_comments=False):
         except ValueError:
             skipped += 1
     return values, skipped
+
+
+def plist_uuid(raw):
+    """Only one literal UUID in the top-level plist dictionary."""
+    plist_patterns(raw)  # same strict XML guards; no DTD expansion
+    root = ET.fromstring(raw.decode("utf-8-sig"))
+    children = list(root[0])
+    ids = [value.text for key, value in zip(children[::2], children[1::2])
+           if key.text == "uuid" and value.tag == "string"]
+    if len(ids) != 1 or not ids[0] or not re.fullmatch(
+            r"[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}", ids[0]):
+        raise ValueError("Missing or ambiguous grammar UUID")
+    return ids[0]
+
+
+def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
+                          alternatives):
+    """UUIDs and bounded literal overlap, not exact-import or license proof."""
+    spec = row["uuid_provenance"]
+    uuid = spec["uuid"]
+    if (plist_uuid(raw) != uuid or uuid.encode() not in generated
+            or uuid.encode() not in current):
+        raise ValueError("Historical/current grammar UUID mismatch: " + row["id"])
+    origin = plist_patterns(raw)
+    initial, _ = lexical_patterns(early, quoted_keys=True)
+    converted, _ = lexical_patterns(generated, quoted_keys=True)
+    current_values, _ = lexical_patterns(current, quoted_keys=True)
+    copies = {name: tuple(lexical_patterns(data, quoted_keys=True)[0]
+                         for data in pair) for name, pair in carrier_raw.items()}
+    for marker in spec.get("retained_fragments", []):
+        if not marker or not all(marker.encode() in data for data in
+                                 [raw, early, generated, current] +
+                                 [x for pair in carrier_raw.values() for x in pair]):
+            raise ValueError("Missing retained UUID grammar fragment: " + row["id"])
+    alt_results = []
+    for pin, alt in alternatives:
+        if plist_uuid(alt) != uuid:
+            raise ValueError("Alternate historical grammar UUID mismatch")
+        if spec.get("byte_identical_alternate") and alt != raw:
+            raise ValueError("Byte-identical historical grammar witness drift")
+        values = plist_patterns(alt)
+        alt_results.append({"git_blob": pin["git_blob"], "byte_exact_primary": alt == raw,
+                            "exact_to_primary": len(set(values) & set(origin)),
+                            "exact_to_initial": len(set(values) & set(initial)),
+                            "exact_to_uuid_ace": len(set(values) & set(converted)),
+                            "comparison": stats(values, current_values, copies)})
+    common = set(origin) & set(converted) & set(current_values)
+    for plain, mini in copies.values():
+        common &= set(plain) & set(mini)
+    return {"uuid": uuid, "uuid_in_first_ace": uuid.encode() in early,
+            "exact_to_initial": len(set(origin) & set(initial)),
+            "exact_to_uuid_ace": len(set(origin) & set(converted)),
+            "exact_to_uuid_ace_current_all_carriers": len(common),
+            "initial_unique": len(set(initial)), "uuid_ace_unique": len(set(converted)),
+            "comparison": stats(origin, current_values, copies),
+            "retained_fragments": spec.get("retained_fragments", []),
+            "alternates": alt_results}
+
+
+PLSQL_DICTIONARIES = ("keywords", "builtinConstants", "builtinFunctions", "dataTypes")
+
+
+def plsql_dictionary(raw, name):
+    """Extract the exact bounded ASCII string concatenation, never execute JS."""
+    if name not in PLSQL_DICTIONARIES or len(raw) > MAX_CONTAINER:
+        raise ValueError("Unexpected PL/SQL dictionary input")
+    text = raw.decode("utf-8")
+    fields = re.findall(r"\bvar\s+" + re.escape(name) +
+                        r'\s*=\s*\(\s*("[a-zA-Z0-9_|,]+"(?:\s*\+\s*"[a-zA-Z0-9_|,]+")*)\s*\);',
+                        text)
+    if len(fields) != 1:
+        raise ValueError("Missing or ambiguous PL/SQL dictionary: " + name)
+    value = "".join(re.findall(r'"([a-zA-Z0-9_|,]+)"', fields[0]))
+    if not value or any(not part for part in value.split("|")):
+        raise ValueError("Empty PL/SQL dictionary field")
+    return value
+
+
+def compare_plsql(row, sql, early, current, carrier_raw):
+    """Exact common Ace SQL rule sequence and reviewed vocabulary deltas."""
+    spec = row["ace_sql_lineage"]
+    base, _ = lexical_patterns(sql)
+    first, _ = lexical_patterns(early)
+    latest, _ = lexical_patterns(current)
+    removed = spec["removed_sql_rule"]
+    if (len(base) != spec["sql_regex_count"] or base.count(removed) != 1
+            or len(first) != spec["original_regex_count"]
+            or first != [p for p in base if p != removed] or first != latest):
+        raise ValueError("PL/SQL ordered SQL regex lineage drift")
+    for plain, mini in carrier_raw.values():
+        if lexical_patterns(plain)[0] != latest or lexical_patterns(mini)[0] != latest:
+            raise ValueError("PL/SQL carrier regex lineage drift")
+    if tuple(spec["dictionary_names"]) != PLSQL_DICTIONARIES:
+        raise ValueError("Unexpected PL/SQL dictionary scope")
+    observations = {}
+    for name in PLSQL_DICTIONARIES:
+        before = plsql_dictionary(early, name)
+        after = plsql_dictionary(current, name)
+        expected = before
+        if name == "keywords":
+            if before.count("order,overlaps") != 1 or before.count("|public|") != 1:
+                raise ValueError("Unexpected original PL/SQL keyword boundary")
+            expected = before.replace("order,overlaps", "order|overlaps").replace(
+                "|public|", "|public|qualify|")
+        elif name == "builtinFunctions":
+            if before.count("|rownum|") != 1:
+                raise ValueError("Unexpected original PL/SQL function boundary")
+            expected = before.replace("|rownum|", "|row_number|rownum|")
+        if after != expected:
+            raise ValueError("PL/SQL dictionary delta differs: " + name)
+        for plain, mini in carrier_raw.values():
+            if (plsql_dictionary(plain, name) != after
+                    or json.dumps(after).encode("ascii") not in mini):
+                raise ValueError("PL/SQL dictionary carrier drift: " + name)
+        observations[name] = {"initial_positions": len(before.split("|")),
+                              "current_positions": len(after.split("|")),
+                              "initial_sha256": pattern_digest(before),
+                              "current_sha256": pattern_digest(after)}
+    return {"sql_unique": len(set(base)), "initial_unique": len(set(first)),
+            "current_unique": len(set(latest)), "exact_ordered_retained": len(latest),
+            "removed_sql_rule": removed, "dictionaries": observations,
+            "witnesses": [pattern_digest(p) for p in latest]}
 
 
 def descendant_json_body(raw):
@@ -445,7 +580,7 @@ def run(source, archive, residual_path, output):
                     raise ValueError("Conflicting historical source pin")
                 result["historical_pins"].append({**pin, "sha256": digest(raw), "bytes": len(raw)})
                 if pin is row["ace_history"]:
-                    early, es = lexical_patterns(raw)
+                    early, es = lexical_patterns(raw, quoted_keys=bool(row.get("uuid_provenance")))
                     result["historical_ace"] = {
                         "unique": len(set(early)), "exact_to_current": len(set(early) & set(current)),
                         "byte_exact_current": raw == current_raw, "unsupported_escapes": es}
@@ -478,7 +613,8 @@ def run(source, archive, residual_path, output):
                         raise ValueError("Missing distinctive retained grammar witness: " + name)
                 if row["ace_history"]:
                     h = row["ace_history"]
-                    early, _ = lexical_patterns(cache[(h["repository"], h["revision"], h["path"])])
+                    early, _ = lexical_patterns(cache[(h["repository"], h["revision"], h["path"])],
+                                                quoted_keys=bool(row.get("uuid_provenance")))
                     result["comparison"]["exact_to_historical_ace"] = len(set(origin) & set(early))
                 result["additional_grammar_comparisons"] = []
                 for p in row["other"]:
@@ -487,6 +623,22 @@ def run(source, archive, residual_path, output):
                         result["additional_grammar_comparisons"].append({
                             "git_blob": p["git_blob"], "exact_to_primary_grammar": len(set(alt) & set(origin)),
                             "comparison": stats(alt, current, copies)})
+            if row.get("uuid_provenance") or row.get("ace_sql_lineage"):
+                def cached(pin):
+                    return cache[(pin["repository"], pin["revision"], pin["path"])]
+                raw_carriers = {filename: (module_bytes(members[plain_prefix+filename], target),
+                                           module_bytes(delivered[filename], target))
+                                for filename in row["carriers"]}
+                if row.get("uuid_provenance"):
+                    spec = row["uuid_provenance"]
+                    result["uuid_provenance"] = check_uuid_provenance(
+                        row, cached(row["grammar"]), cached(row["ace_history"]),
+                        cached(spec["uuid_ace"]), current_raw, raw_carriers,
+                        [(p, cached(p)) for p in spec["alternate_grammars"]])
+                else:
+                    result["ace_sql_lineage"] = compare_plsql(
+                        row, cached(row["ace_sql_lineage"]["pin"]),
+                        cached(row["ace_history"]), current_raw, raw_carriers)
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]
                 h = row["ace_history"]
