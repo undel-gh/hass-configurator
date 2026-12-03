@@ -123,10 +123,42 @@
           "revision": "fb07b31de613aaecc5c2c5c4cbf5fadb872ca164",
           "path": "package.json",
           "git_blob": "6eacafe36c793f80b8d6aa60b3def33b41dca617"
+        },
+        {
+          "repository": "abhi18av/Alda-VsCode",
+          "revision": "8d41cdffb7fd0fcf0725a0f02cc8dadcc4e36aee",
+          "path": "syntaxes/alda.tmLanguage.json",
+          "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
+        },
+        {
+          "repository": "abhi18av/Alda-VsCode",
+          "revision": "8d41cdffb7fd0fcf0725a0f02cc8dadcc4e36aee",
+          "path": "LICENSE",
+          "git_blob": "a612ad9813b006ce81d1ee438dd784da99a54007"
+        },
+        {
+          "repository": "armoucar/Alda-VsCode",
+          "revision": "3877c1ad1e37f9bdf0d3023b9f5466b2d66602bc",
+          "path": "syntaxes/alda.tmLanguage.json",
+          "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "PR #4216 explicitly identifies this repository; historical tree has no license filename, README and manifest have no express grant. Contribution grant is limited to contributor authority. External source.clojure include and original Alda grammar lineage review-open."
+      "rights": "PR #4216 explicitly identifies this repository; historical tree has no license filename, README and manifest have no express grant. Contribution grant is limited to contributor authority. External source.clojure include and original Alda grammar lineage review-open. R5.7d.6e.4: 2021-09-05 original repository owner added MPL-2.0; grammar blob unchanged from 2020 pre-Ace pin and 2017 fork. No pre-2020 grant or full original authorship established. Current highlighter retains source.clojure include label; inclusion alone is not proof of bundled external Clojure payload. MPL coverage, preferred source form, notice and §§3.1–3.2 distribution obligations require scoped follow-up; no automatic retrospective license assignment.",
+      "named_local_review": {
+        "later_grammar": {
+          "repository": "abhi18av/Alda-VsCode",
+          "revision": "8d41cdffb7fd0fcf0725a0f02cc8dadcc4e36aee",
+          "path": "syntaxes/alda.tmLanguage.json",
+          "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
+        },
+        "early_fork": {
+          "repository": "armoucar/Alda-VsCode",
+          "revision": "3877c1ad1e37f9bdf0d3023b9f5466b2d66602bc",
+          "path": "syntaxes/alda.tmLanguage.json",
+          "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
+        }
+      }
     },
     {
       "id": "apache_conf",
@@ -241,10 +273,48 @@
           "revision": "34f34d2a2da14bbd191f1fb77fd6ba06c25e6806",
           "path": "README.md",
           "git_blob": "af53e1ff2988baedf566eb4abafc6fea600d7b0c"
+        },
+        {
+          "repository": "GeSHi/geshi-1.0",
+          "revision": "757b4e88449e12809a624e035fa08affef925b26",
+          "path": "src/geshi/autoit.php",
+          "git_blob": "7f69d2bd5a32693d17c46da10278ee07e7013fe2"
+        },
+        {
+          "repository": "GeSHi/geshi-1.0",
+          "revision": "8f03381ee0f9218efa27ea522457d7d072f6290b",
+          "path": "src/geshi/autoit.php",
+          "git_blob": "ab401b4cd404bb9137835420b577efdae17e1edf"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Pre-import candidate only: matching operator and label expressions, not exact source identity. Historical checked tree has no separate license filename. Ace issue #886 separately suggests modified GeSHi PHP word list for AutoIt; acquisition and license scope unresolved, do not infer entire highlighter from this candidate."
+      "disposition": "historical-input-candidate-geshi-vocabulary-review-open",
+      "rights": "Pre-import candidate only: matching operator and label expressions, not exact source identity. Historical checked tree has no separate license filename. Ace issue #886 separately suggests modified GeSHi PHP word list for AutoIt; acquisition and license scope unresolved, do not infer entire highlighter from this candidate. R5.7d.6e.4: Issue #886 contains specific GeSHi/AutoIt modified file lead. Recovered pre-import GPL-2.0-or-later GeSHi autoit.php headers (big_daddy, Tlem; au3.api reference) and six identical ordered word groups across 2011/2012. Groups 1,3,4,5,6 concatenate exactly to both first/current Ace autoItKeywords (2226 positions); group 2 removes initial @ and exactly matches atKeywords (101 positions). Current delivered minified contains both complete exact strings. Elevated residual selection/arrangement and rights review; distinguish technical identifiers and selection from PHP implementation. No automatic GPL assignment to whole mode. Modified attachment remains unrecovered; potential independent vocabulary replacement or scoped removal requires maintainer decision.",
+      "named_local_review": {
+        "geshi_2011": {
+          "repository": "GeSHi/geshi-1.0",
+          "revision": "757b4e88449e12809a624e035fa08affef925b26",
+          "path": "src/geshi/autoit.php",
+          "git_blob": "7f69d2bd5a32693d17c46da10278ee07e7013fe2"
+        },
+        "geshi_2012": {
+          "repository": "GeSHi/geshi-1.0",
+          "revision": "8f03381ee0f9218efa27ea522457d7d072f6290b",
+          "path": "src/geshi/autoit.php",
+          "git_blob": "ab401b4cd404bb9137835420b577efdae17e1edf"
+        },
+        "group_counts": [
+          41,
+          101,
+          383,
+          1755,
+          8,
+          39
+        ],
+        "dictionary_lengths": [
+          49489,
+          1154
+        ]
+      }
     },
     {
       "id": "batchfile",
@@ -255,16 +325,63 @@
       "carriers": [
         "mode-batchfile.js"
       ],
-      "grammar": null,
+      "grammar": {
+        "repository": "facelessuser/sublime-languages",
+        "revision": "c6743668caf7a2113098f52207b6025cabebee2c",
+        "path": "Better Batch File/Batch File.tmLanguage",
+        "git_blob": "2a7752e5cfc52fc1c03a5f8151d9a647282b83ba"
+      },
       "ace_history": {
         "repository": "ajaxorg/ace",
         "revision": "73ad918a6bf3c0c32d88623151da8387f7eb5620",
         "path": "lib/ace/mode/batch_file_highlight_rules.js",
         "git_blob": "488edbb93588bd836fde3c94afe212d915b1dc8e"
       },
-      "other": [],
-      "disposition": "historical-input-unrecovered-review-open",
-      "rights": "PR #1355 first import 73ad918a, later rename 35563c5e preserves blob. Marker names bundled Sublime Text 2 Batch File grammar. Current sublimehq/Packages default-branch history did not yield pre-import snapshot. Exact original input/grant unresolved."
+      "other": [
+        {
+          "repository": "mischah/Sublime-Text-2-Settings",
+          "revision": "15cbe79b0291ef8af39cf4c6cb308ed1a9db0527",
+          "path": "Batch File/Batch File.tmLanguage",
+          "git_blob": "2a7752e5cfc52fc1c03a5f8151d9a647282b83ba"
+        },
+        {
+          "repository": "JT5D/Alfred-Popclip-Sublime",
+          "revision": "d5881d1acd9e0510ca4a8dcfa1de9e31bb040edb",
+          "path": "Sublime Text 2/Batch File/Batch File.tmLanguage",
+          "git_blob": "2a7752e5cfc52fc1c03a5f8151d9a647282b83ba"
+        },
+        {
+          "repository": "peterhajas/Genesis",
+          "revision": "13748c21b70fad1d95aa563bbd9e55ddc6b3ce34",
+          "path": "iOS/Genesis/Genesis/languages/MSDOS batch file.tmLanguage",
+          "git_blob": "c1d933b73bbd245b5280c2d4a00072e3bfd3913d"
+        }
+      ],
+      "disposition": "historical-input-candidate-review-open",
+      "rights": "PR #1355 first import 73ad918a, later rename 35563c5e preserves blob. Marker names bundled Sublime Text 2 Batch File grammar. Current sublimehq/Packages default-branch history did not yield pre-import snapshot. Exact original input/grant unresolved. R5.7d.6e.4: Three byte-identical historical copies (March 2012, October 2012, August 2013); first two predate Ace import. Genesis April 2012 alternative, same UUID, explicitly attributed to ebundles in acquisition commit. Initial Ace marker names installed Sublime Text 2 path, no UUID. These are strong recovered input-family candidates, not proof of exact installed file or licensing; original grant and ebundles lineage remain open.",
+      "named_local_review": {
+        "mirrors": [
+          {
+            "repository": "mischah/Sublime-Text-2-Settings",
+            "revision": "15cbe79b0291ef8af39cf4c6cb308ed1a9db0527",
+            "path": "Batch File/Batch File.tmLanguage",
+            "git_blob": "2a7752e5cfc52fc1c03a5f8151d9a647282b83ba"
+          },
+          {
+            "repository": "JT5D/Alfred-Popclip-Sublime",
+            "revision": "d5881d1acd9e0510ca4a8dcfa1de9e31bb040edb",
+            "path": "Sublime Text 2/Batch File/Batch File.tmLanguage",
+            "git_blob": "2a7752e5cfc52fc1c03a5f8151d9a647282b83ba"
+          }
+        ],
+        "earlier_variant": {
+          "repository": "peterhajas/Genesis",
+          "revision": "13748c21b70fad1d95aa563bbd9e55ddc6b3ce34",
+          "path": "iOS/Genesis/Genesis/languages/MSDOS batch file.tmLanguage",
+          "git_blob": "c1d933b73bbd245b5280c2d4a00072e3bfd3913d"
+        },
+        "uuid": "E07EC438-7B75-4437-8AA1-DA94C1E6EACC"
+      }
     },
     {
       "id": "clue",
@@ -1333,10 +1450,49 @@
           "revision": "464eb1b82a434b954c2bfd3b719bfae7dfd041c8",
           "path": "LICENSE",
           "git_blob": "ab99edf144fa0402a866b91eac0c11700890469d"
+        },
+        {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "28440cf5925f170d0fca1e2974ef841443317980",
+          "path": "Syntaxes/MEL.plist",
+          "git_blob": "36db9e7d28ab30596e1c283a17d03772871f611d"
+        },
+        {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "61b902e90352a349dd7814e35247cb0eb49d5bdc",
+          "path": "Syntaxes/MEL.plist",
+          "git_blob": "36db9e7d28ab30596e1c283a17d03772871f611d"
+        },
+        {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "61b902e90352a349dd7814e35247cb0eb49d5bdc",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open. MayaSublime 2012 first addition and 2016 post-license file are byte-identical to 2013 witness. Leading source comment explicitly attributes bitbucket.org/hoolymama/mel.tmbundle revision a9a88f12edd7; original remains unrecovered. Justin Israel MIT LICENSE added 2016, not authority to license upstream grammar. Preserve preamble as evidence; strip only that exact literal for inert XML parsing."
+      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open. MayaSublime 2012 first addition and 2016 post-license file are byte-identical to 2013 witness. Leading source comment explicitly attributes bitbucket.org/hoolymama/mel.tmbundle revision a9a88f12edd7; original remains unrecovered. Justin Israel MIT LICENSE added 2016, not authority to license upstream grammar. Preserve preamble as evidence; strip only that exact literal for inert XML parsing. R5.7d.6e.4: TextMate official MEL 2007 and 2011 license-bearing tree carry identical original plist with same UUID as MayaSublime; 19/20 unique fields shared with MayaSublime, including both long rules (13865 and 5703 chars). 2011 README supplies TextMate Bundle License; seven-file tree, no separate syntax license exception observed. 16 exact original/Maya/current/plain/delivered intersections expected, no full authority for intermediate hoolymama or later modifications. Scoped original TextMate attribution candidate, pending native CI and integration review.",
+      "named_local_review": {
+        "textmate_2007": {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "28440cf5925f170d0fca1e2974ef841443317980",
+          "path": "Syntaxes/MEL.plist",
+          "git_blob": "36db9e7d28ab30596e1c283a17d03772871f611d"
+        },
+        "textmate_2011": {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "61b902e90352a349dd7814e35247cb0eb49d5bdc",
+          "path": "Syntaxes/MEL.plist",
+          "git_blob": "36db9e7d28ab30596e1c283a17d03772871f611d"
+        },
+        "uuid": "69554E52-391D-42BC-9F65-7A77444BA1CF",
+        "shared_maya": 19,
+        "retained_all": 16,
+        "long_lengths": [
+          13865,
+          5703
+        ]
+      }
     },
     {
       "id": "mips",
@@ -1371,10 +1527,28 @@
           "revision": "65d6dbc8c361037708845a0611ebcb2e256f7018",
           "path": "mips.JSON-tmLanguage",
           "git_blob": "ba7188a0ad1628522760d9f63798644640ff8df0"
+        },
+        {
+          "repository": "contradictioned/mips-syntax",
+          "revision": "cc620f44c0bcc3094bbfe2d3dffd0d74bce9c7e6",
+          "path": "mips.tmLanguage",
+          "git_blob": "741d13a05d1622d6fb2e1dc7cb559183a347ce89"
+        },
+        {
+          "repository": "contradictioned/mips-syntax",
+          "revision": "e32fb715f523f63c52c77e81c28fd660c516d855",
+          "path": "mips.tmLanguage",
+          "git_blob": "3a359d0aa8c3c825f7bf3f967f863ebfac3b6"
+        },
+        {
+          "repository": "contradictioned/mips-syntax",
+          "revision": "d6bfd2fc662e4b103bbaa1298baa1ad494b07856",
+          "path": "mips.tmLanguage",
+          "git_blob": "29449498ee4a9c22995935804fc4de001212595c"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "PR #4386 explicitly identifies source and borrowed Ace C/C++ code. Historical tree no separate license filename, README invites merges but no express grant. Matching unusual comment spelling and ordered rules (capture changes). No new license assignment."
+      "rights": "PR #4386 explicitly identifies source and borrowed Ace C/C++ code. Historical tree no separate license filename, README invites merges but no express grant. Matching unusual comment spelling and ordered rules (capture changes). No new license assignment. R5.7d.6e.4: Historical grammar contribution history contains Manuel Hoffmann (initial), Jan Kasiak (2013 directives/pseudo-instructions), Andrew Meyer (2013 floating-point rules), and Hoffmann subsequent instruction fix. Current Ace retains distinctive comment/rule structure and floating-point fields. No historical express license located; multiple contributor authority remains open, not single-author grant."
     },
     {
       "id": "nasal",
@@ -1443,10 +1617,44 @@
           "revision": "655bd8b1887d040fe7a0c691c6aa10c279a758b2",
           "path": "LICENSE",
           "git_blob": "ec006cbc62ec3de5bf64b171764720152a8534aa"
+        },
+        {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "8cccbb27014c1d867c74ad792c4f7419e1850ac4",
+          "path": "Syntaxes/Pig Latin.tmLanguage",
+          "git_blob": "3d51f15a1313f1d7792438adb5b047b13744b3ea"
+        },
+        {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "82d8211b87bb04f91cb4f9c6e8b8f52ebfb6e8ed",
+          "path": "Syntaxes/Pig Latin.tmLanguage",
+          "git_blob": "3d51f15a1313f1d7792438adb5b047b13744b3ea"
+        },
+        {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "82d8211b87bb04f91cb4f9c6e8b8f52ebfb6e8ed",
+          "path": "LICENSE",
+          "git_blob": "d533c55d1185920378edfbaf51354d121319c043"
         }
       ],
       "disposition": "historical-input-unrecovered-review-open",
-      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only."
+      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only. R5.7d.6e.4: Recovered Package Control README witness https://packagecontrol.io/packages/Apache%20Pig explicitly credits Tommy Chheng's tc/pig-latin-tmbundle. 2009 source and 2015 MIT-license-bearing tree grammar identical; five short exact lexical fields and distinctive ordered 28-keyword block (including repeated LIMIT), plus six-type prefix, survive initial/current Ace. Original chrislongo/Pig intermediate still unrecovered; two inspected Pig-named forks now point to matthayes/sublime-text-pig and are not established exact intermediate. MIT candidate limited to proven upstream source material, no claim over Chris Longo expansion.",
+      "named_local_review": {
+        "upstream_2009": {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "8cccbb27014c1d867c74ad792c4f7419e1850ac4",
+          "path": "Syntaxes/Pig Latin.tmLanguage",
+          "git_blob": "3d51f15a1313f1d7792438adb5b047b13744b3ea"
+        },
+        "upstream_2015": {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "82d8211b87bb04f91cb4f9c6e8b8f52ebfb6e8ed",
+          "path": "Syntaxes/Pig Latin.tmLanguage",
+          "git_blob": "3d51f15a1313f1d7792438adb5b047b13744b3ea"
+        },
+        "keyword_count": 28,
+        "type_count": 6
+      }
     },
     {
       "id": "plsql",
@@ -1680,10 +1888,26 @@
           "revision": "695ed8e130c786699326c7d2533505f75a8e41fe",
           "path": "lib/ace/mode/scrypt_highlight_rules.js",
           "git_blob": "73c3f5cbdd0afa466880182d80ecbc82100786e2"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "4257621787b4253d6d493611f4ec5a37829da323",
+          "path": "lib/ace/mode/java_highlight_rules.js",
+          "git_blob": "bce7c8fd2da2fabb457b8a8afb6b3e178ed84c8e"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Exact local input path recovered from initial PR #4563 commit, removed before squash; author says my tmlanguage and submitted contribution grant. Substantial later rewriting; exact current lexical overlap weak; inspect initial versus final and author authority/nested lineage, not blanket license."
+      "rights": "Exact local input path recovered from initial PR #4563 commit, removed before squash; author says my tmlanguage and submitted contribution grant. Substantial later rewriting; exact current lexical overlap weak; inspect initial versus final and author authority/nested lineage, not blanket license. R5.7d.6e.4: PR #4563 discussion explicitly says local grammar was removed and contributor reimplemented a simpler highlighter after conversion problems; contemporaneous parent Ace Java has two distinctive numeric regex fields also retained in initial/current sCrypt. This is additional internal-code lineage, not independent recreation or blanket grant for external sCrypt material. Original grammar nested-source authority remains open.",
+      "named_local_review": {
+        "java_parent": {
+          "repository": "ajaxorg/ace",
+          "revision": "4257621787b4253d6d493611f4ec5a37829da323",
+          "path": "lib/ace/mode/java_highlight_rules.js",
+          "git_blob": "bce7c8fd2da2fabb457b8a8afb6b3e178ed84c8e"
+        },
+        "numeric_marker": "LlSsDdFfYy",
+        "numeric_count": 2
+      }
     },
     {
       "id": "smarty",
@@ -1882,10 +2106,26 @@
           "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
           "path": "README.md",
           "git_blob": "ee78f3c50088b9200e8631fafbe309cec0037f2f"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "SPARQL/sparql.JSON-tmLanguage",
+          "git_blob": "bf2787a6ffa4359691aba19c1c793f7ac1530f4a"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Strong paired source candidate, same named file and unusual ordered XML/RDF/OWL/QName rules. LICENSE Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; trace holder and inherited source, not automatic Apache assignment."
+      "rights": "Strong paired source candidate, same named file and unusual ordered XML/RDF/OWL/QName rules. LICENSE Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; trace holder and inherited source, not automatic Apache assignment. R5.7d.6e.4: Same author Coates first Turtle commit then repository LICENSE, followed by SPARQL creation in licensed tree. Original JSON-like source has exactly one historical inline RDF comment; after removing that exact comment the strict JSON literal pattern multiset equals XML (21 positions); no external include observed. LICENSE is a short Apache-2.0 notice naming Typesafe, Inc., not the full Apache text. Holder authority and notice provenance remain review-open; no Apache assignment.",
+      "named_local_review": {
+        "editable_grammar": {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "SPARQL/sparql.JSON-tmLanguage",
+          "git_blob": "bf2787a6ffa4359691aba19c1c793f7ac1530f4a"
+        },
+        "uuid": "f2f526c8-4fd6-4465-8ef4-0bdd03610d91",
+        "positions": 21
+      }
     },
     {
       "id": "turtle",
@@ -1920,10 +2160,50 @@
           "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
           "path": "README.md",
           "git_blob": "ee78f3c50088b9200e8631fafbe309cec0037f2f"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "Turtle/turtle.JSON-tmLanguage",
+          "git_blob": "b20fda1b7699aab625b12722413bb1d7d855f2e4"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "c7a9f627050ec59bf86e2c238184a1e945796f6b",
+          "path": "turtle.tmLanguage",
+          "git_blob": "4714d6996fd174eeb7767b1521fc64977f338024"
+        },
+        {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "4cfea7aae97ca35090eadf61779f58bde0ad828b",
+          "path": "turtle.tmLanguage",
+          "git_blob": "4714d6996fd174eeb7767b1521fc64977f338024"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Paired with SPARQL in same original Ace commit; same named file and distinctive ordered token/rule structure. Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; review actual grant scope and inherited sources."
+      "rights": "Paired with SPARQL in same original Ace commit; same named file and distinctive ordered token/rule structure. Apache-2.0 boilerplate copyright Typesafe, Inc. 2013; review actual grant scope and inherited sources. R5.7d.6e.4: 2014-03-22 original first Turtle file is identical to license-bearing tree file twelve minutes later. Original JSON-like source strict parse after exactly one historical inline RDF comment removal gives same XML literal multiset (17 positions); no external include observed. Same short Apache-2.0 notice names Typesafe, Inc.; original contributor/holder authority and notice provenance unresolved.",
+      "named_local_review": {
+        "editable_grammar": {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "075bde4fc86aec50d5c045f76034eea60ed28293",
+          "path": "Turtle/turtle.JSON-tmLanguage",
+          "git_blob": "b20fda1b7699aab625b12722413bb1d7d855f2e4"
+        },
+        "first": {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "c7a9f627050ec59bf86e2c238184a1e945796f6b",
+          "path": "turtle.tmLanguage",
+          "git_blob": "4714d6996fd174eeb7767b1521fc64977f338024"
+        },
+        "licensed": {
+          "repository": "abcoates/sublime-text-turtle-sparql",
+          "revision": "4cfea7aae97ca35090eadf61779f58bde0ad828b",
+          "path": "turtle.tmLanguage",
+          "git_blob": "4714d6996fd174eeb7767b1521fc64977f338024"
+        },
+        "uuid": "ed843a38-56ab-4b84-84ce-251ae4077ad6",
+        "positions": 17
+      }
     },
     {
       "id": "typescript",

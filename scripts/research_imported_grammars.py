@@ -717,6 +717,171 @@ def compare_plsql(row, sql, early, current, carrier_raw):
     return result
 
 
+def geshi_autoit_groups(raw):
+    """Parse only the pinned six literal PHP arrays; never run PHP."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Invalid GeSHi AutoIt source size")
+    text = raw.decode("utf-8")
+    start = "'KEYWORDS' => array("
+    end = "'SYMBOLS' => array("
+    if text.count(start) != 1 or text.count(end) != 1:
+        raise ValueError("Ambiguous GeSHi keyword section")
+    section = text.split(start, 1)[1].split(end, 1)[0]
+    literal = r"'[A-Za-z0-9_@()\-]+'"
+    groups = []
+    for n in range(1, 7):
+        group = re.match(
+            r"\s*" + str(n) + r"\s*=>\s*array\(\s*(" + literal
+            + r"(?:\s*,\s*" + literal + r")*\s*,?)\s*\)\s*"
+            + ("," if n < 6 else ",?"), section)
+        if group is None:
+            raise ValueError("Nonliteral or missing GeSHi AutoIt keyword group")
+        groups.append(re.findall(r"'([^']+)'", group[1]))
+        section = section[group.end():]
+    if not re.fullmatch(r"\s*\)\s*,\s*", section):
+        raise ValueError("Unexpected trailing GeSHi keyword section")
+    return groups
+
+
+def autoit_dictionary(raw, name):
+    """Bounded static JS string concatenation (original optional semicolon)."""
+    following = {"autoItKeywords": r"var\s+atKeywords\b",
+                 "atKeywords": r"this\.\$rules\b"}
+    if name not in following or not 0 < len(raw) <= MAX_CONTAINER:
+        raise ValueError("Unexpected AutoIt dictionary input")
+    text = raw.decode("utf-8")
+    literal = r"""(?:'[A-Za-z0-9_@()|\-]+'|"[A-Za-z0-9_@()|\-]+")"""
+    fields = re.findall(r"\bvar\s+" + name + r"\s*=\s*(" + literal
+                        + r"(?:\s*\+\s*" + literal + r")*)\s*;?\s*(?="
+                        + following[name] + r")", text)
+    if len(fields) != 1:
+        raise ValueError("Missing or ambiguous AutoIt dictionary")
+    return "".join(a or b for a, b in re.findall(
+        r"'([^']+)'|" + r'"([^"]+)"', fields[0]))
+
+
+def check_geshi_autoit(spec, older, newer, early, current, carrier_raw):
+    groups = geshi_autoit_groups(older)
+    if groups != geshi_autoit_groups(newer) or list(map(len, groups)) != spec["group_counts"]:
+        raise ValueError("GeSHi AutoIt historical word-group drift")
+    if any(not x.startswith("@") or x.count("@") != 1 for x in groups[1]):
+        raise ValueError("GeSHi AutoIt macro prefix drift")
+    words = "|".join(word for i, group in enumerate(groups) if i != 1 for word in group)
+    macros = "|".join(word[1:] for word in groups[1])
+    values = {"autoItKeywords": words, "atKeywords": macros}
+    if list(map(len, values.values())) != spec["dictionary_lengths"]:
+        raise ValueError("GeSHi AutoIt dictionary length drift")
+    for raw in [early, current] + [pair[0] for pair in carrier_raw.values()]:
+        if any(autoit_dictionary(raw, key) != value for key, value in values.items()):
+            raise ValueError("GeSHi AutoIt dictionary source lineage drift")
+    for _, mini in carrier_raw.values():
+        if any(mini.count(json.dumps(value).encode("ascii")) != 1
+               for value in values.values()):
+            raise ValueError("GeSHi AutoIt delivered dictionary drift")
+    return {"group_counts": list(map(len, groups)), "dictionary_positions":
+            [len(words.split("|")), len(macros.split("|"))],
+            "dictionary_sha256": {k: pattern_digest(v) for k, v in values.items()},
+            "historical_groups_equal": True, "exact_all_carriers": True}
+
+
+RDF_SOURCE_COMMENT = b" /* 'a' is short for 'rdf:type' */"
+
+
+def rdf_editable_patterns(raw):
+    """Only the exact historical comment; leave general JSON policy unchanged."""
+    if raw.count(RDF_SOURCE_COMMENT) != 1:
+        raise ValueError("Unexpected RDF source comment")
+    clean = raw.replace(RDF_SOURCE_COMMENT, b"", 1)
+    patterns = json_grammar_patterns(clean)
+    return json.loads(clean.decode("utf-8-sig"))["uuid"], patterns
+
+
+def check_named_local_review(row, cached, early, current, carrier_raw):
+    """Scoped historical observations; never a license clearance result."""
+    spec = row["named_local_review"]
+    id_ = row["id"]
+    primary = cached(row["grammar"]) if row.get("grammar") else None
+    if id_ == "autohotkey":
+        return check_geshi_autoit(spec, cached(spec["geshi_2011"]),
+                                 cached(spec["geshi_2012"]), early, current, carrier_raw)
+    if id_ == "alda":
+        if primary != cached(spec["later_grammar"]) or primary != cached(spec["early_fork"]):
+            raise ValueError("Alda historical grammar byte drift")
+        inputs = [primary, early, current] + [raw for pair in carrier_raw.values() for raw in pair]
+        if any(b"source.clojure" not in raw for raw in inputs):
+            raise ValueError("Alda Clojure include marker drift")
+        return {"later_licensed_grammar_byte_exact": True, "early_fork_byte_exact": True,
+                "clojure_include_marker_retained": True}
+    if id_ == "batchfile":
+        if (plist_uuid(primary) != spec["uuid"]
+                or any(cached(p) != primary for p in spec["mirrors"])
+                or plist_uuid(cached(spec["earlier_variant"])) != spec["uuid"]):
+            raise ValueError("Batchfile historical mirror drift")
+        return {"byte_exact_mirrors": len(spec["mirrors"]), "uuid": spec["uuid"]}
+    if id_ == "mel":
+        old = cached(spec["textmate_2007"])
+        if (old != cached(spec["textmate_2011"]) or plist_uuid(old) != spec["uuid"]
+                or not primary.startswith(MEL_PREAMBLE)
+                or plist_uuid(primary[len(MEL_PREAMBLE):]) != spec["uuid"]):
+            raise ValueError("MEL historical TextMate identity drift")
+        shared = set(plist_patterns(old)) & set(grammar_patterns(primary, row["grammar"]["path"]))
+        retained = shared & set(lexical_patterns(current)[0])
+        for pair in carrier_raw.values():
+            for raw in pair:
+                retained &= set(lexical_patterns(raw)[0])
+        long = [p for p in retained if len(p) in spec["long_lengths"]]
+        if (len(shared) != spec["shared_maya"] or len(retained) != spec["retained_all"]
+                or sorted(map(len, long)) != sorted(spec["long_lengths"])):
+            raise ValueError("MEL scoped TextMate literal witness drift")
+        return {"shared_maya": len(shared), "exact_all_carriers": len(retained),
+                "long_witnesses": sorted([{"characters": len(p), "sha256": pattern_digest(p)}
+                                          for p in long], key=lambda p: p["characters"])}
+    if id_ == "pig":
+        old = cached(spec["upstream_2009"])
+        if old != cached(spec["upstream_2015"]):
+            raise ValueError("Pig upstream grammar byte drift")
+        patterns = plist_patterns(old)
+        keyword = [p for p in patterns if p.startswith(r"\b(load|store|")]
+        types = [p for p in patterns if p.startswith(r"\b(int|long|")]
+        if len(keyword) != 1 or len(types) != 1:
+            raise ValueError("Pig upstream vocabulary scope drift")
+        words = keyword[0][len(r"\b("):-len(r")\b")].split("|")
+        n = spec["keyword_count"]
+        if len(words) != n * 2 or [x.upper() for x in words[:n]] != words[n:]:
+            raise ValueError("Pig original keyword casing/order drift")
+        data = types[0][len(r"\b("):-len(r")\b")].split("|")
+        if len(data) != spec["type_count"]:
+            raise ValueError("Pig original datatype scope drift")
+        markers = ("|" + "|".join(words[n:]) + "|", r"\b(?:" + "|".join(data) + "|")
+        for raw in [early, current] + [raw for pair in carrier_raw.values() for raw in pair]:
+            pats = lexical_patterns(raw)[0]
+            if any(not any(marker in p for p in pats) for marker in markers):
+                raise ValueError("Pig retained ordered vocabulary drift")
+        return {"keyword_positions": n, "datatype_positions": len(data),
+                "exact_ordered_fragments_all_carriers": True}
+    if id_ in {"sparql", "turtle"}:
+        uid, patterns = rdf_editable_patterns(cached(spec["editable_grammar"]))
+        xml = plist_patterns(primary)
+        if (uid != spec["uuid"] or plist_uuid(primary) != uid
+                or len(xml) != spec["positions"] or sorted(patterns) != sorted(xml)
+                or plist_external_includes(primary)):
+            raise ValueError("RDF editable/XML literal scope drift")
+        if id_ == "turtle" and cached(spec["first"]) != cached(spec["licensed"]):
+            raise ValueError("Turtle initial/license-bearing grammar byte drift")
+        return {"uuid": uid, "literal_positions": len(xml),
+                "editable_xml_multiset_exact": True, "external_includes": []}
+    if id_ == "scrypt":
+        pats = set(lexical_patterns(cached(spec["java_parent"]))[0])
+        numeric = {p for p in pats if spec["numeric_marker"] in p}
+        if len(numeric) != spec["numeric_count"]:
+            raise ValueError("sCrypt parent Java numeric scope drift")
+        for raw in [early, current] + [raw for pair in carrier_raw.values() for raw in pair]:
+            if not numeric <= set(lexical_patterns(raw)[0]):
+                raise ValueError("sCrypt retained Java numeric witness drift")
+        return {"parent_java_numeric": len(numeric), "exact_all_carriers": True}
+    raise ValueError("Unknown named/local grammar research scope")
+
+
 def descendant_json_body(raw):
     """Only the pinned Atom file's JSON-object body, never general executable CSON."""
     if not 0 < len(raw) <= MAX_SOURCE:
@@ -1047,6 +1212,17 @@ def run(source, archive, residual_path, output):
                 if row.get("typescript_authority"):
                     result["typescript_authority"] = check_typescript_authority(
                         row, cached, current_raw, raw_carriers)
+            if row.get("named_local_review"):
+                def named_cached(pin):
+                    raw = cache[(pin["repository"], pin["revision"], pin["path"])]
+                    if git_blob_sha1(raw) != pin["git_blob"]:
+                        raise ValueError("Conflicting named/local historical pin")
+                    return raw
+                result["named_local_review"] = check_named_local_review(
+                    row, named_cached, named_cached(row["ace_history"]), current_raw,
+                    {filename: (module_bytes(members[plain_prefix+filename], target),
+                                module_bytes(delivered[filename], target))
+                     for filename in row["carriers"]})
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]
                 h = row["ace_history"]

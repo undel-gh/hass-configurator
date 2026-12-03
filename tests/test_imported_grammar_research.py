@@ -206,6 +206,46 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             audit.plsql_vocabulary_witness(
                 dict(spec, parent_keyword_additions=["missing"]), parent, first, current)
 
+    def test_geshi_autoit_literal_groups_and_carrier_equality(self):
+        php = (b"'KEYWORDS' => array(1 => array('and'), 2 => array('@macro'),"
+               b"3 => array('abs'), 4 => array('fn()'), 5 => array('include-once'),"
+               b"6 => array('wrap')), 'SYMBOLS' => array(")
+        early = (b"var autoItKeywords = 'and|abs|' + 'fn()|include-once|wrap'\n"
+                 b"var atKeywords = 'macro'\nthis.$rules = {}")
+        current = early.replace(b"'\n", b"';\n")
+        mini = b'var a="and|abs|fn()|include-once|wrap",b="macro";'
+        spec = {"group_counts": [1] * 6,
+                "dictionary_lengths": [len("and|abs|fn()|include-once|wrap"), 5]}
+        result = audit.check_geshi_autoit(spec, php, php, early, current,
+                                        {"one": (current, mini)})
+        self.assertEqual(result["dictionary_positions"], [5, 1])
+        for bad in (php.replace(b"'abs'", b"call()"),
+                    php.replace(b"4 =>", b"3 =>"),
+                    php.replace(b"'@macro'", b"'macro'")):
+            with self.assertRaises(ValueError):
+                audit.check_geshi_autoit(spec, php, bad, early, current,
+                                         {"one": (current, mini)})
+        for bad in (mini.replace(b"and|abs", b"abs|and"), mini + mini):
+            with self.assertRaises(ValueError):
+                audit.check_geshi_autoit(spec, php, php, early, current,
+                                         {"one": (current, bad)})
+        with self.assertRaises(ValueError):
+            audit.check_geshi_autoit(spec, php, php, early,
+                                     current.replace(b"fn()", b"xx()"),
+                                     {"one": (current, mini)})
+
+    def test_rdf_editable_exact_comment_only(self):
+        raw = (b'{"uuid":"id","scopeName":"source.rdf","patterns":['
+               b'{"match":"a"' + audit.RDF_SOURCE_COMMENT + b'}]}')
+        self.assertEqual(audit.rdf_editable_patterns(raw), ("id", ["a"]))
+        for bad in (raw.replace(audit.RDF_SOURCE_COMMENT, b""),
+                    raw.replace(audit.RDF_SOURCE_COMMENT, b" /* arbitrary */"),
+                    raw.replace(audit.RDF_SOURCE_COMMENT,
+                                audit.RDF_SOURCE_COMMENT * 2),
+                    raw.replace(b'"match":"a"', b'"match":"a","match":"b"')):
+            with self.assertRaises(ValueError):
+                audit.rdf_editable_patterns(bad)
+
     def test_vbscript_inherited_rejects_missing_legacy_witness(self):
         row = {"vbscript_inherited": {"php_2005": "php", "asp_2005": "asp",
                                       "legacy_markers": ['match = "a"', 'match = "b"']}}

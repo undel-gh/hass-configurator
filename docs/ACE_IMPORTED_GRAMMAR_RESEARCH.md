@@ -1374,3 +1374,138 @@ independent vocabulary extraction from documented Oracle metadata
 applicable terms and reproducibility must be checked before approval.
 Sorting alone would not resolve selection rights. No overlay or
 exclusion authorized. PR #36/#32 remain Draft/HOLD.
+
+### R5.7d.6e.4 — Remaining named/local grammar families (research increment)
+
+Exact baseline 3be2a099aca5f40d816e6c082eca2e981cab75d7:
+offline 47141853843, rehearsal 47141854103, research 47141853578
+all SUCCESS. Actual downloaded native artifact 15743327868,
+321811 bytes, SHA-256 1784f157dbf8d89439432c7e76a0431f0abd5a2109b82792948ffa9ebbce2918,
+six members CRC clean, source_checkout exact, 203 pin occurrences /
+201 unique. PLSQL new parent vocabulary gates confirmed in report.
+Source artifact 15743078121, 208686 bytes, SHA-256
+4bb34448364e4743b7287f71cc80cf52272f7729ed2f7d43ce04ecdab235c629,
+nine members CRC clean; 86 component records / 81 BOM components.
+No changes to vendor resources, NOTICE, embedded inventory or SBOM.
+
+**Alda.** Historical abhi18av/Alda-VsCode 2020 grammar blob
+c89a7f803602dc0c4865a9a01d33c586e270f272 matches 2017 armoucar fork
+and 2021-09-05 original repository LICENSE addition 8d41cdff
+(MPL-2.0). 2020 tree contains no separate grant. The 2021 tree
+does not by itself establish an earlier grant, original contributor
+authority or all MPL source-form/distribution conditions. Current
+Ace source retains source.clojure include label; this is not proof
+that a third-party Clojure grammar is embedded or activated by Ace.
+Review original authorship and MPL §§3.1–3.2, preferred source form
+and notice scope before any attribution or retention disposition.
+
+**AutoHotkey / AutoIt: elevated GeSHi vocabulary lineage.**
+Ace issue #886 comment 7994326 explicitly offers modified GeSHi
+PHP file; original MediaFire attachment not acquired. Historical
+GeSHi/geshi-1.0 src/geshi/autoit.php revisions 757b4e88 (2011)
+and 8f03381e (2012) have file-specific GPL-2.0-or-later headers
+(big_daddy, Tlem; au3.api update reference), six equal ordered
+literal groups. Inert extraction and exact source comparison:
+
+| Group | Positions | Ace mapping |
+| --- | ---: | --- |
+| 1 keywords | 41 | autoItKeywords |
+| 2 macros | 101 | atKeywords (remove leading @) |
+| 3 native functions | 383 | autoItKeywords |
+| 4 UDF functions | 1755 | autoItKeywords |
+| 5 directives | 8 | autoItKeywords |
+| 6 wrapper directives | 39 | autoItKeywords |
+
+Concatenation of groups 1,3,4,5,6 yields exactly 2226 positions,
+49489 characters; group 2 without @ yields exactly 101 positions,
+1154 characters. Both are byte-equal as decoded dictionary strings
+in first Ace and current Ace, and each occurs exactly once as a
+quoted string in actual delivered mode-autohotkey.js. New CI
+checks additionally bind ordinary npm module. Counts are positions,
+not unique identifiers or copyrightability percentage. This is
+much stronger than generic individual keyword similarity; no
+evidence that GeSHi PHP implementation itself is delivered.
+Do not assign GPL to entire mode on this basis, nor treat BSD header
+as sufficient clearance for selection/arrangement. Functional
+identifier, compilation, upstream au3.api and possible separate
+grant/independent vocabulary extraction require focused review.
+Modelist current caption AutoHotkey / AutoIt but extension list ahk.
+No removal of dictionaries/mode or GPL integration authorized.
+
+**Batchfile.** Recovered candidate family UUID
+E07EC438-7B75-4437-8AA1-DA94C1E6EACC. Three identical blobs
+2a7752e5cfc52fc1c03a5f8151d9a647282b83ba: facelessuser
+2012-03-03, mischah 2012-10-03, JT5D 2013-08-14. First two
+predate Ace import; additional 2012-04-10 Genesis alternative
+c1d933b7 shares UUID and acquisition commit credits ebundles.
+Preliminary literal comparisons and flags support lineage; Ace
+marker names installed Sublime Text 2 file, blank UUID, so not
+proof of exact import identity. No original grant inferred from
+mirror repository licensing. Original ebundles and bundled
+package authority open. Register now identifies recovered candidate.
+
+**MEL.** Official textmate/mel.tmbundle 2007 and 2011 grammar
+36db9e7d28ab30596e1c283a17d03772871f611d identical, UUID
+69554E52-391D-42BC-9F65-7A77444BA1CF shared with MayaSublime.
+2011 README supplies TextMate Bundle License; license-bearing tree
+78c76ae9 seven files, no separate syntax exception observed.
+19 of 20 unique original fields equal MayaSublime; 16 exact
+current original fields including 13865 and 5703 character rules.
+New gate binds original/Maya/current/plain/minified intersection.
+Scoped TextMate attribution candidate; hoolymama intermediate
+revision and incremental contribution rights still open. No
+blanket MayaSublime MIT or TextMate assignment.
+
+**MIPS.** Pin original Manuel Hoffmann grammar (2013-01-10),
+Jan Kasiak directives/pseudo-instructions (2013-04-06), Andrew
+Meyer floating-point changes (2013-05-05), and later previously
+pinned source. Current retained unusual comments and floating-point
+rules substantiate multiple-author history. No express historical
+grant; PR #4386 identifies source plus Ace C/C++ reuse, not
+original upstream grant. Multiple-author authority open.
+
+**Pig.** Package Control archived listing
+https://packagecontrol.io/packages/Apache%20Pig preserves missing
+chrislongo/Pig README attribution to tc/pig-latin-tmbundle.
+Tommy Chheng 2009 grammar 3d51f15a unchanged when MIT license
+(Copyright 2014) added 2015-02-07, before Ace import. Five short
+exact fields; distinctive original uppercase 28-position keyword
+block (including repeated LIMIT) retained contiguous inside
+expanded first/current Ace rule, and six-type prefix retained.
+Original chrislongo intermediate missing; Pig-named forks examined
+now point to matthayes/sublime-text-pig, not proven exact missing
+intermediate. Scoped upstream MIT candidate only, not rights to
+expanded lists or entire mode. New transformed-fragment gate.
+
+**sCrypt.** PR #4563 author explicitly describes reimplementation
+after converter issues, following maintainer request to remove
+local grammar (discussion_r717198328). Parent Ace Java
+42576217 numeric fields match two distinctive current sCrypt
+expressions; new first/current/carrier gate. Internal Ace reuse
+does not prove independent recreation of all external grammar
+fragments, including sCrypt-specific identifiers/opcode selection.
+No full original grant inferred from contribution alone.
+
+**SPARQL and Turtle.** Coates created Turtle in c7a9f627
+(2014-03-22) then added LICENSE in 4cfea7aa twelve minutes later;
+Turtle XML unchanged. SPARQL added 075bde4f (2014-05-04). Paired
+editable JSON-like files each contain one exact inline RDF comment;
+after narrow comment removal strict JSON parser gives identical
+literal pattern multisets to XML (21 SPARQL / 17 Turtle).
+Same UUIDs, no external includes in inspected grammars. LICENSE
+is a short Apache-2.0 notice naming Typesafe, Inc., not full Apache
+license text. Strong original contributor and publication lineage;
+third-party holder/notice provenance and Apache-2.0 conditions
+remain review-open. No Apache assignment or global parser relaxation.
+
+All nine families remain retained/review-open; this checkpoint is
+research and reproducible evidence, not attribution integration or
+release clearance. No outreach, exclusion or new package identity.
+New tests cover inert GeSHi group extraction, exact dictionary
+and carrier equality, and exact-comment-only RDF parsing; remaining
+historical witness gates exercised by native research CI. New
+exact-HEAD CI and artifact inspection pending. Proposed focused
+follow-up: scoped MEL/Pig attribution review; Alda MPL and AutoIt
+selection/rights assessment; unresolved original Batch/MIPS/sCrypt
+and RDF authority. Do not advance to consolidated grammar clearance
+before these decisions are recorded.
