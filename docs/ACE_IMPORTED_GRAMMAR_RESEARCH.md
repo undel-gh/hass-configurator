@@ -1513,3 +1513,85 @@ before these decisions are recorded.
 Correction: 6f29ac03 repairs truncated MIPS blob pin; native CI #151
 caught the Pig 28-position assumption. Exactly 26 survive in order,
 with REGISTER and DEFINE removed. Tests bind those explicit omissions.
+
+### R5.7d.6e.4.1 — Scoped original MEL/Pig and Alda/GeSHi disposition
+
+Baseline corrections: 101b9b2f offline and rehearsal PASS, native
+#150 failed on a truncated MIPS blob pin; 6f29ac03 corrected the exact
+40-character blob. Native #151 then caught the mistaken full 28-word
+Pig witness; 228c1347 records explicit REGISTER/DEFINE omissions and
+26 retained positions. Neither failure is a runtime failure or license
+clearance. Final exact-HEAD CI and artifact inspection remain pending.
+
+MEL: official 2011 license-bearing tree 78c76ae9d57062d0dbaffa2ea73824b2ca27681e
+nontruncated, seven files, selected grammar has only $self include and
+no file-specific rights marker/sidecar. README License section is exactly
+the existing shared notice. Historical info.plist credits Chandler
+McWilliams as bundle contact. Two long decoded expressions (13865 and
+5703 characters) independently matched against official source, MayaSublime,
+first/current Ace and actual delivered mode-mel.js. Scoped original
+TextMate attribution only, separate intermediate hoolymama and other
+unmapped material remain in generated-grammar review. No Maya runtime.
+
+Pig: Package Control current listing retains Chris Longo README credit
+to Tommy Chheng's original grammar; missing intermediate still not
+recovered. Historical 2009 grammar unchanged when MIT license added in
+2015. License-bearing tree fb76f0f2aefdc5f78f051aad0c992b4729349cdf,
+five files; no inline rights marker or external include in grammar.
+Corrected ordered retained witness 26/28 keyword positions (REGISTER
+and DEFINE excluded, repeated LIMIT retained) and six data types.
+Both confirmed against actual delivered and first/current source.
+Complete historical MIT notice (1079 bytes, Git blob d533c55d1185920378edfbaf51354d121319c043,
+SHA-256 36c0d51b2cb10243b2517305f2f80ca54b6247b588e5b9166cb673a7f66f90b8).
+No attribution of intermediate expansions as MIT. Add two partial
+source-family records, maintain both residual review locations, no
+version/PURL/OSV identity. Expected 88 embedded records, 102 notices,
+83 BOM components; technical audit pending.
+
+Alda: new pre-import source MadcapJake/language-alda c54c3dfe
+(2016-02-07), grammar 0651b2a0. All 44 ordered literal fields within
+patterns (20 match/begin/end fields) of Atom CSON and VS Code JSON
+equal under bounded whitespace normalization; not a full CSON AST
+or regex semantic equivalence. Both extended-mode multiline regexes
+flattened in JSON; inspect captures/nesting and exact token labels.
+Grammar history 11 commits 2015 by Jake Russo. README MIT Jake Russo
+et al, package author Jake Russo / MIT; LICENSE.md standard MIT text
+with unfilled copyright holder placeholder. Pin all three corroborating
+records. Earlier erinzm/sublime-alda 2016 grammar differs substantially,
+no separate grant; not established as input to Atom. Original Atom
+grant can be an independent MIT route for mapped material; 2021
+MPL-2.0 on unchanged downstream VS Code grammar does not retrospectively
+revoke valid prior MIT grants or prove downstream authority. Remaining
+intermediate material and original authority review-open; recommend
+confirming exact MIT notice holder and narrow attribution scope.
+MPL 2.0 §§1.4,1.10,3.1–3.4 and Mozilla FAQ
+https://www.mozilla.org/en-US/MPL/2.0/
+https://www.mozilla.org/en-US/MPL/2.0/FAQ/
+distinguish file-level source form from minified executable form.
+If MPL-covered modifications remain, provide preferred source form
+under MPL with notices and source availability; minified JS may be
+combined with other code without blanket MPL assignment. No proof
+of that scope or compliance yet; no new MPL record. source.clojure
+is a retained include label, not evidence of bundled foreign code.
+
+GeSHi / AutoIt: original source header explicitly refers to au3.api
+updates and AutoIt 3.2.12.x. Official definitions downloads
+https://www.autoitscript.com/site/autoit-script-editor/downloads/
+and old SciTE au3.properties
+https://sources.debian.org/src/scite/3.0.2-3/scite/src/au3.properties/
+document alternative upstream route. Old 2004 definitions credited
+Jos van der Zande; SciTE permissive root license alone does not prove
+authority for the distinct complete 2008 au3.api / later UDF lists.
+Historical exact bytes and file-specific grant not established.
+FSF GPL FAQ https://www.gnu.org/licenses/gpl-faq.html distinguishes
+program output from copyrighted portions of program; direct copied
+dictionary strings are not automatically exempt output. Individual
+technical names versus creative selection/arrangement, database rights
+and exact upstream grant remain open. No PHP implementation delivered,
+no GPL whole-mode or project assignment. Recommend first seek
+source-specific grant/independent authoritative technical extraction;
+if unresolved, maintainer-approved removal of two suspect dictionaries
+or independent replacement with documented vocabulary, negative
+old-payload probes and behavioral tests. Sorting alone inadequate.
+Assess language highlighting loss separately; no mode/overlay change
+authorized. Preserve Draft/HOLD and no release clearance.

@@ -843,6 +843,8 @@ class SupplyChainTests(unittest.TestCase):
             "prisma": ("ace-grammar-prisma-vscode", "Apache-2.0"),
             "dart": ("ace-grammar-dart-tmbundle", "BSD-3-Clause"),
             "vbscript": ("ace-grammar-vbscript-textmate-asp", "LicenseRef-TextMate-Bundle"),
+            "mel": ("ace-grammar-mel-textmate", "LicenseRef-TextMate-Bundle"),
+            "pig": ("ace-grammar-pig-textmate", "MIT"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -864,6 +866,9 @@ class SupplyChainTests(unittest.TestCase):
                         self.assertEqual(len(rows[name]["vbscript_asp_scope"]["groups"]), 4)
                         self.assertIn("PHP-derived numeric expression",
                                       rows[name]["vbscript_asp_scope"]["excluded"])
+                    elif name == "mel":
+                        self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
+                        self.assertEqual(rows[name]["named_local_review"]["long_lengths"], [13865, 5703])
                     else:
                         self.assertEqual(rows[name]["bundle"]["tree_review"],
                                          "checked-no-exception-candidate")
@@ -871,6 +876,10 @@ class SupplyChainTests(unittest.TestCase):
                     self.assertTrue(any(e["url"].endswith("/README.mdown")
                                         and e["marker"] == "Permission to copy, use, modify, sell and distribute"
                                         for e in record["evidence"]))
+                if name == "pig":
+                    self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
+                    self.assertEqual(rows[name]["named_local_review"]["retained_keyword_count"], 26)
+                    self.assertEqual(rows[name]["named_local_review"]["removed_keywords"], ["REGISTER", "DEFINE"])
                 component = components["embedded:" + cid]
                 self.assertEqual(component["licenses"], [{"expression": license_id}])
                 self.assertNotIn("version", component)
@@ -882,7 +891,7 @@ class SupplyChainTests(unittest.TestCase):
                  {"abc", "forth", "prolog", "rust", "smarty", "vala"}),
                 ("ace-generated-grammar-local-input-review",
                  {n for n, r in rows.items() if r["lead_kind"] == "local"
-                  and (n not in scoped or n == "vbscript")})):
+                  and (n not in scoped or n in {"vbscript", "mel", "pig"})})):
             record = records[cid]
             self.assertEqual((record["kind"], record["status"], record["license"],
                               record["version"], record["ecosystem"]),
@@ -905,7 +914,8 @@ class SupplyChainTests(unittest.TestCase):
                 ("hjson-sublime-mit.txt", "2164c7b23ede004282e53a7cda37ce11de5d74dbd807199a411b34420645bd91"),
                 ("jssm-sublime-mit.txt", "caadb5579d76ac4d78aa39cae09b93d0c4f1c1429bccc0a52069a13b69dc1859"),
                 ("prisma-vscode-apache-2.0.txt", "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"),
-                ("dart-tmbundle-bsd-3-clause.txt", "a303cb8375fdd328934376a26b7795bd4d71c0deafac2fdab52c361b5cebfb0c")):
+                ("dart-tmbundle-bsd-3-clause.txt", "a303cb8375fdd328934376a26b7795bd4d71c0deafac2fdab52c361b5cebfb0c"),
+                ("pig-textmate-mit.txt", "36c0d51b2cb10243b2517305f2f80ca54b6247b588e5b9166cb673a7f66f90b8")):
             path = "third_party/licenses/embedded/" + filename
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)

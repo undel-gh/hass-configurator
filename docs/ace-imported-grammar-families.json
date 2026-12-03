@@ -141,10 +141,40 @@
           "revision": "3877c1ad1e37f9bdf0d3023b9f5466b2d66602bc",
           "path": "syntaxes/alda.tmLanguage.json",
           "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
+        },
+        {
+          "repository": "MadcapJake/language-alda",
+          "revision": "c54c3dfef2709a0b25b378715dcc931c63968285",
+          "path": "grammars/alda.cson",
+          "git_blob": "0651b2a0cfc10d0f8c59f35b863cab4e632289c8"
+        },
+        {
+          "repository": "MadcapJake/language-alda",
+          "revision": "c54c3dfef2709a0b25b378715dcc931c63968285",
+          "path": "LICENSE.md",
+          "git_blob": "40a0eebf4a4f3f7399652693f573ef613d4072ff"
+        },
+        {
+          "repository": "MadcapJake/language-alda",
+          "revision": "c54c3dfef2709a0b25b378715dcc931c63968285",
+          "path": "README.md",
+          "git_blob": "c56557378337b00cc417241610568124bb098d4b"
+        },
+        {
+          "repository": "MadcapJake/language-alda",
+          "revision": "c54c3dfef2709a0b25b378715dcc931c63968285",
+          "path": "package.json",
+          "git_blob": "0112e7b71b7128d55ad85e447a32ddd431ee28d6"
+        },
+        {
+          "repository": "erinzm/sublime-alda",
+          "revision": "5d8ada11f5fda8e350612f5ffd0ea05bdf35012d",
+          "path": "Alda.tmLanguage",
+          "git_blob": "04dba1c4a46dd97a2bd31685bace81bc0661c4be"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "PR #4216 explicitly identifies this repository; historical tree has no license filename, README and manifest have no express grant. Contribution grant is limited to contributor authority. External source.clojure include and original Alda grammar lineage review-open. R5.7d.6e.4: 2021-09-05 original repository owner added MPL-2.0; grammar blob unchanged from 2020 pre-Ace pin and 2017 fork. No pre-2020 grant or full original authorship established. Current highlighter retains source.clojure include label; inclusion alone is not proof of bundled external Clojure payload. MPL coverage, preferred source form, notice and §§3.1–3.2 distribution obligations require scoped follow-up; no automatic retrospective license assignment.",
+      "rights": "PR #4216 explicitly identifies this repository; historical tree has no license filename, README and manifest have no express grant. Contribution grant is limited to contributor authority. External source.clojure include and original Alda grammar lineage review-open. R5.7d.6e.4: 2021-09-05 original repository owner added MPL-2.0; grammar blob unchanged from 2020 pre-Ace pin and 2017 fork. No pre-2020 grant or full original authorship established. Current highlighter retains source.clojure include label; inclusion alone is not proof of bundled external Clojure payload. MPL coverage, preferred source form, notice and §§3.1–3.2 distribution obligations require scoped follow-up; no automatic retrospective license assignment. R5.7d.6e.4.1: recovered pre-VS Code Atom grammar MadcapJake/language-alda (2016). All 44 ordered literal match/begin/end/name/include fields within patterns (20 regex fields) equal VS Code after bounded whitespace normalization, with identical captures/nesting observed on inspection. Historical grammar commits all by Jake Russo (2015); README expressly MIT Jake Russo et al, package MIT author Jake Russo; LICENSE.md contains unfilled copyright placeholder. Earlier erinzm Sublime candidate has materially different rules and no license file, not established Atom input. Later MPL-2.0 cannot override independently granted earlier MIT rights, but authority for intermediate VS Code deltas/any converted material and actual source-form scope still open. No MPL or MIT whole-mode assignment; seek original contributor confirmation/record scoped MIT after verification. If MPL-covered material actually remains, §§1.4,1.10,3.1–3.4 require proper source-form/license/notice handling, not just attribution. External Clojure include label is not a bundled dependency.",
       "named_local_review": {
         "later_grammar": {
           "repository": "abhi18av/Alda-VsCode",
@@ -157,7 +187,14 @@
           "revision": "3877c1ad1e37f9bdf0d3023b9f5466b2d66602bc",
           "path": "syntaxes/alda.tmLanguage.json",
           "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272"
-        }
+        },
+        "atom_grammar": {
+          "repository": "MadcapJake/language-alda",
+          "revision": "c54c3dfef2709a0b25b378715dcc931c63968285",
+          "path": "grammars/alda.cson",
+          "git_blob": "0651b2a0cfc10d0f8c59f35b863cab4e632289c8"
+        },
+        "atom_fields": 44
       }
     },
     {
@@ -288,7 +325,7 @@
         }
       ],
       "disposition": "historical-input-candidate-geshi-vocabulary-review-open",
-      "rights": "Pre-import candidate only: matching operator and label expressions, not exact source identity. Historical checked tree has no separate license filename. Ace issue #886 separately suggests modified GeSHi PHP word list for AutoIt; acquisition and license scope unresolved, do not infer entire highlighter from this candidate. R5.7d.6e.4: Issue #886 contains specific GeSHi/AutoIt modified file lead. Recovered pre-import GPL-2.0-or-later GeSHi autoit.php headers (big_daddy, Tlem; au3.api reference) and six identical ordered word groups across 2011/2012. Groups 1,3,4,5,6 concatenate exactly to both first/current Ace autoItKeywords (2226 positions); group 2 removes initial @ and exactly matches atKeywords (101 positions). Current delivered minified contains both complete exact strings. Elevated residual selection/arrangement and rights review; distinguish technical identifiers and selection from PHP implementation. No automatic GPL assignment to whole mode. Modified attachment remains unrecovered; potential independent vocabulary replacement or scoped removal requires maintainer decision.",
+      "rights": "Pre-import candidate only: matching operator and label expressions, not exact source identity. Historical checked tree has no separate license filename. Ace issue #886 separately suggests modified GeSHi PHP word list for AutoIt; acquisition and license scope unresolved, do not infer entire highlighter from this candidate. R5.7d.6e.4: Issue #886 contains specific GeSHi/AutoIt modified file lead. Recovered pre-import GPL-2.0-or-later GeSHi autoit.php headers (big_daddy, Tlem; au3.api reference) and six identical ordered word groups across 2011/2012. Groups 1,3,4,5,6 concatenate exactly to both first/current Ace autoItKeywords (2226 positions); group 2 removes initial @ and exactly matches atKeywords (101 positions). Current delivered minified contains both complete exact strings. Elevated residual selection/arrangement and rights review; distinguish technical identifiers and selection from PHP implementation. No automatic GPL assignment to whole mode. Modified attachment remains unrecovered; potential independent vocabulary replacement or scoped removal requires maintainer decision. R5.7d.6e.4.1: GeSHi header explicitly identifies historical au3.api updates (AutoIt 3.2.12.x), not independent GeSHi authorship of every name. Official AutoIt publishes au3.api and keyword properties; historical exact source and applicable file-specific grant not acquired. SciTE upstream permissive license and old au3.properties (2004 definitions) provide alternate research path, not authority to license all AutoIt-specific definitions. GPL-2.0-or-later selection/arrangement question remains; no blanket assignment or harmless-output assumption. Recommend scoped removal/replacement of the two inherited dictionaries and independently specified tests if source-specific permissive grant cannot be proved; no runtime change authorized. Retain only as review candidate under release HOLD.",
       "named_local_review": {
         "geshi_2011": {
           "repository": "GeSHi/geshi-1.0",
@@ -1468,10 +1505,16 @@
           "revision": "61b902e90352a349dd7814e35247cb0eb49d5bdc",
           "path": "README.mdown",
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/mel.tmbundle",
+          "revision": "61b902e90352a349dd7814e35247cb0eb49d5bdc",
+          "path": "info.plist",
+          "git_blob": "c72f73f7b9d4b28733bef946169d2d19bf9d7b8b"
         }
       ],
-      "disposition": "historical-input-candidate-review-open",
-      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open. MayaSublime 2012 first addition and 2016 post-license file are byte-identical to 2013 witness. Leading source comment explicitly attributes bitbucket.org/hoolymama/mel.tmbundle revision a9a88f12edd7; original remains unrecovered. Justin Israel MIT LICENSE added 2016, not authority to license upstream grammar. Preserve preamble as evidence; strip only that exact literal for inert XML parsing. R5.7d.6e.4: TextMate official MEL 2007 and 2011 license-bearing tree carry identical original plist with same UUID as MayaSublime; 19/20 unique fields shared with MayaSublime, including both long rules (13865 and 5703 chars). 2011 README supplies TextMate Bundle License; seven-file tree, no separate syntax license exception observed. 16 exact original/Maya/current/plain/delivered intersections expected, no full authority for intermediate hoolymama or later modifications. Scoped original TextMate attribution candidate, pending native CI and integration review.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Exact UUID 69554E52-391D-42BC-9F65-7A77444BA1CF and two very long exact retained expression witnesses. Historical checked tree has no separate license filename, README no express grant. PR #1719 Breslow publicly reports CLA signed and sent; this does not prove original grammar owner authority. Original source lineage and grant review-open. MayaSublime 2012 first addition and 2016 post-license file are byte-identical to 2013 witness. Leading source comment explicitly attributes bitbucket.org/hoolymama/mel.tmbundle revision a9a88f12edd7; original remains unrecovered. Justin Israel MIT LICENSE added 2016, not authority to license upstream grammar. Preserve preamble as evidence; strip only that exact literal for inert XML parsing. R5.7d.6e.4: TextMate official MEL 2007 and 2011 license-bearing tree carry identical original plist with same UUID as MayaSublime; 19/20 unique fields shared with MayaSublime, including both long rules (13865 and 5703 chars). 2011 README supplies TextMate Bundle License; seven-file tree, no separate syntax license exception observed. 16 exact original/Maya/current/plain/delivered intersections expected, no full authority for intermediate hoolymama or later modifications. Scoped original TextMate attribution candidate, pending native CI and integration review. R5.7d.6e.4.1: original official TextMate material only. 2011 nontruncated tree 78c76ae9d57062d0dbaffa2ea73824b2ca27681e, grammar no file-specific rights marker/sidecar, only $self include. Shared license excerpt exactly equals README License section. Chandler McWilliams credited as bundle contact, not exclusive owner. Both long exact lexical fields independently verified in original, intermediate, first/current Ace and actual delivered file. Scoped LicenseRef-TextMate-Bundle notice reused; hoolymama, intermediate deltas and full original contributor authority remain review-open. Native exact-HEAD full carrier proof pending.",
       "named_local_review": {
         "textmate_2007": {
           "repository": "textmate/mel.tmbundle",
@@ -1491,7 +1534,9 @@
         "long_lengths": [
           13865,
           5703
-        ]
+        ],
+        "scoped_record_id": "ace-grammar-mel-textmate",
+        "license_tree": "78c76ae9d57062d0dbaffa2ea73824b2ca27681e"
       }
     },
     {
@@ -1635,10 +1680,16 @@
           "revision": "82d8211b87bb04f91cb4f9c6e8b8f52ebfb6e8ed",
           "path": "LICENSE",
           "git_blob": "d533c55d1185920378edfbaf51354d121319c043"
+        },
+        {
+          "repository": "tc/pig-latin-tmbundle",
+          "revision": "82d8211b87bb04f91cb4f9c6e8b8f52ebfb6e8ed",
+          "path": "README",
+          "git_blob": "5f0d03118185cb2e675b5e5632b68f7e9a3fcfdb"
         }
       ],
-      "disposition": "historical-input-unrecovered-review-open",
-      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only. R5.7d.6e.4: Recovered Package Control README witness https://packagecontrol.io/packages/Apache%20Pig explicitly credits Tommy Chheng's tc/pig-latin-tmbundle. 2009 source and 2015 MIT-license-bearing tree grammar identical; five short exact lexical fields and distinctive ordered 26/28-keyword block (REGISTER and DEFINE omitted; repeated LIMIT retained), plus six-type prefix, survive initial/current Ace. Original chrislongo/Pig intermediate still unrecovered; two inspected Pig-named forks now point to matthayes/sublime-text-pig and are not established exact intermediate. MIT candidate limited to proven upstream source material, no claim over Chris Longo expansion.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "PR #3244 identifies chrislongo/Pig (historical commit endpoint 404); author confirmed Ace BSD terms in PR discussion, not original grant. Different named Pig Latin grammar has only six short generic literal matches, not established origin; pinned as rejected/weak alternate only. R5.7d.6e.4: Recovered Package Control README witness https://packagecontrol.io/packages/Apache%20Pig explicitly credits Tommy Chheng's tc/pig-latin-tmbundle. 2009 source and 2015 MIT-license-bearing tree grammar identical; five short exact lexical fields and distinctive ordered 26/28-keyword block (REGISTER and DEFINE omitted; repeated LIMIT retained), plus six-type prefix, survive initial/current Ace. Original chrislongo/Pig intermediate still unrecovered; two inspected Pig-named forks now point to matthayes/sublime-text-pig and are not established exact intermediate. MIT candidate limited to proven upstream source material, no claim over Chris Longo expansion. R5.7d.6e.4.1: scoped MIT attribution of Tommy Chheng upstream 2009 material, later unchanged grammar licensed in 2015 before Ace import, verified README credit, nontruncated five-file tree fb76f0f2aefdc5f78f051aad0c992b4729349cdf; no adjacent license exception, inline rights marker or external include in selected grammar. Exactly 26/28 keyword positions (REGISTER/DEFINE omitted, repeated LIMIT retained) and six data-type positions preserved in order, not original expanded vocabulary. Whole historical MIT notice included. Chris Longo intermediate unavailable; expansions and other original authority remain review-open. Native exact-HEAD full carrier proof pending.",
       "named_local_review": {
         "upstream_2009": {
           "repository": "tc/pig-latin-tmbundle",
@@ -1658,7 +1709,9 @@
           "REGISTER",
           "DEFINE"
         ],
-        "retained_keyword_count": 26
+        "retained_keyword_count": 26,
+        "scoped_record_id": "ace-grammar-pig-textmate",
+        "license_tree": "fb76f0f2aefdc5f78f051aad0c992b4729349cdf"
       }
     },
     {

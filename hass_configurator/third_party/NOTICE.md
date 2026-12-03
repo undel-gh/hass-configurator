@@ -717,7 +717,7 @@ The Ace BSD parent notice remains applicable to Ace contributions;
 no whole-mode license substitution or package version/PURL/OSV identity.
 Other named/local families remain review-only, including SPARQL/Turtle
 (original Apache-2.0 grant scope), sCrypt (contribution authority),
-Alda, AutoHotkey/AutoIt, Batchfile, MEL, MIPS and Pig.
+Alda, AutoHotkey/AutoIt, Batchfile, MIPS, and residual MEL/Pig material (scoped original material below).
 See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and machine register.
 
 R5.7d.6d.1 — Dart TextMate grammar material (partial).
@@ -783,3 +783,29 @@ sample README and byte-identical historical copies; credit
 Garen Torikian for Ace conversion. Original sample-specific
 license remains review-open; no Apache-2.0 assumption from
 compiler, no new component or whole-mode license assignment.
+
+R5.7d.6e.4.1 — Original MEL and Pig grammar material (partial).
+
+MEL: credit Chandler McWilliams (historical bundle contact) and
+TextMate MEL bundle contributors. Original 2007/2011 grammar material
+is attributed under LicenseRef-TextMate-Bundle; exact repository grant
+and file-specific exceptions reproduced in existing
+third_party/licenses/embedded/textmate-io-bundle-license.txt.
+Two distinctive long expression witnesses retained through MayaSublime
+and Ace. No exclusive copyright claim for the contact, no grant for
+hoolymama modifications, other unmapped material or the entire mode.
+
+Pig: Copyright (c) 2014 Tommy Chheng. Complete historical MIT license
+reproduced byte-for-byte in
+third_party/licenses/embedded/pig-textmate-mit.txt.
+Scoped original vocabulary fragments only: 26/28 ordered keyword
+positions and six data-type positions. Chris Longo intermediate changes,
+expanded selections and other material remain review-open.
+
+Both retain Ace parent BSD; no whole-mode license substitution,
+complete bundle, language runtime, version, PURL or OSV identity.
+Alda Atom grammar (Jake Russo et al, historical MIT README/package,
+LICENSE placeholder) and later VS Code MPL-2.0 lineage remain review-only.
+AutoHotkey / AutoIt: historical GeSHi GPL-2.0-or-later vocabulary source
+and its upstream au3.api lineage under review. No blanket GPL or MPL
+assignment; source-form and independent rights disposition not cleared.

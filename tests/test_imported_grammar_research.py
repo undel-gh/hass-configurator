@@ -237,6 +237,16 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                                      current.replace(b"fn()", b"xx()"),
                                      {"one": (current, mini)})
 
+    def test_alda_atom_ordered_literal_fields(self):
+        cson = b"'name': 'Alda'\n'patterns': [\n  'match': 'a'\n  'name': 'x'\n]"
+        raw = b'{"scopeName":"source.alda","patterns":[{"match":"a","name":"x"}]}'
+        self.assertEqual(audit.alda_atom_fields(cson), audit.alda_json_fields(raw))
+        self.assertNotEqual(audit.alda_atom_fields(cson.replace(b"'a'", b"'b'")),
+                            audit.alda_json_fields(raw))
+        self.assertNotEqual(audit.alda_atom_fields(cson),
+                            audit.alda_json_fields(raw.replace(b'"match":"a","name":"x"',
+                                                               b'"name":"x","match":"a"')))
+
     def test_pig_explicit_keyword_omissions(self):
         raw = (b'<plist><dict><key>patterns</key><array><dict>'
                b'<key>match</key><string>\\b(load|store|register|define|LOAD|STORE|REGISTER|DEFINE)\\b</string>'

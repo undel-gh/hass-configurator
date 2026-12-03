@@ -798,6 +798,41 @@ def rdf_editable_patterns(raw):
     return json.loads(clean.decode("utf-8-sig"))["uuid"], patterns
 
 
+def alda_atom_fields(raw):
+    """Bounded literal field scan of pinned Atom CSON; no CSON evaluation."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Invalid Alda Atom grammar size")
+    text = raw.decode("utf-8")
+    fields = []
+    pattern = re.compile(
+        r"""(?m)^[ \t]*'(match|begin|end|name|include)':\s*"""
+        r'''(?:"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)')''')
+    for m in pattern.finditer(text):
+        value = m[2] if m[2] is not None else m[3]
+        value = re.sub(r"""\\([\\'"])""", r"\1", value)
+        fields.append((m[1], " ".join(value.split())))
+    if not fields or fields[0] != ("name", "Alda"):
+        raise ValueError("Unexpected Alda Atom grammar name")
+    return fields[1:]
+
+
+def alda_json_fields(raw):
+    json_grammar_patterns(raw)  # strict duplicate-key and shape guards
+    fields = []
+    def walk(node):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key in {"match", "begin", "end", "name", "include"} and isinstance(value, str):
+                    fields.append((key, " ".join(value.split())))
+                elif isinstance(value, (dict, list)):
+                    walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value)
+    walk(json.loads(raw.decode("utf-8-sig"))["patterns"])
+    return fields
+
+
 def check_named_local_review(row, cached, early, current, carrier_raw):
     """Scoped historical observations; never a license clearance result."""
     spec = row["named_local_review"]
@@ -812,8 +847,15 @@ def check_named_local_review(row, cached, early, current, carrier_raw):
         inputs = [primary, early, current] + [raw for pair in carrier_raw.values() for raw in pair]
         if any(b"source.clojure" not in raw for raw in inputs):
             raise ValueError("Alda Clojure include marker drift")
+        atom_fields = alda_atom_fields(cached(spec["atom_grammar"]))
+        json_fields = alda_json_fields(primary)
+        if atom_fields != json_fields or len(atom_fields) != spec["atom_fields"]:
+            raise ValueError("Alda Atom/VS Code ordered literal field drift")
         return {"later_licensed_grammar_byte_exact": True, "early_fork_byte_exact": True,
-                "clojure_include_marker_retained": True}
+                "clojure_include_marker_retained": True,
+                "atom_vscode_ordered_fields": len(atom_fields),
+                "atom_vscode_regex_fields": sum(k in {"match", "begin", "end"}
+                                               for k, _ in atom_fields)}
     if id_ == "batchfile":
         if (plist_uuid(primary) != spec["uuid"]
                 or any(cached(p) != primary for p in spec["mirrors"])
