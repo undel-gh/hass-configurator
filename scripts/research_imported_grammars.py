@@ -103,12 +103,19 @@ def unquote_js(body):
     return re.sub(r"\\(u[0-9A-Fa-f]{4}|x[0-9A-Fa-f]{2}|.)", convert, body)
 
 
-def lexical_patterns(raw):
+LITERAL_LINE_COMMENTS = re.compile(
+    LITERAL.pattern.removesuffix(r"\s*(?=[,}])")
+    + r"(?:[ \t\r\n]+//[^\r\n]*)*\s*(?=[,}])"
+)
+
+
+def lexical_patterns(raw, *, line_comments=False):
     """Bounded literal regex-field scan, not JS AST or active-rule analysis."""
     if len(raw) > MAX_CONTAINER:
         raise ValueError("Oversized regex carrier")
     values, skipped = [], 0
-    for m in LITERAL.finditer(raw.decode("utf-8")):
+    scanner = LITERAL_LINE_COMMENTS if line_comments else LITERAL
+    for m in scanner.finditer(raw.decode("utf-8")):
         try:
             if m[3] is not None:
                 # Decode the regex delimiter escape, not its regex semantics.
@@ -119,6 +126,70 @@ def lexical_patterns(raw):
         except ValueError:
             skipped += 1
     return values, skipped
+
+
+def descendant_json_body(raw):
+    """Only the pinned Atom file's JSON-object body, never general executable CSON."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Oversized or empty descendant grammar")
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate descendant grammar key")
+            result[key] = value
+        return result
+    def reject_constant(value):
+        raise ValueError("Non-JSON descendant grammar constant")
+    body = json.loads("{" + raw.decode("utf-8") + "}", object_pairs_hook=unique,
+                      parse_constant=reject_constant)
+    if not isinstance(body.get("uuid"), str) or not isinstance(body.get("patterns"), list):
+        raise ValueError("Unexpected descendant grammar shape")
+    patterns = []
+    def walk(node, depth=0):
+        if depth > 64:
+            raise ValueError("Descendant grammar nesting bound")
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if key in {"match", "begin", "end", "while"}:
+                    if not isinstance(value, str):
+                        raise ValueError("Nonliteral descendant pattern")
+                    patterns.append(value)
+                elif isinstance(value, (dict, list)):
+                    walk(value, depth + 1)
+        elif isinstance(node, list):
+            for child in node:
+                walk(child, depth + 1)
+    walk(body["patterns"])
+    return body["uuid"], patterns
+
+
+def compare_descendant(row, raw, historical_raw, current_raw, carrier_raw):
+    """Later same-UUID witness; not the historical input or a license grant."""
+    uuid, origin = descendant_json_body(raw)
+    if (uuid != row["descendant"]["uuid"]
+            or uuid.encode() not in historical_raw or uuid.encode() not in current_raw):
+        raise ValueError("Descendant/first Ace/current UUID mismatch")
+    early, es = lexical_patterns(historical_raw, line_comments=True)
+    current, cs = lexical_patterns(current_raw, line_comments=True)
+    copies = {}
+    unsupported = {}
+    for name, (plain, mini) in carrier_raw.items():
+        a, sa = lexical_patterns(plain, line_comments=True)
+        b, sb = lexical_patterns(mini, line_comments=True)
+        copies[name] = (a, b)
+        unsupported[name] = [sa, sb]
+    common = set(origin) & set(early) & set(current)
+    for plain, mini in copies.values():
+        common &= set(plain) & set(mini)
+    if len(common) < 15 or not any(len(p) >= 40 for p in common):
+        raise ValueError("Missing distinctive descendant/first/current grammar relation")
+    return {"uuid": uuid, "status": "later-common-lineage-witness-original-input-unrecovered",
+            "comparison": stats(origin, current, copies),
+            "exact_to_historical_ace": len(set(origin) & set(early)),
+            "exact_to_historical_current_and_all_carriers": len(common),
+            "unsupported_escapes": {"historical": es, "current": cs, "carriers": unsupported},
+            "all_lineage_witnesses": sorted(pattern_digest(p) for p in common)}
 
 
 def candidate_key(pattern):
@@ -329,6 +400,15 @@ def run(source, archive, residual_path, output):
                         result["additional_grammar_comparisons"].append({
                             "git_blob": p["git_blob"], "exact_to_primary_grammar": len(set(alt) & set(origin)),
                             "comparison": stats(alt, current, copies)})
+            if row.get("descendant"):
+                pin = row["descendant"]["pin"]
+                h = row["ace_history"]
+                result["descendant_comparison"] = compare_descendant(
+                    row, cache[(pin["repository"], pin["revision"], pin["path"])],
+                    cache[(h["repository"], h["revision"], h["path"])], current_raw,
+                    {filename: (module_bytes(members[plain_prefix+filename], target),
+                                module_bytes(delivered[filename], target))
+                     for filename in row["carriers"]})
             observations.append(result)
         report.update({"ace_source_commit": ACE, "ace_archive_sha256": lock["sha256"],
                        "candidate_count": len(rows), "container_count": len(names),

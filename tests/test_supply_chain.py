@@ -831,6 +831,11 @@ class SupplyChainTests(unittest.TestCase):
             "julia": ("ace-grammar-julia-textmate", "MIT"),
             "nasal": ("ace-grammar-nasal-tmbundle", "MIT"),
             "smithy": ("ace-grammar-smithy-vscode", "Apache-2.0"),
+            "actionscript": ("ace-grammar-textmate-actionscript", "LicenseRef-TextMate-Bundle"),
+            "erlang": ("ace-grammar-textmate-erlang", "LicenseRef-TextMate-Bundle"),
+            "haskell": ("ace-grammar-textmate-haskell", "LicenseRef-TextMate-Bundle"),
+            "ini": ("ace-grammar-textmate-ini", "LicenseRef-TextMate-Bundle"),
+            "io": ("ace-grammar-textmate-io", "LicenseRef-TextMate-Bundle"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -844,6 +849,15 @@ class SupplyChainTests(unittest.TestCase):
                 for l in record["locations"]:
                     self.assertIn(l["marker"].encode(), read_file(PACKAGE, l["file"]))
                 self.assertTrue(record["notices"])
+                if license_id == "LicenseRef-TextMate-Bundle":
+                    self.assertEqual(record["notices"],
+                                     ["third_party/licenses/embedded/textmate-io-bundle-license.txt"])
+                    self.assertEqual(rows[name]["bundle"]["tree_review"],
+                                     "checked-no-exception-candidate")
+                    self.assertEqual(len(rows[name]["bundle"]["git_tree"]), 40)
+                    self.assertTrue(any(e["url"].endswith("/README.mdown")
+                                        and e["marker"] == "Permission to copy, use, modify, sell and distribute"
+                                        for e in record["evidence"]))
                 component = components["embedded:" + cid]
                 self.assertEqual(component["licenses"], [{"expression": license_id}])
                 self.assertNotIn("version", component)
@@ -854,7 +868,8 @@ class SupplyChainTests(unittest.TestCase):
                 ("ace-imported-grammar-unresolved-review",
                  {"abc", "forth", "prolog", "rust", "smarty", "vala"}),
                 ("ace-generated-grammar-local-input-review",
-                 {n for n, r in rows.items() if r["lead_kind"] == "local"})):
+                 {n for n, r in rows.items() if r["lead_kind"] == "local"
+                  and n not in scoped})):
             record = records[cid]
             self.assertEqual((record["kind"], record["status"], record["license"],
                               record["version"], record["ecosystem"]),

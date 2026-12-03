@@ -46,3 +46,20 @@ class TextmateGrammarResearchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             grammar.validate_retained_witnesses([witness], origin, current,
                                                 {"one": (current, [])})
+
+    def test_descendant_json_body_and_comment_delimiter(self):
+        raw = br'''"uuid":"same","patterns":[{"begin":"a","end":"b",
+                     "patterns":[{"match":"\\d+"}]}]'''
+        self.assertEqual(grammar.descendant_json_body(raw),
+                         ("same", ["a", "b", r"\d+"]))
+        for bad in (b'"uuid":"a","uuid":"b","patterns":[]',
+                    b'"uuid":"a","patterns":[{"match":3}]',
+                    b'uuid: "a"\npatterns: []'):
+            with self.assertRaises(ValueError):
+                grammar.descendant_json_body(bad)
+        raw_js = br"""{ regex: '\\d+'
+                        // retained original comment
+                      },{regex: 'x' + 'y'}"""
+        self.assertEqual(grammar.lexical_patterns(raw_js), ([], 0))
+        self.assertEqual(grammar.lexical_patterns(raw_js, line_comments=True),
+                         ([r"\d+"], 0))

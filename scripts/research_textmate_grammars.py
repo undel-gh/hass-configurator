@@ -115,6 +115,8 @@ def inspect_row(row, work, notice):
     if git(work, "rev-parse", "FETCH_HEAD").decode().strip() != revision:
         raise ValueError("Historical fetched revision differs")
     tree_oid = git(work, "rev-parse", revision + "^{tree}").decode().strip()
+    if row.get("bundle", {}).get("git_tree", tree_oid) != tree_oid:
+        raise ValueError("Historical bundle tree identity drift")
     tree = parse_tree(git(work, "ls-tree", "-r", "-z", revision))
     grammar = verify_tree_blob(work, tree, pin)
     findings = inspect_grammar(grammar)

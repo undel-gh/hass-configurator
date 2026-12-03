@@ -638,3 +638,44 @@ and 26 local/UUID grammar-generator leads are review-only. See
 docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and
 docs/ace-imported-grammar-families.json. No license clearance,
 outreach, runtime exclusion or new package identity.
+
+R5.7d.6b — Historical TextMate bundle grammar material (partial).
+
+The retained ActionScript, Erlang, Haskell, INI and Io highlighters
+contain converted/adapted grammar material from the corresponding
+historical repositories textmate/actionscript.tmbundle,
+textmate/erlang.tmbundle, textmate/haskell.tmbundle,
+textmate/ini.tmbundle and textmate/io.tmbundle. Credit the respective
+bundle contributors. Historical bundle contacts recorded in pinned
+info.plist files: Ale Muñoz, Mietek Bąk, Jamis Buck, Kumar McMillan
+and Rob Rix, respectively (contact metadata, not exclusive copyright
+ownership). Each historical README independently includes the
+repository-scope permission and exceptions reproduced verbatim in
+the existing shared notice
+third_party/licenses/embedded/textmate-io-bundle-license.txt
+(LicenseRef-TextMate-Bundle). That exact notice is a literal excerpt
+of all five pinned README files. Selected historical grammar files
+and their trees were inspected for inline rights statements and
+adjacent license/exception files; no exception candidate identified
+within the checked scope. See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md
+and docs/ace-imported-grammar-families.json for exact trees, grammar
+UUIDs, source/retained markers and CI artifact.
+Only positively mapped grammar-derived material is attributed here;
+not the complete TextMate bundles, language runtimes, later Ace
+contributions or distinct Io snippet payload (previous separate
+attribution remains). No inferred exclusive copyright holder/year,
+new package version/PURL/OSV identity, or blanket whole-mode grant.
+
+SoyTemplate: historical grammar from anvie/SoyTemplate with the
+2012 rewritten language definition (Kris Molendyke contribution);
+source/retained correspondence confirmed, but original grant
+unresolved. Later Medium and sgammon forks, including the 2020
+Apache-2.0 LICENSE addition, are chronology/lineage evidence,
+not retroactive proof of original contributor permission.
+LogiQL: original LogicBlox.tmbundle input not recovered; the
+2015 Atom grammar in angie/language-logicblox shares the exact
+grammar UUID and retained distinctive expression with the 2013
+Ace import. The later Atom MIT metadata does not establish
+original grammar authorization. Credit these as source leads,
+not license assignments or installed packages.
+Both remain review-only in the local-input review record.

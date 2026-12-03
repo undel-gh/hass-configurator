@@ -470,3 +470,121 @@ Six direct-source residual cases from R5.7d.6a remain open;
 19 other local/UUID/blank candidates not in this tranche.
 No independent review or merge authorization. PR #36/#32
 remain Draft/HOLD.
+
+### R5.7d.6b — Actual tree evidence and scoped integration
+
+Research HEAD 7a81000a439a6576978df17225aa87b596dcb50a,
+native research run 47102771981 SUCCESS (all four jobs).
+Downloaded and inspected artifact 15718065254:
+296553-byte ZIP SHA-256
+e51afda2180e06ec0adf130b3885428fdc1cf100dc7659e9d41ce99878ffd1fb,
+CRC clean, six members. Both imported-grammars.json and
+textmate-grammars.json report exact research HEAD. Actual
+66 historical source pins; 16 recovered historical grammars.
+All six explicit retained witnesses verified in original
+grammar, current source, plain npm and delivered minified.
+
+| ID | Exact historical tree | Tracked entries | XML unique / exact retained / normalized candidate keys |
+| --- | --- | ---: | --- |
+| actionscript | 90ba5add0e9ce02ad656e775d388edffa2d22f7e | 182 | 24 / 7 / 14 |
+| erlang | 7420e1496543df401bf9bb9ec1e77eff5c832092 | 43 | 123 / 18 / 20 |
+| haskell | de9db9e106dfb1a355058a6901b4d09b78b4ade0 | 43 | 54 / 17 / 27 |
+| ini | 89f5ae1869e2c7a5c7929825e0039dd3509bb6d9 | 6 | 11 / 3 / 3 |
+| io | b2e3bb093fb5cc75a5a244cb4cafb56c94500cf5 | 18 | 23 / 8 / 12 |
+| soy_template | 80033f29e1da7827fe6c0140770145882cb90379 | 19 | 43 / 8 / 11 |
+
+All five official bundles have exactly README.mdown and
+info.plist as root tracked files. Erlang has additionally
+Syntaxes/HTML (Erlang).tmLanguage; Haskell additionally
+Syntaxes/Literate Haskell.plist. Those other grammars were
+not assigned to the retained Ace highlighter. Selected
+five grammar UUIDs and contact metadata match, no root
+rights filenames, adjacent rights/sidecar candidates,
+inline rights/lineage candidates or external grammar includes
+identified. Complete existing Io notice is a literal excerpt
+of every historical README, including the INI newline variant.
+Soy has .gitignore, README.md, info.plist at root; no adjacent
+license or inline rights candidate, does include text.html.basic,
+and does not contain the official TextMate repository grant.
+Absence of checked exceptions is not proof of all earlier
+contributor authority or all possible inherited material.
+
+Distinct retained witnesses: ActionScript 299 -> 301 characters
+(one capture converted to noncapture); Erlang 92 exact;
+Haskell 34 exact; INI 14 exact (supporting lineage, not
+asserted individually copyrightable); Io 104 -> 106 (one
+capture converted to noncapture); Soy 61 exact.
+Current/historical Ace unique-regex intersection counts:
+ActionScript 22/22, Erlang 117/120, Haskell 51/54,
+INI 4/8, Io 18/20, Soy 42/43 (denominators historical
+Ace distinct patterns; not coverage of current code).
+
+Integrate five separate partial source-family records
+ace-grammar-textmate-{actionscript,erlang,haskell,ini,io}
+with LicenseRef-TextMate-Bundle and reused complete existing
+notice. Exact historical grammar and README pins, historical
+Ace marker and current source/retained regex marker. Keep
+original Io snippet scope separate. No new notice file, version,
+ecosystem, PURL or OSV identity. Remove those five entries
+from local-input review-only mapping (not from original
+37-row census). Retain scoped review-open; 21 local-input
+review-only cases: 19 unresearched plus Soy/LogiQL.
+Other 6 direct-source unresolved families remain.
+10 scoped attributions total, 27 unresolved candidates.
+No license clearance, outreach, exclusions or runtime changes.
+
+#### Additional downstream chronology: SoyTemplate
+
+Medium/soy-sublime archived master exact 2dffadc9b8b02177811db6a104c966ba0ac597ba
+(2015-02-18) grammar and README recovered; checked LICENSE.txt
+not found. Later sgammon fork 43f1c35602edf42facfeb5aa7c301371045366f5
+(2020-03-02) is explicitly "Add LICENSE, CODEOWNERS".
+Its exact LICENSE.txt is Apache-2.0 and README credits Medium
+and anvie. Pinned both later grammar files and READMEs plus
+2020 license in research register; additional grammar
+comparisons run by existing tool. Later grant does not
+establish original author/2012 rewrite permissions. No
+Apache-2.0 notice newly assigned to retained Soy material.
+The original 2012 historical tree inspection reinforces
+the no-express-grant disposition, not a proof of absence
+of all grants outside the checked tree.
+
+#### LogiQL — later descendant/common-lineage source recovered
+
+The first search did not identify original pre-2013
+LogicBlox.tmbundle; however closer inspection of Atom
+angie/language-logicblox reveals initial commit
+8c450ea2c95e12236f08d0b3868cea1f76c24256 dated 2015-09-16
+"Convert from tmBundle", README explicitly ported from
+LogicBlox.tmBundle. Its grammars/logicblox.cson blob
+27f68989e26e2230b75df5ef785c55d180e971db retains exactly
+the UUID 59bf5022-e261-453f-b1cb-9f9fa0712413 recorded
+in the first Ace 2013 import and current Ace source.
+The CSON file is a JSON object body, not executable
+CoffeeScript; contains 27 pattern positions (26 unique)
+and the same distinctive order, comments, predicate
+name and variable lookahead patterns. Preliminary
+lexical check: 26/27 positions shared with first Ace
+(only (>>) converted); 23/27 positions shared with first
+Ace/current/minified (two original numeric rules now
+combined, closing capture changed, alias_all added).
+These are positional preliminary counts; exact distinct
+and all-carrier CI comparison is a separate result.
+Atom manifest version 0.0.1 declares MIT but no
+LICENSE or LICENSE.md found at checked paths. This
+later common-lineage witness strongly supports origin
+family, not direction of acquisition, exact original
+input identity or original author permission. It does
+not license original 2013 Ace material. No new MIT
+record, no Atom runtime/package version or LogicBlox
+system license identity. Added bounded JSON-body parser
+with duplicate-key/nonliteral rejection and narrowly
+optional line-comment delimiter scan for this comparison
+only; historical UUID and distinctive witnesses required.
+No arbitrary CSON parsing/execution.
+
+New integration HEAD requires exact-HEAD CI and actual
+artifacts. Expected 79 embedded records, 95 notices, 74
+SBOM components, 472 retained Ace / 492 vendor. All prior
+research limitations, real HAOS and cumulative independent
+review gates remain. PR #36/#32 Draft/HOLD.
