@@ -210,12 +210,29 @@ def plist_uuid(raw):
     plist_patterns(raw)  # same strict XML guards; no DTD expansion
     root = ET.fromstring(raw.decode("utf-8-sig"))
     children = list(root[0])
-    ids = [value.text for key, value in zip(children[::2], children[1::2])
-           if key.text == "uuid" and value.tag == "string"]
-    if len(ids) != 1 or not ids[0] or not re.fullmatch(
-            r"[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}", ids[0]):
+    values = [value for key, value in zip(children[::2], children[1::2])
+              if key.text == "uuid"]
+    if (len(values) != 1 or values[0].tag != "string" or not values[0].text
+            or not re.fullmatch(r"[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}",
+                                values[0].text)):
         raise ValueError("Missing or ambiguous grammar UUID")
-    return ids[0]
+    return values[0].text
+
+
+def plist_external_includes(raw):
+    """Literal include fields only; distinguish self/local from external scopes."""
+    plist_patterns(raw)
+    root = ET.fromstring(raw.decode("utf-8-sig"))
+    result = set()
+    for node in root.iter("dict"):
+        fields = list(node)
+        for key, value in zip(fields[::2], fields[1::2]):
+            if key.text == "include":
+                if value.tag != "string" or not value.text:
+                    raise ValueError("Nonliteral grammar include")
+                if not value.text.startswith("#") and value.text not in {"$self", "$base"}:
+                    result.add(value.text)
+    return sorted(result)
 
 
 def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
@@ -226,6 +243,9 @@ def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
     if (plist_uuid(raw) != uuid or uuid.encode() not in generated
             or uuid.encode() not in current):
         raise ValueError("Historical/current grammar UUID mismatch: " + row["id"])
+    includes = plist_external_includes(raw)
+    if includes != sorted(spec["external_includes"]):
+        raise ValueError("Historical grammar external include drift: " + row["id"])
     origin = plist_patterns(raw)
     initial, _ = lexical_patterns(early, quoted_keys=True)
     converted, _ = lexical_patterns(generated, quoted_keys=True)
@@ -259,7 +279,7 @@ def check_uuid_provenance(row, raw, early, generated, current, carrier_raw,
             "initial_unique": len(set(initial)), "uuid_ace_unique": len(set(converted)),
             "comparison": stats(origin, current_values, copies),
             "retained_fragments": spec.get("retained_fragments", []),
-            "alternates": alt_results}
+            "external_includes": includes, "alternates": alt_results}
 
 
 PLSQL_DICTIONARIES = ("keywords", "builtinConstants", "builtinFunctions", "dataTypes")
@@ -625,7 +645,10 @@ def run(source, archive, residual_path, output):
                             "comparison": stats(alt, current, copies)})
             if row.get("uuid_provenance") or row.get("ace_sql_lineage"):
                 def cached(pin):
-                    return cache[(pin["repository"], pin["revision"], pin["path"])]
+                    raw = cache[(pin["repository"], pin["revision"], pin["path"])]
+                    if git_blob_sha1(raw) != pin["git_blob"]:
+                        raise ValueError("Conflicting nested historical pin")
+                    return raw
                 raw_carriers = {filename: (module_bytes(members[plain_prefix+filename], target),
                                            module_bytes(delivered[filename], target))
                                 for filename in row["carriers"]}

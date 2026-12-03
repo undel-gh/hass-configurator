@@ -925,3 +925,57 @@ All source and candidate pins use immutable commits and Git
 blobs. No external dynamic document content fetched by CI.
 Full local suite unavailable (container DNS). Exact-HEAD CI
 and artifact inspection pending; no public release signoff.
+
+#### R5.7d.6d follow-up evidence and fail-closed controls
+
+Jade first-file tri-license header must be read with contemporaneous
+root LICENSE: the July 2012 first-import tree and September 7 generated
+tree both have the same BSD root LICENSE blob
+4760be2a6220cf545129b233e20574f2a7bb630e (both historical pins).
+This does not prove a global license change between those commits;
+the file-specific header is a historical issue to reconcile, not
+evidence of an active whole-mode copyleft obligation in current Ace.
+
+A bounded comparison of the indexed TechOnTheNet alphabetic function
+list (current search witness, not a verified historical snapshot)
+against the 2023 initial Ace builtinFunctions string gives
+136/136 exact names in order after collapsing the ROUND/TRUNC
+date/number display duplicates and excluding the CONCAT operator
+link and separate miscellaneous section. This is evidence of a
+matching vocabulary selection/arrangement; neither direct copying
+nor pre-2023 page version/license established. Do not copy the
+website's prose or assign a code license. Oracle 10g list evidence
+remains 92/93 displayed positions with original comma preserved.
+
+Actual exact-HEAD d96aeceff3bf5786043f1e534c9e10400795c0b6 native
+research workflow 47120226810 SUCCESS (4 jobs). ZIP artifact
+15730895469 downloaded and inspected: 315386 bytes, SHA-256
+d2b63c3a59e27cf9ba15960a09f8e541fc5828d318be5a8a6f137a6574b81cad,
+six members, CRC clean. imported-grammars.json exact checkout,
+37 rows, 40 containers, 41 module occurrences, 32 comparison
+inputs, 156 pin occurrences / 154 unique tuples.
+Canonical results (unique literal fields; no semantic equivalence):
+
+| ID | Input unique | Exact first Ace | Exact UUID Ace | Exact current source | Exact all carriers | Exact UUID Ace/current/all |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Dart | 40 | 11 | 11 | 12 | 12 | 11 |
+| Jade July | 34 | 2 | 8 | 8 | 4 | 4 |
+| TypeScript | 7 | 0 | 0 | 0 | 0 | 0 |
+| VBScript | 33 | 10 | 10 | 9 | 9 | 9 |
+
+Dart alternate byte-exact. Jade August input 32 patterns shared
+with July, 4 exact all carriers; original 2010 source shares
+4 with July and one all carriers. VBScript first Sublime and
+official ASP vb.NET alternates share 32 and 31 patterns with
+2012 Sublime source respectively; nine each exact all carriers.
+Specific Dart 19-char and VBScript 46-char witnesses passed;
+TypeScript two fragments passed in all three carriers.
+PLSQL: all 9 ordered rules shared with prior SQL and all builds,
+only backtick-string rule removed; dictionaries 104→106,
+2→2, 136→137 and 28→28 positions respectively.
+
+UUID comparison now validates exact primary external include scope
+and rejects missing/ambiguous UUID fields and nested pin mismatch.
+Synthetic regression checks cover missing retained marker, alternate
+byte drift, include drift, SQL rule order, and dictionary tampering.
+No runtime edits, no additional notice or package record.

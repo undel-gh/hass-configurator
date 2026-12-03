@@ -804,10 +804,22 @@
           "revision": "007204b4e2c4610db4b6c5b236973189d8ac1b7e",
           "path": "Syntaxes/Jade.tmLanguage",
           "git_blob": "8bac491d065760d514461412c95af5084df0c0c7"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "83e0a6b80b9cf2d4e251ae4b8fb24b1a6c9a3b2a",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "8e199d4b24703dec6863607676544b748dd062cc",
+          "path": "LICENSE",
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "Historical source family miksago/jade-tmbundle now ThisIsMissEm/jade-tmbundle; first 2010 Micheil Smith grammar, 2012 July and August snapshots share UUID; README names original maintainer and TJ Holowaychuk, no express grant in inspected trees. First Ace July 2012 highlighter has MPL 1.1/GPL 2.0+/LGPL 2.1+ header, credits Torikian and Hanhikoski; September generated rewrite has BSD header, UUID attached 2012-09-09. Header replacement is not proof of upstream license; trace retained July material and source-family contributor authority. davidrios snapshot has different UUID; comparison candidate only, not primary source. Current embeds Ace Markdown/SCSS/Less/Coffee/JavaScript modes; external grammar input scope remains open. No new license assignment.",
+      "rights": "Historical source family miksago/jade-tmbundle now ThisIsMissEm/jade-tmbundle; first 2010 Micheil Smith grammar, 2012 July and August snapshots share UUID; README names original maintainer and TJ Holowaychuk, no express grant in inspected trees. First Ace July 2012 highlighter has MPL 1.1/GPL 2.0+/LGPL 2.1+ header, credits Torikian and Hanhikoski; September generated rewrite has BSD header, UUID attached 2012-09-09. Header replacement is not proof of upstream license; trace retained July material and source-family contributor authority. davidrios snapshot has different UUID; comparison candidate only, not primary source. Current embeds Ace Markdown/SCSS/Less/Coffee/JavaScript modes; external grammar input scope remains open. No new license assignment. Root Ace LICENSE was already BSD and byte-identical in July and September (4760be2a); the specific early file header is contrary evidence, not proof the entire Ace release or retained mode is copyleft. Trace whether template carryover/rewrite explains header, do not assert active copyleft or legal conflict solely from this header.",
       "uuid_provenance": {
         "uuid": "C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B",
         "uuid_ace": {
@@ -1183,7 +1195,7 @@
         }
       ],
       "disposition": "ace-derived-rules-vocabulary-review-open",
-      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136 initial function identifiers apparently same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment.",
+      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136/136 initial function identifiers exactly same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment.",
       "ace_sql_lineage": {
         "pin": {
           "repository": "ajaxorg/ace",

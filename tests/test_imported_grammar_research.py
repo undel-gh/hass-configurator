@@ -126,3 +126,54 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                 audit.plsql_dictionary(bad, "keywords")
         with self.assertRaises(ValueError):
             audit.plsql_dictionary(b'var unknown = ("a");', "unknown")
+
+    def test_uuid_lineage_checks_includes_fragments_and_alternate(self):
+        uid = "12345678-1234-1234-1234-123456789abc"
+        raw = (b'<plist version="1.0"><dict><key>uuid</key><string>'
+               + uid.encode() + b'</string><key>patterns</key><array><dict>'
+               b'<key>include</key><string>source.x</string>'
+               b'<key>match</key><string>literal</string></dict>'
+               b'<dict><key>include</key><string>#local</string></dict>'
+               b'</array></dict></plist>')
+        early = b'/* ' + uid.encode() + b' */ {"regex":"literal"}'
+        carrier = b'{regex:"literal"}'
+        row = {"id": "test", "uuid_provenance": {
+            "uuid": uid, "external_includes": ["source.x"],
+            "retained_fragments": ["literal"], "byte_identical_alternate": True}}
+        pin = {"git_blob": "1"*40}
+        report = audit.check_uuid_provenance(
+            row, raw, early, early, early, {"one": (carrier, carrier)}, [(pin, raw)])
+        self.assertEqual(report["exact_to_uuid_ace_current_all_carriers"], 1)
+        self.assertEqual(report["external_includes"], ["source.x"])
+        with self.assertRaises(ValueError):
+            audit.check_uuid_provenance(
+                row, raw, early, early, early, {"one": (carrier, b"{regex:'other'}")}, [])
+        with self.assertRaises(ValueError):
+            audit.check_uuid_provenance(
+                row, raw, early, early, early, {"one": (carrier, carrier)},
+                [(pin, raw.replace(b"source.x", b"source.y"))])
+        with self.assertRaises(ValueError):
+            audit.check_uuid_provenance(
+                row, raw.replace(b"source.x", b"source.y"), early, early, early,
+                {"one": (carrier, carrier)}, [])
+
+    def test_plsql_ordered_rules_and_dictionary_deltas(self):
+        sql = b'{regex:"a"},{regex:"\x60.*?\x60"},{regex:"b"}'
+        first = (b'var keywords = ("a|order,overlaps|public|b");'
+                 b'var builtinConstants = ("true|false");'
+                 b'var builtinFunctions = ("a|rownum|b");'
+                 b'var dataTypes = ("x|" + "y");'
+                 b'{regex:"a"},{regex:"b"}')
+        current = first.replace(b"order,overlaps", b"order|overlaps").replace(
+            b"|public|", b"|public|qualify|").replace(b"|rownum|", b"|row_number|rownum|")
+        mini = current.replace(b'"x|" + "y"', b'"x|y"')
+        row = {"ace_sql_lineage": {"sql_regex_count": 3, "original_regex_count": 2,
+                                  "removed_sql_rule": "\x60.*?\x60",
+                                  "dictionary_names": list(audit.PLSQL_DICTIONARIES)}}
+        report = audit.compare_plsql(row, sql, first, current, {"one": (current, mini)})
+        self.assertEqual(report["exact_ordered_retained"], 2)
+        self.assertEqual(report["dictionaries"]["keywords"]["current_positions"], 6)
+        for bad in (mini.replace(b'{regex:"a"},{regex:"b"}', b'{regex:"b"},{regex:"a"}'),
+                    mini.replace(b"|row_number|", b"|other|")):
+            with self.assertRaises(ValueError):
+                audit.compare_plsql(row, sql, first, current, {"one": (current, bad)})
