@@ -194,3 +194,15 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                     old.replace(r"\\$", r"\\%")):
             with self.assertRaises(ValueError):
                 audit.vbscript_legacy_variable(bad)
+
+    def test_vbscript_scoped_mapper_literal_group(self):
+        token = "support.constant.asp"
+        self.assertEqual(audit.vbscript_mapper_group(
+            b'{"support.constant.asp": "A|B" + "|C"}', token), "A|B|C")
+        self.assertEqual(audit.vbscript_mapper_group(
+            b'{"support.constant.asp":"A|B|C"}', token), "A|B|C")
+        for bad in (b'{"support.constant.asp": "A" + getWords()}',
+                    b'{"support.constant.asp":"A","support.constant.asp":"B"}',
+                    b'{"support.constant.asp":"A B"}'):
+            with self.assertRaises(ValueError):
+                audit.vbscript_mapper_group(bad, token)

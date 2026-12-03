@@ -6715,6 +6715,46 @@
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
           "marker": "Permission to copy, use, modify, sell and distribute",
           "url": "https://github.com/textmate/php.tmbundle/blob/bb4e26afbffc3964ce02a04fc0cdc8d0c7853268/README.markdown"
+        },
+        {
+          "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/danlucraft/redcar-bundles/blob/21ff196d839c2793c83db9df08160ab1852e07fc/LICENSE"
+        },
+        {
+          "git_blob": "7c9408e8216c411bfa9087dd2f7aee232843071c",
+          "marker": "CSS, PHP: Justin French",
+          "url": "https://github.com/danlucraft/redcar-bundles/blob/21ff196d839c2793c83db9df08160ab1852e07fc/README"
+        },
+        {
+          "git_blob": "06d86997f21c0672ed3664f288d92b7c609957f6",
+          "marker": "0(x|X)[0-9a-fA-F]*",
+          "url": "https://github.com/danlucraft/redcar-bundles/blob/21ff196d839c2793c83db9df08160ab1852e07fc/Bundles/PHP.tmbundle/Syntaxes/PHP.plist"
+        },
+        {
+          "git_blob": "0087a1f94a446cea97cca6053ff9a9be6c681b0e",
+          "marker": "('|REM)",
+          "url": "https://github.com/SublimeText/VBScript/blob/4fbd6ac3afa354b0589e974d1e7092b7a10e8795/VBScript.tmLanguage"
+        },
+        {
+          "git_blob": "25edae52faa032f1b97908a79cea39c4586c67cb",
+          "marker": "'|REM",
+          "url": "https://github.com/ajaxorg/ace/blob/b4243b9f079650c942e0f70e8d29aa632440e463/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "6477ddbf169d9965c9601d439da0d9d33294444e",
+          "marker": "'|REM\\\\b",
+          "url": "https://github.com/ajaxorg/ace/blob/667dd072247ddea38e8155da379c03e0c5e142bf/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "7652d68b0fdefe78402eb8bad95f1af5a3cf6a45",
+          "marker": "'|REM(?=\\\\s|$)",
+          "url": "https://github.com/ajaxorg/ace/blob/bfc12ea63e74b8f848bc5bc8bdf29504f6434eaa/lib/ace/mode/vbscript_highlight_rules.js"
+        },
+        {
+          "git_blob": "c6a12ba70a7761715ff44657c7dfc108bc0a6597",
+          "marker": "'|REM(?=\\\\s|$)",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/vbscript_highlight_rules.js"
         }
       ],
       "id": "ace-generated-grammar-local-input-review",

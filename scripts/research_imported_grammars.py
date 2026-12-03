@@ -360,6 +360,103 @@ def check_vbscript_inherited(row, cached, current, carrier_raw):
             "limitations": "Literal field comparison only; historical contributor authority and intermediate rights remain open."}
 
 
+def vbscript_mapper_group(raw, token):
+    """Bounded literal mapper value, including ordinary concatenation; no JS execution."""
+    if len(raw) > MAX_CONTAINER or not re.fullmatch(r"[a-z.]+", token):
+        raise ValueError("Unexpected ASP mapper input")
+    fields = re.findall(r'"' + re.escape(token) +
+                        r'"\s*:\s*("[A-Za-z0-9_|]+"(?:\s*\+\s*"[A-Za-z0-9_|]+")*)\s*(?=[,}])',
+                        raw.decode("utf-8"))
+    if len(fields) != 1:
+        raise ValueError("Missing or ambiguous ASP mapper group: " + token)
+    return "".join(re.findall(r'"([A-Za-z0-9_|]+)"', fields[0]))
+
+
+def check_vbscript_asp_scope(row, cached, current, carrier_raw):
+    """Exact four scoped ASP groups, independent of residual PHP/REM expressions."""
+    scope = row["vbscript_asp_scope"]
+    spec = row["vbscript_inherited"]
+    expected_tokens = ("support.class.asp", "support.class.collection.asp",
+                       "support.constant.asp", "support.function.event.asp")
+    if tuple(g["token"] for g in scope["groups"]) != expected_tokens:
+        raise ValueError("Unexpected scoped ASP group census")
+    old_php = cached(spec["php_2005"])
+    old_asp = cached(spec["asp_2005"])
+    official_asp = set(plist_patterns(cached(spec["asp_2011"])))
+    xml_layers = [set(plist_patterns(cached(spec[k]))) for k in
+                  ("vb_2006", "vb_2011", "sublime_2011")]
+    xml_layers.append(set(plist_patterns(cached(row["grammar"]))))
+    early = set(lexical_patterns(cached(row["ace_history"]), quoted_keys=True)[0])
+    observations = []
+    for group in scope["groups"]:
+        token, value = group["token"], group["value"]
+        suffix = group["asp_2011_suffix"]
+        if not re.fullmatch(r"[A-Za-z0-9_]+(?:\|[A-Za-z0-9_]+)+", value):
+            raise ValueError("Invalid literal ASP identifier group")
+        old_field = 'match = "(?i:\\\\<(' + value + ')\\\\>)"'
+        xml_pattern = r"(?i:\b(" + value + r")\b)"
+        asp_pattern = r"(?i:\b(" + value + suffix + r")\b)"
+        ace_pattern = r"(?:\b(" + value + r")\b)"
+        if (old_field.encode() not in old_asp or value.encode() in old_php
+                or asp_pattern not in official_asp
+                or any(xml_pattern not in layer for layer in xml_layers)
+                or ace_pattern not in early):
+            raise ValueError("Historical ASP scoped group mismatch: " + token)
+        if any(vbscript_mapper_group(raw, token) != value
+               for raw in [current] + [raw for pair in carrier_raw.values() for raw in pair]):
+            raise ValueError("Retained ASP scoped mapper mismatch: " + token)
+        observations.append({"token": token, "positions": len(value.split("|")),
+                             "value_sha256": pattern_digest(value),
+                             "asp_2011_excluded_suffix": suffix})
+    notice = read_file(PACKAGE, scope["notice"])
+    grants = [cached(p) for p in scope["grant_pins"]]
+    if len(grants) != 4 or any(g != grants[0] for g in grants) or notice not in grants[0]:
+        raise ValueError("Historical ASP repository grant mismatch")
+    return {"groups": observations, "grant_excerpt_exact": True,
+            "excluded": scope["excluded"], "status": "scoped-attribution-only"}
+
+
+def check_vbscript_residual(row, cached, current, carrier_raw):
+    """Corroborative SVN-era PHP grant and exact REM expression lineage."""
+    residual = row["vbscript_residual"]
+    php, rem = residual["php"], residual["sublime"]
+    mirror_license = cached(php["mirror_license"])
+    if (b"http://macromates.com/svn/Bundles/" not in mirror_license
+            or b"Permission to copy, use, modify, sell and distribute" not in mirror_license
+            or b"An exception is made" not in mirror_license
+            or b"CSS, PHP: Justin French" not in cached(php["mirror_credits"])):
+        raise ValueError("Missing SVN-era grant corroboration")
+    inherited = row["vbscript_inherited"]
+    for pin in (php["mirror_grammar"], php["php_2012"]):
+        values = set(plist_patterns(cached(pin)))
+        if (php["mirror_numeric"] not in values
+                or inherited["asp_numeric"] in values
+                or inherited["asp_variable"] in values
+                or inherited["vb_variable"] in values):
+            raise ValueError("Unexpected later PHP pattern scope")
+    pattern = rem["initial_pattern"]
+    if (pattern not in plist_patterns(cached(rem["rem_source"]))
+            or pattern not in plist_patterns(cached(row["grammar"]))
+            or pattern not in lexical_patterns(cached(row["ace_history"]), quoted_keys=True)[0]):
+        raise ValueError("Missing original Sublime REM lineage")
+    history = rem["rem_history"]
+    expected = ("'|REM", r"'|REM\b", r"'|REM(?=\s|$)")
+    if tuple(h["pattern"] for h in history) != expected:
+        raise ValueError("Unexpected REM history scope")
+    for item in history:
+        if item["pattern"] not in lexical_patterns(cached(item["pin"]))[0]:
+            raise ValueError("Historical REM expression mismatch")
+    for raw in [current] + [raw for pair in carrier_raw.values() for raw in pair]:
+        values = lexical_patterns(raw)[0]
+        if expected[-1] not in values or pattern in values or expected[0] in values or expected[1] in values:
+            raise ValueError("Current REM expression mismatch")
+    return {"php_mirror_grant_corroborated": True, "later_php_numeric_core": True,
+            "old_full_numeric_and_variable_absent_in_later_php": True,
+            "php_status": php["status"], "rem_original": pattern,
+            "rem_history": list(expected), "rem_status": rem["status"],
+            "limitations": "Source lineage only; neither grant authority nor protectability decided."}
+
+
 PLSQL_DICTIONARIES = ("keywords", "builtinConstants", "builtinFunctions", "dataTypes")
 
 
@@ -742,6 +839,12 @@ def run(source, archive, residual_path, output):
                         cached(row["ace_history"]), current_raw, raw_carriers)
                 if row.get("vbscript_inherited"):
                     result["vbscript_inherited"] = check_vbscript_inherited(
+                        row, cached, current_raw, raw_carriers)
+                if row.get("vbscript_asp_scope"):
+                    result["vbscript_asp_scope"] = check_vbscript_asp_scope(
+                        row, cached, current_raw, raw_carriers)
+                if row.get("vbscript_residual"):
+                    result["vbscript_residual"] = check_vbscript_residual(
                         row, cached, current_raw, raw_carriers)
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]

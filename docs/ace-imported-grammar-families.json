@@ -1830,10 +1830,52 @@
           "revision": "9ff5e7eddae5d8b35b77895f7518ce9614d83145",
           "path": "README.mdown",
           "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+          "path": "LICENSE",
+          "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+          "path": "README",
+          "git_blob": "7c9408e8216c411bfa9087dd2f7aee232843071c"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+          "path": "Bundles/PHP.tmbundle/Syntaxes/PHP.plist",
+          "git_blob": "06d86997f21c0672ed3664f288d92b7c609957f6"
+        },
+        {
+          "repository": "SublimeText/VBScript",
+          "revision": "4fbd6ac3afa354b0589e974d1e7092b7a10e8795",
+          "path": "VBScript.tmLanguage",
+          "git_blob": "0087a1f94a446cea97cca6053ff9a9be6c681b0e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "b4243b9f079650c942e0f70e8d29aa632440e463",
+          "path": "lib/ace/mode/vbscript_highlight_rules.js",
+          "git_blob": "25edae52faa032f1b97908a79cea39c4586c67cb"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "667dd072247ddea38e8155da379c03e0c5e142bf",
+          "path": "lib/ace/mode/vbscript_highlight_rules.js",
+          "git_blob": "6477ddbf169d9965c9601d439da0d9d33294444e"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "bfc12ea63e74b8f848bc5bc8bdf29504f6434eaa",
+          "path": "lib/ace/mode/vbscript_highlight_rules.js",
+          "git_blob": "7652d68b0fdefe78402eb8bad95f1af5a3cf6a45"
         }
       ],
       "disposition": "scoped-attribution-integrated-review-open",
-      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript. R5.7d.6d.1: 2005-01-03 PHP Scripting Dictionary and 2005-01-13 initial ASP source share exact old OpenStep numeric and dollar-variable match fields; later ASP XML has word boundaries and captured dollar, VB.NET adds optional sign/whitespace, Ace converts numeric groups to noncaptures. Both persist in vendor. 2006-09-10 official ASP vb.NET pre-clone and 2011-11-17 initial Sublime share 33 distinct literal patterns; 2012 Sublime delta adds REM alternative, no other unique pattern delta. 2011 official ASP vb.NET/ASP and 2012 PHP README grant is exact existing TextMate license excerpt; 2005 PHP checked tree has no express grant, later grant not proof of original contributor authority. Positively mapped ASP-specific groups and VB.NET-only material support a future narrowly scoped TextMate attribution; do not extend to PHP-derived patterns, intermediate REM adaptation or whole mode. R5.7d.6e.1 integrates only four verified ASP identifier groups under the shared TextMate grant; residual PHP-derived expressions, Sublime REM adaptation and all other unmapped material remain review-open.",
+      "rights": "SublimeText/VBScript first import 2011-11-17 explicitly clones TextMate ASP_vb_NET bundle; same UUID as official asp.vb.net grammar, credit Thomas Aylott. Original ASP grammar different UUID and credit Rich Barton plus PHP Scripting Dictionary ancestry (Justin French, Sune Foldager, Allan Odgaard). Both official 2011 bundle README grants LicenseRef-TextMate-Bundle with file-specific exceptions. Sublime adapter has no express LICENSE in checked 2012 tree; provenance does not automatically clear intermediate changes. Exact rule fragments and unusual typos BianryRead/vbtextcomparevbsunday shared in early ASP, ASP vb.NET, Sublime and early Ace; later Ace changed portions into keywordMapper. Scope official bundle-derived material, possible scoped notice after nested source/exception review; do not extend grant to all VBScript. R5.7d.6d.1: 2005-01-03 PHP Scripting Dictionary and 2005-01-13 initial ASP source share exact old OpenStep numeric and dollar-variable match fields; later ASP XML has word boundaries and captured dollar, VB.NET adds optional sign/whitespace, Ace converts numeric groups to noncaptures. Both persist in vendor. 2006-09-10 official ASP vb.NET pre-clone and 2011-11-17 initial Sublime share 33 distinct literal patterns; 2012 Sublime delta adds REM alternative, no other unique pattern delta. 2011 official ASP vb.NET/ASP and 2012 PHP README grant is exact existing TextMate license excerpt; 2005 PHP checked tree has no express grant, later grant not proof of original contributor authority. Positively mapped ASP-specific groups and VB.NET-only material support a future narrowly scoped TextMate attribution; do not extend to PHP-derived patterns, intermediate REM adaptation or whole mode. R5.7d.6e.1 integrates only four verified ASP identifier groups under the shared TextMate grant; residual PHP-derived expressions, Sublime REM adaptation and all other unmapped material remain review-open. Both official README grants first added 2011-11-29 by Michael Sheets; historical SVN-root permission is independently corroborated by the 2009 Redcar mirror (not original 2005 grant). Earlier PHP source authority not established; 2009/2012 PHP grammar has numeric core but lacks old type suffix and exact variable pattern. Sublime PR #1 (basiphobe) added apostrophe/REM alternation, exact first Ace pattern, later Ace 2012 cleanup removes grouping, 2016 word boundary and whitespace lookahead changes; no express public grant in Sublime PR. Short language-driven expression does not justify assumption of protected expression or infringement. Preserve original contributor credits and residual review record.",
       "uuid_provenance": {
         "uuid": "7F9C9343-D48E-4E7D-BFE8-F680714DCD3E",
         "uuid_ace": {
@@ -2031,6 +2073,77 @@
           "later Ace contributions",
           "complete ASP and ASP vb.NET bundles"
         ]
+      },
+      "vbscript_residual": {
+        "php": {
+          "mirror_license": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+            "path": "LICENSE",
+            "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+          },
+          "mirror_credits": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+            "path": "README",
+            "git_blob": "7c9408e8216c411bfa9087dd2f7aee232843071c"
+          },
+          "mirror_grammar": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+            "path": "Bundles/PHP.tmbundle/Syntaxes/PHP.plist",
+            "git_blob": "06d86997f21c0672ed3664f288d92b7c609957f6"
+          },
+          "php_2012": {
+            "repository": "textmate/php.tmbundle",
+            "revision": "30d3ca21c34f6a4d605bce08880c127070f53cf1",
+            "path": "Syntaxes/PHP.plist",
+            "git_blob": "bc5fd9925dc0379759834f7c8421e3a232426646"
+          },
+          "mirror_numeric": "\\b((0(x|X)[0-9a-fA-F]*)|(([0-9]+\\.?[0-9]*)|(\\.[0-9]+))((e|E)(\\+|-)?[0-9]+)?)\\b",
+          "status": "historical-svn-grant-corroborated-original-authority-open",
+          "limitations": "2009 third-party mirror root grant applies to its SVN-derived collection, not a contemporaneous 2005 grant; mirror PHP numeric subset lacks suffix, old variable spelling absent. 2006 mailing-list reference to SVN root LICENSE is context only; exact original root license bytes/date not recovered. No new PHP-specific license assignment."
+        },
+        "sublime": {
+          "rem_source": {
+            "repository": "SublimeText/VBScript",
+            "revision": "4fbd6ac3afa354b0589e974d1e7092b7a10e8795",
+            "path": "VBScript.tmLanguage",
+            "git_blob": "0087a1f94a446cea97cca6053ff9a9be6c681b0e"
+          },
+          "rem_history": [
+            {
+              "pin": {
+                "repository": "ajaxorg/ace",
+                "revision": "b4243b9f079650c942e0f70e8d29aa632440e463",
+                "path": "lib/ace/mode/vbscript_highlight_rules.js",
+                "git_blob": "25edae52faa032f1b97908a79cea39c4586c67cb"
+              },
+              "pattern": "'|REM"
+            },
+            {
+              "pin": {
+                "repository": "ajaxorg/ace",
+                "revision": "667dd072247ddea38e8155da379c03e0c5e142bf",
+                "path": "lib/ace/mode/vbscript_highlight_rules.js",
+                "git_blob": "6477ddbf169d9965c9601d439da0d9d33294444e"
+              },
+              "pattern": "'|REM\\b"
+            },
+            {
+              "pin": {
+                "repository": "ajaxorg/ace",
+                "revision": "bfc12ea63e74b8f848bc5bc8bdf29504f6434eaa",
+                "path": "lib/ace/mode/vbscript_highlight_rules.js",
+                "git_blob": "7652d68b0fdefe78402eb8bad95f1af5a3cf6a45"
+              },
+              "pattern": "'|REM(?=\\s|$)"
+            }
+          ],
+          "initial_pattern": "('|REM)",
+          "status": "exact-origin-and-later-ace-deltas-confirmed-grant-open",
+          "limitations": "Sublime PR #1 by basiphobe merged March 23 2012, no public grant in PR/comments, author change one literal alternation. Current Ace expression retains the alternation with added boundary. The syntax requirement and short expression may constrain protectable expression; no legal conclusion or automatic removal. No public outreach."
+        }
       }
     }
   ]
