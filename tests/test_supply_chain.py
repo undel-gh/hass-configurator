@@ -891,7 +891,7 @@ class SupplyChainTests(unittest.TestCase):
                 ("julia-textmate-mit-reference.txt", "43a7508f30e97ef1c0b4478879987ec4c634a4312205c8f92c8dd3d0283c99fe"),
                 ("nasal-tmbundle-mit.txt", "5811825d4b24dee2f3db06e4f02e74b232d0440b910ec41a71cc7b4a5a6428ff"),
                 ("smithy-vscode-apache-2.0.txt", "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"),
-                ("smithy-vscode-notice.txt", "71665c7032b8c9335ce2789f975a905c0d9d5be010d4f7f33523dc9701014bd1",
+                ("smithy-vscode-notice.txt", "71665c7032b8c9335ce2789f975a905c0d9d5be010d4f7f33523dc9701014bd1"),
                 ("assembly-x86-bsd-readme.txt", "05fe21fe617ee04ea23cf7f6b8ea536389f0180cba583c7ec95c94226968b4e6"),
                 ("clue-vscode-mit.txt", "fa37906b210b6b2592cfa744402cc641904c0d5cb28d91e0a56746dcba0b137d"),
                 ("hjson-sublime-mit.txt", "2164c7b23ede004282e53a7cda37ce11de5d74dbd807199a411b34420645bd91"),
