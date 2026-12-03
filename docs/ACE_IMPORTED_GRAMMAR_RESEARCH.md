@@ -273,3 +273,200 @@ PR #36/#32 Draft/HOLD. R5.7d.6a is the explicit-source tranche,
 not complete R5.7d.6; six direct residual families and 26
 local/UUID inputs remain to be researched. Accumulate before
 the next large independent review per maintainer decision.
+
+## R5.7d.6b — Historical TextMate bundle grammar provenance (2026-12-03)
+
+Baseline 94f4c988ffce991527d36a7af54c11059c94d0c5: all three
+workflows SUCCESS (47076137026, 47076136780, 47076136795).
+The maintainer requested one cumulative independent review after
+further research, not a new reviewer handoff for each tranche.
+
+Seven rows from the 26 local-input leads are investigated. Five
+historical official TextMate repositories and a separate SoyTemplate
+repository recovered. LogiQL original input still unavailable.
+This tranche updates the existing 37-row register without changing
+the census (40 containers, 41 occurrences). Exact Git pins in
+ace-imported-grammar-families.json; chronological witness rather
+than unique original acquisition unless explicitly demonstrated.
+
+| ID | Historical input witness | Historical Ace witness | Current license evidence |
+| --- | --- | --- | --- |
+| actionscript | textmate/actionscript.tmbundle ba4f63d5 2012-09-10 Syntaxes/ActionScript.plist | 28c810bb 2013-05-01 | repository grant, file exception inspection required |
+| erlang | textmate/erlang.tmbundle 39c144dd 2013-01-19 Syntaxes/Erlang.plist | 28c810bb | repository grant, file exception inspection required |
+| haskell | textmate/haskell.tmbundle 6b699a3b 2013-03-20 Syntaxes/Haskell.plist | 28c810bb | repository grant, file exception inspection required |
+| ini | textmate/ini.tmbundle c0d98e5c 2011-11-13 Syntaxes/Ini.plist | b54a00cb 2013-04-17 | repository grant, file exception inspection required |
+| io | textmate/io.tmbundle e8f7b377 2014-06-18 Syntaxes/Io.plist | 09ddbeb3 2014-09-02 | repository grant, file exception inspection required |
+| soy_template | anvie/SoyTemplate aea6b057 2012-08-01 and 086946fe 2014-02-26 | 70337ea5 2014-11-05 fix | lineage, original rights open |
+| logiql | local LogicBlox.tmbundle UUID 59bf5022-e261-453f-b1cb-9f9fa0712413 | 2fc8ffcc 2013-03-06 initial import | acquisition/rights open |
+
+Ace [PR #1355](https://github.com/ajaxorg/ace/pull/1355), opened
+2013-04-06, merged 2013-05-01 (28c810bb), explicitly says new
+modes autoconverted from TextMate. Historical ActionScript,
+Erlang, Haskell source snapshots all precede even PR opening.
+The merge also includes an INI mode, but b54a00cb separately
+pins the April 17 addition; do not identify the merge as the
+original generation date. The contemporary discussion only
+supports conversion/merge, not separate license relicensing
+or exact source acquisition. Each historical source blob
+and current Ace source is independently pinned. Old Ace
+license header does not replace the input grammar terms.
+
+### Original historical repository terms and exception scope
+
+The historical README.mdown blobs from the five official
+textmate/* repositories contain a repository-wide permission
+to copy, use, modify, sell and distribute, no warranty and
+explicit exceptions: a readable file with own terms, or an
+accompanying file in the same directory with base-name -license
+suffix. Four README blobs exactly match
+32d8f85a4c5f41b1fd636664c7a4ca776f511b9f; INI has
+4f1cd1b109c01562b105af6b9817e2d1607b8433 (same language with
+terminal LF). The existing complete source excerpt in
+third_party/licenses/embedded/textmate-io-bundle-license.txt
+can be reused **only** after checking scope; use the existing
+LicenseRef-TextMate-Bundle, not MIT/BSD/GPL or the terms of
+the TextMate application itself. Each repository's historical
+README is a separate witness, even if bytes are shared.
+No copyright year or sole copyright holder reconstructed from
+contact metadata.
+
+Initial direct inspection found no inline copyright/license
+markers or external grammar includes in the five XML files.
+Root LICENSE paths returned 404; this does not establish
+absence of per-file exceptions. Connector cannot enumerate
+the immutable tree; web pinned tree URLs unavailable and local
+Git DNS unavailable. New CI step independently fetches the
+six exact historical Git revisions as bare/shallow repositories
+(no checkout, no scripts, no submodules), checks complete
+tree listing and exact selected grammar/README/info blobs,
+scans root and adjacent syntax directory rights filenames,
+inline rights/lineage markers and external includes. Exact
+file identity, top-level grammar UUID, bundle contact, existing
+full notice as literal README excerpt all checked. Flag any
+exception candidate rather than automatically applying repository
+grant. This is bounded file/sidecar inspection, not proof of
+all earlier contributor authority or absence of inherited
+expression. Record complete root/syntax entries in report,
+not every unrelated bundle support resource as shipped.
+Before inspecting exact-HEAD tree evidence no new license
+record is asserted by this research checkpoint.
+
+### Retained expression observations
+
+Preliminary lexical comparison by direct file inspection (not
+yet the exact-HEAD CI artifact) found the following unique
+external regex counts / exact retained source+minified matches:
+ActionScript 24/7, Erlang 123/18, Haskell 54/17, INI 11/3,
+Io 23/8, Soy 43/8. Previous JS lexical comparator and new
+CI comparator may differ in supported syntax/line endings;
+final counts from the actual artifact supersede these.
+Not copyright percentages, semantic equivalence, or a full
+grammar conversion replay. Add six explicit retained witnesses
+(4 literal and 2 single capturing-to-noncapturing changes),
+requiring exact origin, current source, plain npm and delivered
+minified occurrence. No arbitrary normalization acceptance.
+
+ActionScript: original scope source.actionscript.2, UUID
+E5A6EC91-6EE4-11D9-BAB4-000D93589AF6, historical contact Ale
+Muñoz. Extremely distinctive ordered compressed ActionScript
+2 class/function trees and property/keyword alternatives
+survive with capturing groups converted to noncapturing.
+Explicit witness is the complete ordered property list
+(__proto__, __resolve, _accProps ... _yscale), single outer
+capture converted to noncapture; both lists match exact bytes
+in respective source forms. Ordinary factual keywords alone
+would not identify this source. Need no Adobe runtime claim.
+
+Erlang: UUID 58EA597D-5158-4BF7-9FB2-B05135D1E166,
+contact Mietek Bąk. Long exact bit-syntax rule groups
+integer/float/binary/bytes/bitstring/bits, signed/unsigned,
+big/little/native, unit and minus. Symbolic operator ordering
+and detailed prose in metaData (directive recognition, unquoted
+names, signed -- desp) also persist. Some Oniguruma possessive
+quantifiers/capture arrangements transformed by conversion.
+No Erlang/OTP library identity or rights inferred.
+
+Haskell: UUID 5C034675-1F6D-497E-8073-369D37E2FD7D,
+contact Jamis Buck. Retained exact octal/hex/decimal escape
+alternatives, and distinctive explanatory infix comment
+(elem 4 [1..10] vs backtick expression) in current Ace
+source. Historic snapshot uses Unicode property classes
+where current infix uses ASCII ranges; do not claim identical
+behavior or same downloaded snapshot. Historical source
+file and ordered rule structure strongly support family.
+
+INI: UUID 77DC23B6-8A90-11D9-BAA4-000A9584EC8C,
+contact Kumar McMillan. Exact group-header regex and
+punctuation/entity + constant.section.group-title.ini roles
+survive; quotes/comment rules and key capture structure
+modified. Small number of literal matches; do not treat short
+functional regex alone as distinctive copyrightable expression.
+Local generated-source name, early Ace source and exact
+ordered token relation support scoped family. No claim over
+later escapeRe implementation.
+
+Io: historical source filename capitalized Io.plist despite
+lower-case io.plist in Ace generated comment. UUID
+BD798537-3548-47F3-A6AB-7FB95C45DB83; contact Rob Rix.
+Ordered control keyword alternatives identical except one
+outer capture; source comment debating variable.language
+scoping and signed --Allan / -- Rob appears in current
+and minified Ace. Initial extra rules not all retained.
+Existing ten-snippet attribution uses same historical
+tree and notice but does not cover grammar; grammar research
+is independent. No Io VM or OpenGL runtime identity.
+
+### Separate source family, SoyTemplate
+
+anvie/SoyTemplate historical repository initial commit
+8b8d906e (2011-08-07), [PR #3](https://github.com/anvie/SoyTemplate/pull/3)
+merged 2012-05-06, rewrote language definition (Kris
+Molendyke branch). 2012-08-01 aea6b057 and 2014-02-26
+086946fe grammar blob identical
+4fa935b29b457168748d1ed2e2af73c4a3ebd798.
+Grammar UUID C56846DE-CB9A-4DB5-9D38-DC417DEA4D5F.
+Same start includes, metaData fields, ordered print
+directive alternatives noAutoescape/id/escapeHtml/escapeJs/
+insertWorkBreaks/truncate and tag regexes survive. HTML
+include text.html.basic is an explicit external scope;
+Ace wraps its own HtmlHighlightRules, not original
+TextMate HTML engine. Historical README invites patches
+without express license, checked LICENSE / LICENSE.txt
+paths unavailable at 2012 pin. Later downstream
+Medium/soy-sublime and sgammon fork (Apache-2.0 metadata)
+are leads, not proof of original author authority or grant.
+Do not infer Google Closure Templates license on third-party
+grammar, or TextMate default license solely from file format.
+Need original/rewritten author scope and historic license
+clarification; no new outreach in this tranche.
+
+### LogiQL acquisition blocker
+
+Initial Ace commit 2fc8ffcc 2013-03-06 (nightwing)
+logicblox_highlight_rules.js has exact local
+LogicBlox.tmbundle/Syntaxes/LogicBlox.tmLanguage path and
+UUID 59bf5022-e261-453f-b1cb-9f9fa0712413; matches current
+logiql_highlight_rules.js marker despite subsequent rename
+LogicBlox -> LogicQL -> LogiQL. Original source repository
+not identified by exact filename/UUID search. Search found
+Atom language-logicblox repositories, not established
+pre-import source. Retained literal comparison to first
+Ace witness is possible, but no proof of original author
+or license. No new package, LogicBlox system license,
+author request or exclusion.
+
+### Research mechanics and decision gate
+
+Existing imported-grammar comparator now checks specific
+literal/one-capture witnesses and includes new historical
+pins. New research_textmate_grammars.py separately
+validates historic Git tree and file exception scope; tests
+cover path/sidecar parsing, inline/external include flags,
+and exact constrained relation. New native research workflow
+steps. Current correction is research only pending actual
+artifact and attribution decision. Runtime files, manifest,
+profile, dependency locks and exclusions unchanged.
+Six direct-source residual cases from R5.7d.6a remain open;
+19 other local/UUID/blank candidates not in this tranche.
+No independent review or merge authorization. PR #36/#32
+remain Draft/HOLD.

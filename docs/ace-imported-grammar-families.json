@@ -46,11 +46,48 @@
       "carriers": [
         "mode-actionscript.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "textmate/actionscript.tmbundle",
+        "revision": "ba4f63d5fcbf38a2bcd2c8e449f9527f610a41e9",
+        "path": "Syntaxes/ActionScript.plist",
+        "git_blob": "f8932b7a32c9d185eb42c5f63ba80f6e616d329d"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "28c810bbce381cbe05e345b53fbdd69f81ced169",
+        "path": "lib/ace/mode/actionscript_highlight_rules.js",
+        "git_blob": "1f30d9c27b4691cd031a0f4576b52bb215c91c63"
+      },
+      "other": [
+        {
+          "repository": "textmate/actionscript.tmbundle",
+          "revision": "ba4f63d5fcbf38a2bcd2c8e449f9527f610a41e9",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/actionscript.tmbundle",
+          "revision": "ba4f63d5fcbf38a2bcd2c8e449f9527f610a41e9",
+          "path": "info.plist",
+          "git_blob": "cd541017232035cb5c3e144fc29030dd1a270f6b"
+        }
+      ],
+      "disposition": "historical-bundle-license-review-open",
+      "rights": "Historical repository README contains permissive TextMate Bundle License including per-file and sidecar exceptions; Ale Muñoz listed as bundle contact, not exclusive copyright holder. Grammar source predates Ace witness; exact initial downloaded revision not uniquely established. Require actual Git tree exception inspection and bounded source/retained witness before scoped attribution. No whole-mode grant.",
+      "bundle": {
+        "contact": "Ale Muñoz",
+        "source_date": "2012-09-10",
+        "uuid": "E5A6EC91-6EE4-11D9-BAB4-000D93589AF6",
+        "license_candidate": "LicenseRef-TextMate-Bundle",
+        "tree_review": "required"
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\b(__proto__|__resolve|_accProps|_alpha|_changed|_currentframe|_droptarget|_flash|_focusrect|_framesloaded|_global|_height|_highquality|_level|_listeners|_lockroot|_name|_parent|_quality|_root|_rotation|_soundbuftime|_target|_totalframes|_url|_visible|_width|_x|_xmouse|_xscale|_y|_ymouse|_yscale)\\b",
+          "current": "\\b(?:__proto__|__resolve|_accProps|_alpha|_changed|_currentframe|_droptarget|_flash|_focusrect|_framesloaded|_global|_height|_highquality|_level|_listeners|_lockroot|_name|_parent|_quality|_root|_rotation|_soundbuftime|_target|_totalframes|_url|_visible|_width|_x|_xmouse|_xscale|_y|_ymouse|_yscale)\\b",
+          "relation": "one-capture-to-noncapture"
+        }
+      ]
     },
     {
       "id": "alda",
@@ -224,11 +261,48 @@
       "carriers": [
         "mode-erlang.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "textmate/erlang.tmbundle",
+        "revision": "39c144ddb7a39bdb967c893a33fda27482beb770",
+        "path": "Syntaxes/Erlang.plist",
+        "git_blob": "631b71a2cf6dbdb19bddeb960fdc7090ceb24d6c"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "28c810bbce381cbe05e345b53fbdd69f81ced169",
+        "path": "lib/ace/mode/erlang_highlight_rules.js",
+        "git_blob": "5ee7bfb5d5d4a070a0207e68a7e1aea21ea64c8f"
+      },
+      "other": [
+        {
+          "repository": "textmate/erlang.tmbundle",
+          "revision": "39c144ddb7a39bdb967c893a33fda27482beb770",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/erlang.tmbundle",
+          "revision": "39c144ddb7a39bdb967c893a33fda27482beb770",
+          "path": "info.plist",
+          "git_blob": "e5a461664f88446cf5a7061e546a4d037bf35633"
+        }
+      ],
+      "disposition": "historical-bundle-license-review-open",
+      "rights": "Historical repository README contains permissive TextMate Bundle License including per-file and sidecar exceptions; Mietek Bąk listed as bundle contact, not exclusive copyright holder. Grammar source predates Ace witness; exact initial downloaded revision not uniquely established. Require actual Git tree exception inspection and bounded source/retained witness before scoped attribution. No whole-mode grant.",
+      "bundle": {
+        "contact": "Mietek Bąk",
+        "source_date": "2013-01-19",
+        "uuid": "58EA597D-5158-4BF7-9FB2-B05135D1E166",
+        "license_candidate": "LicenseRef-TextMate-Bundle",
+        "tree_review": "required"
+      },
+      "retained_witnesses": [
+        {
+          "origin": "(integer|float|binary|bytes|bitstring|bits)|(signed|unsigned)|(big|little|native)|(unit)|(-)",
+          "current": "(integer|float|binary|bytes|bitstring|bits)|(signed|unsigned)|(big|little|native)|(unit)|(-)",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "forth",
@@ -271,11 +345,48 @@
       "carriers": [
         "mode-haskell.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "textmate/haskell.tmbundle",
+        "revision": "6b699a3b35123b2147d94eaa6613f62d92c4d4a0",
+        "path": "Syntaxes/Haskell.plist",
+        "git_blob": "559cb0367a21942232b8b8ff6ecf66d1039764a1"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "28c810bbce381cbe05e345b53fbdd69f81ced169",
+        "path": "lib/ace/mode/haskell_highlight_rules.js",
+        "git_blob": "fdfaa53ef3696866cb4abe80d1d6d4a5192655b3"
+      },
+      "other": [
+        {
+          "repository": "textmate/haskell.tmbundle",
+          "revision": "6b699a3b35123b2147d94eaa6613f62d92c4d4a0",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/haskell.tmbundle",
+          "revision": "6b699a3b35123b2147d94eaa6613f62d92c4d4a0",
+          "path": "info.plist",
+          "git_blob": "8b942e8fe6d4ed05c77152159d98468f8274197e"
+        }
+      ],
+      "disposition": "historical-bundle-license-review-open",
+      "rights": "Historical repository README contains permissive TextMate Bundle License including per-file and sidecar exceptions; Jamis Buck listed as bundle contact, not exclusive copyright holder. Grammar source predates Ace witness; exact initial downloaded revision not uniquely established. Require actual Git tree exception inspection and bounded source/retained witness before scoped attribution. No whole-mode grant.",
+      "bundle": {
+        "contact": "Jamis Buck",
+        "source_date": "2013-03-20",
+        "uuid": "5C034675-1F6D-497E-8073-369D37E2FD7D",
+        "license_candidate": "LicenseRef-TextMate-Bundle",
+        "tree_review": "required"
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\\\o[0-7]+|\\\\x[0-9A-Fa-f]+|\\\\[0-9]+",
+          "current": "\\\\o[0-7]+|\\\\x[0-9A-Fa-f]+|\\\\[0-9]+",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "hjson",
@@ -301,11 +412,48 @@
       "carriers": [
         "mode-ini.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "textmate/ini.tmbundle",
+        "revision": "c0d98e5cb43455c5d4e255655c94ce69b0e40f4a",
+        "path": "Syntaxes/Ini.plist",
+        "git_blob": "7f9217d3e6310844841f2bd1e83e5ea29ac77ee9"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "b54a00cb4da3475de1461957a64246fd4738627e",
+        "path": "lib/ace/mode/ini_highlight_rules.js",
+        "git_blob": "75d28c4f69cd11c50a7746697c7d6ff131f125e9"
+      },
+      "other": [
+        {
+          "repository": "textmate/ini.tmbundle",
+          "revision": "c0d98e5cb43455c5d4e255655c94ce69b0e40f4a",
+          "path": "README.mdown",
+          "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433"
+        },
+        {
+          "repository": "textmate/ini.tmbundle",
+          "revision": "c0d98e5cb43455c5d4e255655c94ce69b0e40f4a",
+          "path": "info.plist",
+          "git_blob": "b1e18153041134817b8d33c8bce80c0e161e2145"
+        }
+      ],
+      "disposition": "historical-bundle-license-review-open",
+      "rights": "Historical repository README contains permissive TextMate Bundle License including per-file and sidecar exceptions; Kumar McMillan listed as bundle contact, not exclusive copyright holder. Grammar source predates Ace witness; exact initial downloaded revision not uniquely established. Require actual Git tree exception inspection and bounded source/retained witness before scoped attribution. No whole-mode grant.",
+      "bundle": {
+        "contact": "Kumar McMillan",
+        "source_date": "2011-11-13",
+        "uuid": "77DC23B6-8A90-11D9-BAA4-000A9584EC8C",
+        "license_candidate": "LicenseRef-TextMate-Bundle",
+        "tree_review": "required"
+      },
+      "retained_witnesses": [
+        {
+          "origin": "^(\\[)(.*?)(\\])",
+          "current": "^(\\[)(.*?)(\\])",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "io",
@@ -316,11 +464,48 @@
       "carriers": [
         "mode-io.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "textmate/io.tmbundle",
+        "revision": "e8f7b3773544cfc14a7ede7344ed94683f7ed602",
+        "path": "Syntaxes/Io.plist",
+        "git_blob": "88f2d5906fbcababd81e379441ecde5d9a743124"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "09ddbeb3417d668cdb47a46225d3f46a68f42d80",
+        "path": "lib/ace/mode/io_highlight_rules.js",
+        "git_blob": "99bc4cda8d7b3a60c060d93097c4cfa28674eb50"
+      },
+      "other": [
+        {
+          "repository": "textmate/io.tmbundle",
+          "revision": "e8f7b3773544cfc14a7ede7344ed94683f7ed602",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/io.tmbundle",
+          "revision": "e8f7b3773544cfc14a7ede7344ed94683f7ed602",
+          "path": "info.plist",
+          "git_blob": "3126adff2c5d96fb13f5754734d482a6cc54ff3b"
+        }
+      ],
+      "disposition": "historical-bundle-license-review-open",
+      "rights": "Historical repository README contains permissive TextMate Bundle License including per-file and sidecar exceptions; Rob Rix listed as bundle contact, not exclusive copyright holder. Grammar source predates Ace witness; exact initial downloaded revision not uniquely established. Require actual Git tree exception inspection and bounded source/retained witness before scoped attribution. No whole-mode grant.",
+      "bundle": {
+        "contact": "Rob Rix",
+        "source_date": "2014-06-18",
+        "uuid": "BD798537-3548-47F3-A6AB-7FB95C45DB83",
+        "license_candidate": "LicenseRef-TextMate-Bundle",
+        "tree_review": "required"
+      },
+      "retained_witnesses": [
+        {
+          "origin": "\\b(if|ifTrue|ifFalse|ifTrueIfFalse|for|loop|reverseForeach|foreach|map|continue|break|while|do|return)\\b",
+          "current": "\\b(?:if|ifTrue|ifFalse|ifTrueIfFalse|for|loop|reverseForeach|foreach|map|continue|break|while|do|return)\\b",
+          "relation": "one-capture-to-noncapture"
+        }
+      ]
     },
     {
       "id": "jade",
@@ -408,10 +593,15 @@
         "mode-logiql.js"
       ],
       "grammar": null,
-      "ace_history": null,
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "2fc8ffcc38efddd94cfdde6d4b7e7470da1f0777",
+        "path": "lib/ace/mode/logicblox_highlight_rules.js",
+        "git_blob": "ea8573bb91651ac9ad255ecaa5062cb7c3177abd"
+      },
       "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "disposition": "source-acquisition-review-open",
+      "rights": "Initial Ace import 2013-03-06 explicitly references local LogicBlox.tmbundle and UUID 59bf5022-e261-453f-b1cb-9f9fa0712413, same as current. Nightwing contributor, original input repository and author unknown. Public repository/UUID search not recovered; Atom language-logicblox candidates not established as historical input. Do not infer LogicBlox engine license or sole Ace ownership."
     },
     {
       "id": "mel",
@@ -686,11 +876,47 @@
       "carriers": [
         "mode-soy_template.js"
       ],
-      "grammar": null,
-      "ace_history": null,
-      "other": [],
-      "disposition": "local-input-research-pending",
-      "rights": "Generator marker only; exact input repository/revision, retained expression and rights not yet established."
+      "grammar": {
+        "repository": "anvie/SoyTemplate",
+        "revision": "aea6b05767ca92a5ce4ec3ff25257d4c3075766c",
+        "path": "Syntaxes/SoyTemplate.tmLanguage",
+        "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+      },
+      "ace_history": {
+        "repository": "ajaxorg/ace",
+        "revision": "70337ea5bae6f1a5eb07a81beea8020d7f969b95",
+        "path": "lib/ace/mode/soy_template_highlight_rules.js",
+        "git_blob": "aa913fac0851ebbd2e7ca04cc8d1c70c35915873"
+      },
+      "other": [
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "aea6b05767ca92a5ce4ec3ff25257d4c3075766c",
+          "path": "README.md",
+          "git_blob": "5ff6c0d8fe7217f3977442a9ae9d172a08ac164c"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "086946fe46fdfce5b784eaa56b4cf87246e84dc7",
+          "path": "Syntaxes/SoyTemplate.tmLanguage",
+          "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "086946fe46fdfce5b784eaa56b4cf87246e84dc7",
+          "path": "README.md",
+          "git_blob": "ba2f78c98c3b00dbc4f51204e7becac08f6f2d90"
+        }
+      ],
+      "disposition": "retained-lineage-review-open",
+      "rights": "anvie/SoyTemplate historical 2012 and 2014 grammar byte-identical; README invites patches but does not state grant, LICENSE/ LICENSE.txt checked at 2012 pin unavailable. 2012 rewrite by Kris Molendyke (merge #3); exact source acquisition and author scope unresolved. Later downstream Apache-2.0 fork cannot by itself license original material. HTML include separate Ace HTML highlighter. No Closure Templates runtime or TextMate default license inferred.",
+      "retained_witnesses": [
+        {
+          "origin": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
+          "current": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
+          "relation": "exact"
+        }
+      ]
     },
     {
       "id": "sparql",

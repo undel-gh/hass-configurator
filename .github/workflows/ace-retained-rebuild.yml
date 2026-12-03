@@ -80,6 +80,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_imported_grammar_research.py
       - name: Compare retained grammar families to pinned historical inputs
         run: python scripts/research_imported_grammars.py --source /tmp/hc-native-source --ace /tmp/ace-builds-1.45.2.tgz --residual /tmp/hc-native-evidence/residual-attribution.json --output /tmp/hc-native-evidence/imported-grammars.json
+      - name: Test historical bundle tree and grammar scope checks
+        run: python -m unittest discover -s tests -p test_textmate_grammar_research.py
+      - name: Inspect immutable historical TextMate bundle trees and license exceptions
+        run: python scripts/research_textmate_grammars.py --output /tmp/hc-native-evidence/textmate-grammars.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

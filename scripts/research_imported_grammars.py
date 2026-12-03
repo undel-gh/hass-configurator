@@ -128,6 +128,29 @@ def candidate_key(pattern):
             .replace(r"(?=\s|$)", r"(?=\s)"))
 
 
+def validate_retained_witnesses(witnesses, grammar, sources, carriers):
+    """Require specifically reviewed literal or one-group conversion witnesses."""
+    results = []
+    for witness in witnesses:
+        origin, current, relation = (witness[k] for k in ("origin", "current", "relation"))
+        if relation == "exact":
+            valid = origin == current
+        elif relation == "one-capture-to-noncapture":
+            valid = (origin.count("(") == 1 and "(?" not in origin
+                     and current == origin.replace("(", "(?:", 1))
+        else:
+            raise ValueError("Unknown retained grammar witness relation")
+        if (not valid or origin not in grammar or current not in sources
+                or not all(current in plain and current in mini
+                           for plain, mini in carriers.values())):
+            raise ValueError("Missing or altered retained grammar witness: " + relation)
+        results.append({"relation": relation,
+                        "origin_sha256": pattern_digest(origin),
+                        "current_sha256": pattern_digest(current),
+                        "origin_characters": len(origin), "current_characters": len(current)})
+    return results
+
+
 def pattern_digest(pattern):
     # A JS string can encode individual UTF-16 surrogate code units.
     return hashlib.sha256(pattern.encode("utf-8", errors="surrogatepass")).hexdigest()
@@ -288,6 +311,8 @@ def run(source, archive, residual_path, output):
                 pin = row["grammar"]
                 origin = plist_patterns(cache[(pin["repository"], pin["revision"], pin["path"])])
                 result["comparison"] = stats(origin, current, copies)
+                result["retained_witnesses"] = validate_retained_witnesses(
+                    row.get("retained_witnesses", []), origin, current, copies)
                 if "minimum_common" in row:
                     comparison = result["comparison"]
                     if (comparison["exact_all_carriers"] < row["minimum_common"]
@@ -318,7 +343,7 @@ def run(source, archive, residual_path, output):
                            "XML plist literal match/begin/end/while fields only; positions include repeated patterns; decoded line endings are XML-normalized.",
                            "Normalized candidate keys deliberately collapse some grouping/flag/boundary differences; not regex semantic equivalence.",
                            "Set equality and shared lengths/hashes are provenance observations, not copyrightability percentages or full license scope.",
-                           "Ten recovered external grammar witnesses, one named source unavailable, 26 local/UUID input investigations pending."
+                           "Recovered grammar witnesses and remaining acquisition/rights gaps are tracked per row; not a blanket license conclusion."
                        ],
                        "status": "grammar-census-and-bounded-comparisons-review-open"})
     except Exception as exc:
