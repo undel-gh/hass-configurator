@@ -1897,3 +1897,47 @@ license clearance NOT GRANTED. No author outreach.
 Native CI 47352907599 rejected the 39-character historical Rust
 revision prefix quoted by Felix Martini. GitHub commit API resolved it
 as d07c9152e7be84a0cf2c2cf33e07128615ff6e42; use exact full SHA for every pin, not relaxed validation.
+
+### R5.7d.6e.5.1 — Forth and Smarty scoped TextMate attribution
+
+Baseline 33b2f903c26140718b917c51c7c33cbf272e032b all three CI SUCCESS.
+Actual native 15851325321, 336833 bytes, SHA-256
+c3b316a4f774b4d00b13cdd893b5a70e4c509dadc1344e9e612aa0e44a9555ea,
+seven CRC-clean members, exact source_checkout. Source 15850793038,
+212658 bytes, SHA-256 fc63ecded75e85dea17e487d7ebb9c3b7266b616d3139d4a7b578324c6b25b1f,
+nine CRC-clean members. Forth original 21 positions / 15 shared with
+2012 source, no exact current full regex because of conversions;
+Smarty 17 original positions / 4 exact all-carrier witnesses
+(including trivial delimiters, not by themselves a license basis).
+
+Reinspected full grant-bearing Git trees: Forth b7cec3ef7e1f582fb84c2eb90414e7e17310deb4
+(4 entries, 3 blobs); Smarty 74094e897433e60ed5b781a38c732869498656ee
+(36 entries, 33 blobs). Neither truncated; no license/copying/copyright/
+notice sidecar candidate, no inline grant/exception marker in the
+selected grammars. Independent README grants include exact existing
+shared TextMate notice with permission and exception paragraph.
+No new notice bytes. Two partial source-family records, not whole modes.
+
+Forth: two full ordered groups, 9 constants and 14 defining words,
+exact original regexes in both 2008 and license-bearing 2016 file and
+2012 author source; first Ace strips inline case and converts capture,
+later Ace changes lookbehind to noncapturing boundary and adds end-of-line
+alternative. Explicit pattern-chain gate through first/2016 Ace and
+current plus both carriers. Charles Turner submission/contact credit,
+no exclusive copyright assertion. All other 2012 or unmapped material
+remains residual.
+
+Smarty: three original ordered groups, 21 modifiers (unchanged
+alternation), six control and 17 builtin alternatives (including
+html_ pattern). Sublime adds switch/case/break/default to control and
+constant/block before final html_ alternative in builtin group; these
+six additions explicitly excluded from scoped original material.
+Exact capture-to-noncapture conversion checked through first and updated
+2014 Ace, current and both carriers. Historical 2006 and 2014 origin
+and grant predate the official 2015 reverse import; do not extend
+the scope to independent Sublime or Ace material.
+
+Two new partial embedded records / two new BOM components expected,
+shared notice count unchanged. Residual record retains both locations,
+no runtime/vendor/profile/lock change, no new ecosystem/package identity,
+no outreach. Exact-HEAD CI and actual new artifacts pending.

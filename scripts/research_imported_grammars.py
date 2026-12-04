@@ -1175,6 +1175,70 @@ def descendant_json_body(raw):
     return body["uuid"], patterns
 
 
+def textmate_scoped_patterns(group):
+    """Precisely reviewed conversions, not generic regex equivalence."""
+    words = group["members"]
+    additions = group["additions"]
+    kind = group["kind"]
+    if kind in {"forth-outer-case", "forth-inner-case"} and not additions:
+        if kind == "forth-outer-case":
+            origin = r"(?i:(?<=^|\s)(" + words + r")(?=\s))"
+        else:
+            origin = r"(?<=^|\s)(?i:(" + words + r"))(?=\s)"
+        early = r"(?<=^|\s)(?:" + words + r")(?=\s)"
+        current = r"(?:^|\s)(?:" + words + r")(?=\s|$)"
+        return origin, origin, early, current
+    if kind == "smarty-modifiers" and not additions:
+        return (r"\|(" + words + ")", r"\|(" + words + ")",
+                r"\|(?:" + words + ")", r"\|(?:" + words + ")")
+    if kind == "smarty-control" and additions == ["switch", "case", "break", "default"]:
+        expanded = words + "|" + "|".join(additions)
+    elif kind == "smarty-builtins" and additions == ["constant", "block"] and words.endswith("|html_[a-z_]*"):
+        expanded = words.removesuffix("|html_[a-z_]*") + "|" + "|".join(additions) + "|html_[a-z_]*"
+    else:
+        raise ValueError("Unreviewed scoped TextMate pattern conversion")
+    origin = r"\b(" + words + r")\b"
+    return origin, r"\b(" + expanded + r")\b", r"\b(?:" + expanded + r")\b", r"\b(?:" + expanded + r")\b"
+
+
+def check_scoped_textmate_groups(spec, cached, current, copies, notice):
+    """Exact decoded historical pattern chain, including excluded additions."""
+    if not notice or notice not in cached(spec["grant"]):
+        raise ValueError("Scoped TextMate notice does not match historical grant")
+    if (len(spec["origin_pins"]) != 2 or len(spec["ace_pins"]) != 2
+            or spec["tree_review"] != "checked-no-exception-candidate"
+            or not PIN.fullmatch(spec["git_tree"])):
+        raise ValueError("Scoped TextMate historical scope drift")
+    origins = [grammar_patterns(cached(p), p["path"]) for p in spec["origin_pins"]]
+    intermediate = grammar_patterns(cached(spec["intermediate"]), spec["intermediate"]["path"])
+    histories = [lexical_patterns(cached(p), line_comments=True, quoted_keys=True)[0]
+                 for p in spec["ace_pins"]]
+    expected = {"ace-grammar-forth-textmate": ["forth-outer-case", "forth-inner-case"],
+                "ace-grammar-smarty-textmate": ["smarty-modifiers", "smarty-control", "smarty-builtins"]}
+    if [g["kind"] for g in spec["groups"]] != expected.get(spec["record_id"]):
+        raise ValueError("Scoped TextMate group coverage drift")
+    results = []
+    for group in spec["groups"]:
+        origin, mid, early, delivered = textmate_scoped_patterns(group)
+        # Second Forth historical witness is after the boundary conversion.
+        later = delivered if group["kind"].startswith("forth-") else early
+        if (any(origin not in fields for fields in origins)
+                or mid not in intermediate or early not in histories[0]
+                or later not in histories[1] or delivered not in current
+                or not copies or any(delivered not in fields for pair in copies.values() for fields in pair)):
+            raise ValueError("Scoped TextMate pattern chain drift: " + group["kind"])
+        results.append({"kind": group["kind"],
+                        "original_alternatives": len(group["members"].split("|")),
+                        "excluded_additions": group["additions"],
+                        "origin_sha256": pattern_digest(origin),
+                        "intermediate_sha256": pattern_digest(mid),
+                        "first_ace_sha256": pattern_digest(early),
+                        "current_sha256": pattern_digest(delivered)})
+    return {"record_id": spec["record_id"], "grant_excerpt_exact": True,
+            "groups": results, "scope": "mapped-original-material-only",
+            "residual_review_open": True}
+
+
 def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
     """Pinned historical alternatives, bounded marker checks, not authority."""
     current, _ = lexical_patterns(current_raw, line_comments=True, quoted_keys=True)
@@ -1205,6 +1269,10 @@ def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
               "byte_equal_pairs": len(spec["byte_equal"]),
               "byte_different_pairs": len(spec["byte_different"]),
               "status": "bounded-provenance-review-open"}
+    if "scoped_textmate" in spec:
+        result["scoped_textmate"] = check_scoped_textmate_groups(
+            spec["scoped_textmate"], cached, current, copies,
+            read_file(PACKAGE, "third_party/licenses/embedded/textmate-io-bundle-license.txt"))
     if "descendant_delta" in spec:
         delta = spec["descendant_delta"]
         old_uuid, old = descendant_json_body(cached(delta["before"]))

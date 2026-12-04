@@ -846,6 +846,8 @@ class SupplyChainTests(unittest.TestCase):
             "mel": ("ace-grammar-mel-textmate", "LicenseRef-TextMate-Bundle"),
             "pig": ("ace-grammar-pig-textmate", "MIT"),
             "alda": ("ace-grammar-alda-atom", "MIT"),
+            "forth": ("ace-grammar-forth-textmate", "LicenseRef-TextMate-Bundle"),
+            "smarty": ("ace-grammar-smarty-textmate", "LicenseRef-TextMate-Bundle"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -870,6 +872,15 @@ class SupplyChainTests(unittest.TestCase):
                     elif name == "mel":
                         self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
                         self.assertEqual(rows[name]["named_local_review"]["long_lengths"], [13865, 5703])
+                    elif name in {"forth", "smarty"}:
+                        scope = rows[name]["direct_descendant_review"]["scoped_textmate"]
+                        self.assertEqual(scope["record_id"], cid)
+                        self.assertEqual(scope["tree_review"], "checked-no-exception-candidate")
+                        self.assertEqual(len(scope["git_tree"]), 40)
+                        self.assertEqual([len(g["members"].split("|")) for g in scope["groups"]],
+                                         [9, 14] if name == "forth" else [21, 6, 17])
+                        self.assertEqual([a for g in scope["groups"] for a in g["additions"]],
+                                         [] if name == "forth" else ["switch", "case", "break", "default", "constant", "block"])
                     else:
                         self.assertEqual(rows[name]["bundle"]["tree_review"],
                                          "checked-no-exception-candidate")

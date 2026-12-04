@@ -6577,7 +6577,7 @@
         }
       ],
       "name": "Direct-source imported grammar residual rights",
-      "note": "R5.7d.6a: ABC, Forth, Prolog, Rust, Smarty and Vala. Five external grammars recovered with historical pins in research register; Prolog original source unavailable. No express grant established for ABC/Forth/Smarty, Rust/Vala nested source rights and historic license scope open. Vala snippet and ABC snippet dispositions are distinct from these modes. Retained review-open, no new package identity or new exclusions.",
+      "note": "R5.7d.6a / R5.7d.6e.5 / R5.7d.6e.5.1: ABC, Forth, Prolog, Rust, Smarty and Vala residual review. Forth original two TextMate groups and Smarty original three group portions separately attributed; keep both locations for later 2012 Turner, independent Sublime and other unmapped material. ABC grant open; named Prolog source unavailable despite SWI candidate; Rust nested and Vala inherited authority remain open. Vala and ABC snippet dispositions distinct. No new package identity or exclusions.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -7986,6 +7986,227 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/0ea5c8d5bf557dedeba7353dd0270d43c818ae2a/README.mdown"
+        },
+        {
+          "git_blob": "0c45c9c8147bb38680e4ae685936edea467afffc",
+          "marker": "Charles Turner",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/0ea5c8d5bf557dedeba7353dd0270d43c818ae2a/info.plist"
+        },
+        {
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/0ea5c8d5bf557dedeba7353dd0270d43c818ae2a/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/vze26m98/Forth.tmbundle/blob/2d0a1d6ad4a9ed196614241d2afdbbe671e775d7/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/ajaxorg/ace/blob/03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52/lib/ace/mode/forth_highlight_rules.js"
+        },
+        {
+          "git_blob": "0c3303e74f656ce7a063e09c445e7dd97dd584b6",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/ajaxorg/ace/blob/867857b3f70e6c123966966a1798aa4672edd361/lib/ace/mode/forth_highlight_rules.js"
+        },
+        {
+          "git_blob": "d1be8f77c777c86f7a32df96df6f8f89c1eeb820",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/forth_highlight_rules.js"
+        },
+        {
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/textmate/forth.tmbundle/blob/0ea5c8d5bf557dedeba7353dd0270d43c818ae2a/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/vze26m98/Forth.tmbundle/blob/2d0a1d6ad4a9ed196614241d2afdbbe671e775d7/Syntaxes/Forth.tmLanguage"
+        },
+        {
+          "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/ajaxorg/ace/blob/03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52/lib/ace/mode/forth_highlight_rules.js"
+        },
+        {
+          "git_blob": "0c3303e74f656ce7a063e09c445e7dd97dd584b6",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/ajaxorg/ace/blob/867857b3f70e6c123966966a1798aa4672edd361/lib/ace/mode/forth_highlight_rules.js"
+        },
+        {
+          "git_blob": "d1be8f77c777c86f7a32df96df6f8f89c1eeb820",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/forth_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-forth-textmate",
+      "kind": "library",
+      "license": "LicenseRef-TextMate-Bundle",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-forth.js",
+          "marker": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W"
+        },
+        {
+          "file": "vendor/ace/mode-forth.js",
+          "marker": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY"
+        }
+      ],
+      "name": "Retained original Forth TextMate grammar groups (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.1: partial attribution ONLY for two positively mapped original 2008 ordered alternations (9 constants and 14 defining words), Charles Turner bundle contact/submission credit, not exclusive ownership. Grammar unchanged at official 2016 README grant, no reviewed inline/sidecar exception. Same source alternations in 2012 author grammar, explicit 2013 conversion and current retained boundary/case adaptation. Reuse shared grant. Later 2012 additions, other unmapped material and Ace modifications remain in residual review. No entire bundle, language runtime, version/PURL/OSV identity. Ace parent BSD remains.",
+      "notices": [
+        "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/cbcdb59cb3590417d63efd8f30f07ac9eaa8143d/README.mdown"
+        },
+        {
+          "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/44dd7cba8aeb080af000907a54f50faef4d93b99/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/cbcdb59cb3590417d63efd8f30f07ac9eaa8143d/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/amitsnyderman/sublime-smarty/blob/4011d20e5cf50f655ac754ca0409a8c4b8e95ba2/Syntaxes/Smarty.tmLanguage"
+        },
+        {
+          "git_blob": "f67ee068a5461964e756e5f1bd224571749962db",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/ajaxorg/ace/blob/99f49fdc4998097d03ba31a32012511dbc045520/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/ajaxorg/ace/blob/42f274a42cd50c43cd13d261f18a29169865a0b2/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "7fb9575ab7736f9c1c7b433dfc344afbe08316dc",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/44dd7cba8aeb080af000907a54f50faef4d93b99/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/cbcdb59cb3590417d63efd8f30f07ac9eaa8143d/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/amitsnyderman/sublime-smarty/blob/4011d20e5cf50f655ac754ca0409a8c4b8e95ba2/Syntaxes/Smarty.tmLanguage"
+        },
+        {
+          "git_blob": "f67ee068a5461964e756e5f1bd224571749962db",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/ajaxorg/ace/blob/99f49fdc4998097d03ba31a32012511dbc045520/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/ajaxorg/ace/blob/42f274a42cd50c43cd13d261f18a29169865a0b2/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "7fb9575ab7736f9c1c7b433dfc344afbe08316dc",
+          "marker": "if|else|elseif|foreach|foreachelse|section",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/44dd7cba8aeb080af000907a54f50faef4d93b99/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/textmate/php-smarty.tmbundle/blob/cbcdb59cb3590417d63efd8f30f07ac9eaa8143d/Syntaxes/Smarty.plist"
+        },
+        {
+          "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/amitsnyderman/sublime-smarty/blob/4011d20e5cf50f655ac754ca0409a8c4b8e95ba2/Syntaxes/Smarty.tmLanguage"
+        },
+        {
+          "git_blob": "f67ee068a5461964e756e5f1bd224571749962db",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/ajaxorg/ace/blob/99f49fdc4998097d03ba31a32012511dbc045520/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/ajaxorg/ace/blob/42f274a42cd50c43cd13d261f18a29169865a0b2/lib/ace/mode/smarty_highlight_rules.js"
+        },
+        {
+          "git_blob": "7fb9575ab7736f9c1c7b433dfc344afbe08316dc",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/smarty_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-smarty-textmate",
+      "kind": "library",
+      "license": "LicenseRef-TextMate-Bundle",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-smarty.js",
+          "marker": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap"
+        },
+        {
+          "file": "vendor/ace/mode-smarty.js",
+          "marker": "if|else|elseif|foreach|foreachelse|section"
+        },
+        {
+          "file": "vendor/ace/mode-smarty.js",
+          "marker": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign"
+        }
+      ],
+      "name": "Retained original PHP Smarty TextMate grammar groups (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.1: partial attribution ONLY for positively mapped original 2006/2014 PHP Smarty TextMate material: 21 modifier alternatives, six control alternatives and 17 builtin alternatives including html_ pattern. Four Sublime control additions (switch/case/break/default) and two builtin additions (constant/block) explicitly excluded. Historical license-bearing tree pre-2015 reimport checked; exact shared grant excerpt. No attribution of independent Sublime deltas, other unmapped or Ace adaptations. Credit original TextMate bundle contributors, no exclusive ownership claim. Residual review remains. No entire bundle, Smarty runtime, version/PURL/OSV identity. Ace parent BSD remains.",
+      "notices": [
+        "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -8038,7 +8259,8 @@
     "R5.7d.2: original CodeMirror Vim 2014 MIT and post-split Replit MIT attribution integrated into existing Vim source-family record with one bounded three-line adaptation relation. Exact imported revisions and full source/notice review pending; no new package/BOM identity. Diff evidence pin typo corrected to exact actual raw/tree blob; no bytes changed.",
     "R5.7d.6e.4.1: MEL original TextMate and Pig original MIT source-family records partial; both retain residual review locations. Alda Atom MIT predecessor and GeSHi AutoIt vocabulary rights reviewed, no copyleft clearance/assignment, no new ecosystem identity or runtime change. Exact-HEAD independent review and technical gates pending.",
     "R5.7d.6e.4.3: scoped original Alda MIT source-family record, historical placeholder and separate README credit preserved; residual remains. New exact-HEAD tests/artifact verification required.",
-    "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required."
+    "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required.",
+    "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {

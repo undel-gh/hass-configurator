@@ -1031,8 +1031,8 @@
           "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01"
         }
       ],
-      "disposition": "retained-lineage-review-open",
-      "rights": "Charles Turner contact credit in bundle info; no license obtained from checked LICENSE/README paths. Explicit source URL and converted boundary/case patterns; exact original Ace import date not established, 2016 witness is later. R5.7d.6e.5: Original official 2008-09-05 bundle sent by Charles Turner; 2016-08-15 README grant added with byte-identical grammar (three-file nontruncated tree), no inline rights marker or sidecar. Author's 2012 independent revision differs; 15 shared unique literal source patterns (preliminary lexical comparison), retained two ordered vocabulary fragments through first 2013-04-05 Ace and current carrier. Candidate scoped original TextMate grant, not newer Turner material or whole-mode clearance. Exact converted field mapping and notice applicability review before integration.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "Charles Turner contact credit in bundle info; no license obtained from checked LICENSE/README paths. Explicit source URL and converted boundary/case patterns; first Ace import established as 2013-04-05; 2016 witness is later. R5.7d.6e.5: Original official 2008-09-05 bundle sent by Charles Turner; 2016-08-15 README grant added with byte-identical grammar (three-file nontruncated tree), no inline rights marker or sidecar. Author's 2012 independent revision differs; 15 shared unique literal source patterns (preliminary lexical comparison), retained two ordered vocabulary fragments through first 2013-04-05 Ace and current carrier. Candidate scoped original TextMate grant, not newer Turner material or whole-mode clearance. Exact converted field mapping and notice applicability review before integration. R5.7d.6e.5.1: scoped original 2008 TextMate material integrated, two complete ordered alternations (9 and 14 members) with explicit inline-case/capture/boundary transformations through 2012 and first/current Ace; shared exact TextMate grant, complete reviewed license tree. 2012-only and unmapped material remain in residual review.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -1165,7 +1165,69 @@
               "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
             }
           ]
-        ]
+        ],
+        "scoped_textmate": {
+          "record_id": "ace-grammar-forth-textmate",
+          "origin_pins": [
+            {
+              "repository": "textmate/forth.tmbundle",
+              "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+            },
+            {
+              "repository": "textmate/forth.tmbundle",
+              "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+            }
+          ],
+          "grant": {
+            "repository": "textmate/forth.tmbundle",
+            "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          "intermediate": {
+            "repository": "vze26m98/Forth.tmbundle",
+            "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+            "path": "Syntaxes/Forth.tmLanguage",
+            "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
+          },
+          "ace_pins": [
+            {
+              "repository": "ajaxorg/ace",
+              "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+              "path": "lib/ace/mode/forth_highlight_rules.js",
+              "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01"
+            },
+            {
+              "repository": "ajaxorg/ace",
+              "revision": "867857b3f70e6c123966966a1798aa4672edd361",
+              "path": "lib/ace/mode/forth_highlight_rules.js",
+              "git_blob": "0c3303e74f656ce7a063e09c445e7dd97dd584b6"
+            }
+          ],
+          "git_tree": "b7cec3ef7e1f582fb84c2eb90414e7e17310deb4",
+          "tree_review": "checked-no-exception-candidate",
+          "groups": [
+            {
+              "kind": "forth-outer-case",
+              "members": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+              "additions": []
+            },
+            {
+              "kind": "forth-inner-case",
+              "members": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE[:]?|CREATE|DEFER|FCONSTANT|FIELD|FVARIABLE|USER|VALUE|VARIABLE|VOCABULARY",
+              "additions": []
+            }
+          ],
+          "excluded": [
+            "2012 Turner additions",
+            "other unmapped rules",
+            "Ace adaptations outside mapped groups"
+          ]
+        }
       }
     },
     {
@@ -2910,8 +2972,8 @@
           "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433"
         }
       ],
-      "disposition": "nested-rights-review-open",
-      "rights": "README credits PHP Smarty TextMate bundle; no express grant in checked README or LICENSE path. Trace earlier grammar and author permissions. R5.7d.6e.5: Official 2005-2014 PHP Smarty grammar and 2014-11-13 standard grant recovered. License-bearing tree 74094e897433e60ed5b781a38c732869498656ee nontruncated, no adjacent grammar exception/inline grant found. 2015-05-08 official TextMate commit 0183152c explicitly imported the Sublime grammar, so cannot clear its prior independent contributions. Distinctive ordered modifier prefix survives original/Sublime/first/current Ace and actual carrier. Scoped original TextMate candidate only; remaining independent Sublime deltas open.",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "rights": "README credits PHP Smarty TextMate bundle; no express grant in checked README or LICENSE path. Trace earlier grammar and author permissions. R5.7d.6e.5: Official 2005-2014 PHP Smarty grammar and 2014-11-13 standard grant recovered. License-bearing tree 74094e897433e60ed5b781a38c732869498656ee nontruncated, no adjacent grammar exception/inline grant found. 2015-05-08 official TextMate commit 0183152c explicitly imported the Sublime grammar, so cannot clear its prior independent contributions. Distinctive ordered modifier prefix survives original/Sublime/first/current Ace and actual carrier. Scoped original TextMate candidate only; remaining independent Sublime deltas open. R5.7d.6e.5.1: scoped original PHP Smarty TextMate material integrated, 21 modifiers (full ordered group), 6 inherited control and 17 inherited builtin alternatives; explicitly exclude four and two Sublime additions respectively. Exact historical grant excerpt reused; later independent material remains review-open.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -2987,7 +3049,83 @@
               "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6"
             }
           ]
-        ]
+        ],
+        "scoped_textmate": {
+          "record_id": "ace-grammar-smarty-textmate",
+          "origin_pins": [
+            {
+              "repository": "textmate/php-smarty.tmbundle",
+              "revision": "44dd7cba8aeb080af000907a54f50faef4d93b99",
+              "path": "Syntaxes/Smarty.plist",
+              "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb"
+            },
+            {
+              "repository": "textmate/php-smarty.tmbundle",
+              "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+              "path": "Syntaxes/Smarty.plist",
+              "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb"
+            }
+          ],
+          "grant": {
+            "repository": "textmate/php-smarty.tmbundle",
+            "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+            "path": "README.mdown",
+            "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433"
+          },
+          "intermediate": {
+            "repository": "amitsnyderman/sublime-smarty",
+            "revision": "4011d20e5cf50f655ac754ca0409a8c4b8e95ba2",
+            "path": "Syntaxes/Smarty.tmLanguage",
+            "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6"
+          },
+          "ace_pins": [
+            {
+              "repository": "ajaxorg/ace",
+              "revision": "99f49fdc4998097d03ba31a32012511dbc045520",
+              "path": "lib/ace/mode/smarty_highlight_rules.js",
+              "git_blob": "f67ee068a5461964e756e5f1bd224571749962db"
+            },
+            {
+              "repository": "ajaxorg/ace",
+              "revision": "42f274a42cd50c43cd13d261f18a29169865a0b2",
+              "path": "lib/ace/mode/smarty_highlight_rules.js",
+              "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703"
+            }
+          ],
+          "git_tree": "74094e897433e60ed5b781a38c732869498656ee",
+          "tree_review": "checked-no-exception-candidate",
+          "groups": [
+            {
+              "kind": "smarty-modifiers",
+              "members": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format|default|escape|indent|lower|nl2br|regex_replace|replace|spacify|string_format|strip_tags|strip|truncate|upper|wordwrap",
+              "additions": []
+            },
+            {
+              "kind": "smarty-control",
+              "members": "if|else|elseif|foreach|foreachelse|section",
+              "additions": [
+                "switch",
+                "case",
+                "break",
+                "default"
+              ]
+            },
+            {
+              "kind": "smarty-builtins",
+              "members": "capture|config_load|counter|cycle|debug|eval|fetch|include_php|include|insert|literal|math|strip|rdelim|ldelim|assign|html_[a-z_]*",
+              "additions": [
+                "constant",
+                "block"
+              ]
+            }
+          ],
+          "excluded": [
+            "Sublime switch/case/break/default additions",
+            "Sublime constant/block additions",
+            "other unmapped rules",
+            "Ace adaptations outside mapped groups"
+          ]
+        }
       }
     },
     {

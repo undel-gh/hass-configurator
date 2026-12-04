@@ -5,6 +5,61 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_scoped_textmate_pattern_transformations_and_exclusions(self):
+        for kind, members, additions, origin, mid, early, current in (
+                ("forth-outer-case", "A|B", [], r"(?i:(?<=^|\s)(A|B)(?=\s))",
+                 r"(?i:(?<=^|\s)(A|B)(?=\s))", r"(?<=^|\s)(?:A|B)(?=\s)",
+                 r"(?:^|\s)(?:A|B)(?=\s|$)"),
+                ("forth-inner-case", "A|B", [], r"(?<=^|\s)(?i:(A|B))(?=\s)",
+                 r"(?<=^|\s)(?i:(A|B))(?=\s)", r"(?<=^|\s)(?:A|B)(?=\s)",
+                 r"(?:^|\s)(?:A|B)(?=\s|$)"),
+                ("smarty-modifiers", "a|b", [], r"\|(a|b)", r"\|(a|b)",
+                 r"\|(?:a|b)", r"\|(?:a|b)"),
+                ("smarty-control", "a|b", ["switch", "case", "break", "default"],
+                 r"\b(a|b)\b", r"\b(a|b|switch|case|break|default)\b",
+                 r"\b(?:a|b|switch|case|break|default)\b",
+                 r"\b(?:a|b|switch|case|break|default)\b"),
+                ("smarty-builtins", "a|html_[a-z_]*", ["constant", "block"],
+                 r"\b(a|html_[a-z_]*)\b", r"\b(a|constant|block|html_[a-z_]*)\b",
+                 r"\b(?:a|constant|block|html_[a-z_]*)\b",
+                 r"\b(?:a|constant|block|html_[a-z_]*)\b")):
+            group = {"kind": kind, "members": members, "additions": additions}
+            self.assertEqual(audit.textmate_scoped_patterns(group), (origin, mid, early, current))
+            group["additions"] = ["unexpected"]
+            with self.assertRaisesRegex(ValueError, "Unreviewed scoped TextMate"):
+                audit.textmate_scoped_patterns(group)
+
+    def test_scoped_textmate_chain_rejects_missing_carrier_and_grant(self):
+        import json
+        from xml.sax.saxutils import escape
+        groups = [{"kind": "forth-outer-case", "members": "A|B", "additions": []},
+                  {"kind": "forth-inner-case", "members": "C|D", "additions": []}]
+        patterns = [audit.textmate_scoped_patterns(g) for g in groups]
+        def plist(values):
+            return ("<plist><dict><key>patterns</key><array>" +
+                    "".join("<dict><key>match</key><string>" + escape(p) +
+                            "</string></dict>" for p in values) +
+                    "</array></dict></plist>").encode()
+        def js(values):
+            return ("[" + ",".join("{regex:" + json.dumps(p) + "}" for p in values) + "]").encode()
+        pin = lambda name: {"name": name, "path": name + ".plist"}
+        data = {"orig": plist([x[0] for x in patterns]),
+                "mid": plist([x[1] for x in patterns]),
+                "early": js([x[2] for x in patterns]), "late": js([x[3] for x in patterns]),
+                "grant": b"full grant"}
+        spec = {"record_id": "ace-grammar-forth-textmate", "origin_pins": [pin("orig"), pin("orig")],
+                "intermediate": pin("mid"), "ace_pins": [pin("early"), pin("late")],
+                "grant": pin("grant"), "git_tree": "0"*40,
+                "tree_review": "checked-no-exception-candidate", "groups": groups}
+        cached = lambda p: data[p["name"]]
+        values = [x[3] for x in patterns]
+        result = audit.check_scoped_textmate_groups(spec, cached, values, {"file": (values, values)}, b"full grant")
+        self.assertEqual(len(result["groups"]), 2)
+        with self.assertRaisesRegex(ValueError, "pattern chain drift"):
+            audit.check_scoped_textmate_groups(spec, cached, values, {"file": (values, values[:1])}, b"full grant")
+        with self.assertRaisesRegex(ValueError, "notice does not match"):
+            audit.check_scoped_textmate_groups(spec, cached, values, {"file": (values, values)}, b"wrong grant")
+
     def test_direct_descendant_review_requires_bytes_and_all_carriers(self):
         raw = (b'<plist><dict><key>patterns</key><array><dict>'
                b'<key>match</key><string>long_marker</string></dict>'

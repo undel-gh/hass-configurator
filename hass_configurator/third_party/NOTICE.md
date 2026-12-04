@@ -622,20 +622,20 @@ gates; no new edits to delivered JS in this increment.
 Additional source credits / review-only:
 ABC highlighter partially converted from Jim Hawkridge's SublimeABC;
 Zupfnoter-specific adaptations separate. Forth from
-Charles Turner's Forth.tmbundle (bundle contact credit, not a rights
-grant). Prolog source refers to stephenroller/prolog-tmbundle;
+Charles Turner's Forth.tmbundle (original 2008 groups separately
+attributed below; later 2012 material remains review-open). Prolog source refers to stephenroller/prolog-tmbundle;
 original input unavailable. Rust source declares dbp/sublime-rust,
 whose historical README declares MIT and credits Daniel Patterson,
 Felix Martini, Vim syntax maintainers Patrick Walton and Ben Blum,
 and Tom Ellis's TextMate mode; nested terms remain review-open.
 Smarty source refers to amitsnyderman/sublime-smarty, itself
-credited as based on PHP Smarty TextMate bundle; no express grant
-established. Vala grammar traces technosophos/Vala-TMBundle,
+credited as based on PHP Smarty TextMate bundle; original group
+portions separately attributed below; independent Sublime rights open. Vala grammar traces technosophos/Vala-TMBundle,
 Daniel Lucraft's original and Java TextMate grammar material;
 later Butcher MIT notice already retained for the separate Vala
 snippet scope; do not extend that disposition to the grammar
-without resolving inherited material. These six source families
-and 26 local/UUID grammar-generator leads are review-only. See
+without resolving inherited material. These six source families retain residual review; local/UUID
+leads and subsequent scoped records are described below. See
 docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and
 docs/ace-imported-grammar-families.json. No license clearance,
 outreach, runtime exclusion or new package identity.
@@ -835,3 +835,29 @@ highlighting and mapper-derived keyword completion are no longer claimed.
 The upstream mode caption is retained; no additional modelist overlay.
 Other AutoHotkey grammar provenance
 remains review-open. No full license clearance or release signoff.
+
+R5.7d.6e.5.1 — Forth and PHP Smarty original TextMate grammar (partial).
+
+Forth: credit Charles Turner (original bundle submission and contact,
+not exclusive copyright ownership). Scope is two complete original
+2008 ordered groups: nine constants and fourteen defining words.
+The grammar is byte-identical at the 2016 official README grant;
+the same two groups survive the expanded 2012 source and Ace
+case/capture/boundary transformations. 2012-only additions and other
+unmapped material remain review-open.
+
+Smarty: credit the original PHP Smarty TextMate bundle contributors.
+Scope is the 21 original modifier alternatives, six original control
+alternatives and seventeen original builtin alternatives including
+the html_ pattern. Sublime additions switch, case, break, default,
+constant and block are not included. Historical 2006 and 2014
+source and the 2014 official README grant precede the 2015 official
+reimport from Sublime. Independent Sublime changes, other unmapped
+material and Ace modifications remain review-open.
+
+For each historical repository independently the exact grant and
+exceptions match the existing offline notice
+third_party/licenses/embedded/textmate-io-bundle-license.txt
+(LicenseRef-TextMate-Bundle). No new notice bytes or whole-mode license
+assignment; both residual review locations and Ace parent BSD remain.
+No runtime package, new version/PURL/OSV identity, or release clearance.
