@@ -5,6 +5,36 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_rust_vim_libc_group_and_mapper_order(self):
+        raw = b'" Types from libc\nsyn keyword   rustType c_float c_double\nsyn keyword rustType c_void\n\n'
+        expected = ["c_float", "c_double", "c_void"]
+        self.assertEqual(audit.rust_vim_group(raw, "Types from libc", "rustType"), expected)
+        for bad in (raw + raw, raw.replace(b"c_void", b"c_float"), raw.replace(b"c_void", b"c_void()")):
+            with self.assertRaises(ValueError):
+                audit.rust_vim_group(bad, "Types from libc", "rustType")
+        field = "storage.type.source.rust"
+        for js in (b'{"storage.type.source.rust":"int|c_float|c_double|c_void"}',
+                   b'{"storage.type.source.rust":"int|c_float|" + "c_double|c_void"}'):
+            words = audit.rust_mapper_words(js, field)
+            audit.rust_group_suffix(words, "c_float", expected)
+            with self.assertRaisesRegex(ValueError, "ordered vocabulary drift"):
+                audit.rust_group_suffix(words, "c_float", expected[::-1])
+        for bad in (b'{"storage.type.source.rust":"a", "storage.type.source.rust":"b"}',
+                    b'{"storage.type.source.rust":"a|" + external}',
+                    b'{"storage.type.source.rust":"a||b"}'):
+            with self.assertRaises(ValueError):
+                audit.rust_mapper_words(bad, field)
+
+    def test_rust_historical_regex_group_exact_scope(self):
+        for converted, regex in ((False, r"\b(int|c_float|c_double)\b"),
+                                 (True, r"\b(?:int|c_float|c_double)\b")):
+            words = audit.rust_regex_group([regex], "c_float", converted)
+            self.assertEqual(words, ["int", "c_float", "c_double"])
+            with self.assertRaises(ValueError):
+                audit.rust_regex_group([regex, regex], "c_float", converted)
+            with self.assertRaises(ValueError):
+                audit.rust_regex_group([regex.replace("c_double", "c_double.*")], "c_float", converted)
+
     def test_scoped_textmate_pattern_transformations_and_exclusions(self):
         for kind, members, additions, origin, mid, early, current in (
                 ("forth-outer-case", "A|B", [], r"(?i:(?<=^|\s)(A|B)(?=\s))",

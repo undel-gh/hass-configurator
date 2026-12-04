@@ -1941,3 +1941,97 @@ Two new partial embedded records / two new BOM components expected,
 shared notice count unchanged. Residual record retains both locations,
 no runtime/vendor/profile/lock change, no new ecosystem/package identity,
 no outreach. Exact-HEAD CI and actual new artifacts pending.
+
+### R5.7d.6e.5.2 — Rust historical MIT, Vim and JavaScript inherited rights
+
+Baseline cf76c15aa565b30a5fae13f1fd7e8830941e48a3 all three workflows
+SUCCESS. Actual source artifact 15852114272, 215277 bytes, SHA-256
+dd0a4320b3cb996e49c2bb8abf60a6a39e2684acdb7c683b8bbb0db93f87d6ad,
+nine CRC-clean members; 86 BOM components including Forth/Smarty
+LicenseRef-TextMate-Bundle expressions. Prior native 15851793985
+exact checkout and five scoped groups already verified.
+No runtime or attribution change in this research round.
+
+**Vim libc origin and contemporaneous license.** Exact commit
+rust-lang/rust f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b, Ben Blum,
+2012-07-07 UTC, explicitly adds Types from libc and Constants from
+libc groups. Parent b5b8f5efccc3f39be807dd2e060e913ff263b73d lacks
+both groups. Two ordered groups: 30 types, 42 constants; original
+positions and order identical in July addition, August 2012 Vim
+ef32a99f, March 2013 Vim 47011e3b, Patterson August 11 2012 rewrite
+1680b1ae, March 2013 Sublime eb5aef5d, first Ace 03fe8a35 and later
+Ace 47b9c6c2; both groups still exact suffix/full mapper in Ace
+1.45.2 and actual minified vendor. Conversion from Vim keyword
+lines to ordered alternations to Ace keywordMapper. No reliance on
+unordered similarity; native check verifies decoded complete groups
+in ordinary and delivered carriers. This maps source selection/order,
+not exclusive rights in libc names or the libc implementation.
+
+Crucial contemporaneous authority: LICENSE.txt at July addition
+and August pre-rewrite tree is the same blob 986bdb1bba3382aaf2e0e830d7f062382052e9e8.
+It expressly covers remaining code/documentation and collective work
+under MIT terms, copyright Graydon Hoare 2006-2012 and Mozilla
+Foundation 2009-2012; separately discusses retained contributor
+copyright and absent explicit licensing text. Both AUTHORS.txt
+files name Ben Blum and Patrick Walton. August README describes
+MIT plus BSD-like third-party portions. August tree
+5ae552aa71ccb0f1952b4bce40911c156858592f (2199 entries, not truncated)
+has no Vim-specific license sidecar in checked paths; selected
+Vim file has maintainer header, no independent license line. The
+root LICENSE lists third-party exceptions, no src/etc/vim entry.
+This is a contemporaneous original grant route, stronger than
+later dual-license declaration. Do not copy entire compiler notice
+or attribute compiler/runtime: scoped MIT candidate for mapped
+Vim material, original copyright and contributor credit separately.
+2015 rust.vim edc89789 "License like rust" independently adds
+MIT/Apache grants, corroboration only, not a basis for asserting
+2012 Apache permission. Historical 2013 COPYRIGHT also expressly
+addresses absence of explicit contributor license text; earlier
+assessment's emphasis on only files carrying notice was incomplete.
+
+**Patterson rewrite and Ellis MIT.** Exact 1680b1ae rewrite grammar,
+README and LICENSE pinned. MIT permission text is byte-identical
+to March 2013 LICENSE; rewrite README explicitly credits Patterson,
+Vim maintainers and Tom Ellis. Earlier original Ellis MIT copyright
+and 2012 Patterson modified notice remain historically significant;
+do not infer a new copyright date or exclusive holder. Mixed macro
+regex retains Vim syntax literal backslash-parentheses spelling
+and combines it with an attribute matcher in Patterson rewrite;
+the same converted pattern persists through first/current Ace
+and carriers. This is a bounded candidate for attribution to
+Patterson adaptations, not proof the entire mixed expression was
+independently authored. Other numeric/keyword adaptations require
+separate mapping if used for broader scope. Recommended separate
+scoped Rust historical MIT and Patterson MIT attribution with
+exact original notices/credits; no assignment made here.
+
+**JavaScript TextMate nested ancestry.** Tom Ellis's contemporary
+gist https://gist.github.com/tomgrohl/1678423 explicitly credits
+built-in JavaScript bundle. Pinned official 2012-01-16 grammar
+8f629d97d17890bc1cbe3fedd5f8b9ccb46d6179 and README with standard
+2011-11-12 grant, exact shared notice excerpt. Tree
+a5981e81db540881e96d2dc84e8fa505a9ec4e43 (39 entries, not truncated);
+no adjacent exception for selected JavaScript.plist, separate
+jsbeautifier-license.txt under Support/lib does not govern that
+grammar. No inline rights marker observed. This is a close
+historical candidate, not proven exact installed TextMate input.
+24 shared unique literal fields between JavaScript and Ellis,
+including 121/1603/1702-character rules. Five survive exact into
+Patterson rewrite and pre-Ace grammar; three trivial delimiter
+patterns (double quote, block-comment start/end) survive exact
+through current and actual carriers. Old 61-character escape
+shared by JS/Ellis/rewrite/pre-Ace and transformed into first
+Ace; neither exact historical nor converted form in current literal
+regex fields. Long JS vocabulary patterns absent as exact fields
+after rewrite. These results do not prove semantic equivalence,
+complete removal of derivative expression or noncopyrightability.
+No positive distinctive retained Ellis-only or JavaScript-derived
+scope established; avoid new whole-mode MIT/TextMate record based
+on punctuation alone. Historical MIT/JS notices remain research
+references; preserve credit where scoped positive evidence warrants.
+
+14 new pin occurrences (302 total expected), inert exact group,
+license witness and JavaScript comparison gates and regression
+tests. No runtime, notice, inventory, SBOM, profile or lock change.
+Residual Rust review remains open. CI and artifact inspection
+pending; no outreach or release clearance.

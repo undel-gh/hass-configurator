@@ -2676,10 +2676,94 @@
           "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
           "path": "COPYRIGHT",
           "git_blob": "f0ec45395c3d4df1220a6efe3958a2d47fa9ae9b"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "b5b8f5efccc3f39be807dd2e060e913ff263b73d",
+          "path": "src/etc/vim/syntax/rust.vim",
+          "git_blob": "26321bc5d104d607c75e0a199617c22f18bd1753"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+          "path": "src/etc/vim/syntax/rust.vim",
+          "git_blob": "02cdae07c04c7b61290b17667b5e194f416158c7"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+          "path": "LICENSE.txt",
+          "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+          "path": "AUTHORS.txt",
+          "git_blob": "f710d6bd71f3fd29867c828e16588400b9c07080"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+          "path": "LICENSE.txt",
+          "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+          "path": "AUTHORS.txt",
+          "git_blob": "af6343ef8f8beaaa64945df29684aa26e51b7b1a"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+          "path": "README.md",
+          "git_blob": "04f52a19d1c08b8bf60df4b5ae33e6d63626a908"
+        },
+        {
+          "repository": "textmate/javascript.tmbundle",
+          "revision": "8f629d97d17890bc1cbe3fedd5f8b9ccb46d6179",
+          "path": "Syntaxes/JavaScript.plist",
+          "git_blob": "f333423fb76a047a9263af053bb52c032daf1434"
+        },
+        {
+          "repository": "textmate/javascript.tmbundle",
+          "revision": "8f629d97d17890bc1cbe3fedd5f8b9ccb46d6179",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+          "path": "Rust.tmLanguage",
+          "git_blob": "32aa3e6d8ffffb3a0c644435476fe5058f8508b9"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+          "path": "LICENSE.txt",
+          "git_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+          "path": "README.md",
+          "git_blob": "977fc4685e3fdb7c44b2ee53b6e3a9f7230bceff"
+        },
+        {
+          "repository": "rust-lang/rust.vim",
+          "revision": "edc897890a22a6c4f251c4923bfd8b7bcec355c6",
+          "path": "LICENSE-MIT",
+          "git_blob": "e69282e381bc07152cc7598f21f3162e4bbb1f22"
+        },
+        {
+          "repository": "rust-lang/rust.vim",
+          "revision": "edc897890a22a6c4f251c4923bfd8b7bcec355c6",
+          "path": "README.md",
+          "git_blob": "88ebdeeff44e8c926f098458674119279e5cbc27"
         }
       ],
       "disposition": "nested-rights-review-open",
-      "rights": "README declares MIT, credits Daniel Patterson rewrite of Felix Martini package, primary Vim syntax Patrick Walton/Ben Blum, Tom Ellis TextMate help. Exact historical input and nested rights unresolved; no whole-grammar MIT or Rust compiler identity. R5.7d.6e.5: Original Tom Ellis revision d07c9152 recovered from rwaldron/Rust.tmbundle-1 (same Git object named by Felix Martini), byte-identical to Jan 2012 Sublime import, contemporaneous MIT copyright Webmuse/Tom Ellis. First Sublime LICENSE preserves credit; Aug 2012 adds Patterson modification credit, rewrite later removes copyright line while README credits authors and MIT. Exact pre-Ace March 31 2013 grammar and grant pinned; first Ace 2013-04-05. Historical 2012/2013 Rust Vim sources and dual-license project files pinned, 2013 rust.vim mirror byte-identical to compiler-tree Vim source. Root COPYRIGHT restricts express terms to files carrying notice; Vim header credits maintainers but lacks own license line. Tom Ellis Jan 2012 gist explicitly credits built-in JavaScript TextMate; no general MIT clearance of inherited material. Original grant and nested routes improved, but distinctive retained transformation mapping (especially Vim and older JS material) remains open; no compiler/Vim runtime identity.",
+      "rights": "README declares MIT, credits Daniel Patterson rewrite of Felix Martini package, primary Vim syntax Patrick Walton/Ben Blum, Tom Ellis TextMate help. Exact historical input and nested rights unresolved; no whole-grammar MIT or Rust compiler identity. R5.7d.6e.5: Original Tom Ellis revision d07c9152 recovered from rwaldron/Rust.tmbundle-1 (same Git object named by Felix Martini), byte-identical to Jan 2012 Sublime import, contemporaneous MIT copyright Webmuse/Tom Ellis. First Sublime LICENSE preserves credit; Aug 2012 adds Patterson modification credit, rewrite later removes copyright line while README credits authors and MIT. Exact pre-Ace March 31 2013 grammar and grant pinned; first Ace 2013-04-05. Historical 2012/2013 Rust Vim sources and dual-license project files pinned, 2013 rust.vim mirror byte-identical to compiler-tree Vim source. Root COPYRIGHT restricts express terms to files carrying notice; Vim header credits maintainers but lacks own license line. Tom Ellis Jan 2012 gist explicitly credits built-in JavaScript TextMate; no general MIT clearance of inherited material. Original grant and nested routes improved, but distinctive retained transformation mapping (especially Vim and older JS material) remains open; no compiler/Vim runtime identity. R5.7d.6e.5.2: Ben Blum f9cb04f6 (2012-07-07 UTC) introduces both ordered libc groups, absent in parent b5b8f5ef; 30 types and 42 constants exact through August Vim, 2012 Patterson rewrite, March 2013 Vim/Sublime, first and later Ace and current concatenated keyword mapper/ordinary/minified carrier. July/August exact LICENSE.txt expressly covers remaining code/documentation under MIT terms (Graydon Hoare 2006-2012, Mozilla Foundation 2009-2012), authors include Blum/Walton; no Vim-specific exception located in checked tree. This is stronger contemporaneous authority than 2013 dual-license or 2015 rust.vim license; scope candidate is mapped source-family selection, not ownership of libc identifiers. JavaScript official pre-Ellis Jan 2012 tree and grant pinned; 24 exact unique literal patterns shared with Ellis, five survive Patterson rewrite/pre-Ace, only three trivial literal delimiters through current/carriers. Long 121/1603/1702-character JS patterns and old 61-character escape absent as exact literal fields in current; transformed old escape is present in early Ace but not retained as exact literal. No proof of complete derivative absence. Patterson MIT rewrite grant/README pinned at exact rewrite; mixed macro pattern contains Vim literal syntax and Patterson adaptation, not wholly independent. Recommend scoped historical Rust MIT and Patterson attribution with original credits and narrow positive mappings, no wholesale grant; Ellis/JavaScript distinctive retained scope not established. No new license assignment or runtime modification in research round.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -2868,7 +2952,171 @@
               "git_blob": "23f7f668cfe3dae8c2cdf7f7f1fb1f3365854fa2"
             }
           ]
-        ]
+        ],
+        "rust_inherited_rights": {
+          "vim_before": {
+            "repository": "rust-lang/rust",
+            "revision": "b5b8f5efccc3f39be807dd2e060e913ff263b73d",
+            "path": "src/etc/vim/syntax/rust.vim",
+            "git_blob": "26321bc5d104d607c75e0a199617c22f18bd1753"
+          },
+          "vim_added": {
+            "repository": "rust-lang/rust",
+            "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+            "path": "src/etc/vim/syntax/rust.vim",
+            "git_blob": "02cdae07c04c7b61290b17667b5e194f416158c7"
+          },
+          "july_license": {
+            "repository": "rust-lang/rust",
+            "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+            "path": "LICENSE.txt",
+            "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8"
+          },
+          "july_authors": {
+            "repository": "rust-lang/rust",
+            "revision": "f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b",
+            "path": "AUTHORS.txt",
+            "git_blob": "f710d6bd71f3fd29867c828e16588400b9c07080"
+          },
+          "august_license": {
+            "repository": "rust-lang/rust",
+            "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+            "path": "LICENSE.txt",
+            "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8"
+          },
+          "august_authors": {
+            "repository": "rust-lang/rust",
+            "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+            "path": "AUTHORS.txt",
+            "git_blob": "af6343ef8f8beaaa64945df29684aa26e51b7b1a"
+          },
+          "august_readme": {
+            "repository": "rust-lang/rust",
+            "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+            "path": "README.md",
+            "git_blob": "04f52a19d1c08b8bf60df4b5ae33e6d63626a908"
+          },
+          "javascript": {
+            "repository": "textmate/javascript.tmbundle",
+            "revision": "8f629d97d17890bc1cbe3fedd5f8b9ccb46d6179",
+            "path": "Syntaxes/JavaScript.plist",
+            "git_blob": "f333423fb76a047a9263af053bb52c032daf1434"
+          },
+          "javascript_grant": {
+            "repository": "textmate/javascript.tmbundle",
+            "revision": "8f629d97d17890bc1cbe3fedd5f8b9ccb46d6179",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          "rewrite": {
+            "repository": "dbp/sublime-rust",
+            "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+            "path": "Rust.tmLanguage",
+            "git_blob": "32aa3e6d8ffffb3a0c644435476fe5058f8508b9"
+          },
+          "rewrite_license": {
+            "repository": "dbp/sublime-rust",
+            "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+            "path": "LICENSE.txt",
+            "git_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd"
+          },
+          "rewrite_readme": {
+            "repository": "dbp/sublime-rust",
+            "revision": "1680b1ae4ef36f5364c63815342aeb6ccc4158e3",
+            "path": "README.md",
+            "git_blob": "977fc4685e3fdb7c44b2ee53b6e3a9f7230bceff"
+          },
+          "vim_2015_mit": {
+            "repository": "rust-lang/rust.vim",
+            "revision": "edc897890a22a6c4f251c4923bfd8b7bcec355c6",
+            "path": "LICENSE-MIT",
+            "git_blob": "e69282e381bc07152cc7598f21f3162e4bbb1f22"
+          },
+          "vim_2015_readme": {
+            "repository": "rust-lang/rust.vim",
+            "revision": "edc897890a22a6c4f251c4923bfd8b7bcec355c6",
+            "path": "README.md",
+            "git_blob": "88ebdeeff44e8c926f098458674119279e5cbc27"
+          },
+          "ellis": {
+            "repository": "rwaldron/Rust.tmbundle-1",
+            "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
+            "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
+            "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+          },
+          "ellis_license": {
+            "repository": "rwaldron/Rust.tmbundle-1",
+            "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
+            "path": "license.txt",
+            "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357"
+          },
+          "pre_ace": {
+            "repository": "dbp/sublime-rust",
+            "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+            "path": "Rust.tmLanguage",
+            "git_blob": "23f7f668cfe3dae8c2cdf7f7f1fb1f3365854fa2"
+          },
+          "pre_ace_license": {
+            "repository": "dbp/sublime-rust",
+            "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+            "path": "LICENSE.txt",
+            "git_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd"
+          },
+          "vim_august": {
+            "repository": "rust-lang/rust",
+            "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+            "path": "src/etc/vim/syntax/rust.vim",
+            "git_blob": "70b8698553ea7873a74dace6df37c4e0626a342b"
+          },
+          "vim_march": {
+            "repository": "rust-lang/rust",
+            "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+            "path": "src/etc/vim/syntax/rust.vim",
+            "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+          },
+          "first_ace": {
+            "repository": "ajaxorg/ace",
+            "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+            "path": "lib/ace/mode/rust_highlight_rules.js",
+            "git_blob": "03312a45dbc6112cff5500c723e79071a73b1a08"
+          },
+          "later_ace": {
+            "repository": "ajaxorg/ace",
+            "revision": "47b9c6c22536d27425742b5d5c650a6908a69f6b",
+            "path": "lib/ace/mode/rust_highlight_rules.js",
+            "git_blob": "acb6c92aa1f350c01b7f89ff65f434197ae50c51"
+          },
+          "groups": [
+            {
+              "header": "Types from libc",
+              "category": "rustType",
+              "mapper": "storage.type.source.rust",
+              "first": "c_float",
+              "positions": 30
+            },
+            {
+              "header": "Constants from libc",
+              "category": "rustConstant",
+              "mapper": "support.constant.source.rust",
+              "first": "EXIT_FAILURE",
+              "positions": 42
+            }
+          ],
+          "js_shared_unique": 24,
+          "js_shared_through_rewrite": 5,
+          "js_long_shared_lengths": [
+            121,
+            1603,
+            1702
+          ],
+          "js_retained_literal_lengths": [
+            1,
+            3,
+            3
+          ],
+          "javascript_tree": "a5981e81db540881e96d2dc84e8fa505a9ec4e43",
+          "august_rust_tree": "5ae552aa71ccb0f1952b4bce40911c156858592f"
+        }
       }
     },
     {

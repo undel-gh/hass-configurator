@@ -1239,6 +1239,156 @@ def check_scoped_textmate_groups(spec, cached, current, copies, notice):
             "residual_review_open": True}
 
 
+def rust_vim_group(raw, header, category):
+    """Read the exact contiguous literal syn-keyword group, no Vim execution."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Invalid Rust Vim source size")
+    lines = raw.decode("utf-8").splitlines()
+    start = [i for i, line in enumerate(lines) if line == '" ' + header]
+    if len(start) != 1:
+        raise ValueError("Missing or duplicate Rust Vim group: " + header)
+    words = []
+    for line in lines[start[0] + 1:]:
+        if not line.strip():
+            break
+        match = re.fullmatch(r"syn keyword\s+" + re.escape(category) +
+                             r"\s+([A-Za-z0-9_]+(?:[ \t]+[A-Za-z0-9_]+)*)", line)
+        if not match:
+            raise ValueError("Nonliteral Rust Vim group")
+        words.extend(match[1].split())
+    if not words or len(set(words)) != len(words):
+        raise ValueError("Empty or duplicate Rust Vim group")
+    return words
+
+
+def rust_mapper_words(raw, name):
+    """Exact static keywordMapper field, including source concatenations."""
+    if name not in {"storage.type.source.rust", "support.constant.source.rust"}:
+        raise ValueError("Unreviewed Rust mapper field")
+    if len(raw) > MAX_CONTAINER:
+        raise ValueError("Oversized Rust mapper")
+    fields = re.findall(r'"' + re.escape(name) +
+                        r'"\s*:\s*("[A-Za-z0-9_|]+"(?:\s*\+\s*"[A-Za-z0-9_|]+")*)\s*(?=[,}])',
+                        raw.decode("utf-8"))
+    if len(fields) != 1:
+        raise ValueError("Missing or ambiguous Rust mapper: " + name)
+    words = "".join(re.findall(r'"([A-Za-z0-9_|]+)"', fields[0])).split("|")
+    if not words or any(not word for word in words):
+        raise ValueError("Empty Rust mapper field")
+    return words
+
+
+def rust_group_suffix(words, first, expected):
+    if words.count(first) != 1 or words[words.index(first):] != expected:
+        raise ValueError("Rust ordered vocabulary drift: " + first)
+
+
+def rust_regex_group(fields, first, converted):
+    prefix, suffix = (r"\b(?:", r")\b") if converted else (r"\b(", r")\b")
+    matches = [p[len(prefix):-len(suffix)].split("|") for p in fields
+               if p.startswith(prefix) and p.endswith(suffix)
+               and first in p[len(prefix):-len(suffix)].split("|")]
+    if len(matches) != 1 or any(not re.fullmatch(r"[A-Za-z0-9_]+", w) for w in matches[0]):
+        raise ValueError("Missing or nonliteral Rust historical regex group")
+    return matches[0]
+
+
+def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
+    """Historical authority witnesses and narrow retained patterns, not clearance."""
+    get = lambda key: cached(spec[key])
+    license_raw = get("july_license")
+    if (license_raw != get("august_license")
+            or b"The remaining code and documentation in the collective work" not in license_raw
+            or b"Copyright (c) 2006-2012 Graydon Hoare" not in license_raw
+            or b"Copyright (c) 2009-2012 Mozilla Foundation" not in license_raw
+            or b"absence of explicit licensing text" not in license_raw
+            or b"Permission is hereby granted" not in license_raw
+            or b"src/etc/vim" in license_raw
+            or b"MIT license" not in get("august_readme")
+            or any(name not in get(key) for key in ("july_authors", "august_authors")
+                   for name in (b"Ben Blum", b"Patrick Walton"))):
+        raise ValueError("Rust historical collective license witness drift")
+    if (get("rewrite_license") != get("pre_ace_license")
+            or b"Permission is hereby granted" not in get("rewrite_license")
+            or b"This package is licensed under the MIT License." not in get("rewrite_readme")
+            or b"Derived primarily from the Vim syntax file" not in get("rewrite_readme")
+            or b"Copyright (c) 2012 Webmuse | Tom Ellis" not in get("ellis_license")):
+        raise ValueError("Rust historical Sublime/Ellis license witness drift")
+    notice = read_file(PACKAGE, "third_party/licenses/embedded/textmate-io-bundle-license.txt")
+    if (notice not in get("javascript_grant")
+            or b"Copyright (c) 2015 The Rust Project Developers" not in get("vim_2015_mit")
+            or b"Like Rust, rust.vim is primarily distributed" not in get("vim_2015_readme")):
+        raise ValueError("Rust later/JavaScript license witness drift")
+    grammar = lambda key: grammar_patterns(get(key), spec[key]["path"])
+    regexes = lambda raw: lexical_patterns(raw, line_comments=True, quoted_keys=True)[0]
+    rewrite, pre = grammar("rewrite"), grammar("pre_ace")
+    early, late = regexes(get("first_ace")), regexes(get("later_ace"))
+    current = regexes(current_raw)
+    copies = {name: tuple(regexes(raw) for raw in pair) for name, pair in carrier_raw.items()}
+    if not copies:
+        raise ValueError("Missing Rust delivered carriers")
+    results = []
+    for group in spec["groups"]:
+        header, category, first = (group[k] for k in ("header", "category", "first"))
+        expected = rust_vim_group(get("vim_added"), header, category)
+        if (len(expected) != group["positions"] or expected[0] != first
+                or ('" ' + header).encode() in get("vim_before")
+                or re.search(rb"(?<![A-Za-z0-9_])" + re.escape(first.encode()) +
+                             rb"(?![A-Za-z0-9_])", get("vim_before"))
+                or any(rust_vim_group(get(key), header, category) != expected
+                       for key in ("vim_august", "vim_march"))):
+            raise ValueError("Rust Vim addition/continuity drift")
+        for fields, converted in ((rewrite, False), (pre, False), (early, True), (late, True)):
+            rust_group_suffix(rust_regex_group(fields, first, converted), first, expected)
+        for raw in [current_raw] + [raw for pair in carrier_raw.values() for raw in pair]:
+            rust_group_suffix(rust_mapper_words(raw, group["mapper"]), first, expected)
+        results.append({"category": category, "positions": len(expected),
+                        "ordered_sha256": pattern_digest("|".join(expected)),
+                        "absent_before_addition": True,
+                        "exact_order_all_historical_and_delivered": True})
+    js, ellis = set(grammar("javascript")), set(grammar("ellis"))
+    shared = js & ellis
+    through = shared & set(rewrite) & set(pre)
+    retained = through & set(current)
+    for pair in copies.values():
+        for fields in pair:
+            retained &= set(fields)
+    long = {v for v in shared if len(v) > 100}
+    if (len(shared) != spec["js_shared_unique"]
+            or len(through) != spec["js_shared_through_rewrite"]
+            or sorted(map(len, long)) != spec["js_long_shared_lengths"]
+            or sorted(map(len, retained)) != spec["js_retained_literal_lengths"]
+            or retained != {'"', r"/\*", r"\*/"}
+            or any(set(fields) & long for fields in [rewrite, pre, early, late, current]
+                   + [fields for pair in copies.values() for fields in pair])):
+        raise ValueError("Rust JavaScript ancestry literal scope drift")
+    escape = r"\\(x\h{2}|[0-2][0-7]{,2}|3[0-6][0-7]?|37[0-7]?|[4-7][0-7]?|.)"
+    converted = r"\\(?:x[\da-fA-F]{2}|[0-2][0-7]{,2}|3[0-6][0-7]?|37[0-7]?|[4-7][0-7]?|.)"
+    if (escape not in through or converted not in early
+            or any(escape in fields or converted in fields for fields in [current]
+                   + [fields for pair in copies.values() for fields in pair])):
+        raise ValueError("Rust historical escape witness drift")
+    macro = r"\b(\w\(\w\)*!)|(#\[[\w=\(\)_]+\])\b"
+    macro_ace = r"\b\w\(\w\)*!|#\[[\w=\(\)_]+\]\b"
+    if (r"\w\(\w\)*!".encode() not in get("vim_august")
+            or macro not in rewrite or macro not in pre
+            or macro_ace not in early or macro_ace not in current
+            or any(macro_ace not in fields for pair in copies.values() for fields in pair)):
+        raise ValueError("Rust mixed macro transformation witness drift")
+    return {"vim_libc_groups": results, "historical_mit_collective_witness": True,
+            "sublime_rewrite_mit_witness": True, "javascript_grant_excerpt_exact": True,
+            "javascript_ellis_shared_unique": len(shared),
+            "javascript_through_rewrite": len(through),
+            "javascript_long_shared_lengths": sorted(map(len, long)),
+            "javascript_long_literal_fields_absent_after_rewrite": True,
+            "javascript_retained_literal_lengths": sorted(map(len, retained)),
+            "old_escape_exact_literal_absent_current": True,
+            "mixed_macro_transformation_retained": True,
+            "status": "scoped-attribution-candidate-review-open",
+            "limitations": ["Literal extraction and bounded mapping, not semantic or derivative absence.",
+                            "Functional names are not ownership claims; no license assignment."]}
+
+
 def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
     """Pinned historical alternatives, bounded marker checks, not authority."""
     current, _ = lexical_patterns(current_raw, line_comments=True, quoted_keys=True)
@@ -1269,6 +1419,9 @@ def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
               "byte_equal_pairs": len(spec["byte_equal"]),
               "byte_different_pairs": len(spec["byte_different"]),
               "status": "bounded-provenance-review-open"}
+    if "rust_inherited_rights" in spec:
+        result["rust_inherited_rights"] = check_rust_inherited_rights(
+            spec["rust_inherited_rights"], cached, current_raw, carrier_raw)
     if "scoped_textmate" in spec:
         result["scoped_textmate"] = check_scoped_textmate_groups(
             spec["scoped_textmate"], cached, current, copies,
