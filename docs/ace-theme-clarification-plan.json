@@ -1,0 +1,1003 @@
+{
+  "schema": 1,
+  "baseline_commit": "b4e59c9d6acb091716fd9685fc49556f8484be21",
+  "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
+  "status": "round-1-outreach-in-progress-review-open",
+  "groups": [
+    {
+      "id": "standard-retain-review",
+      "count": 31
+    },
+    {
+      "id": "priority-license-scope",
+      "count": 1
+    },
+    {
+      "id": "core-linked-review",
+      "count": 2
+    },
+    {
+      "id": "existing-clarification",
+      "count": 4
+    },
+    {
+      "id": "new-clarification-candidate",
+      "count": 8
+    },
+    {
+      "id": "excluded-no-restore",
+      "count": 2
+    }
+  ],
+  "rows": [
+    {
+      "theme": "ambiance",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-ambiance.js"
+      ],
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers"
+      ],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "chaos",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-chaos.js"
+      ],
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers"
+      ],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. Explicit release gate: establish identity/authority and downstream BSD redistribution scope of Space Editor #9 permission; author_association NONE and absent repository license do not establish contributor-wide rights.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "chrome",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-chrome.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_TARGETED_RESEARCH.md",
+      "basis_and_gap": "Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "cloud9_day",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "core-linked-review",
+      "locations": [
+        "vendor/ace/theme-cloud9_day.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
+      "basis_and_gap": "2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; evaluate actual core source rather than requesting separate Cloud9 author grant.",
+      "first_action_contacts": [
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "cloud9_night",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-cloud9_night.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
+      "basis_and_gap": "2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "cloud9_night_low_color",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-cloud9_night_low_color.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
+      "basis_and_gap": "Same SDK/PR route and Tomorrow-family MIT notice; bounded CSS relation.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "cloud_editor",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-cloud_editor.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
+      "basis_and_gap": "Root BSD/CONTRIBUTING and PR #5404; no explicit contributor grant in PR, no proven external CSS import; verify retained source.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "cloud_editor_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-cloud_editor_dark.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
+      "basis_and_gap": "Same root and PR route; only limited palette/One Dark similarities; no proven external import.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "clouds",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-clouds.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md",
+      "basis_and_gap": "Exact author input, Atom-specific 2014 consent and author credit; clarify current redistribution and derivative scope.",
+      "first_action_contacts": [
+        "fredleblanc",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "clouds_midnight",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-clouds_midnight.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md",
+      "basis_and_gap": "Exact author input; Clouds consent may not cover Midnight; ask both in one request.",
+      "first_action_contacts": [
+        "fredleblanc",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "cobalt",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "existing-clarification",
+      "locations": [
+        "vendor/ace/theme-cobalt.js"
+      ],
+      "additional_components": [
+        "ace-theme-slate-original"
+      ],
+      "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "basis_and_gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped attribution integrated in ace-theme-slate-original (NOTICE plus existing full MIT text); independent custody/scope/attribution review pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
+      "first_action_contacts": [
+        "cobalt-rus",
+        "slate-miner"
+      ]
+    },
+    {
+      "theme": "crimson_editor",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-crimson_editor.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "dawn",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-dawn.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
+      "basis_and_gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "dracula",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-dracula.js"
+      ],
+      "additional_components": [
+        "ace-theme-dracula"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "MIT notice actually present in payload; verify final mapping and notices.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "dreamweaver",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-dreamweaver.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
+      "basis_and_gap": "Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "eclipse",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-eclipse.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "github",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "existing-clarification",
+      "locations": [
+        "vendor/ace/theme-github.js"
+      ],
+      "additional_components": [
+        "ace-theme-github-gollum",
+        "ace-theme-github-smeagol"
+      ],
+      "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
+      "basis_and_gap": "Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved.",
+      "first_action_contacts": [
+        "github-port",
+        "smeagol"
+      ]
+    },
+    {
+      "theme": "github_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-github_dark.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
+      "basis_and_gap": "Explicit PR grant and Tomorrow MIT; isolated #9fcef6 uncertainty not standalone blocker absent additional retained expression.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "github_light_default",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-github_light_default.js"
+      ],
+      "additional_components": [
+        "ace-theme-github-light-default"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Primer MIT and PR grant; exact variant unresolved, no unsupported version claim.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "gob",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-gob.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "gruvbox",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-gruvbox.js"
+      ],
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers",
+        "ace-theme-gruvbox-original"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Pertsev MIT/X11 original, Gozalishvili header; re-addition after missing CLA revert, assess independence and obligations, not proof signed CLA.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "gruvbox_dark_hard",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-gruvbox_dark_hard.js"
+      ],
+      "additional_components": [
+        "ace-theme-gruvbox-hard",
+        "ace-theme-gruvbox-original"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Original and Briles MIT evidence and notices; exact port version unresolved.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "gruvbox_light_hard",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-gruvbox_light_hard.js"
+      ],
+      "additional_components": [
+        "ace-theme-gruvbox-hard",
+        "ace-theme-gruvbox-original"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same scoped original/port MIT evidence; exact port version unresolved.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "idle_fingers",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-idle_fingers.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_CLOUDS_IDLEFINGERS_RESEARCH.md",
+      "basis_and_gap": "Exact author input evolution, DOCTYPE-only import; original grant unresolved.",
+      "first_action_contacts": [
+        "idlefingers",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "iplastic",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-iplastic.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_IPLASTIC_ICC_RESEARCH.md",
+      "basis_and_gap": "Historical van der Ham source and official Sublime legacy input, customized intermediate and port/graphics terms open; ICC removal technically scoped approved, not rights clearance.",
+      "first_action_contacts": [
+        "mortalis13",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "katzenmilch",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-katzenmilch.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_KATZENMILCH_RESEARCH.md",
+      "basis_and_gap": "Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant.",
+      "first_action_contacts": [
+        "eibbors",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "kr_theme",
+      "distribution": "excluded",
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "action_group": "excluded-no-restore",
+      "locations": [],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_PROPORTIONAL_REVIEW.md",
+      "basis_and_gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "kuroir",
+      "distribution": "excluded",
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "action_group": "excluded-no-restore",
+      "locations": [],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
+      "basis_and_gap": "Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "merbivore",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-merbivore.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_MERBIVORE_RESEARCH.md",
+      "basis_and_gap": "Swasey authorship/2008 development and old Wiki color inspiration; Railscasts MIT review-only reference and Schwartz port; source/permission unresolved.",
+      "first_action_contacts": [
+        "mig",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "merbivore_soft",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-merbivore_soft.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_MERBIVORE_RESEARCH.md",
+      "basis_and_gap": "Same author/family; separate Soft scope included; old Wiki source and own grant open.",
+      "first_action_contacts": [
+        "mig",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "mono_industrial",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "new-clarification-candidate",
+      "locations": [
+        "vendor/ace/theme-mono_industrial.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_MONO_INDUSTRIAL_RESEARCH.md",
+      "basis_and_gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open.",
+      "first_action_contacts": [
+        "rob-rix",
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "monokai",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "priority-license-scope",
+      "locations": [
+        "vendor/ace/theme-monokai.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "basis_and_gap": "Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback.",
+      "first_action_contacts": [
+        "monokai-existing"
+      ]
+    },
+    {
+      "theme": "nord_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-nord_dark.js"
+      ],
+      "additional_components": [
+        "ace-theme-nord"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Original MIT and explicit PR #4203 grant; exact revision/intermediate open.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "one_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-one_dark.js"
+      ],
+      "additional_components": [
+        "ace-theme-one-dark"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Original MIT and explicit PR #4415 grant; exact revision/intermediate open.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "pastel_on_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-pastel_on_dark.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
+      "basis_and_gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. Explicit release gate: establish applicable official bundle grant/authority for 2005 contribution and inherited Twilight expression.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "solarized_dark",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-solarized_dark.js"
+      ],
+      "additional_components": [
+        "ace-theme-solarized"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Schoonover MIT and historical port credit; PR #917 BSD wrapper; exact revision/individual relicensing scope open.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "solarized_light",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-solarized_light.js"
+      ],
+      "additional_components": [
+        "ace-theme-solarized"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same original/port evidence and notice.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "sqlserver",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-sqlserver.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "terminal",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-terminal.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "basis_and_gap": "R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "textmate",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "core-linked-review",
+      "locations": [
+        "vendor/ace/ace.js",
+        "vendor/ace/theme-textmate.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
+      "basis_and_gap": "Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. Official bundle evidence favorable but not sufficient alone.",
+      "first_action_contacts": [
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "tomorrow",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-tomorrow.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Kempson direct contribution PR #432 and MIT notice; exact original version/CLA execution unresolved, not automatic blocker.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "tomorrow_night",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-tomorrow_night.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "tomorrow_night_blue",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-tomorrow_night_blue.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "tomorrow_night_bright",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-tomorrow_night_bright.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "tomorrow_night_eighties",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-tomorrow_night_eighties.js"
+      ],
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
+      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "twilight",
+      "distribution": "retained",
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "action_group": "standard-retain-review",
+      "locations": [
+        "vendor/ace/theme-twilight.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
+      "basis_and_gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant.",
+      "first_action_contacts": []
+    },
+    {
+      "theme": "vibrant_ink",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "existing-clarification",
+      "locations": [
+        "vendor/ace/theme-vibrant_ink.js"
+      ],
+      "additional_components": [
+        "ace-theme-vibrant-ink-original"
+      ],
+      "evidence_document": "docs/ACE_VIBRANT_INK_RESEARCH.md",
+      "basis_and_gap": "Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded.",
+      "first_action_contacts": [
+        "ace-maintainers"
+      ]
+    },
+    {
+      "theme": "xcode",
+      "distribution": "retained",
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "action_group": "existing-clarification",
+      "locations": [
+        "vendor/ace/theme-xcode.js"
+      ],
+      "additional_components": [],
+      "evidence_document": "docs/ACE_THEME_TARGETED_RESEARCH.md",
+      "basis_and_gap": "Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope.",
+      "first_action_contacts": [
+        "xcode-existing"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "monokai-existing",
+      "phase": "supplement-existing",
+      "themes": [
+        "monokai"
+      ],
+      "route": "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
+      "status": "supplement-posted-no-new-reply-2026-12-01",
+      "question": "Add recovered 2006 article footer CC BY-NC-SA 1.0 NL and exact original download identity; does it cover the plist, and is there a separate permissive grant for original material retained in Ace, including commercial downstream distribution and modifications? Preferred attribution? No Monokai Pro rights requested."
+    },
+    {
+      "id": "cobalt-rus",
+      "phase": "existing",
+      "themes": [
+        "cobalt"
+      ],
+      "route": "https://github.com/textmate/themes.tmbundle/issues/16",
+      "status": "open-no-reply-2026-12-01",
+      "question": "Already asks Slate terms and Rus own contribution scope. Optional supplement with recovered Slate raw blob and actual retained roles if useful; no duplicate issue."
+    },
+    {
+      "id": "slate-miner",
+      "phase": "existing",
+      "themes": [
+        "cobalt"
+      ],
+      "route": "Maintainer-supplied private email response, 2026-12-02 (+03:00); PDF and original EML custody pins in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "status": "attribution-integrated-review-pending",
+      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. Reply confirms no original license in 2005 and no surviving author copy; permission under MIT for original Slate material to extent Miner owns rights; preferred credit: Slate theme by Wilson Miner. Author-side review of supplied PDF and original EML: receiving-server authentication results recorded, four relaxed DKIM/ARC body hashes independently recomputed locally; RSA signature/DNS key verification and independent reviewer replay still pending. No public grant link. R5.6e.4b scoped MIT notice mapping integrated; Rus own contribution and independent review remain open; no blanket Cobalt MIT assignment."
+    },
+    {
+      "id": "github-port",
+      "phase": "existing",
+      "themes": [
+        "github"
+      ],
+      "route": "https://github.com/ajaxorg/ace/pull/799#issuecomment-7282129784",
+      "status": "posted-no-new-reply-2026-12-01",
+      "question": "Immediate Gollum/GitHub/other source and terms; parent PR closed, clarification unanswered."
+    },
+    {
+      "id": "smeagol",
+      "phase": "existing",
+      "themes": [
+        "github"
+      ],
+      "route": "https://github.com/rubyworks/smeagol/issues/55",
+      "status": "open-no-reply-2026-12-01",
+      "question": "Original pygment.css source, BSD-2-Clause coverage and upstream notices."
+    },
+    {
+      "id": "xcode-existing",
+      "phase": "existing",
+      "themes": [
+        "xcode"
+      ],
+      "route": "https://github.com/crmne/jekyll-vitepress-theme/issues/49",
+      "status": "open-no-reply-2026-12-01",
+      "question": "Paolino own historical theme grant, independent recreation or source file, attribution; do not contact Apple absent actual proprietary source evidence."
+    },
+    {
+      "id": "ace-maintainers",
+      "phase": "proposed-round-1",
+      "themes": [
+        "textmate",
+        "cloud9_day",
+        "clouds",
+        "clouds_midnight",
+        "idle_fingers",
+        "iplastic",
+        "katzenmilch",
+        "merbivore",
+        "merbivore_soft",
+        "mono_industrial",
+        "vibrant_ink"
+      ],
+      "route": "https://github.com/ajaxorg/ace/issues/6038",
+      "status": "open-no-reply-2026-12-01",
+      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate. Include early Eclipse CSS grant and coordinated official TextMate chronology/authority review (Dawn, Pastel on Dark, Twilight and inherited Gob CSS); no individual outreach automatically authorized. Published request also explicitly asks about Gruvbox revert/reintroduction and limits Cloud9 Day to inherited TextMate-related CSS; no separate Cloud9-origin grant requested."
+    },
+    {
+      "id": "fredleblanc",
+      "phase": "proposed-round-1",
+      "themes": [
+        "clouds",
+        "clouds_midnight"
+      ],
+      "route": "https://github.com/fredleblanc/Clouds/issues/2#issuecomment-7341048680",
+      "status": "posted-no-new-reply-2026-12-02",
+      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. Maintainer posted follow-up in the historical issue; verified on 2026-12-02. No subsequent author reply observed. Alternative Dribbble/LinkedIn candidates documented in docs/ACE_AUTHOR_CONTACT_VERIFICATION.md, not used or delivery-verified; no duplicate outreach by default."
+    },
+    {
+      "id": "idlefingers",
+      "phase": "proposed-round-1",
+      "themes": [
+        "idle_fingers"
+      ],
+      "route": "https://github.com/idlefingers/idlefingers_textmate_theme/issues/1",
+      "status": "open-no-reply-2026-12-02",
+      "question": "Damien Timewell: original 2008 input grant, Ace DOCTYPE-only import/added collab row, required attribution; repository issue route available, verify suitable channel."
+    },
+    {
+      "id": "mig",
+      "phase": "proposed-round-1",
+      "themes": [
+        "merbivore",
+        "merbivore_soft"
+      ],
+      "route": "https://keybase.io/mswasey (Start a chat; reciprocal mig proof); https://twitter.com/mrswasey (linked profile)",
+      "status": "not-sent-public-channel-found",
+      "question": "Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient. R5.6e.4a: public Keybase account linked from mig gist and back; no cryptographic replay or current delivery proof. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
+    },
+    {
+      "id": "justin-palmer",
+      "phase": "proposed-round-1",
+      "themes": [
+        "vibrant_ink"
+      ],
+      "route": "Maintainer-supplied private email response, 2026-12-02; EML custody pin in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "status": "attribution-integrated-review-pending",
+      "question": "Original 2006 exact theme and Ace adaptation, permission and credit. Palmer replies: The license is MIT. Feel free to use, copy and distribute as you wish. Scope limited to original author-owned theme material, excludes Prototype/Script.aculo.us syntax resources. Local body hash matches all four DKIM/ARC tags; receiving-server authentication passes; supplied reviewer 2 reports independently valid DKIM RSA. No raw email or public grant link; no independent sent-message match. No further Palmer outreach by default; Schwartz port/relicensing remains separate. R5.6e.4c attribution integrated, independent integration review pending."
+    },
+    {
+      "id": "eibbors",
+      "phase": "proposed-round-1",
+      "themes": [
+        "katzenmilch"
+      ],
+      "route": "https://github.com/eibbors/Bubububububad/issues/4",
+      "status": "open-no-reply-2026-12-02",
+      "question": "Own Katzenmilch/Bubububububad contribution and inherited Coal Graal material, actual source/terms and attribution; distinguish inspiration from copying."
+    },
+    {
+      "id": "mortalis13",
+      "phase": "proposed-round-1",
+      "themes": [
+        "iplastic"
+      ],
+      "route": "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
+      "status": "posted-no-new-reply-2026-12-02",
+      "question": "2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC."
+    },
+    {
+      "id": "rob-rix",
+      "phase": "proposed-round-1",
+      "themes": [
+        "mono_industrial"
+      ],
+      "route": "https://icfp22.sigplan.org/profile/robrix ; https://github.com/robrix (candidate only; rbrtrx linkage and appropriate current channel unresolved)",
+      "status": "not-sent-channel-unverified",
+      "question": "Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work. R5.6e.4a: historical TextMate community and modern professional name/handle corroboration, no direct rbrtrx/yeahnah.org identity bridge. Verification-only inquiry if suitable channel available. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md."
+    },
+    {
+      "id": "textmate-maintainers",
+      "phase": "conditional-round-2",
+      "themes": [
+        "dawn",
+        "pastel_on_dark",
+        "twilight",
+        "textmate",
+        "cobalt"
+      ],
+      "route": "https://github.com/textmate/themes.tmbundle",
+      "status": "not-sent",
+      "question": "Only if independent review or first Ace response leaves substantive common scope unresolved: historical SVN root license text/date, coverage/exceptions for official contributors. Coordinate with existing Cobalt request; not GPL editor question."
+    },
+    {
+      "id": "mjschwart",
+      "phase": "conditional-round-2",
+      "themes": [
+        "merbivore",
+        "merbivore_soft",
+        "vibrant_ink"
+      ],
+      "route": "https://github.com/mjschwart (historical commit identity; verify contact)",
+      "status": "not-sent",
+      "question": "One bundled clarification for own ports and original acquisition/permission, if Ace maintainer response does not resolve historical BSD transition."
+    },
+    {
+      "id": "baskerville",
+      "phase": "conditional-round-2",
+      "themes": [
+        "katzenmilch"
+      ],
+      "route": "https://github.com/baskerville/Coal-Graal.tmTheme",
+      "status": "not-sent",
+      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, ask Dejean specifically about invalid/selection roles and downstream permissions."
+    },
+    {
+      "id": "van-der-ham",
+      "phase": "conditional-round-2",
+      "themes": [
+        "iplastic"
+      ],
+      "route": "Historical TextMate mailing list author; verify current appropriate contact",
+      "status": "not-sent",
+      "question": "If actual customized source retains original material and official bundle permission judged insufficient, ask own original theme rights and credit; not the Ace graphics."
+    },
+    {
+      "id": "mono-original",
+      "phase": "conditional-round-2",
+      "themes": [
+        "mono_industrial"
+      ],
+      "route": "Only if identity verified from Rix/Ace response",
+      "status": "not-sent",
+      "question": "Own original theme terms and permission; Nagao/da Silva are only source leads if Rix/Ace cannot identify origin."
+    }
+  ]
+}
