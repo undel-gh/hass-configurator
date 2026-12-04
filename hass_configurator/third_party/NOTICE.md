@@ -831,5 +831,7 @@ and delivered SHA-256
 5f07a9a090b55579704471102f7877c9a39a6e92f3bf6f91f009774f2a4f9e4a.
 Historical GeSHi GPL-2.0-or-later source remains a provenance reference,
 not a new shipped package or GPL assignment. AutoIt-specific dictionary
-highlighting is no longer claimed. Other AutoHotkey grammar provenance
+highlighting and mapper-derived keyword completion are no longer claimed.
+The upstream mode caption is retained; no additional modelist overlay.
+Other AutoHotkey grammar provenance
 remains review-open. No full license clearance or release signoff.

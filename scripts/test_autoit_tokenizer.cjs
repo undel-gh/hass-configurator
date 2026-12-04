@@ -24,7 +24,7 @@ function load(mode) {
     assert.equal(instance.$id, "ace/mode/autohotkey");
     assert.equal(instance.lineCommentStart, ";");
     const tokenizer = instance.getTokenizer();
-    return {tokenizer, metadata: {id: instance.$id, lineComment: instance.lineCommentStart,
+    return {tokenizer, instance, metadata: {id: instance.$id, lineComment: instance.lineCommentStart,
         blockComment: JSON.parse(JSON.stringify(instance.blockComment))}};
 }
 const left = load(original), right = load(delivered);
@@ -71,11 +71,30 @@ for (const sample of [["/*", "If hidden", "*/", "MsgBox, Hello"],
 }
 assert(changed > 0 && unchanged > 0);
 assert.equal(macroHits, 0);
+// The last historical createKeywordMapper overwrote $keywordList with
+// the macro dictionary. Preserve regex-derived AHK keyword discovery,
+// but do not retain this AutoIt completion list through another channel.
+const completions = instance => Array.from(
+    instance.getCompletions("start", null, {row: 0, column: 0}, ""), c => c.value);
+const oldCompletions = completions(left.instance);
+const newCompletions = completions(right.instance);
+assert.deepEqual(oldCompletions, dict[2].split("|").reverse());
+assert.deepEqual(newCompletions, []);
+const oldCombined = Array.from(left.instance.getKeywords(true));
+const newCombined = Array.from(right.instance.getKeywords(true));
+assert.deepEqual(oldCombined, newCombined.concat(oldCompletions));
+assert(newCombined.length > 0);
+assert.deepEqual(Array.from(left.instance.getKeywords()), oldCompletions);
+assert.deepEqual(Array.from(right.instance.getKeywords()), []);
 fs.writeFileSync(output, JSON.stringify({
     status: "expected-token-delta-only", original_sha256: digest(original),
     delivered_sha256: digest(delivered), unique_dictionary_words: words.length,
     unique_macros: macros.length, lines, changed, unchanged, macro_hits: macroHits,
     metadata: left.metadata,
+    keyword_completions_before: oldCompletions.length,
+    keyword_completions_after: newCompletions.length,
+    regex_keyword_patterns: newCombined.length,
+    regex_keyword_patterns_equal: true,
     limitations: ["Pinned tokenizer, standalone vocabulary and bounded samples, not all documents or editor APIs.",
                   "Expected original constant.language character classification changes to text."]
 }, null, 2) + "\n");

@@ -1740,3 +1740,29 @@ Tokenizer, checks per-character token mapping and states, not full
 behavioral equivalence; expected loss of AutoIt-specific constant
 classification. New CI, actual wheel/sdist/layer evidence and reviewer
 approval pending; no public release clearance. No author outreach.
+
+Integration checkpoint ed7704ac39451a0e8fe1c8e1890d6ca6438dc213:
+native research and migration rehearsal SUCCESS. Downloaded native
+15847988342, 328223 bytes, SHA-256
+8b2ab3b78356f0c6e9bb162ebc3160d540082adf3fb09612c11552f8f9f15f67,
+seven CRC-clean members, exact imported-grammar checkout; upstream
+dictionary witnesses and cleaned carrier distinguished. Actual runtime
+tokenizer report: 4675 cases, 2575 unchanged / 2100 expected token
+classification changes / zero unexpected character-token/state changes,
+2224 unique words and 101 macros, zero old macro mapper hits.
+Downloaded source artifact 15847923244, 212659 bytes, SHA-256
+b977e4e09938dc04c3d16febfc44682a6e46cfff9a30410b74c8263ab3d23354,
+nine CRC-clean members; 89 embedded records, 104 notices, 84 BOM
+components, Alda partial MIT with both notices and no version/PURL.
+Routing/inventory and actual wheel/sdist validation succeeded; Docker
+build and container browser step succeeded. The whole offline workflow
+was still running at this checkpoint.
+
+Additional runtime gate: Ace text Mode getCompletions() exposes the
+last mapper's keyword list, historically the 101 unprefixed macros.
+Check removal leaves that list empty, while getKeywords(true) retains
+all regex-derived AHK discovery patterns. Do not equate loss of those
+dictionary completions with loss of snippet/document-word completion.
+Existing upstream AutoHotkey / AutoIt caption is intentionally retained
+(no unrelated modelist overlay); AutoIt-specific dictionary coverage and
+completion are not claimed. New exact-HEAD CI required.
