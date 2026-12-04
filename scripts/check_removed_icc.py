@@ -1,4 +1,4 @@
-"""Bounded negative gate for identified iPlastic ICC and PHP completion payloads.
+"""Bounded negative gate for identified iPlastic ICC, PHP and AutoIt payloads.
 
 Inspect every supplied regular member, regardless of filename. Literal
 base64 PNGs and standalone PNGs are parsed; arbitrary nested archives and
@@ -14,12 +14,12 @@ try:
     from .audit_embedded_image_profiles import (
         DATA_BASE64, PNG, PROFILE_SHA, ORIGINAL_SHA, inspect_png, digest,
     )
-    from .ace_asset_overlay import UPSTREAM_SHA, PHP_PINS, PHP_INTERMEDIATE, removed_php_rows
+    from .ace_asset_overlay import UPSTREAM_SHA, PHP_PINS, PHP_INTERMEDIATE, removed_php_rows, AUTOIT_PINS, removed_autoit_vocabulary
 except ImportError:
     from audit_embedded_image_profiles import (
         DATA_BASE64, PNG, PROFILE_SHA, ORIGINAL_SHA, inspect_png, digest,
     )
-    from ace_asset_overlay import UPSTREAM_SHA, PHP_PINS, PHP_INTERMEDIATE, removed_php_rows
+    from ace_asset_overlay import UPSTREAM_SHA, PHP_PINS, PHP_INTERMEDIATE, removed_php_rows, AUTOIT_PINS, removed_autoit_vocabulary
 
 MAX_MEMBER = 32 * 1024 * 1024
 BLOCK = 1024 * 1024
@@ -54,6 +54,10 @@ def inspect_bytes(raw):
         hits.add("original PHP completion JS")
     if removed_php_rows(raw):
         hits.add("removed PHP completion description")
+    if value in {original for original, _ in AUTOIT_PINS.values()}:
+        hits.add("original AutoIt vocabulary JS")
+    if removed_autoit_vocabulary(raw):
+        hits.add("removed AutoIt vocabulary")
     if value == PROFILE_SHA:
         hits.add("removed standalone ICC")
     if raw.startswith(PNG):
@@ -111,4 +115,6 @@ def inspect_stream(stream, size, archive_sha=None):
         hits.add("full upstream Ace archive")
     if sha.hexdigest() in {original for original, _ in PHP_PINS.values()} | set(PHP_INTERMEDIATE.values()):
         hits.add("original PHP completion JS")
+    if sha.hexdigest() in {original for original, _ in AUTOIT_PINS.values()}:
+        hits.add("original AutoIt vocabulary JS")
     return sorted(hits), True

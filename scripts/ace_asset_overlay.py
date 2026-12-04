@@ -1,7 +1,8 @@
 """Deterministic, fail-closed Ace 1.45.2 asset overlays.
 
 Remove only the pinned PNG iCCP chunk and nine reviewed PHP completion
-rows (four DOM repairs, two deletions, three metadata corrections). No generic sanitization or upstream lock change.
+rows (four DOM repairs, two deletions, three metadata corrections), and the
+two reviewed GeSHi-derived AutoIt dictionaries. No generic sanitization or upstream lock change.
 """
 import base64
 import re
@@ -165,10 +166,88 @@ def transform_php(name, raw):
     return delivered
 
 
+AUTOIT_MODE = "mode-autohotkey.js"
+AUTOIT_PINS = {
+    AUTOIT_MODE: ("0057b52d2e742b5647486b80c620111fe00d6b1145847a86ef91f63e2ed9b523",
+                  "5f07a9a090b55579704471102f7877c9a39a6e92f3bf6f91f009774f2a4f9e4a"),
+}
+# Exact decoded dictionary strings; never store the removed vocabulary here.
+AUTOIT_DICTIONARIES = {
+    "autoItKeywords": (49489, "5dbd6d46ae7e1220166cb9ef88de9396f4e9947b7b55c20cfe56f30d1fc82ec5"),
+    "atKeywords": (1154, "630f9bcaf78752cd854302877da3d90038c708f5c2bbebf18c584d2fc8922d54"),
+}
+# Exact complete strings and bounded contiguous fragments also found in
+# ordinary/source builds. Prefixes are locators, not positive evidence.
+AUTOIT_PROBES = (
+    (b"And|ByRef|Case|Const|Con", 49489, AUTOIT_DICTIONARIES["autoItKeywords"][1]),
+    (b"AppDataCommonDir|AppData", 1154, AUTOIT_DICTIONARIES["atKeywords"][1]),
+    (b"And|ByRef|Case|Const|Con", 128,
+     "8104774627bed60f496ecc4207fd70a59f2e09927bbdd1664fa9fc50e8bcc87c"),
+    (b"AppDataCommonDir|AppData", 128,
+     "c814f59f297ebe3ff2ca4b97bbf1577eb522f0519d6012b08e1bbff20953cb61"),
+)
+AUTOIT_DECLARATIONS = re.compile(
+    rb'var (?P<words_name>[A-Za-z_$][A-Za-z0-9_$]*)="(?P<words>[A-Za-z0-9_@()|\-]+)",'
+    rb'(?P<macros_name>[A-Za-z_$][A-Za-z0-9_$]*)="(?P<macros>[A-Za-z0-9_@()|\-]+)";'
+    rb'(?=this\.\$rules=)'
+)
+
+
+def removed_autoit_vocabulary(raw):
+    """Known complete literal dictionaries or exact fragment fingerprints.
+
+    Filename-independent; not arbitrary encodings or reconstructed selections.
+    Maximum probe span fits the artifact scanner's 64 KiB overlap.
+    """
+    for prefix, size, expected in AUTOIT_PROBES:
+        start = 0
+        while True:
+            pos = raw.find(prefix, start)
+            if pos < 0:
+                break
+            candidate = raw[pos:pos + size]
+            if len(candidate) == size and digest(candidate) == expected:
+                return True
+            start = pos + 1
+    return False
+
+
+def transform_autoit(raw):
+    """Remove only the pinned two declarations and replace two mapper properties."""
+    original, expected = AUTOIT_PINS[AUTOIT_MODE]
+    if digest(raw) != original:
+        raise ValueError("Unexpected AutoIt upstream JS")
+    matches = list(AUTOIT_DECLARATIONS.finditer(raw))
+    if len(matches) != 1 or raw.count(b"keywordMap:") != 2:
+        raise ValueError("Unexpected AutoIt dictionary declarations")
+    match = matches[0]
+    for group, name in (("words", "autoItKeywords"), ("macros", "atKeywords")):
+        size, fingerprint = AUTOIT_DICTIONARIES[name]
+        if len(match[group]) != size or digest(match[group]) != fingerprint:
+            raise ValueError("Unexpected AutoIt dictionary identity: " + name)
+    if match["words_name"] == match["macros_name"]:
+        raise ValueError("Ambiguous AutoIt mapper names")
+    pairs = (
+        (b'keywordMap:{"constant.language":' + match["words_name"] + b'}', b'token:"text"'),
+        (b'keywordMap:{"variable.function":' + match["macros_name"] + b'}', b'token:"text"'),
+    )
+    delivered = raw[:match.start()] + raw[match.end():]
+    for old, new in pairs:
+        if delivered.count(old) != 1:
+            raise ValueError("Unexpected AutoIt mapper use")
+        delivered = delivered.replace(old, new, 1)
+    if (digest(delivered) != expected or removed_autoit_vocabulary(delivered)
+            or b"keywordMap:" in delivered):
+        raise ValueError("Unexpected delivered AutoIt JS")
+    return delivered
+
+
 def apply_overlay(name, raw):
     """Transform only approved upstream members; all others are exact."""
     if name == THEME:
         return transform_iplastic(raw)
     if name in PHP_PINS:
         return transform_php(name, raw)
+    if name == AUTOIT_MODE:
+        return transform_autoit(raw)
     return raw

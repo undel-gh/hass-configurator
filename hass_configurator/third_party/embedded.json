@@ -6970,7 +6970,7 @@
         }
       ],
       "name": "Generated grammar local/UUID input provenance",
-      "note": "R5.7d.6e.1: 14 local/UUID/blank families without scoped attribution plus VBScript residual material. VBScript four ASP identifier groups separately attributed; this review retains PHP-derived numeric/variable expressions, Sublime REM change, other unmapped material and original contributor-authority questions. No blanket grant, package identity or exclusions. R5.7d.6e.2: Jade original PR branch and BSD template/header provenance clarified; external contributor authority unresolved. TypeScript exact Microsoft Open Technologies 2012 sample source corroborated by three independent historical copies and accompanying README, specific sample grant unresolved. Both remain review-only. R5.7d.6e.4.1: retain MEL and Pig locations as residual review alongside scoped original TextMate/MIT records; intermediate deltas and remaining material open. Alda Atom MIT source and VS Code later MPL chronology, GeSHi GPL vocabulary selection/arrangement and upstream au3.api review-open. No whole-mode copyleft assignment or source-form compliance claim.",
+      "note": "R5.7d.6e.1: 14 local/UUID/blank families without scoped attribution plus VBScript residual material. VBScript four ASP identifier groups separately attributed; this review retains PHP-derived numeric/variable expressions, Sublime REM change, other unmapped material and original contributor-authority questions. No blanket grant, package identity or exclusions. R5.7d.6e.2: Jade original PR branch and BSD template/header provenance clarified; external contributor authority unresolved. TypeScript exact Microsoft Open Technologies 2012 sample source corroborated by three independent historical copies and accompanying README, specific sample grant unresolved. Both remain review-only. R5.7d.6e.4.1: retain MEL and Pig locations as residual review alongside scoped original TextMate/MIT records; intermediate deltas and remaining material open. Alda Atom MIT source and VS Code later MPL chronology, GeSHi GPL vocabulary selection/arrangement and upstream au3.api review-open. No whole-mode copyleft assignment or source-form compliance claim. R5.7d.6e.4.3: Alda original Atom MIT separately attributed; retain Alda residual location for intermediate/other authority. No whole-mode clearance. R5.7d.6e.4.3: GeSHi historical evidence retained as provenance only; both inherited AutoIt dictionaries removed by exact overlay, no GPL assignment. Retain residual AHK grammar location; no whole-mode clearance.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -7919,6 +7919,73 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "0651b2a0cfc10d0f8c59f35b863cab4e632289c8",
+          "marker": "meta.part.call.alda",
+          "url": "https://github.com/MadcapJake/language-alda/blob/b60e70282983fbe5c3691d51684ae3cdbdf98522/grammars/alda.cson"
+        },
+        {
+          "git_blob": "0651b2a0cfc10d0f8c59f35b863cab4e632289c8",
+          "marker": "entity.name.function.at-marker.alda",
+          "url": "https://github.com/MadcapJake/language-alda/blob/b60e70282983fbe5c3691d51684ae3cdbdf98522/grammars/alda.cson"
+        },
+        {
+          "git_blob": "40a0eebf4a4f3f7399652693f573ef613d4072ff",
+          "marker": "Copyright (c) 2015 <Your name here>",
+          "url": "https://github.com/MadcapJake/language-alda/blob/c0674910ebb35c6b1a479371c7fda14e9295e2f7/LICENSE.md"
+        },
+        {
+          "git_blob": "c56557378337b00cc417241610568124bb098d4b",
+          "marker": "[MIT][mit] © [Jake Russo][author] et [al][contributors]",
+          "url": "https://github.com/MadcapJake/language-alda/blob/a2f8d37d28a56d3fd2a7f4f6bec3ecbb26e53c3f/README.md"
+        },
+        {
+          "git_blob": "3d0aefc30fb2c179e9ec9dbe3322c29b2fa2501f",
+          "marker": "\"license\": \"MIT\"",
+          "url": "https://github.com/MadcapJake/language-alda/blob/b60e70282983fbe5c3691d51684ae3cdbdf98522/package.json"
+        },
+        {
+          "git_blob": "c89a7f803602dc0c4865a9a01d33c586e270f272",
+          "marker": "meta.part.call.alda",
+          "url": "https://github.com/abhi18av/Alda-VsCode/blob/b216fe3c38944b2bf42a5f39225aac29c2396fe5/syntaxes/alda.tmLanguage.json"
+        },
+        {
+          "git_blob": "2f371ded7dd8afabe6eb597a76e3e4de33393d41",
+          "marker": "meta.part.call.alda",
+          "url": "https://github.com/ajaxorg/ace/blob/185daa178cefc01496d65d930a251ee955ce1792/lib/ace/mode/alda_highlight_rules.js"
+        },
+        {
+          "git_blob": "5a0370ed46383aeeca378e88d401fe6a13780b93",
+          "marker": "meta.part.call.alda",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/mode/alda_highlight_rules.js"
+        }
+      ],
+      "id": "ace-grammar-alda-atom",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-alda.js",
+          "marker": "meta.part.call.alda"
+        },
+        {
+          "file": "vendor/ace/mode-alda.js",
+          "marker": "entity.name.function.at-marker.alda"
+        }
+      ],
+      "name": "Retained original Alda Atom grammar material (Ace source-family attribution)",
+      "note": "R5.7d.6e.4.3: original MadcapJake/language-alda grammar; initial 2015 MIT text with unfilled copyright and contemporaneous explicit README MIT Jake Russo et al, both preserved separately. 42/44 exact ordered decoded fields and two extended-mode whitespace deltas in downstream VS Code grammar; first/current Ace rules byte-identical, distinctive source/carrier witnesses. Not whole-mode or VS Code/MPL assignment, no package version/PURL/OSV identity. Intermediate/other authority remains review-open alongside scoped original Atom material; Ace BSD parent remains.",
+      "notices": [
+        "third_party/licenses/embedded/alda-atom-mit.txt",
+        "third_party/licenses/embedded/alda-atom-readme-credit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -7969,7 +8036,9 @@
     "R5.7b: Zorba three existing notices revalidated against exact upstream source; five W3C historical document witnesses individually attributed in shipped NOTICE under 2015 implementation-derivative permission. W3C review-only record has pinned XQLint/Ace lineage, not exact original W3C input bytes or a software package. No new embedded notice file, version/PURL/OSV identity or SBOM component. Full official W3C license linked; standalone offline byte-pinned copy and precise historical inputs unresolved, independent review and eXide gate remain open.",
     "R5.7d: 233 retained mode/extension/keybinding minified and unminified prior marker rows reviewed; CodeMirror Vim and VS Code diff scoped MIT records plus Emmet review-only later MIT reference. Historical 14 notice references retained. Expanded source census and disposition of remaining leads required; no complete source lineage, absence, license clearance, or whole-package identity inferred from markers.",
     "R5.7d.2: original CodeMirror Vim 2014 MIT and post-split Replit MIT attribution integrated into existing Vim source-family record with one bounded three-line adaptation relation. Exact imported revisions and full source/notice review pending; no new package/BOM identity. Diff evidence pin typo corrected to exact actual raw/tree blob; no bytes changed.",
-    "R5.7d.6e.4.1: MEL original TextMate and Pig original MIT source-family records partial; both retain residual review locations. Alda Atom MIT predecessor and GeSHi AutoIt vocabulary rights reviewed, no copyleft clearance/assignment, no new ecosystem identity or runtime change. Exact-HEAD independent review and technical gates pending."
+    "R5.7d.6e.4.1: MEL original TextMate and Pig original MIT source-family records partial; both retain residual review locations. Alda Atom MIT predecessor and GeSHi AutoIt vocabulary rights reviewed, no copyleft clearance/assignment, no new ecosystem identity or runtime change. Exact-HEAD independent review and technical gates pending.",
+    "R5.7d.6e.4.3: scoped original Alda MIT source-family record, historical placeholder and separate README credit preserved; residual remains. New exact-HEAD tests/artifact verification required.",
+    "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -7983,6 +8052,18 @@
       "sha256": "18b0771fd3fede1efbc9fae82ce82076888013a1fef3ac4a4c6ea396e959c760",
       "source": "https://github.com/ajaxorg/ace/blob/238b88ed1773005fd2b81eccacf6cf4ef5e7334d/tool/tmthemes/LICENSE",
       "source_blob": "08f1380f3a9bce3135253bc69f5861dec3dcae17"
+    },
+    "third_party/licenses/embedded/alda-atom-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "dcd56bfe73554c270eba69b1827d2e689afac93a33286fb40c573d19e4ec4038",
+      "source": "https://github.com/MadcapJake/language-alda/blob/c54c3dfef2709a0b25b378715dcc931c63968285/LICENSE.md",
+      "source_blob": "40a0eebf4a4f3f7399652693f573ef613d4072ff"
+    },
+    "third_party/licenses/embedded/alda-atom-readme-credit.txt": {
+      "kind": "source-excerpt",
+      "sha256": "0b387c27948783c9ab953b7b6ee024f180eecfea261307ef5220ed6c077b7fa9",
+      "source": "https://github.com/MadcapJake/language-alda/blob/c54c3dfef2709a0b25b378715dcc931c63968285/README.md",
+      "source_blob": "c56557378337b00cc417241610568124bb098d4b"
     },
     "third_party/licenses/embedded/apache-conf-grammar-license.txt": {
       "kind": "whole-file",

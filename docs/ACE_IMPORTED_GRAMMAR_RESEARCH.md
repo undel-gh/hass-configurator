@@ -1700,3 +1700,43 @@ residual review. No GPL notice/assignment, removal, or independent
 replacement approved here. Preferred minimal remediation if no
 independent grant established; full mode exclusion is fallback.
 PR #36/#32 Draft/HOLD; clearance NOT GRANTED.
+
+### R5.7d.6e.4.3 — Alda scoped original Atom attribution
+
+Baseline 6c6ab7f375cd857664591bb1091192112d104e32 all three workflows
+SUCCESS. Native artifact 15845158772, 327457 bytes, SHA-256
+48368ee794e9800b05a773576e411f1c96be9ade4d8b7c8d6b2098b5f3cb7b83,
+six CRC-clean members, exact checkout; source artifact 15847356999,
+211466 bytes, SHA-256 1d59be36ea195684732c402b4f412deee0616ffa523164eaf264bdf8b90f9946,
+nine CRC-clean members. Confirmed Alda 42 exact fields / two whitespace
+deltas and 4221-byte Ace rule body; AutoIt source/plain/minified static
+removal feasibility all 19 literal regex fields preserved.
+
+Maintainer authorized scoped attribution and deterministic AutoIt removal.
+Alda: original Atom material only, separate partial MIT record, complete
+historical LICENSE including original placeholder (1060 bytes) and exact
+README MIT credit (57 bytes), both pinned, no rewritten copyright or sole
+holder claim. Original Atom grammar/manifest, VS Code replacement,
+first/current Ace and actual delivered markers bound. Residual Alda
+review stays; no whole-mode MPL or MIT assignment. No outreach.
+New exact-HEAD CI and artifact inspection pending.
+
+### R5.7d.6e.4.3 — deterministic GeSHi vocabulary removal
+
+AutoIt: overlay mode-autohotkey.js only, original 0057b52d2e742b5647486b80c620111fe00d6b1145847a86ef91f63e2ed9b523,
+delivered 5f07a9a090b55579704471102f7877c9a39a6e92f3bf6f91f009774f2a4f9e4a. Remove exactly two declarations (49489/1154
+characters), replace two keywordMap properties with token text, keeping
+regexes and other bytes/order. 63994 -> 13293 bytes (50701 removed).
+Mode and snippets retained; upstream lock unchanged. No new GPL
+component; historical GeSHi evidence explicitly separated from delivered
+remediation. Original AHK rights still review-open. Exact delivered
+digest required by curated profile, manifest and inventory. Artifact
+scanner checks known old JS digest, full literal dictionary fingerprints
+and two 128-character fragment fingerprints regardless of filename;
+64 KiB overlap covers these spans. Not a generic nested archive,
+dynamic encoding or arbitrary derivative absence proof. Runtime
+differential uses pinned upstream and actual delivered modes with Ace
+Tokenizer, checks per-character token mapping and states, not full
+behavioral equivalence; expected loss of AutoIt-specific constant
+classification. New CI, actual wheel/sdist/layer evidence and reviewer
+approval pending; no public release clearance. No author outreach.

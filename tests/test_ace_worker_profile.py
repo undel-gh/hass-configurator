@@ -106,3 +106,13 @@ class AceWorkerProfileTests(unittest.TestCase):
                     lock["files_sha256"][name] = "0" * 64
                 with self.assertRaisesRegex(ValueError, "Unexpected PHP upstream lock digest"):
                     delivered_family(self.profile, lock)
+
+    def test_delivered_profile_rejects_missing_or_wrong_autoit_upstream_pin(self):
+        for missing in (True, False):
+            lock = copy.deepcopy(self.lock)
+            if missing:
+                del lock["files_sha256"]["mode-autohotkey.js"]
+            else:
+                lock["files_sha256"]["mode-autohotkey.js"] = "0" * 64
+            with self.assertRaisesRegex(ValueError, "Unexpected AutoIt upstream lock digest"):
+                delivered_family(self.profile, lock)

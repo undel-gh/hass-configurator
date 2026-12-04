@@ -53,7 +53,7 @@ def inspect(path, excluded_hashes, archive_sha=None):
     return {"layers": len(manifest[0]["Layers"]), "js_members_hashed": count,
             "regular_members_checked": profile_members,
             "large_members_bounded": bounded_members, "hits": hits,
-            "limitations": ["Literal PNG data URIs, standalone PNG/ICC, exact old PHP rows/JS and exact upstream archive; not arbitrary nested archives or dynamic encodings.",
+            "limitations": ["Literal PNG data URIs, standalone PNG/ICC, exact old PHP rows/JS, AutoIt full strings/fragment fingerprints/JS and exact upstream archive; not arbitrary nested archives or dynamic encodings.",
                             "Large members use bounded overlapping scans; oversized standalone PNGs are rejected."]}
 
 

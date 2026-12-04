@@ -845,6 +845,7 @@ class SupplyChainTests(unittest.TestCase):
             "vbscript": ("ace-grammar-vbscript-textmate-asp", "LicenseRef-TextMate-Bundle"),
             "mel": ("ace-grammar-mel-textmate", "LicenseRef-TextMate-Bundle"),
             "pig": ("ace-grammar-pig-textmate", "MIT"),
+            "alda": ("ace-grammar-alda-atom", "MIT"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -876,6 +877,11 @@ class SupplyChainTests(unittest.TestCase):
                     self.assertTrue(any(e["url"].endswith("/README.mdown")
                                         and e["marker"] == "Permission to copy, use, modify, sell and distribute"
                                         for e in record["evidence"]))
+                if name == "alda":
+                    self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
+                    self.assertEqual(set(record["notices"]), {"third_party/licenses/embedded/alda-atom-mit.txt", "third_party/licenses/embedded/alda-atom-readme-credit.txt"})
+                    self.assertIn(b"Copyright (c) 2015 <Your name here>", read_file(PACKAGE, "third_party/licenses/embedded/alda-atom-mit.txt"))
+                    self.assertIn(b"Jake Russo", read_file(PACKAGE, "third_party/licenses/embedded/alda-atom-readme-credit.txt"))
                 if name == "pig":
                     self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
                     self.assertEqual(rows[name]["named_local_review"]["retained_keyword_count"], 26)
@@ -891,7 +897,7 @@ class SupplyChainTests(unittest.TestCase):
                  {"abc", "forth", "prolog", "rust", "smarty", "vala"}),
                 ("ace-generated-grammar-local-input-review",
                  {n for n, r in rows.items() if r["lead_kind"] == "local"
-                  and (n not in scoped or n in {"vbscript", "mel", "pig"})})):
+                  and (n not in scoped or n in {"vbscript", "mel", "pig", "alda"})})):
             record = records[cid]
             self.assertEqual((record["kind"], record["status"], record["license"],
                               record["version"], record["ecosystem"]),

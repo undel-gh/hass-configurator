@@ -20,10 +20,12 @@ import xml.etree.ElementTree as ET
 try:
     from .audit_ace_residual import MODULE, archive_members, digest, tracked_blobs
     from .ace_worker_profile import ROOT, LOCK, delivered_family, read_profile
+    from .ace_asset_overlay import apply_overlay, AUTOIT_MODE, AUTOIT_PINS, removed_autoit_vocabulary
     from .audit_supply_chain import read_file, git_blob_sha1
 except ImportError:
     from audit_ace_residual import MODULE, archive_members, digest, tracked_blobs
     from ace_worker_profile import ROOT, LOCK, delivered_family, read_profile
+    from ace_asset_overlay import apply_overlay, AUTOIT_MODE, AUTOIT_PINS, removed_autoit_vocabulary
     from audit_supply_chain import read_file, git_blob_sha1
 
 PACKAGE = ROOT / "hass_configurator"
@@ -1350,7 +1352,7 @@ def run(source, archive, residual_path, output):
         for name in names:
             raw = read_file(PACKAGE, "vendor/ace/" + name)
             mini, plain = members[mini_prefix+name], members[plain_prefix+name]
-            if (digest(raw) != expected[name] or raw != mini
+            if (digest(raw) != expected[name] or raw != apply_overlay(name, mini)
                     or digest(mini) != lock["files_sha256"][name]
                     or digest(raw) != assets[name]["delivered"]["sha256"]
                     or digest(plain) != assets[name]["plain"]["sha256"]):
@@ -1473,11 +1475,39 @@ def run(source, archive, residual_path, output):
                     if git_blob_sha1(raw) != pin["git_blob"]:
                         raise ValueError("Conflicting named/local historical pin")
                     return raw
-                result["named_local_review"] = check_named_local_review(
-                    row, named_cached, named_cached(row["ace_history"]), current_raw,
-                    {filename: (module_bytes(members[plain_prefix+filename], target),
-                                module_bytes(delivered[filename], target))
-                     for filename in row["carriers"]})
+                # Preserve the historical comparison against both exact upstream
+                # carriers, but never confuse upstream with the remediated delivery.
+                if name == "autohotkey":
+                    if (row["carriers"] != [AUTOIT_MODE]
+                            or row.get("vocabulary_remediation") != {
+                                "carrier": AUTOIT_MODE, "upstream_sha256": AUTOIT_PINS[AUTOIT_MODE][0],
+                                "delivered_sha256": AUTOIT_PINS[AUTOIT_MODE][1]}):
+                        raise ValueError("Missing or drifting AutoIt remediation disposition")
+                    source_pair = {AUTOIT_MODE: (
+                        module_bytes(members[plain_prefix+AUTOIT_MODE], target),
+                        module_bytes(members[mini_prefix+AUTOIT_MODE], target))}
+                    result["named_local_review"] = check_named_local_review(
+                        row, named_cached, named_cached(row["ace_history"]), current_raw, source_pair)
+                    evidence = result["named_local_review"]
+                    evidence["exact_upstream_carriers"] = evidence.pop("exact_all_carriers")
+                    upstream_module = source_pair[AUTOIT_MODE][1]
+                    shipped_module = module_bytes(delivered[AUTOIT_MODE], target)
+                    if (removed_autoit_vocabulary(delivered[AUTOIT_MODE])
+                            or b"keywordMap:" in shipped_module
+                            or lexical_patterns(upstream_module) != lexical_patterns(shipped_module)):
+                        raise ValueError("Delivered AutoIt vocabulary or regex drift")
+                    evidence["delivery_remediation"] = {
+                        **row["vocabulary_remediation"],
+                        "known_removed_vocabulary_absent": True,
+                        "regex_order_preserved": True,
+                        "upstream_module_bytes": len(upstream_module),
+                        "delivered_module_bytes": len(shipped_module)}
+                else:
+                    result["named_local_review"] = check_named_local_review(
+                        row, named_cached, named_cached(row["ace_history"]), current_raw,
+                        {filename: (module_bytes(members[plain_prefix+filename], target),
+                                    module_bytes(delivered[filename], target))
+                         for filename in row["carriers"]})
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]
                 h = row["ace_history"]

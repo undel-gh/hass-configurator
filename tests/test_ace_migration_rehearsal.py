@@ -159,6 +159,7 @@ class MigrationRehearsalTests(unittest.TestCase):
             # This synthetic family contains no real PHP mode payloads. Scope
             # the fixture substitution to this context; production pins stay strict.
             stack.enter_context(patch.object(ace_worker_profile, "PHP_PINS", {}))
+            stack.enter_context(patch.object(ace_worker_profile, "AUTOIT_PINS", {}))
             stack.enter_context(patch("sys.argv", argv))
             stack.enter_context(patch.object(migration, "inspect_candidate", return_value=(ace, family)))
             yaml = stack.enter_context(patch.object(migration, "inspect_yaml",

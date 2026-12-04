@@ -7,7 +7,7 @@ immutable license-source references. Existing vendor manifest covers the
 492 resources on the #37 curated branch; this separate inventory covers inherited JS/font
 assets and notices without making notice files web routes.
 
-- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with pinned iPlastic ICC-removal and PHP completion remediation overlays.
+- Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with pinned iPlastic ICC-removal, PHP completion remediation and AutoIt vocabulary removal overlays.
 - Materialize 0.100.2: Copyright 2014-2017 Materialize, MIT.
 - Material Design Icons 3.4.93: Austin Andrews, reserved font name Material
   Design Icons (OFL-1.1); upstream notice also credits Google material icons
@@ -53,7 +53,8 @@ versions of copied fragments or the full original shim license.
 Ace 1.45.2 retains 472 of the independently reviewed 495 upstream files.
 The 23 physical exclusions are five workers, krTheme, Kuroir and 16 snippet
 collections. All retained bytes are unchanged except for the pinned iPlastic
-ICC-removal overlay (R5.6e.2b.2) and the two PHP mode overlays (R5.7d.5c.2);
+ICC-removal overlay (R5.6e.2b.2), the two PHP mode overlays (R5.7d.5c.2)
+and AutoIt vocabulary removal (R5.7d.6e.4.3);
 the original upstream lock is unchanged.
 Current embedded attribution is partial. Source evidence for ace-legacy-linters
 (1.0.2, five retained exact published worker pairs; MIT source notice retained), @babel/parser and yaml is recorded;
@@ -804,8 +805,31 @@ expanded selections and other material remain review-open.
 
 Both retain Ace parent BSD; no whole-mode license substitution,
 complete bundle, language runtime, version, PURL or OSV identity.
-Alda Atom grammar (Jake Russo et al, historical MIT README/package,
-LICENSE placeholder) and later VS Code MPL-2.0 lineage remain review-only.
-AutoHotkey / AutoIt: historical GeSHi GPL-2.0-or-later vocabulary source
-and its upstream au3.api lineage under review. No blanket GPL or MPL
-assignment; source-form and independent rights disposition not cleared.
+Alda original Atom material separately scoped below; later VS Code MPL-2.0
+lineage remains residual review.
+AutoHotkey original grammar remains review-open; GeSHi historical AutoIt
+vocabulary removed as described below.
+
+R5.7d.6e.4.3 — Alda original Atom grammar (partial).
+
+MIT — Jake Russo et al (historical README attribution, not an exclusive
+holder determination). Original historical LICENSE.md reproduced byte-for-byte
+in third_party/licenses/embedded/alda-atom-mit.txt, including its unfilled
+copyright placeholder. The explicit contemporary README attribution is
+preserved separately in third_party/licenses/embedded/alda-atom-readme-credit.txt.
+Scoped to mapped original Atom grammar material through VS Code and Ace.
+No claim for later independently authored VS Code material, entire mode,
+Clojure package, Atom runtime or full MPL source-form compliance.
+Ace parent BSD attribution remains.
+
+AutoHotkey mode is retained. The two GeSHi-derived AutoIt dictionary
+declarations are removed by a deterministic hash-pinned overlay; both
+mapper properties are replaced with text tokens, preserving the original
+regex boundaries and remaining rules. Original upstream SHA-256
+0057b52d2e742b5647486b80c620111fe00d6b1145847a86ef91f63e2ed9b523
+and delivered SHA-256
+5f07a9a090b55579704471102f7877c9a39a6e92f3bf6f91f009774f2a4f9e4a.
+Historical GeSHi GPL-2.0-or-later source remains a provenance reference,
+not a new shipped package or GPL assignment. AutoIt-specific dictionary
+highlighting is no longer claimed. Other AutoHotkey grammar provenance
+remains review-open. No full license clearance or release signoff.
