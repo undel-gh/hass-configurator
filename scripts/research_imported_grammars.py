@@ -969,8 +969,18 @@ def autoit_removal_candidate(raw, words, macros, *, mini=False):
         if start >= end:
             raise ValueError("Invalid AutoIt dictionary declaration order")
         candidate = raw[:start] + raw[end:]
-        pairs = [(b'keywordMap: {"constant.language": autoItKeywords}', b'token: "text"'),
-                 (b'keywordMap: {"variable.function": atKeywords}', b'token: "text"')]
+        # Source and pinned ordinary npm carrier differ only by spaces
+        # inside these object literals. Accept precisely those two layouts.
+        pairs = []
+        for label, variable in ((b"constant.language", b"autoItKeywords"),
+                                (b"variable.function", b"atKeywords")):
+            inner = b'"' + label + b'": ' + variable
+            forms = (b"keywordMap: {" + inner + b"}",
+                     b"keywordMap: { " + inner + b" }")
+            matches = [form for form in forms if candidate.count(form) == 1]
+            if len(matches) != 1 or sum(candidate.count(form) for form in forms) != 1:
+                raise ValueError("Unexpected AutoIt mapper layout")
+            pairs.append((matches[0], b'token: "text"'))
     for old, new in pairs:
         if candidate.count(old) != 1:
             raise ValueError("Unexpected AutoIt mapper use")

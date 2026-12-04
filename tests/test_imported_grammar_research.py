@@ -276,7 +276,10 @@ class ImportedGrammarResearchTests(unittest.TestCase):
         mini = (b'var a="Abc|Def",b="Hour|Year";this.$rules={start:['
                 b'{keywordMap:{"constant.language":a},regex:"\\\\w+\\\\b"},'
                 b'{keywordMap:{"variable.function":b},regex:"@\\\\w+\\\\b"}]};')
-        for raw, minified in ((plain, False), (mini, True)):
+        npm_plain = plain.replace(b'keywordMap: {"', b'keywordMap: { "').replace(
+            b'autoItKeywords}, regex', b'autoItKeywords }, regex').replace(
+            b'atKeywords}, regex', b'atKeywords }, regex')
+        for raw, minified in ((plain, False), (npm_plain, False), (mini, True)):
             report = audit.autoit_removal_candidate(raw, "Abc|Def", "Hour|Year", mini=minified)
             self.assertTrue(report["regex_order_preserved"])
             self.assertTrue(report["old_dictionary_strings_absent"])
