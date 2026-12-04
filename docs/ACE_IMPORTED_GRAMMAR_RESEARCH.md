@@ -1831,7 +1831,7 @@ rights not established, no inference of direction, direct source
 identity or license. Need named original or authoritative fork/grant.
 
 Rust: original Felix Martini import cbff8778 explicitly names
-Tom Ellis source revision d07c9152e7be84a0cf2c2cf33e07128615ff6e4.
+Tom Ellis source revision d07c9152e7be84a0cf2c2cf33e07128615ff6e42.
 Recovered exact revision in rwaldron/Rust.tmbundle-1; Rust grammar
 blob 6b9e824b byte-identical to Felix import and original MIT grant
 (2012 Webmuse | Tom Ellis) survives in same tree. Felix license
@@ -1893,3 +1893,7 @@ copyrightability. Earlier evidence pins and review dispositions
 preserved. No runtime, notice, inventory, SBOM, profile or lock change.
 New CI and exact-HEAD artifact inspection pending. PR #36/#32 Draft/HOLD;
 license clearance NOT GRANTED. No author outreach.
+
+Native CI 47352907599 rejected the 39-character historical Rust
+revision prefix quoted by Felix Martini. GitHub commit API resolved it
+as d07c9152e7be84a0cf2c2cf33e07128615ff6e42; use exact full SHA for every pin, not relaxed validation.

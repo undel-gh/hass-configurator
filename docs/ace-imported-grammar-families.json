@@ -2533,13 +2533,13 @@
         },
         {
           "repository": "rwaldron/Rust.tmbundle-1",
-          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
           "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
           "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
         },
         {
           "repository": "rwaldron/Rust.tmbundle-1",
-          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
           "path": "license.txt",
           "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357"
         },
@@ -2628,7 +2628,7 @@
           },
           {
             "repository": "rwaldron/Rust.tmbundle-1",
-            "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+            "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
             "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
             "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
           },
@@ -2645,7 +2645,7 @@
             "pins": [
               {
                 "repository": "rwaldron/Rust.tmbundle-1",
-                "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+                "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
                 "path": "license.txt",
                 "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357"
               },
@@ -2771,7 +2771,7 @@
             },
             {
               "repository": "rwaldron/Rust.tmbundle-1",
-              "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+              "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e42",
               "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
               "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
             }
