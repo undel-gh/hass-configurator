@@ -848,6 +848,7 @@ class SupplyChainTests(unittest.TestCase):
             "alda": ("ace-grammar-alda-atom", "MIT"),
             "forth": ("ace-grammar-forth-textmate", "LicenseRef-TextMate-Bundle"),
             "smarty": ("ace-grammar-smarty-textmate", "LicenseRef-TextMate-Bundle"),
+            "rust": ("ace-grammar-rust-vim", "MIT"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -936,6 +937,47 @@ class SupplyChainTests(unittest.TestCase):
             path = "third_party/licenses/embedded/" + filename
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
+
+    def test_rust_scoped_attribution_and_residual_boundary(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        matrix = json.loads((PACKAGE.parent / "docs/ace-imported-grammar-families.json")
+                            .read_text(encoding="utf-8"))
+        row = next(r for r in matrix["rows"] if r["id"] == "rust")
+        spec = row["direct_descendant_review"]["rust_inherited_rights"]
+        ids = ["ace-grammar-rust-vim", "ace-grammar-rust-patterson"]
+        self.assertEqual(spec["scoped_record_ids"], ids)
+        self.assertEqual([g["positions"] for g in spec["groups"]], [30, 42])
+        vim, patterson = [records[cid] for cid in ids]
+        self.assertEqual([len(l["marker"].split("|")) for l in vim["locations"]], [30, 42])
+        self.assertEqual(len(patterson["locations"]), 1)
+        components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        for record in (vim, patterson):
+            self.assertEqual((record["parent"], record["kind"], record["status"],
+                              record["license"], record["version"], record["ecosystem"]),
+                             ("ace", "library", "partial", "MIT", None, None))
+            self.assertEqual({l["file"] for l in record["locations"]}, {"vendor/ace/mode-rust.js"})
+            for loc in record["locations"]:
+                self.assertIn(loc["marker"].encode(), read_file(PACKAGE, loc["file"]))
+            component = components["embedded:" + record["id"]]
+            self.assertEqual(component["licenses"], [{"expression": "MIT"}])
+            self.assertNotIn("version", component)
+            self.assertNotIn("purl", component)
+            self.assertFalse(any(q["package"]["name"] == record["name"] for q in scan_queries(inv, [])))
+        expected = {
+                "third_party/licenses/embedded/rust-vim-2012-mit.txt": "b97208f93c4fcb108c68fe6d8331beb341669a737b04d7d13df22990e37f3aa7",
+                "third_party/licenses/embedded/rust-patterson-mit.txt": "c181eed254a608399a1059ddf5cb72cb1f1a5841a083aaa30f3e6713853ddf9f",
+                "third_party/licenses/embedded/rust-patterson-readme-credit.txt": "eca9bc074e3770d9897711fb88b66827f1e5a3d9c80f1cae0fb918938cc5d0c7",
+        }
+        self.assertEqual(set(vim["notices"] + patterson["notices"]), set(expected))
+        for path, digest in expected.items():
+            self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), digest)
+            self.assertEqual(inv["embedded"]["notices"][path]["sha256"], digest)
+        review = records["ace-imported-grammar-unresolved-review"]
+        self.assertIn({"file": "vendor/ace/mode-rust.js",
+                       "marker": "ace/mode/rust_highlight_rules"}, review["locations"])
+        self.assertIsNone(review["license"])
+        self.assertNotIn("embedded:" + review["id"], components)
 
     def test_dart_attribution_and_vbscript_assessment_boundary(self):
         inv, vendor = source_inventory()

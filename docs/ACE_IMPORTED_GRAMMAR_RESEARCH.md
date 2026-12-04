@@ -2035,3 +2035,31 @@ license witness and JavaScript comparison gates and regression
 tests. No runtime, notice, inventory, SBOM, profile or lock change.
 Residual Rust review remains open. CI and artifact inspection
 pending; no outreach or release clearance.
+
+### R5.7d.6e.5.2.1 — Rust Vim and Patterson scoped MIT attribution integration
+
+Baseline 5dbe8b482ab964a799e845a806f768cac1514662: all three workflows
+SUCCESS; source artifact 15852829793 (215280 bytes, digest metadata
+544cc3aa68516c100cea6ef7e12d4292f091ddddb5a0b7263ade7639c1987237).
+Artifact metadata is not content inspection.
+
+Two separate partial records: ace-grammar-rust-vim for the exact
+30/42 ordered Vim vocabulary alternatives, and ace-grammar-rust-patterson
+for the mapped Patterson adaptation only, not the whole mixed expression.
+Exact Rust LICENSE.txt excerpt starts with the contributor copyright
+policy and runs to EOF, retaining both original copyright lines, full
+applicable MIT permission and disclaimer. Other compiler third-party
+notices are not shipped. Patterson rewrite LICENSE.txt reproduced
+byte-for-byte (no copyright line in original), with exact README Credits
+and License section excerpt to EOF. Historical Ellis copyright, Martini
+import and Patterson modification credits preserved in NOTICE. No claim
+that the identifiers themselves are owned; no broader inherited grant.
+
+Three new notice files, two embedded records and expected two BOM
+components; 23/37 scoped grammar families, 14 without; 21 residual
+review-group families remain open. No new historical pin occurrences
+(302 expected), runtime, vendor/profile/lock change or author outreach.
+Native exact notice-to-pinned-source comparison and regression negatives
+added; residual Rust review and parent Ace BSD preserved. No new version,
+PURL, OSV identity, Rust compiler/libc or Sublime package. No clearance.
+Exact-HEAD CI and actual new artifacts pending.

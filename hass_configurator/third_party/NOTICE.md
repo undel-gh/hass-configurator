@@ -861,3 +861,32 @@ third_party/licenses/embedded/textmate-io-bundle-license.txt
 (LicenseRef-TextMate-Bundle). No new notice bytes or whole-mode license
 assignment; both residual review locations and Ace parent BSD remain.
 No runtime package, new version/PURL/OSV identity, or release clearance.
+
+R5.7d.6e.5.2.1 — Rust Vim historical vocabulary and Patterson adaptation (partial).
+
+Rust Vim: Copyright (c) 2006-2012 Graydon Hoare; Copyright (c) 2009-2012
+Mozilla Foundation. Credit Ben Blum (July 7 2012 addition) and Patrick
+Walton (Vim syntax maintainer). MIT: exact historical LICENSE.txt
+contributor policy and complete applicable remaining-code grant in
+third_party/licenses/embedded/rust-vim-2012-mit.txt.
+Scope is the 30 ordered libc type and 42 ordered libc constant
+alternatives, not ownership of individual identifiers or libc code.
+Other historical compiler third-party notices are outside this scope.
+
+Patterson: credit Daniel Patterson (2012 rewrite and adaptation), Felix
+Martini (early Sublime import), Patrick Walton and Ben Blum (Vim syntax),
+and Tom Ellis (original TextMate grammar; historical copyright (c) 2012
+Webmuse | Tom Ellis). Earlier license credit: Modified by Daniel Patterson.
+The rewrite MIT permission text is reproduced unchanged in
+third_party/licenses/embedded/rust-patterson-mit.txt;
+its contemporaneous README credits and license declaration in
+third_party/licenses/embedded/rust-patterson-readme-credit.txt.
+No invented copyright line: the rewrite license itself has none.
+Scope is the positively mapped Patterson adaptation combining inherited
+Vim macro spelling with an attribute matcher, not the whole mixed expression.
+
+Both records are partial; other/unmapped Rust material and inherited
+Ellis/JavaScript rights remain review-open. No separate JavaScript TextMate
+license assignment, no retrospective Apache-2.0 grant, compiler, libc,
+Vim runtime, full Sublime package or package version/PURL/OSV identity.
+Ace parent BSD remains. No runtime change or license clearance.

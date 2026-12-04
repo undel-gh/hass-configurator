@@ -1293,6 +1293,20 @@ def rust_regex_group(fields, first, converted):
     return matches[0]
 
 
+def check_rust_scoped_notices(license_raw, rewrite_license, rewrite_readme, notices):
+    """Match exact applicable historical grant and original credits."""
+    start = b"* Additional copyright may be retained by contributors"
+    credits = b"## Credits\n"
+    if license_raw.count(start) != 1 or rewrite_readme.count(credits) != 1:
+        raise ValueError("Rust scoped notice boundary drift")
+    expected = (license_raw[license_raw.index(start):], rewrite_license,
+                rewrite_readme[rewrite_readme.index(credits):])
+    if tuple(notices) != expected or not all(expected):
+        raise ValueError("Rust scoped notice mismatch")
+    return {"vim_collective_excerpt_exact": True, "patterson_license_exact": True,
+            "patterson_readme_credit_excerpt_exact": True}
+
+
 def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
     """Historical authority witnesses and narrow retained patterns, not clearance."""
     get = lambda key: cached(spec[key])
@@ -1375,7 +1389,18 @@ def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
             or macro_ace not in early or macro_ace not in current
             or any(macro_ace not in fields for pair in copies.values() for fields in pair)):
         raise ValueError("Rust mixed macro transformation witness drift")
+    scoped = None
+    if "scoped_record_ids" in spec:
+        if spec["scoped_record_ids"] != ["ace-grammar-rust-vim", "ace-grammar-rust-patterson"]:
+            raise ValueError("Rust scoped record identity drift")
+        scoped = check_rust_scoped_notices(
+            license_raw, get("rewrite_license"), get("rewrite_readme"),
+            [read_file(PACKAGE, p) for p in (
+                "third_party/licenses/embedded/rust-vim-2012-mit.txt",
+                "third_party/licenses/embedded/rust-patterson-mit.txt",
+                "third_party/licenses/embedded/rust-patterson-readme-credit.txt")])
     return {"vim_libc_groups": results, "historical_mit_collective_witness": True,
+            "scoped_notice_checks": scoped,
             "sublime_rewrite_mit_witness": True, "javascript_grant_excerpt_exact": True,
             "javascript_ellis_shared_unique": len(shared),
             "javascript_through_rewrite": len(through),
@@ -1384,9 +1409,10 @@ def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
             "javascript_retained_literal_lengths": sorted(map(len, retained)),
             "old_escape_exact_literal_absent_current": True,
             "mixed_macro_transformation_retained": True,
-            "status": "scoped-attribution-candidate-review-open",
+            "status": ("scoped-attribution-integrated-review-open" if scoped
+                       else "scoped-attribution-candidate-review-open"),
             "limitations": ["Literal extraction and bounded mapping, not semantic or derivative absence.",
-                            "Functional names are not ownership claims; no license assignment."]}
+                            "Functional names are not ownership claims; no whole-mode license assignment."]}
 
 
 def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):

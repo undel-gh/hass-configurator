@@ -5,6 +5,23 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_rust_scoped_notices_exact_boundary_and_bytes(self):
+        grant = b"* Additional copyright may be retained by contributors\nMIT grant\n"
+        license_raw = b"Unrelated third-party notices\n" + grant
+        rewrite = b"Exact MIT text"
+        credits = b"## Credits\nOriginal authors\n## License\nMIT\n"
+        readme = b"Unrelated installation\n" + credits
+        notices = [grant, rewrite, credits]
+        self.assertTrue(all(audit.check_rust_scoped_notices(
+            license_raw, rewrite, readme, notices).values()))
+        for i in range(3):
+            bad = notices[:]
+            bad[i] += b"\n"
+            with self.assertRaisesRegex(ValueError, "notice mismatch"):
+                audit.check_rust_scoped_notices(license_raw, rewrite, readme, bad)
+        with self.assertRaisesRegex(ValueError, "boundary drift"):
+            audit.check_rust_scoped_notices(license_raw + grant, rewrite, readme, notices)
+
     def test_rust_vim_libc_group_and_mapper_order(self):
         raw = b'" Types from libc\nsyn keyword   rustType c_float c_double\nsyn keyword rustType c_void\n\n'
         expected = ["c_float", "c_double", "c_void"]

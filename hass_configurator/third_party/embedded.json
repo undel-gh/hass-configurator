@@ -6577,7 +6577,7 @@
         }
       ],
       "name": "Direct-source imported grammar residual rights",
-      "note": "R5.7d.6a / R5.7d.6e.5 / R5.7d.6e.5.1: ABC, Forth, Prolog, Rust, Smarty and Vala residual review. Forth original two TextMate groups and Smarty original three group portions separately attributed; keep both locations for later 2012 Turner, independent Sublime and other unmapped material. ABC grant open; named Prolog source unavailable despite SWI candidate; Rust nested and Vala inherited authority remain open. Vala and ABC snippet dispositions distinct. No new package identity or exclusions.",
+      "note": "R5.7d.6a / R5.7d.6e.5 / R5.7d.6e.5.1: ABC, Forth, Prolog, Rust, Smarty and Vala residual review. Forth original two TextMate groups and Smarty original three group portions separately attributed; keep both locations for later 2012 Turner, independent Sublime and other unmapped material. ABC grant open; named Prolog source unavailable despite SWI candidate; Rust nested and Vala inherited authority remain open. Vala and ABC snippet dispositions distinct. No new package identity or exclusions. R5.7d.6e.5.2.1: Rust Vim 72 ordered alternatives and Patterson mapped adaptation separately attributed under scoped MIT; Rust residual location remains for other/unmapped and inherited Ellis/JavaScript material.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -8207,6 +8207,110 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8",
+          "marker": "Copyright (c) 2006-2012 Graydon Hoare",
+          "url": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/LICENSE.txt"
+        },
+        {
+          "git_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8",
+          "marker": "Copyright (c) 2009-2012 Mozilla Foundation",
+          "url": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/LICENSE.txt"
+        },
+        {
+          "git_blob": "02cdae07c04c7b61290b17667b5e194f416158c7",
+          "marker": "c_float c_double c_void",
+          "url": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/src/etc/vim/syntax/rust.vim"
+        },
+        {
+          "git_blob": "02cdae07c04c7b61290b17667b5e194f416158c7",
+          "marker": "EXIT_FAILURE EXIT_SUCCESS RAND_MAX",
+          "url": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/src/etc/vim/syntax/rust.vim"
+        },
+        {
+          "git_blob": "f710d6bd71f3fd29867c828e16588400b9c07080",
+          "marker": "Ben Blum",
+          "url": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/AUTHORS.txt"
+        },
+        {
+          "git_blob": "af6343ef8f8beaaa64945df29684aa26e51b7b1a",
+          "marker": "Patrick Walton",
+          "url": "https://github.com/rust-lang/rust/blob/ef32a99f261091c677a0370cc9d0d00098478efd/AUTHORS.txt"
+        }
+      ],
+      "id": "ace-grammar-rust-vim",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-rust.js",
+          "marker": "c_float|c_double|c_void|FILE|fpos_t|DIR|dirent|c_char|c_schar|c_uchar|c_short|c_ushort|c_int|c_uint|c_long|c_ulong|size_t|ptrdiff_t|clock_t|time_t|c_longlong|c_ulonglong|intptr_t|uintptr_t|off_t|dev_t|ino_t|pid_t|mode_t|ssize_t"
+        },
+        {
+          "file": "vendor/ace/mode-rust.js",
+          "marker": "EXIT_FAILURE|EXIT_SUCCESS|RAND_MAX|EOF|SEEK_SET|SEEK_CUR|SEEK_END|_IOFBF|_IONBF|_IOLBF|BUFSIZ|FOPEN_MAX|FILENAME_MAX|L_tmpnam|TMP_MAX|O_RDONLY|O_WRONLY|O_RDWR|O_APPEND|O_CREAT|O_EXCL|O_TRUNC|S_IFIFO|S_IFCHR|S_IFBLK|S_IFDIR|S_IFREG|S_IFMT|S_IEXEC|S_IWRITE|S_IREAD|S_IRWXU|S_IXUSR|S_IWUSR|S_IRUSR|F_OK|R_OK|W_OK|X_OK|STDIN_FILENO|STDOUT_FILENO|STDERR_FILENO"
+        }
+      ],
+      "name": "Retained historical Rust Vim vocabulary groups (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.2.1: only 30 types and 42 constants introduced by Ben Blum July 7 2012, exact ordered groups through Vim, Sublime and Ace. Contemporaneous collective MIT grant, Graydon Hoare 2006-2012 and Mozilla Foundation 2009-2012; credit Ben Blum and Patrick Walton, no exclusive ownership of libc names. Excerpt preserves contributor policy and complete applicable grant, not unrelated compiler third-party notices. No compiler, libc, Vim runtime, entire mode, version/PURL/OSV identity or retroactive Apache-2.0. Other material remains residual; Ace BSD parent remains.",
+      "notices": [
+        "third_party/licenses/embedded/rust-vim-2012-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd",
+          "marker": "Permission is hereby granted",
+          "url": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/LICENSE.txt"
+        },
+        {
+          "git_blob": "977fc4685e3fdb7c44b2ee53b6e3a9f7230bceff",
+          "marker": "Created 2012 by Daniel Patterson",
+          "url": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/README.md"
+        },
+        {
+          "git_blob": "977fc4685e3fdb7c44b2ee53b6e3a9f7230bceff",
+          "marker": "Derived primarily from the Vim syntax file",
+          "url": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/README.md"
+        },
+        {
+          "git_blob": "32aa3e6d8ffffb3a0c644435476fe5058f8508b9",
+          "marker": "#\\[[\\w=\\(\\)_]+\\]",
+          "url": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/Rust.tmLanguage"
+        },
+        {
+          "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357",
+          "marker": "Copyright (c) 2012 Webmuse | Tom Ellis",
+          "url": "https://github.com/rwaldron/Rust.tmbundle-1/blob/d07c9152e7be84a0cf2c2cf33e07128615ff6e42/license.txt"
+        }
+      ],
+      "id": "ace-grammar-rust-patterson",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-rust.js",
+          "marker": "\\\\b\\\\w\\\\(\\\\w\\\\)*!|#\\\\[[\\\\w=\\\\(\\\\)_]+\\\\]\\\\b"
+        }
+      ],
+      "name": "Retained Patterson Rust grammar adaptation (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.2.1: scoped MIT only for Patterson's mapped adaptation combining inherited Vim macro spelling with an attribute matcher, not ownership of the entire mixed expression or all Vim/Ellis/JS-derived material. Exact 2012 rewrite MIT text has no copyright line; preserve original README credits, earlier Ellis copyright and Patterson modification credit in NOTICE. No claim for exclusive ownership, no Sublime package/version/PURL/OSV identity. Unmapped and nested rights remain open; Ace BSD parent remains.",
+      "notices": [
+        "third_party/licenses/embedded/rust-patterson-mit.txt",
+        "third_party/licenses/embedded/rust-patterson-readme-credit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -8790,6 +8894,24 @@
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "source": "https://github.com/GuntherRademacher/rex-parser-generator/blob/52f3bcc355cbfab7692733d79c38c16441fc4eec/LICENSE",
       "source_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "third_party/licenses/embedded/rust-patterson-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "c181eed254a608399a1059ddf5cb72cb1f1a5841a083aaa30f3e6713853ddf9f",
+      "source": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/LICENSE.txt",
+      "source_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd"
+    },
+    "third_party/licenses/embedded/rust-patterson-readme-credit.txt": {
+      "kind": "source-excerpt",
+      "sha256": "eca9bc074e3770d9897711fb88b66827f1e5a3d9c80f1cae0fb918938cc5d0c7",
+      "source": "https://github.com/dbp/sublime-rust/blob/1680b1ae4ef36f5364c63815342aeb6ccc4158e3/README.md",
+      "source_blob": "977fc4685e3fdb7c44b2ee53b6e3a9f7230bceff"
+    },
+    "third_party/licenses/embedded/rust-vim-2012-mit.txt": {
+      "kind": "source-excerpt",
+      "sha256": "b97208f93c4fcb108c68fe6d8331beb341669a737b04d7d13df22990e37f3aa7",
+      "source": "https://github.com/rust-lang/rust/blob/f9cb04f6fa6c23e98322d2aef5e704bfdbcacb7b/LICENSE.txt",
+      "source_blob": "986bdb1bba3382aaf2e0e830d7f062382052e9e8"
     },
     "third_party/licenses/embedded/scrollspy.txt": {
       "kind": "whole-file",
