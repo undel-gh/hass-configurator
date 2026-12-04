@@ -1490,6 +1490,69 @@ def check_vala_inherited_rights(spec, cached, current_raw, carrier_raw, notice):
                             "Mixed ancestry and unmapped expression remain residual."]}
 
 
+def check_residual_disposition(spec, cached, current_raw, carrier_raw):
+    """Bounded provenance checks; never turn a descendant grant into clearance."""
+    routes = {
+        "abc": "original-grant-and-ace-contribution-clarification",
+        "prolog": "recover-named-source-and-swi-authority",
+        "soy_template": "original-and-rewrite-authority",
+        "logiql": "recover-tmbundle-and-original-authority",
+    }
+    family = spec["family"]
+    if (family not in routes or spec["route"] != routes[family]
+            or spec["status"] != "review-open" or spec["license_assignment"] is not None
+            or spec["exclusion_authorized"] is not False or not carrier_raw):
+        raise ValueError("Residual disposition boundary drift")
+    get = lambda key: cached(spec[key])
+    grammar = lambda key: grammar_patterns(get(key), spec[key]["path"])
+    regexes = lambda raw: set(lexical_patterns(raw, line_comments=True, quoted_keys=True)[0])
+    delivery = regexes(current_raw)
+    for pair in carrier_raw.values():
+        for raw in pair:
+            delivery &= regexes(raw)
+    result = {"family": family, "route": routes[family], "status": "review-open",
+              "license_assignment": None, "exclusion_authorized": False}
+    if family == "abc":
+        original, earlier, atom = grammar("original"), grammar("earlier"), grammar("atom_grammar")
+        if (len(original) != 6 or original != atom or len(set(earlier) & set(atom)) != 5
+                or b"jimhawkridge/SublimeABC" not in get("atom_readme")
+                or b"Copyright (c) 2014 <Your name here>" not in get("atom_license")
+                or json.loads(get("atom_manifest"))["license"] != "MIT"
+                or len(set(atom) & delivery) != 3):
+            raise ValueError("ABC descendant lineage boundary drift")
+        result.update(atom_ordered_fields_equal=6, earlier_shared_unique=5,
+                      retained_exact_unique=3, descendant_grant_only=True)
+    elif family == "prolog":
+        swi, official = set(grammar("swi")), set(grammar("official_licensed"))
+        shared = swi & official
+        distinctive = (b"head|head|integer", b"entity.name.function.fact.basic.prolog")
+        if (get("official_earlier") == get("official_licensed")
+                or b"Permission to copy, use, modify, sell and distribute" not in get("official_grant")
+                or len(shared) != 8 or len(shared & delivery) != 7
+                or any(m in get("official_licensed") for m in distinctive)
+                or not all(m in get("swi") and m in get("first_ace") for m in distinctive)):
+            raise ValueError("Prolog candidate lineage boundary drift")
+        result.update(official_swi_shared_unique=8, retained_shared_unique=7,
+                      distinctive_absent_official=True, named_source_recovered=False)
+    elif family == "soy_template":
+        directive = spec["directive"]
+        if (directive != "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate"
+                or directive in grammar("original") or directive in grammar("pre_rewrite")
+                or directive not in grammar("rewrite") or directive not in delivery
+                or b"Patches for additions are always welcome." not in get("rewrite_readme")):
+            raise ValueError("SoyTemplate rewrite boundary drift")
+        result.update(rewrite_directive_group_retained=True,
+                      original_and_pre_rewrite_exact_absent=True)
+    else:
+        if (b"Ported from the LogicBlox.tmBundle" not in get("atom_readme")
+                or json.loads(get("atom_manifest"))["license"] != "MIT"
+                or b"59bf5022-e261-453f-b1cb-9f9fa0712413" not in get("first_ace")
+                or b"59bf5022-e261-453f-b1cb-9f9fa0712413" not in current_raw):
+            raise ValueError("LogiQL descendant lineage boundary drift")
+        result.update(descendant_grant_only=True, original_source_recovered=False)
+    return result
+
+
 def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
     """Pinned historical alternatives, bounded marker checks, not authority."""
     current, _ = lexical_patterns(current_raw, line_comments=True, quoted_keys=True)
@@ -1520,6 +1583,9 @@ def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
               "byte_equal_pairs": len(spec["byte_equal"]),
               "byte_different_pairs": len(spec["byte_different"]),
               "status": "bounded-provenance-review-open"}
+    if "residual_disposition" in spec:
+        result["residual_disposition"] = check_residual_disposition(
+            spec["residual_disposition"], cached, current_raw, carrier_raw)
     if "vala_inherited_rights" in spec:
         result["vala_inherited_rights"] = check_vala_inherited_rights(
             spec["vala_inherited_rights"], cached, current_raw, carrier_raw,

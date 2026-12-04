@@ -944,6 +944,41 @@ class SupplyChainTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
 
+    def test_four_grammar_residual_dispositions_stay_review_only(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        matrix = json.loads((PACKAGE.parent / "docs/ace-imported-grammar-families.json")
+                            .read_text(encoding="utf-8"))
+        rows = {r["id"]: r for r in matrix["rows"]}
+        bom = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        expected = {
+            "abc": ("ace-imported-grammar-unresolved-review", "retained-lineage-review-open",
+                    "original-grant-and-ace-contribution-clarification"),
+            "prolog": ("ace-imported-grammar-unresolved-review", "source-acquisition-review-open",
+                       "recover-named-source-and-swi-authority"),
+            "soy_template": ("ace-generated-grammar-local-input-review", "retained-lineage-review-open",
+                             "original-and-rewrite-authority"),
+            "logiql": ("ace-generated-grammar-local-input-review", "descendant-lineage-review-open",
+                       "recover-tmbundle-and-original-authority"),
+        }
+        for family, (cid, disposition, route) in expected.items():
+            row, record = rows[family], records[cid]
+            spec = row["direct_descendant_review"]["residual_disposition"]
+            self.assertEqual(row["disposition"], disposition)
+            self.assertEqual((spec["family"], spec["route"], spec["status"],
+                              spec["license_assignment"], spec["exclusion_authorized"]),
+                             (family, route, "review-open", None, False))
+            self.assertEqual((record["kind"], record["status"], record["license"]),
+                             ("review", "partial", None))
+            self.assertNotIn("embedded:" + cid, bom)
+            for carrier in row["carriers"]:
+                marker = {"file": "vendor/ace/" + carrier,
+                          "marker": "ace/mode/" + family + "_highlight_rules"}
+                self.assertIn(marker, record["locations"])
+                self.assertFalse(any(c["kind"] == "library" and marker in c["locations"]
+                                     for c in records.values()))
+                self.assertIn(marker["marker"].encode(), read_file(PACKAGE, marker["file"]))
+
     def test_vala_scoped_attribution_and_residual_boundary(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

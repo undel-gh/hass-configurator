@@ -2194,3 +2194,92 @@ Expected 95 embedded records / 107 notices / 90 BOM components;
 310 historical pin occurrences unchanged. No runtime, profile, lock,
 vendor or author outreach change. Local full suite not run (GitHub DNS);
 new exact-HEAD CI and actual artifact inspection pending. No clearance.
+
+### R5.7d.6e.5.4 — ABC, Prolog, SoyTemplate and LogiQL residual disposition
+
+Baseline a7f75d5959ba0e4963fbaa90140b8ec543b5fa1d: all three workflows
+SUCCESS (offline 47372104620, rehearsal 47372104542, native 47372104762).
+Downloaded source ZIP 15860176293, 218616 bytes, SHA-256
+271445c34c2c63c2783638109be87d26e88c8a2609c5629e244cab708af62f42,
+nine CRC-clean members, 90 BOM components including both Vala records.
+Native ZIP 15858723846, 340796 bytes, SHA-256
+47c0ac69d70695717aad1bb7a5f478a94486abb60d93cfb4e671cd4d74bb9ca4,
+seven CRC-clean members, exact source_checkout, 310 historical pin
+occurrences, 24 scoped families and both Vala notice checks PASS.
+
+**ABC.** Recovered GuilhemN/ABC-Notation (formerly Ener-Getick), first
+commit 4f0b7ec2 on 2014-07-14, before Weichel's 2014-12 Ace import.
+Initial tree 68c948fb and release tree 6d67736b both have grammar blob
+9d03e7ab and MIT LICENSE blob 7ce8c08e. At release 57183100 the README
+explicitly credits SublimeABC; the six ordered regex fields are identical
+to Hawkridge's later 2012 grammar, five shared with the earlier revision.
+The Atom LICENSE says Copyright (c) 2014 <Your name here>, and manifest
+declares MIT. This is a downstream conversion, not a grant by Hawkridge
+or evidence Ace used Atom. Existing three exact retained fields (one
+43 characters), Ace/Zupfnoter modifications and CLA route remain distinct.
+Request original grant from Hawkridge and scope Weichel/Ace modifications
+(including CLA applicability). Sfortzando is a later rewrite, not a
+retroactive original grant. ABC snippet exclusion does not clear mode.
+
+**Prolog.** Named stephenroller/prolog-tmbundle repository still 404.
+A bounded repository search found official TextMate forks, including
+arranger1044 (2013-01-29), JoeOsborn (2014) and sebgod (2014), all in the
+official network, not a recovered Roller source. Software Heritage query
+was inaccessible; archive absence is not established. Reinspected
+Schinckel's SWI initial tree 1c0c600a3b2aade1d1d916d2dcabd34755780f63
+(8 entries, nontruncated, no root/adjacent license), separate repository.
+Official TextMate grant-bearing 2011-11-21 tree
+82ea25428c766717e592dc4eb2db67c9c6c6b3a2 (6 entries, nontruncated)
+contains README grant and grammar blob a9825bf2, different from earlier
+49844d00 pin. Official licensed grammar and SWI candidate share eight
+unique literal regex fields, seven shared with current and both carriers
+(simple quotes, escapes, delimiters, operator and identifier spelling).
+Neither distinctive duplicate-head vocabulary nor fact token marker is
+in the official grant-bearing grammar. The actual baseline comparison
+of earlier official vs SWI is 7 vs 29 exact shared current/carrier fields.
+Official grant is not authority for distinctive SWI or Roller input.
+Ask Roller for original file/revision/grant and upstream lineage; ask
+Schinckel about own contribution and possible inherited sources if
+applicable. No new license assignment.
+
+**SoyTemplate.** Reinspected Kris Molendyke's final rewrite revision
+498afe62 tree 3e7849c55cbc1d27e5918cc12795b1e06bce55bb (22 entries,
+nontruncated, no root/adjacent license), README b4d2e269 invites patches,
+not distribution permission. Final grammar is byte-identical to imported
+historical pin. Baseline has 1/1/8 exact retained fields for initial,
+pre-rewrite and final grammars; six-directive alternation is absent in
+the first two and present in final, Ace historical/current and carriers.
+Do not infer ownership of functional directive names. Kris's public
+fork belongs to anvie network. Ask original maintainer/author, Brett
+Slatkin (relevant earlier contribution) and Kris (rewrite) for separate
+scope and authority, including employer/third-party rights if applicable.
+Medium derivative and later sgammon Apache grant do not clear ancestors.
+Shared HTML/XML modules have separate scope; no Closure runtime identity.
+
+**LogiQL.** First Ace 2fc8ffcc by nightwing names local tool bundle and
+UUID 59bf5022-e261-453f-b1cb-9f9fa0712413. Initial Angie Merryweather
+2015-09-16 Atom tree 6f24bd6e93d2455441829cdbb24beb52f2e90cc5
+(45 entries, nontruncated, no root/adjacent license) has README explicitly
+crediting original tmBundle and MIT in manifest, with repository
+atom/language-lb. Public forks stevebeck89 and timur-vafin both descend
+from Angie, not independent older sources. Baseline 22 exact shared
+fields through first/current Ace and both carriers in expanded scan,
+same UUID, 2016 named-branch addition absent in Ace. Ask Angie and Ace
+importer for original bundle, acquisition source and contributor identity,
+then original rights holder for authority. Descendant manifest MIT
+does not establish grant for original material.
+
+All four dispositions remain review-open. No new scoped attribution,
+license assignment, package identity, author outreach or exclusions.
+Retain existing review records and Ace BSD; no approval to release.
+If clarification fails, recommend separate maintainer decision between
+replacement with verified provenance, or full carrier exclusion with
+dependency/modelist/snippet/profile/packaging and negative-load checks.
+These are low-priority language modes for HA YAML/JSON/JS/Python editing;
+that is a prioritization assessment, not measured usage or authorization.
+Six additional historical pin occurrences (316 expected), 95 embedded
+records / 107 notices / 90 BOM components, 24 scoped families / 13
+without, 21 residual review-group families unchanged. Native boundary
+checks and supply-chain review-only regression controls added. No runtime,
+profile, vendor or lock change. New exact-HEAD CI/artifacts pending;
+full local suite not run (GitHub DNS unavailable).

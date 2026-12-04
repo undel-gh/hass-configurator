@@ -38,10 +38,34 @@
           "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
           "path": "ABC Notation.tmLanguage",
           "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
+        },
+        {
+          "repository": "GuilhemN/ABC-Notation",
+          "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+          "path": "grammars/abc-notation.json",
+          "git_blob": "9d03e7abc506212ec9dd7b7f4f7c19c8ea42a9f6"
+        },
+        {
+          "repository": "GuilhemN/ABC-Notation",
+          "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+          "path": "README.md",
+          "git_blob": "320d56f188df96036566b21489eb4cf582f1c1c6"
+        },
+        {
+          "repository": "GuilhemN/ABC-Notation",
+          "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+          "path": "LICENSE.md",
+          "git_blob": "7ce8c08eeaf074f07815ba4929799068b8e75fd2"
+        },
+        {
+          "repository": "GuilhemN/ABC-Notation",
+          "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+          "path": "package.json",
+          "git_blob": "664797012fe86f6b05a82506766998c355337fe0"
         }
       ],
       "disposition": "retained-lineage-review-open",
-      "rights": "Original license not established; separate Zupfnoter modifications and earlier CLA evidence do not clear Hawkridge grammar. Snippet exclusion does not clear retained mode. R5.7d.6e.5: Original three-commit 2012 repository tree 0d48e6f2ed0b608f755d2fdb5980787cd5ffea9b contains four files and no license file; README has no express grant. Initial 2012 grammar and later revision differ. First Ace import 2014-12-14 by Bernhard Weichel. Prior three exact retained witnesses, including one 43-character expression; no permission inferred from Zupfnoter CLA or downstream Apache Sfortzando rewrite. Request original Hawkridge grant and separately scope Ace modifications; no exclusion authorized.",
+      "rights": "Original license not established; separate Zupfnoter modifications and earlier CLA evidence do not clear Hawkridge grammar. Snippet exclusion does not clear retained mode. R5.7d.6e.5: Original three-commit 2012 repository tree 0d48e6f2ed0b608f755d2fdb5980787cd5ffea9b contains four files and no license file; README has no express grant. Initial 2012 grammar and later revision differ. First Ace import 2014-12-14 by Bernhard Weichel. Prior three exact retained witnesses, including one 43-character expression; no permission inferred from Zupfnoter CLA or downstream Apache Sfortzando rewrite. Request original Hawkridge grant and separately scope Ace modifications; no exclusion authorized. R5.7d.6e.5.4: GuilhemN/ABC-Notation (formerly Ener-Getick) Atom port initial commit 4f0b7ec2, 2014-07-14, predates Ace import but postdates Hawkridge. Release 57183100 grammar has all six ordered original regex fields exact (earlier Hawkridge revision shares five), README credits conversion, MIT LICENSE retains unfilled copyright template; package declares MIT. Same original/descendant material, not proof Ace used Atom or Hawkridge granted rights. Request Hawkridge express grant and clarify Weichel/Ace contribution scope; otherwise consider approved replacement or exclusion. No new license or removal.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -49,6 +73,12 @@
             "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
             "path": "ABC Notation.tmLanguage",
             "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
+          },
+          {
+            "repository": "GuilhemN/ABC-Notation",
+            "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+            "path": "grammars/abc-notation.json",
+            "git_blob": "9d03e7abc506212ec9dd7b7f4f7c19c8ea42a9f6"
           }
         ],
         "marker_groups": [],
@@ -68,7 +98,50 @@
               "git_blob": "cf9ae518da7631f39c07e2c26834fa5e2793910c"
             }
           ]
-        ]
+        ],
+        "residual_disposition": {
+          "family": "abc",
+          "route": "original-grant-and-ace-contribution-clarification",
+          "status": "review-open",
+          "license_assignment": null,
+          "exclusion_authorized": false,
+          "original": {
+            "repository": "jimhawkridge/SublimeABC",
+            "revision": "452f797361b43cbe40847b6b58baaded79f4ba0d",
+            "path": "ABC Notation.tmLanguage",
+            "git_blob": "cf9ae518da7631f39c07e2c26834fa5e2793910c"
+          },
+          "earlier": {
+            "repository": "jimhawkridge/SublimeABC",
+            "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
+            "path": "ABC Notation.tmLanguage",
+            "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
+          },
+          "atom_grammar": {
+            "repository": "GuilhemN/ABC-Notation",
+            "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+            "path": "grammars/abc-notation.json",
+            "git_blob": "9d03e7abc506212ec9dd7b7f4f7c19c8ea42a9f6"
+          },
+          "atom_readme": {
+            "repository": "GuilhemN/ABC-Notation",
+            "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+            "path": "README.md",
+            "git_blob": "320d56f188df96036566b21489eb4cf582f1c1c6"
+          },
+          "atom_license": {
+            "repository": "GuilhemN/ABC-Notation",
+            "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+            "path": "LICENSE.md",
+            "git_blob": "7ce8c08eeaf074f07815ba4929799068b8e75fd2"
+          },
+          "atom_manifest": {
+            "repository": "GuilhemN/ABC-Notation",
+            "revision": "57183100dfa5e2cfe3426191a36864bea924b3f9",
+            "path": "package.json",
+            "git_blob": "664797012fe86f6b05a82506766998c355337fe0"
+          }
+        }
       }
     },
     {
@@ -1953,7 +2026,7 @@
         }
       ],
       "disposition": "descendant-lineage-review-open",
-      "rights": "Original pre-2013 LogicBlox.tmbundle not recovered. Later 2015-09-16 Atom initial commit 8c450ea2 explicitly says conversion from tmBundle and README says ported from LogicBlox.tmBundle. Its grammar has same UUID as first/current Ace; exact distinctive pattern relations support common lineage, not direction of acquisition or original source file identity. package.json declares MIT for later package 0.0.1, checked LICENSE paths unavailable; no independent original contributor permission. No original grant inferred from descendant metadata. R5.7d.6e.5: Atom grammar change 2016-01-18 adds one named-branch regex, absent in delivered Ace; same UUID and all prior regex fields remain. Initial Atom material explicitly converted from older tmBundle; MIT manifest later cannot alone establish original author authority. Original source acquisition remains blocked. No assignment of later Atom MIT to retained original Ace.",
+      "rights": "Original pre-2013 LogicBlox.tmbundle not recovered. Later 2015-09-16 Atom initial commit 8c450ea2 explicitly says conversion from tmBundle and README says ported from LogicBlox.tmBundle. Its grammar has same UUID as first/current Ace; exact distinctive pattern relations support common lineage, not direction of acquisition or original source file identity. package.json declares MIT for later package 0.0.1, checked LICENSE paths unavailable; no independent original contributor permission. No original grant inferred from descendant metadata. R5.7d.6e.5: Atom grammar change 2016-01-18 adds one named-branch regex, absent in delivered Ace; same UUID and all prior regex fields remain. Initial Atom material explicitly converted from older tmBundle; MIT manifest later cannot alone establish original author authority. Original source acquisition remains blocked. No assignment of later Atom MIT to retained original Ace. R5.7d.6e.5.4: Initial Angie Merryweather 2015 Atom tree 6f24bd6e (45 entries, no root/adjacent license) inspected; README explicitly ported from LogicBlox.tmBundle; manifest MIT and repository atom/language-lb, no original authority. Public forks stevebeck89 and timur-vafin both descend from angie/language-logicblox, not independent historical sources. First Ace import by nightwing names local tool path and UUID; 22 exact shared fields through first/current/carriers and later one-field delta absent in Ace remain lineage evidence only. Ask Angie for original bundle source/author/grant and Ace importer for acquisition record, then original rights holder if different. No MIT propagation or removal.",
       "descendant": {
         "pin": {
           "repository": "angie/language-logicblox",
@@ -1997,6 +2070,31 @@
             "git_blob": "729f259cb2283885bcc128ed9dc7494820ed6e7f"
           },
           "added": "[a-zA-Z_][a-zA-Z_0-9:]*(@[a-zA-Z_0-9:]*)(?=(\\(|\\[))"
+        },
+        "residual_disposition": {
+          "family": "logiql",
+          "route": "recover-tmbundle-and-original-authority",
+          "status": "review-open",
+          "license_assignment": null,
+          "exclusion_authorized": false,
+          "atom_readme": {
+            "repository": "angie/language-logicblox",
+            "revision": "8c450ea2c95e12236f08d0b3868cea1f76c24256",
+            "path": "README.md",
+            "git_blob": "82ce99710f918b454f52de4005e23ab807492389"
+          },
+          "atom_manifest": {
+            "repository": "angie/language-logicblox",
+            "revision": "8c450ea2c95e12236f08d0b3868cea1f76c24256",
+            "path": "package.json",
+            "git_blob": "67eb34f5ee8942d4e06d3ca1c50c1f99b9879e7f"
+          },
+          "first_ace": {
+            "repository": "ajaxorg/ace",
+            "revision": "2fc8ffcc38efddd94cfdde6d4b7e7470da1f0777",
+            "path": "lib/ace/mode/logicblox_highlight_rules.js",
+            "git_blob": "ea8573bb91651ac9ad255ecaa5062cb7c3177abd"
+          }
         }
       }
     },
@@ -2471,10 +2569,16 @@
           "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
           "path": "lib/ace/mode/prolog_highlight_rules.js",
           "git_blob": "fb3fa74fc7d93361462b74704c0d400a39e22574"
+        },
+        {
+          "repository": "textmate/prolog.tmbundle",
+          "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+          "path": "Syntaxes/Prolog.tmLanguage",
+          "git_blob": "a9825bf2dee595e01b5bae05eaa510b1f67834e0"
         }
       ],
       "disposition": "source-acquisition-review-open",
-      "rights": "Named stephenroller/prolog-tmbundle source inaccessible through checked endpoints; historical Ace fix 2013-11-30, source URL survives. Exact input, license and possible alternate fork not established. R5.7d.6e.5: First Ace import 2013-04-05 exact pin; explicitly names unavailable stephenroller/prolog-tmbundle. SWI-Prolog 2009-04-26 Matthew Schinckel candidate with 47 literal positions and characteristic duplicate head vocabulary and fact token label; official 2011 TextMate Prolog has different UUID/structure, only limited shared basic syntax. SWI candidate much closer, but no proof of direct copy direction, named source identity or license. Official Prolog grant does not clear SWI or Roller material; no assignment.",
+      "rights": "Named stephenroller/prolog-tmbundle source inaccessible through checked endpoints; historical Ace fix 2013-11-30, source URL survives. Exact input, license and possible alternate fork not established. R5.7d.6e.5: First Ace import 2013-04-05 exact pin; explicitly names unavailable stephenroller/prolog-tmbundle. SWI-Prolog 2009-04-26 Matthew Schinckel candidate with 47 literal positions and characteristic duplicate head vocabulary and fact token label; official 2011 TextMate Prolog has different UUID/structure, only limited shared basic syntax. SWI candidate much closer, but no proof of direct copy direction, named source identity or license. Official Prolog grant does not clear SWI or Roller material; no assignment. R5.7d.6e.5.4: Exact official 2011 grant-bearing grammar a9825bf2 differs from prior official pin; complete grant-bearing tree 82ea2542 (6 entries) checked. SWI initial tree 1c0c600a (8 entries, no root/adjacent license) is separate. Official licensed and SWI grammars share eight unique literal fields, seven survive through current and both carriers; shared fields are basic delimiters/identifier syntax, not distinctive duplicate-head vocabulary or fact token. Official repository forks inspected by metadata (arranger1044, JoeOsborn, sebgod) belong to official network, not recovered Roller source. Named GitHub repository 404; archive check inaccessible, not proof of absence. Ask Roller for historical source/grant and Schinckel for source lineage/authority if applicable. No inferred official TextMate grant, SWI license or removal.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -2488,6 +2592,12 @@
             "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
             "path": "Syntaxes/Prolog.tmLanguage",
             "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+          },
+          {
+            "repository": "textmate/prolog.tmbundle",
+            "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "a9825bf2dee595e01b5bae05eaa510b1f67834e0"
           }
         ],
         "marker_groups": [
@@ -2556,7 +2666,44 @@
               "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
             }
           ]
-        ]
+        ],
+        "residual_disposition": {
+          "family": "prolog",
+          "route": "recover-named-source-and-swi-authority",
+          "status": "review-open",
+          "license_assignment": null,
+          "exclusion_authorized": false,
+          "swi": {
+            "repository": "schinckel/SWI-Prolog.tmbundle",
+            "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+          },
+          "official_earlier": {
+            "repository": "textmate/prolog.tmbundle",
+            "revision": "5da9d953980280d7d81f3e21742529e4241a5fde",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "49844d001d83a8ef7f1124f1f3e0ca0b12d59d95"
+          },
+          "official_licensed": {
+            "repository": "textmate/prolog.tmbundle",
+            "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "a9825bf2dee595e01b5bae05eaa510b1f67834e0"
+          },
+          "official_grant": {
+            "repository": "textmate/prolog.tmbundle",
+            "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          "first_ace": {
+            "repository": "ajaxorg/ace",
+            "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+            "path": "lib/ace/mode/prolog_highlight_rules.js",
+            "git_blob": "fb3fa74fc7d93361462b74704c0d400a39e22574"
+          }
+        }
       }
     },
     {
@@ -3518,10 +3665,16 @@
           "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
           "path": "Syntaxes/SoyTemplate.tmLanguage",
           "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+          "path": "README.md",
+          "git_blob": "b4d2e2690724cd73f6e35d754c046f129da7a851"
         }
       ],
       "disposition": "retained-lineage-review-open",
-      "rights": "anvie/SoyTemplate historical 2012 and 2014 grammar byte-identical; README invites patches but does not state grant, LICENSE/ LICENSE.txt checked at 2012 pin unavailable. 2012 rewrite by Kris Molendyke (merge #3); exact source acquisition and author scope unresolved. Later downstream Apache-2.0 fork cannot by itself license original material. HTML include separate Ace HTML highlighter. No Closure Templates runtime or TextMate default license inferred. Actual historical 2012 Git tree 80033f29e1da7827fe6c0140770145882cb90379 has no root/adjacent license candidate. Medium 2015 README/grammar lack express grant in checked paths; sgammon commit 43f1c356 on 2020-03-02 adds Apache-2.0 LICENSE.txt and credits earlier authors, does not establish authority for their original material. R5.7d.6e.5: Initial Aug 2011 robin grammar; January 2012 pre-rewrite; Kris Molendyke PR #3 explicitly rewrote definition and added print directives, private template parameters, special characters and SoyDoc. Final PR commit 498afe62 byte-identical to canonical imported historical grammar. Original README invites patches but no grant. Brett Slatkin 2011 commit adds parameter highlighting; authority for prior authors and own rewrite not established by downstream Apache. Scope original and rewrite separately; no author outreach or Apache assignment.",
+      "rights": "anvie/SoyTemplate historical 2012 and 2014 grammar byte-identical; README invites patches but does not state grant, LICENSE/ LICENSE.txt checked at 2012 pin unavailable. 2012 rewrite by Kris Molendyke (merge #3); exact source acquisition and author scope unresolved. Later downstream Apache-2.0 fork cannot by itself license original material. HTML include separate Ace HTML highlighter. No Closure Templates runtime or TextMate default license inferred. Actual historical 2012 Git tree 80033f29e1da7827fe6c0140770145882cb90379 has no root/adjacent license candidate. Medium 2015 README/grammar lack express grant in checked paths; sgammon commit 43f1c356 on 2020-03-02 adds Apache-2.0 LICENSE.txt and credits earlier authors, does not establish authority for their original material. R5.7d.6e.5: Initial Aug 2011 robin grammar; January 2012 pre-rewrite; Kris Molendyke PR #3 explicitly rewrote definition and added print directives, private template parameters, special characters and SoyDoc. Final PR commit 498afe62 byte-identical to canonical imported historical grammar. Original README invites patches but no grant. Brett Slatkin 2011 commit adds parameter highlighting; authority for prior authors and own rewrite not established by downstream Apache. Scope original and rewrite separately; no author outreach or Apache assignment. R5.7d.6e.5.4: Kris final rewrite tree 3e7849c5 (22 entries, no root/adjacent license) and contemporaneous README b4d2e269 inspected; invitation to patch not grant. Six-directive ordered alternation absent in initial and pre-rewrite grammar, present in final rewrite, historical Ace/current and both carriers. Fork krismolendyke/SoyTemplate belongs to original network. Ask original maintainer/author, Brett Slatkin for relevant contribution scope and Kris Molendyke for rewrite authority; later downstream Apache-2.0 cannot cure original rights. No whole-mode grant, Closure runtime identity or removal.",
       "retained_witnesses": [
         {
           "origin": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
@@ -3633,7 +3786,39 @@
               "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
             }
           ]
-        ]
+        ],
+        "residual_disposition": {
+          "family": "soy_template",
+          "route": "original-and-rewrite-authority",
+          "status": "review-open",
+          "license_assignment": null,
+          "exclusion_authorized": false,
+          "original": {
+            "repository": "anvie/SoyTemplate",
+            "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "2105a82893e586dc2a7424cbfbca6ad0201bb18a"
+          },
+          "pre_rewrite": {
+            "repository": "anvie/SoyTemplate",
+            "revision": "66d2cdf7e8f5fec31cf3d0a8c97d1152864b07ba",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "0c195e2b0703e8a1eb0d3f4de118c2a129d95b9d"
+          },
+          "rewrite": {
+            "repository": "anvie/SoyTemplate",
+            "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+          },
+          "rewrite_readme": {
+            "repository": "anvie/SoyTemplate",
+            "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+            "path": "README.md",
+            "git_blob": "b4d2e2690724cd73f6e35d754c046f129da7a851"
+          },
+          "directive": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate"
+        }
       }
     },
     {

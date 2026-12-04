@@ -5,6 +5,28 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_logiql_residual_disposition_and_negative_boundaries(self):
+        spec = {"family": "logiql", "route": "recover-tmbundle-and-original-authority",
+                "status": "review-open", "license_assignment": None,
+                "exclusion_authorized": False, "atom_readme": "readme",
+                "atom_manifest": "manifest", "first_ace": "first"}
+        raw = b"59bf5022-e261-453f-b1cb-9f9fa0712413"
+        inputs = {"readme": b"Ported from the LogicBlox.tmBundle",
+                  "manifest": b'{"license":"MIT"}', "first": raw}
+        report = audit.check_residual_disposition(spec, inputs.__getitem__, raw,
+                                                   {"mode": (raw, raw)})
+        self.assertTrue(report["descendant_grant_only"])
+        self.assertFalse(report["original_source_recovered"])
+        for key, value in (("license_assignment", "MIT"),
+                           ("exclusion_authorized", True),
+                           ("route", "cleared"), ("status", "closed")):
+            with self.assertRaisesRegex(ValueError, "boundary drift"):
+                audit.check_residual_disposition(dict(spec, **{key: value}),
+                    inputs.__getitem__, raw, {"mode": (raw, raw)})
+        inputs["readme"] = b"Unrelated"
+        with self.assertRaisesRegex(ValueError, "LogiQL descendant lineage boundary drift"):
+            audit.check_residual_disposition(spec, inputs.__getitem__, raw, {"mode": (raw, raw)})
+
     def test_vala_reused_scoped_notices_exact_and_identity(self):
         spec = {"scoped_record_ids": ["ace-grammar-vala-java-textmate",
                                      "ace-grammar-vala-butcher"]}

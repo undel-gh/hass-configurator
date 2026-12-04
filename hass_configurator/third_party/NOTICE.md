@@ -912,3 +912,18 @@ No separate Lucraft license assignment or claim of derivative absence.
 Separate Vala snippet attribution unchanged; other inherited/unmapped and
 later grammar changes remain residual. Ace parent BSD remains. No package
 version/PURL/OSV identity, runtime change, or release clearance.
+
+R5.7d.6e.5.4 — four residual grammar dispositions (review-only).
+
+ABC: Jim Hawkridge SublimeABC ancestry; Bernhard Weichel Ace/Zupfnoter
+modifications separate. 2014 GuilhemN/Ener-Getick Atom conversion and
+MIT template corroborate lineage, not original grant. Prolog: named
+Stephen Roller source not recovered; Matthew Schinckel SWI candidate and
+separate official TextMate grant-bearing grammar, no original authority
+established. SoyTemplate: original Robin/anvie, Brett Slatkin and Kris
+Molendyke rewrite provenance; no express original grant established by
+later Apache metadata. LogiQL: original local LogicBlox.tmBundle not
+recovered; Angie Merryweather Atom port and MIT manifest are descendant
+lineage evidence only. All four remain review-open, no new license
+assignment, full clearance, package identity or authorized exclusion.
+See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md for exact scopes and routes.
