@@ -1595,3 +1595,108 @@ or independent replacement with documented vocabulary, negative
 old-payload probes and behavioral tests. Sorting alone inadequate.
 Assess language highlighting loss separately; no mode/overlay change
 authorized. Preserve Draft/HOLD and no release clearance.
+
+### R5.7d.6e.4.2 — Alda original MIT authority and GeSHi remediation feasibility
+
+Exact baseline 33e8a5902381d9ff1678ac94022da90b25abadf8:
+all three workflows SUCCESS (offline 47149452535, rehearsal 47149453451,
+native 47149452544). Actual final supply-chain-source artifact
+15748633411, 211467 bytes, SHA-256
+72ef8f7c048738fdc400dceba89bc681c51ea9bc03e9464fb2a70fb132cd63cb,
+nine ZIP members CRC clean; exact source checkout; 88 embedded records,
+102 notices, 904 source-file witnesses, 83 BOM components. Both MEL/Pig
+partial license expressions, no PURL/version. Prior native artifact
+15748578159 already inspected; 37 rows / 233 pin occurrences.
+No runtime/NOTICE/inventory changes in this assessment.
+
+**Alda chronology and grant authority.** Jake Russo authored all 11
+historical grammar commits. Initial 2015-09-07 c0674910 grammar and
+LICENSE placeholder; explicit README MIT credit Jake Russo et al added
+2015-09-10 a2f8d37d. Final 2015-11-09 b60e7028 grammar exactly matches
+2016 pin; same tree MIT manifest, author Jake Russo. No exclusive
+copyright claim or rewrite of placeholder. VS Code 2017-02-10 first
+56ece0be scaffold at 16:40:10 UTC contains sample keyword/string rules;
+b216fe3c at 16:41:37 UTC (87 seconds later) replaces it with exact
+c89a7f80 grammar blob later licensed MPL in 2021. No literal independent
+VS Code addition observed among compared fields: 42 of 44 ordered
+literal fields exact after decoding (no whitespace normalization),
+two fields at indices 0/24 are (?x) multiline expressions flattened
+by whitespace normalization. This is not full CSON AST comparison or
+proof of semantic equivalence, nor does timestamp prove writing time.
+First and current Ace this.$rules blocks exactly byte-identical
+(4221 bytes); previously 10 exact source/early/current/plain/minified
+grammar patterns verified, plus transformed rules. No independently
+identified MPL-covered expressive delta within measured fields.
+Retain existing review disposition; recommend separate scoped MIT
+integration for original Atom material, preserving original unfilled
+LICENSE and explicit README credit together. Request confirmation
+when batching outreach if needed; no sole-holder claim, no whole-mode
+MIT or MPL grant, no inferred source-form compliance.
+
+**AutoIt historical source alternatives.** Official archive index
+https://www.autoitscript.com/autoit3/files/archive/autoit/
+lists 3.2.12.1 SFX; official history dates release June 12 2008.
+Download to isolated scratch failed; no installer executed or
+archive content/au3.api bytes acquired. AutoIt Trac July 2008
+(https://www.autoitscript.com/trac/autoit/timeline?from=2008-07-30T21%3A00%3A08%2B01%3A00&precision=second)
+distinguishes core SciTE and AutoIt version-dependent properties.
+Historical stweil/scite mirror commit f5de948e (2005, explicit
+Jos van der Zande AU3 update), ebd11615 (2007); selected literal
+keyword/function/macro lists identical. License.txt exact in 2007
+and 2017, copyright Neil Hodgson, 1998-2003; no separate grant
+for entire GeSHi selection or au3.api inferred. 2017 commit 640924b6
+updates to AutoIt 3.3.14.2. Case-insensitive set intersection, not
+ordered copy or license test:
+
+| Field | Old SciTE positions / unique / shared | GeSHi positions | 2017 positions / unique / shared |
+| --- | --- | ---: | --- |
+| Keywords | 30 / 29 / 29 | 41 | 44 / 44 / 41 |
+| Native functions | 220 / 220 / 200 | 383 | 401 / 400 / 378 |
+| Macros | 64 / 64 / 64 | 101 | 102 / 102 / 97 |
+| Directives | not assessed | 8 | 9 / 9 / 8 |
+
+Modern directive comparison strips leading #. 2017 UDF property
+is an external variable reference, not literal words; no coverage
+claimed for 1755 UDF entries or 39 wrapper directives. Modern
+properties postdate Ace import, not independent historical proof.
+Do not promote these counts into upstream rights clearance or
+reconstruct a contaminated list from the GeSHi intersection.
+
+**Minimal removal feasibility (research only).** Current source
+has two dictionary declarations and one use each: two keywordMap
+rules. Ace createKeywordMapper looks up the entire matched value,
+defaults to text, case-sensitive here. Macro regex @\w+\b includes
+@ while keys have no @, so full matches cannot hit the macro map.
+This is source-level inference, not a tested runtime defect.
+2226 autoItKeywords positions, 2224 unique, 2220 whole ASCII words
+(the other four contain punctuation); of 2220, 123 are also earlier
+AHK whole-word alternatives under case-insensitive matching, leaving
+2097 potentially changed standalone tokens. Counts do not measure
+real document behavior. Earlier rules/comments/strings/state order
+can affect tokenization. Modelist .ahk only, caption AutoHotkey / AutoIt.
+
+An in-memory candidate removes both dictionary declarations and
+replaces each keywordMap property with token text, keeping the
+exact original two regex boundaries and every other literal regex
+in order. Direct prototype on current source and full delivered
+file: 62131 -> 11302 bytes, 63994 -> 13293 bytes (50701 removed
+from full delivered carrier). New deterministic research gate
+constructs candidate in memory for source and ordinary/minified
+module bytes; checks both old complete strings absent, two mapper
+uses removed and exact ordered lexical regex list unchanged.
+No candidate written to disk, executed or published as runtime.
+The gate reports module-scoped sizes, distinct from full-file size.
+Static text-only proposal is deliberately not deletion of both
+rules, which could alter generic word/numeric/macro boundaries.
+A runtime tokenizer differential and metadata/getKeywords checks
+remain required; test comments, strings, case-sensitive names,
+macros, digits, operators, labels, AHK commands and functions.
+Do not claim behavioral parity outside documented expected losses.
+Future authorized overlay must pin source/delivered hashes, preserve
+offline profile, regenerate manifests/layers, negative probes for
+both old dictionaries in every shipped carrier and archive/layer,
+update modelist caption/claims if appropriate, retain AHK grammar
+residual review. No GPL notice/assignment, removal, or independent
+replacement approved here. Preferred minimal remediation if no
+independent grant established; full mode exclusion is fallback.
+PR #36/#32 Draft/HOLD; clearance NOT GRANTED.

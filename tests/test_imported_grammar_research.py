@@ -247,6 +247,45 @@ class ImportedGrammarResearchTests(unittest.TestCase):
                             audit.alda_json_fields(raw.replace(b'"match":"a","name":"x"',
                                                                b'"name":"x","match":"a"')))
 
+    def test_alda_literal_delta_only_extended_whitespace(self):
+        atom = b"'name': 'Alda'\n'patterns': [\n  'match': \"(?x) a\n    b\"\n  'name': 'x'\n]"
+        raw = b'{"scopeName":"source.alda","patterns":[{"match":"(?x) a b","name":"x"}]}'
+        self.assertEqual(audit.alda_literal_delta(atom, raw), (1, [0]))
+        for bad in (raw.replace(b"a b", b"a c"), raw.replace(b'"name":"x"', b'"name":"y"')):
+            with self.assertRaises(ValueError):
+                audit.alda_literal_delta(atom, bad)
+        body = b"this.$rules = {start: []};\nthis.normalizeRules();"
+        self.assertEqual(audit.alda_rules_body(body), b"this.$rules = {start: []};\n")
+        with self.assertRaises(ValueError):
+            audit.alda_rules_body(body + body)
+
+    def test_scite_literal_properties_no_expansion(self):
+        raw = b"keywordclass.au3= and \\\n or\nkeywords2.$(file.patterns.au3)= abs\nkeywords3.$(file.patterns.au3)= @hour\n"
+        groups = [["And", "Not"], ["@Hour"], ["Abs", "Ceil"], [], [], []]
+        self.assertEqual(audit.scite_coverage(raw, groups),
+                         [[2, 2, 2, 1], [1, 1, 2, 1], [1, 1, 1, 1]])
+        for bad in (raw + b"keywordclass.au3=x\n",
+                    raw.replace(b"and", b"$(other)")):
+            with self.assertRaises(ValueError):
+                audit.scite_coverage(bad, groups)
+
+    def test_autoit_removal_candidate_preserves_patterns(self):
+        plain = (b"var autoItKeywords = 'Abc|Def';\nvar atKeywords = 'Hour|Year';\n"
+                 b'this.$rules = {start:[{keywordMap: {"constant.language": autoItKeywords}, regex: "\\\\w+\\\\b"},'
+                 b'{keywordMap: {"variable.function": atKeywords}, regex: "@\\\\w+\\\\b"}]};')
+        mini = (b'var a="Abc|Def",b="Hour|Year";this.$rules={start:['
+                b'{keywordMap:{"constant.language":a},regex:"\\\\w+\\\\b"},'
+                b'{keywordMap:{"variable.function":b},regex:"@\\\\w+\\\\b"}]};')
+        for raw, minified in ((plain, False), (mini, True)):
+            report = audit.autoit_removal_candidate(raw, "Abc|Def", "Hour|Year", mini=minified)
+            self.assertTrue(report["regex_order_preserved"])
+            self.assertTrue(report["old_dictionary_strings_absent"])
+            self.assertEqual(report["literal_regex_positions"], 2)
+            self.assertGreater(report["removed_bytes"], 0)
+            for bad in (raw + b"keywordMap:", raw + b"Abc|Def"):
+                with self.assertRaises(ValueError):
+                    audit.autoit_removal_candidate(bad, "Abc|Def", "Hour|Year", mini=minified)
+
     def test_pig_explicit_keyword_omissions(self):
         raw = (b'<plist><dict><key>patterns</key><array><dict>'
                b'<key>match</key><string>\\b(load|store|register|define|LOAD|STORE|REGISTER|DEFINE)\\b</string>'

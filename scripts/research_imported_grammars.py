@@ -798,7 +798,7 @@ def rdf_editable_patterns(raw):
     return json.loads(clean.decode("utf-8-sig"))["uuid"], patterns
 
 
-def alda_atom_fields(raw):
+def alda_atom_fields(raw, *, normalize=True):
     """Bounded literal field scan of pinned Atom CSON; no CSON evaluation."""
     if not 0 < len(raw) <= MAX_SOURCE:
         raise ValueError("Invalid Alda Atom grammar size")
@@ -810,20 +810,20 @@ def alda_atom_fields(raw):
     for m in pattern.finditer(text):
         value = m[2] if m[2] is not None else m[3]
         value = re.sub(r"""\\([\\'"])""", r"\1", value)
-        fields.append((m[1], " ".join(value.split())))
+        fields.append((m[1], " ".join(value.split()) if normalize else value))
     if not fields or fields[0] != ("name", "Alda"):
         raise ValueError("Unexpected Alda Atom grammar name")
     return fields[1:]
 
 
-def alda_json_fields(raw):
+def alda_json_fields(raw, *, normalize=True):
     json_grammar_patterns(raw)  # strict duplicate-key and shape guards
     fields = []
     def walk(node):
         if isinstance(node, dict):
             for key, value in node.items():
                 if key in {"match", "begin", "end", "name", "include"} and isinstance(value, str):
-                    fields.append((key, " ".join(value.split())))
+                    fields.append((key, " ".join(value.split()) if normalize else value))
                 elif isinstance(value, (dict, list)):
                     walk(value)
         elif isinstance(node, list):
@@ -833,14 +833,204 @@ def alda_json_fields(raw):
     return fields
 
 
+def alda_literal_delta(atom, primary):
+    left = alda_atom_fields(atom, normalize=False)
+    right = alda_json_fields(primary, normalize=False)
+    if len(left) != len(right):
+        raise ValueError("Alda literal field count drift")
+    changes = []
+    for i, ((lk, lv), (rk, rv)) in enumerate(zip(left, right)):
+        if lk != rk:
+            raise ValueError("Alda literal field order drift")
+        if lv != rv:
+            if (lk != "match" or not lv.startswith("(?x)") or not rv.startswith("(?x)")
+                    or " ".join(lv.split()) != rv):
+                raise ValueError("Alda non-whitespace literal delta")
+            changes.append(i)
+    return len(left) - len(changes), changes
+
+
+def alda_rules_body(raw):
+    start, end = b"this.$rules = {", b"this.normalizeRules();"
+    if raw.count(start) != 1 or raw.count(end) != 1:
+        raise ValueError("Ambiguous Alda Ace rule body")
+    a, b = raw.index(start), raw.index(end)
+    if a >= b:
+        raise ValueError("Invalid Alda Ace rule body order")
+    return raw[a:b]
+
+
+def check_alda_authority(spec, cached, atom, primary, early, current):
+    if (cached(spec["atom_final"]) != atom
+            or cached(spec["vscode_replacement"]) != primary
+            or cached(spec["vscode_scaffold"]) == primary
+            or cached(spec["atom_initial"]) == atom):
+        raise ValueError("Alda historical chronology blob drift")
+    if (b"Copyright (c) 2015 <Your name here>" not in cached(spec["atom_initial_license"])
+            or b"Permission is hereby granted" not in cached(spec["atom_initial_license"])
+            or "[MIT][mit] © [Jake Russo][author] et [al][contributors]".encode()
+               not in cached(spec["atom_readme_grant"])):
+        raise ValueError("Alda historical notice/credit drift")
+    manifest = json.loads(cached(spec["atom_final_manifest"]))
+    if (manifest.get("author"), manifest.get("license")) != ("Jake Russo", "MIT"):
+        raise ValueError("Alda historical manifest grant drift")
+    exact, changes = alda_literal_delta(atom, primary)
+    body = alda_rules_body(current)
+    if (exact != spec["exact_fields"] or changes != spec["extended_whitespace_fields"]
+            or alda_rules_body(early) != body or len(body) != spec["ace_rules_bytes"]):
+        raise ValueError("Alda exact literal/rule body drift")
+    return {"exact_literal_fields": exact, "extended_whitespace_fields": changes,
+            "ace_rule_body_bytes": len(body), "ace_rule_body_byte_exact": True,
+            "atom_initial_mit_placeholder": True, "atom_readme_credit": True}
+
+
+def scite_literal_words(raw, name):
+    """Only named literal properties, no interpolation or configuration execution."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Invalid SciTE properties size")
+    flat = re.sub(r"\\[ \t]*\r?\n", " ", raw.decode("utf-8"))
+    fields = [line.split("=", 1)[1].split() for line in flat.splitlines()
+              if line.startswith(name + "=")]
+    if len(fields) != 1 or not fields[0]:
+        raise ValueError("Missing or duplicate SciTE property")
+    if any(not re.fullmatch(r"[A-Za-z0-9_@#\-]+", word) for word in fields[0]):
+        raise ValueError("Nonliteral SciTE vocabulary property")
+    return fields[0]
+
+
+def scite_coverage(raw, groups, *, modern=False):
+    keys = [("keywords.$(file.patterns.au3)" if modern else "keywordclass.au3", 0),
+            ("keywords2.$(file.patterns.au3)", 2),
+            ("keywords3.$(file.patterns.au3)", 1)]
+    if modern:
+        keys.append(("keywords5.$(file.patterns.au3)", 4))
+    result = []
+    for name, group in keys:
+        words = scite_literal_words(raw, name)
+        unique = {w.removeprefix("#").lower() for w in words}
+        target = {w.lower() for w in groups[group]}
+        result.append([len(words), len(unique), len(groups[group]), len(unique & target)])
+    return result
+
+
+def autoit_static_word_scope(raw, words):
+    """Standalone ASCII word candidates, not an actual tokenizer/corpus measure."""
+    start = raw.index(b"this.$rules")
+    stop = raw.index(b'keywordMap: {"constant.language"', start)
+    earlier = raw[start:stop].decode("utf-8")
+    fields = re.findall(r"token:\s*'([^']+)',\s*regex:\s*'((?:\\.|[^'\\])*)',\s*caseInsensitive:\s*true",
+                        earlier)
+    if len(fields) != 6:
+        raise ValueError("Unexpected AutoHotkey earlier literal rule count")
+    prior = set()
+    for _, body in fields:
+        pattern = unquote_js(body)
+        prefix, suffix = r"(?:\b|^)(?:", r")\b"
+        if not pattern.startswith(prefix) or not pattern.endswith(suffix):
+            raise ValueError("Unexpected earlier AutoHotkey alternative structure")
+        alternatives = pattern[len(prefix):-len(suffix)].split("|")
+        if any(not re.fullmatch(r"[a-z0-9_]+", v) for v in alternatives):
+            raise ValueError("Nonliteral earlier AutoHotkey alternative")
+        prior.update(alternatives)
+    unique = set(words)
+    whole = {w for w in unique if re.fullmatch(r"[A-Za-z0-9_]+", w)}
+    shadowed = {w for w in whole if w.lower() in prior}
+    return [len(words), len(unique), len(whole), len(shadowed), len(whole - shadowed)]
+
+
+def autoit_removal_candidate(raw, words, macros, *, mini=False):
+    """In-memory text-only experiment. Preserve both match regexes and order."""
+    before = lexical_patterns(raw)
+    if raw.count(b"keywordMap:") != 2:
+        raise ValueError("Unexpected AutoIt mapper count")
+    if mini:
+        left, right = json.dumps(words).encode("ascii"), json.dumps(macros).encode("ascii")
+        ident = rb"([A-Za-z_$][A-Za-z0-9_$]*)"
+        matches = list(re.finditer(rb"var " + ident + b"=" + re.escape(left)
+                                   + b"," + ident + b"=" + re.escape(right)
+                                   + rb";(?=this\.\$rules=)", raw))
+        if len(matches) != 1:
+            raise ValueError("Unexpected minified AutoIt declarations")
+        m = matches[0]
+        if m[1] == m[2]:
+            raise ValueError("Ambiguous minified AutoIt dictionary names")
+        pairs = [(b'keywordMap:{"constant.language":' + m[1] + b'}', b'token:"text"'),
+                 (b'keywordMap:{"variable.function":' + m[2] + b'}', b'token:"text"')]
+        candidate = raw[:m.start()] + raw[m.end():]
+    else:
+        if (raw.count(b"var autoItKeywords = ") != 1
+                or raw.count(b"this.$rules") != 1
+                or raw.count(b"autoItKeywords") != 2 or raw.count(b"atKeywords") != 2
+                or autoit_dictionary(raw, "autoItKeywords") != words
+                or autoit_dictionary(raw, "atKeywords") != macros):
+            raise ValueError("Unexpected plain AutoIt declarations")
+        start = raw.index(b"var autoItKeywords = ")
+        end = raw.index(b"this.$rules")
+        if start >= end:
+            raise ValueError("Invalid AutoIt dictionary declaration order")
+        candidate = raw[:start] + raw[end:]
+        pairs = [(b'keywordMap: {"constant.language": autoItKeywords}', b'token: "text"'),
+                 (b'keywordMap: {"variable.function": atKeywords}', b'token: "text"')]
+    for old, new in pairs:
+        if candidate.count(old) != 1:
+            raise ValueError("Unexpected AutoIt mapper use")
+        candidate = candidate.replace(old, new, 1)
+    if (b"keywordMap:" in candidate or words.encode("ascii") in candidate
+            or macros.encode("ascii") in candidate or lexical_patterns(candidate) != before):
+        raise ValueError("AutoIt candidate payload or regex order drift")
+    return {"before_bytes": len(raw), "after_bytes": len(candidate),
+            "removed_bytes": len(raw) - len(candidate),
+            "literal_regex_positions": len(before[0]), "regex_order_preserved": True,
+            "old_dictionary_strings_absent": True}
+
+
+def check_autoit_feasibility(spec, cached, groups, current, carrier_raw):
+    old, older, modern = (cached(spec[k]) for k in ("scite_2007", "scite_2005", "scite_2017"))
+    coverage = scite_coverage(old, groups)
+    modern_coverage = scite_coverage(modern, groups, modern=True)
+    if (coverage != spec["old_coverage"] or scite_coverage(older, groups) != coverage
+            or modern_coverage != spec["modern_coverage"]
+            or b"keywords8.$(file.patterns.au3)=$(au3.keywords.udfs)" not in modern
+            or cached(spec["scite_license_2007"]) != cached(spec["scite_license_2017"])):
+        raise ValueError("SciTE historical vocabulary/license witness drift")
+    source = cached(spec["mapper_source"])
+    if (b"keywords[value] || defaultToken" not in source
+            or b'rule.defaultToken || "text"' not in source
+            or b'AutoHotKey:  ["ahk"]' not in cached(spec["mode_list"])
+            or b'AutoHotkey / AutoIt' not in cached(spec["mode_list"])
+            or b'AutoHotKeyHighlightRules' not in cached(spec["mode_source"])
+            or br"""keywordMap: {"variable.function": atKeywords}, regex: '@\\w+\\b'""" not in current):
+        raise ValueError("AutoIt mapper/modelist witness drift")
+    words = [word for i, group in enumerate(groups) if i != 1 for word in group]
+    macros = [word[1:] for word in groups[1]]
+    counts = autoit_static_word_scope(current, words)
+    if counts != spec["literal_word_counts"] or len(set(macros)) != spec["macro_unique"]:
+        raise ValueError("AutoIt static word scope drift")
+    if any("@" + m in macros for m in macros):
+        raise ValueError("AutoIt macro full-match lookup scope drift")
+    word_string, macro_string = "|".join(words), "|".join(macros)
+    return {"scite_2007_coverage": coverage, "scite_2017_coverage": modern_coverage,
+            "standalone_word_scope": counts, "macro_full_match_hits": 0,
+            "source_candidate": autoit_removal_candidate(current, word_string, macro_string),
+            "carriers": {name: {"plain": autoit_removal_candidate(plain, word_string, macro_string),
+                                "minified": autoit_removal_candidate(mini, word_string, macro_string, mini=True)}
+                         for name, (plain, mini) in carrier_raw.items()},
+            "runtime_tokenizer_tested": False, "distribution_modified": False}
+
+
 def check_named_local_review(row, cached, early, current, carrier_raw):
     """Scoped historical observations; never a license clearance result."""
     spec = row["named_local_review"]
     id_ = row["id"]
     primary = cached(row["grammar"]) if row.get("grammar") else None
     if id_ == "autohotkey":
-        return check_geshi_autoit(spec, cached(spec["geshi_2011"]),
-                                 cached(spec["geshi_2012"]), early, current, carrier_raw)
+        result = check_geshi_autoit(spec, cached(spec["geshi_2011"]),
+                                   cached(spec["geshi_2012"]), early, current, carrier_raw)
+        if "feasibility" in spec:
+            result["feasibility"] = check_autoit_feasibility(
+                spec["feasibility"], cached, geshi_autoit_groups(cached(spec["geshi_2012"])),
+                current, carrier_raw)
+        return result
     if id_ == "alda":
         if primary != cached(spec["later_grammar"]) or primary != cached(spec["early_fork"]):
             raise ValueError("Alda historical grammar byte drift")
@@ -851,11 +1041,15 @@ def check_named_local_review(row, cached, early, current, carrier_raw):
         json_fields = alda_json_fields(primary)
         if atom_fields != json_fields or len(atom_fields) != spec["atom_fields"]:
             raise ValueError("Alda Atom/VS Code ordered literal field drift")
-        return {"later_licensed_grammar_byte_exact": True, "early_fork_byte_exact": True,
-                "clojure_include_marker_retained": True,
-                "atom_vscode_ordered_fields": len(atom_fields),
-                "atom_vscode_regex_fields": sum(k in {"match", "begin", "end"}
-                                               for k, _ in atom_fields)}
+        result = {"later_licensed_grammar_byte_exact": True, "early_fork_byte_exact": True,
+                  "clojure_include_marker_retained": True,
+                  "atom_vscode_ordered_fields": len(atom_fields),
+                  "atom_vscode_regex_fields": sum(k in {"match", "begin", "end"}
+                                                 for k, _ in atom_fields)}
+        if "authority" in spec:
+            result["authority"] = check_alda_authority(
+                spec["authority"], cached, cached(spec["atom_grammar"]), primary, early, current)
+        return result
     if id_ == "batchfile":
         if (plist_uuid(primary) != spec["uuid"]
                 or any(cached(p) != primary for p in spec["mirrors"])
