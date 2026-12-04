@@ -65,7 +65,7 @@ class ImportedGrammarResearchTests(unittest.TestCase):
         for name in ("redcar_original", "redcar_updated", "vala_initial", "vala_pre_rewrite",
                      "vala_rewrite", "vala_pre_import", "vala_licensed"):
             # Keep original byte identity and the required distinct updated/licensed snapshots.
-            values = (java if name.startswith("vala_") and name not in ("vala_initial", "vala_pre_rewrite")
+            values = (list(java) if name.startswith("vala_") and name not in ("vala_initial", "vala_pre_rewrite")
                       else [java[0]])
             if name in ("vala_pre_import", "vala_licensed"):
                 values += adapted
