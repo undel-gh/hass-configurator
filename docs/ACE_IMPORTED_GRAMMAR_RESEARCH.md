@@ -2063,3 +2063,102 @@ Native exact notice-to-pinned-source comparison and regression negatives
 added; residual Rust review and parent Ace BSD preserved. No new version,
 PURL, OSV identity, Rust compiler/libc or Sublime package. No clearance.
 Exact-HEAD CI and actual new artifacts pending.
+
+### R5.7d.6e.5.3 — Vala Java inheritance and original contribution authority
+
+Research-only increment; disposition stays nested-rights-review-open.
+Exact Rust baseline 6b7b5c603ad90c31121461e5dd4cb308d4698272 all
+three workflows SUCCESS (offline 47366568851, rehearsal 47366568932,
+native 47366568839). Downloaded source ZIP 15856458223 (217047 bytes,
+SHA-256 505a515c99b76f37a066ade98435028d26a995536326a63d2ac6b92865111144,
+9 CRC-clean members); native ZIP 15858006570 (339676 bytes, SHA-256
+8ce32dba19b81f76e0a051239064e6b5b7d4826edfcbe7abaf1795e1425f4224,
+7 CRC-clean members). Native source_checkout exact baseline, 302 pin
+occurrences, 23 scoped families, Rust three scoped notice checks true;
+source BOM 88 components with both Rust partial MIT records.
+
+**Original Lucraft material.** The README credits Daniel Lucraft and
+links his December 2008 Vala TextMate bundle publication. Direct
+historical recovery from his own danlucraft/redcar-bundles repository:
+21ff196d (2009-02-13, initial commit) contains Vala.plist blob
+daa95aebd074b5b48b5ec676b1c9089fdccb7dd6, byte-identical to Butcher's
+6ea1cc18 (2010-11-12) initial Vala-TMBundle import. Lucraft's 91b27285
+(2009-06-20) adds the var keyword; different grammar blob
+8375c03b276771f5a9d94769dc735001312f15df. Root LICENSE is identical
+4446030e4815a6abda7152a72dabc028ff7e042f at both snapshots, with standard
+TextMate-style permission and exceptions but wording references the
+MacroMates SVN repository. Initial Redcar tree af76bf056947bd92592ddd732d968e32cf1623ad
+(6479 entries, not truncated) has Vala grammar and no adjacent license
+candidate for that path. This is contemporary published licensing evidence,
+not conclusive proof of grant scope for independent additions. Butcher's
+last pre-rewrite cfca3a64 grammar differs from Lucraft original. His
+af55cfc7 commit 2010-12-08 explicitly restarts from Java, not a mere
+incremental Lucraft conversion. Preliminary exact literal-field scan
+finds eight original/updated/pre-rewrite fields retained through the
+rewrite, pre-import, grant-bearing Vala, first/current Ace and actual
+vendor: all also found in the pinned Java grammars. No distinctive
+Lucraft-only exact retained field established. Preserve credit; do not
+infer derivative absence or assign Redcar license to whole mode. Native
+gate compares literal intersections including plain carrier.
+
+**Inherited Java.** 2009 Java grammar 214bd68d and 2011-11-22 official
+grant-bearing grammar a6451801 differ; grant-bearing Git tree
+e15a939f2236c52b35f98deed74ca6956ccf4fc2 (77 entries, not truncated)
+has four syntax files and no adjacent -license candidate or other
+license path for Java.plist. Neither pinned Java grammar had inline
+copyright/license marker in inspected text. README grant includes
+the complete existing textmate-io-bundle-license.txt excerpt.
+The 2011 grant postdates the 2010 rewrite; compare the licensed
+snapshot, not assume a contemporaneous 2010 grant. Preliminary
+literal scan finds 35 shared unique fields across both Java snapshots,
+2010 rewrite, 2013 pre-import, 2014 MIT-bearing Vala, first/current
+Ace and actual minified vendor. Select three distinctive exact
+witnesses: paired method return-type lookaheads and nested generic
+end delimiter expression. All present in both Java versions and each
+downstream stage. These are bounded source expression witnesses,
+not blanket Java ownership, language rights or active-rule proof.
+Recommend separate scoped LicenseRef-TextMate-Bundle record for
+these expressions after CI and carrier verification. Disabled rules
+and other unmapped Java-derived expression remain residual.
+
+**Butcher original adaptation authority.** 3ecfdd7e (2010-12-08)
+explicitly expands assertion syntax and adds ownership rule; 7e1943d5
+(same date) changes interpolated string syntax including combined
+escape/printf/interpolation pattern. These three mapped adaptations
+are absent as exact origin fields in pre-rewrite and relevant
+pre-addition snapshots and both Java candidates, persist into 2013
+and 2014 licensed grammar, and survive first/current/delivered Ace
+with explicit capture/noncapture transformations. The ownership
+words themselves are functional identifiers, not a claim of
+exclusive rights. Full source grammar still mixes Java and Vala.
+2014-11-12 Adam Roben generic character class fix 2f65d725 (merged
+7d85f4f4) is after first Ace import; do not credit it as an earlier
+import or use the later changed rule as a positive MIT witness.
+2013-11-12 janderholm change is file extension vapi, not a grammar
+expression addition. 2011 mattfarina move changes filename for
+Sublime support. Historical source and licensed grammar blobs differ.
+
+Primary author authority strengthened by
+https://github.com/technosophos/Vala-TMBundle/pull/11 (Adam Roben
+explicitly requested license for GitHub syntax highlighting) and
+https://github.com/technosophos/Vala-TMBundle/pull/11#issuecomment-63081145
+(Butcher expressly welcomed license clarification). Butcher merged
+bb84dccd on 2014-11-14, LICENSE copyright 2014 Matt Butcher, full MIT
+text; grant-bearing tree 521c45881a3222a02e60fb57cac7a25dc765d5f6
+(44 entries, not truncated), no other license candidate under Syntaxes;
+no inline license marker in selected grammar. This is direct
+permission evidence from the original contributor for his own
+retained adaptations, not retroactive clearance of inherited Java
+or Lucraft or all other contributors. Recommend a separate scoped MIT
+record for the three mapped adaptations and verbatim original MIT
+notice after native CI verification. No whole-mode license assignment.
+
+Eight new historical pin occurrences (310 expected). Register,
+canonical research and inert native gate updated; regression controls
+cover missing carrier, source scope, grant drift and Lucraft-only
+retained witness. No runtime, notice, inventory, SBOM, profile or
+lock change; 23 scoped families / 14 without; 21 residual review
+families remain. Preliminary comparison did not execute grammar.
+Local network-dependent full suite unavailable (GitHub DNS); exact
+HEAD CI and artifact inspection pending. No author outreach, merge
+or license clearance.

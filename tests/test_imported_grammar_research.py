@@ -5,6 +5,81 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_vala_inherited_rights_scoped_chain_and_negatives(self):
+        import json
+        from xml.sax.saxutils import escape
+
+        def plist(values):
+            return ("<plist><dict><key>patterns</key><array>" +
+                    "".join("<dict><key>match</key><string>" + escape(p) +
+                            "</string></dict>" for p in values) +
+                    "</array></dict></plist>").encode()
+
+        def js(values):
+            return ("[" + ",".join("{regex:" + json.dumps(p) + "}" for p in values) + "]").encode()
+
+        java = ["java-method", "java-return", "java-generic"]
+        adapted = ["assert-old", "own-old", "interpolation-old"]
+        converted = ["assert-new", "own-new", "interpolation-new"]
+        redcar = plist([java[0]])
+        redcar_grant = b"Permission to copy, use, modify, sell and distribute"
+        data = {"redcar_original": redcar, "redcar_updated": plist([java[0], "var"]),
+                "redcar_initial_grant": redcar_grant, "redcar_updated_grant": redcar_grant,
+                "vala_initial": redcar, "vala_pre_rewrite": redcar,
+                "java_early": plist(java), "java_licensed": plist(java + ["later-java"]),
+                "java_grant": b"intro\ncomplete grant", "vala_mit":
+                    b"Copyright (C) 2014 Matt Butcher\nPermission is hereby granted",
+                "vala_rewrite": plist(java), "vala_delta1": plist(java + adapted[:2]),
+                "vala_delta2": plist(java + adapted),
+                "vala_pre_import": plist(java + adapted),
+                "vala_licensed": plist(java + adapted + ["later-fix"]),
+                "first_ace": js(java + converted)}
+        spec = {name: {"path": name + ".plist", "name": name} for name in data}
+        spec["java_witnesses"] = java
+        spec["butcher_witnesses"] = [
+            {"name": str(i), "before": "vala_rewrite" if i < 2 else "vala_delta1",
+             "addition": "vala_delta1" if i < 2 else "vala_delta2",
+             "origin": a, "converted": c} for i, (a, c) in enumerate(zip(adapted, converted))]
+        cached = lambda pin: data[pin["name"]]
+        current = js(java + converted)
+        carriers = {"file": (current, current)}
+        report = audit.check_vala_inherited_rights(spec, cached, current, carriers, b"complete grant")
+        self.assertEqual(report["java_shared_unique"], 3)
+        self.assertEqual(report["lucraft_retained_exact_unique"], 1)
+        self.assertEqual(report["lucraft_distinctive_non_java_exact_unique"], 0)
+        self.assertEqual(len(report["butcher_adaptations"]), 3)
+        with self.assertRaisesRegex(ValueError, "Java pattern chain drift"):
+            audit.check_vala_inherited_rights(
+                spec, cached, current, {"file": (current, js(java[:2] + converted))},
+                b"complete grant")
+        with self.assertRaisesRegex(ValueError, "Butcher pattern chain drift"):
+            audit.check_vala_inherited_rights(
+                spec, cached, current, {"file": (current, js(java + converted[:2]))},
+                b"complete grant")
+        with self.assertRaisesRegex(ValueError, "authority witness drift"):
+            audit.check_vala_inherited_rights(spec, cached, current, carriers, b"wrong grant")
+        data["vala_delta1"] = plist(java)
+        with self.assertRaisesRegex(ValueError, "Butcher pattern chain drift"):
+            audit.check_vala_inherited_rights(spec, cached, current, carriers, b"complete grant")
+        data["vala_delta1"] = plist(java + adapted[:2])
+        for name in ("redcar_original", "redcar_updated", "vala_initial", "vala_pre_rewrite",
+                     "vala_rewrite", "vala_pre_import", "vala_licensed"):
+            # Keep original byte identity and the required distinct updated/licensed snapshots.
+            values = (java if name.startswith("vala_") and name not in ("vala_initial", "vala_pre_rewrite")
+                      else [java[0]])
+            if name in ("vala_pre_import", "vala_licensed"):
+                values += adapted
+            if name == "redcar_updated":
+                values += ["var"]
+            if name == "vala_licensed":
+                values += ["later-fix"]
+            data[name] = plist(values + ["unreviewed-original"])
+        all_fields = js(java + converted + ["unreviewed-original"])
+        data["first_ace"] = all_fields
+        with self.assertRaisesRegex(ValueError, "Lucraft literal witness"):
+            audit.check_vala_inherited_rights(
+                spec, cached, all_fields, {"file": (all_fields, all_fields)}, b"complete grant")
+
     def test_rust_scoped_notices_exact_boundary_and_bytes(self):
         grant = b"* Additional copyright may be retained by contributors\nMIT grant\n"
         license_raw = b"Unrelated third-party notices\n" + grant

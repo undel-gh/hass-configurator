@@ -1415,6 +1415,63 @@ def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
                             "Functional names are not ownership claims; no whole-mode license assignment."]}
 
 
+def check_vala_inherited_rights(spec, cached, current_raw, carrier_raw, notice):
+    """Bounded historical Vala expression chains; not whole-mode rights."""
+    get = lambda key: cached(spec[key])
+    if (get("redcar_original") != get("vala_initial")
+            or get("redcar_original") == get("redcar_updated")
+            or get("redcar_initial_grant") != get("redcar_updated_grant")
+            or b"Permission to copy, use, modify, sell and distribute" not in get("redcar_initial_grant")
+            or not notice or notice not in get("java_grant")
+            or b"Copyright (C) 2014 Matt Butcher" not in get("vala_mit")
+            or b"Permission is hereby granted" not in get("vala_mit")
+            or get("vala_pre_import") == get("vala_licensed")):
+        raise ValueError("Vala historical authority witness drift")
+    grammar = lambda key: set(grammar_patterns(get(key), spec[key]["path"]))
+    regexes = lambda raw: set(lexical_patterns(raw, line_comments=True, quoted_keys=True)[0])
+    if not carrier_raw:
+        raise ValueError("Missing Vala carriers")
+    delivery = regexes(get("first_ace")) & regexes(current_raw)
+    for pair in carrier_raw.values():
+        for raw in pair:
+            delivery &= regexes(raw)
+    java_early, java_licensed = grammar("java_early"), grammar("java_licensed")
+    rewrite = grammar("vala_rewrite")
+    pre, licensed = grammar("vala_pre_import"), grammar("vala_licensed")
+    java_shared = java_early & java_licensed & rewrite & pre & licensed & delivery
+    witnesses = spec["java_witnesses"]
+    if len(witnesses) != 3 or len(set(witnesses)) != 3 or not set(witnesses) <= java_shared:
+        raise ValueError("Vala inherited Java pattern chain drift")
+    original = (grammar("redcar_original") & grammar("redcar_updated")
+                & grammar("vala_pre_rewrite") & rewrite & pre & licensed & delivery)
+    if original - (java_early | java_licensed):
+        raise ValueError("Unreviewed distinctive Lucraft literal witness")
+    adaptations = []
+    for group in spec["butcher_witnesses"]:
+        origin, converted = group["origin"], group["converted"]
+        if (origin in java_early | java_licensed | grammar("redcar_original")
+                | grammar("vala_pre_rewrite") | grammar(group["before"])
+                or origin not in grammar(group["addition"]) & pre & licensed
+                or converted not in delivery):
+            raise ValueError("Vala Butcher pattern chain drift: " + group["name"])
+        adaptations.append({"name": group["name"], "origin_sha256": pattern_digest(origin),
+                            "converted_sha256": pattern_digest(converted),
+                            "exact_source_and_carrier_chain": True})
+    if len(adaptations) != 3 or len({x["origin_sha256"] for x in adaptations}) != 3:
+        raise ValueError("Vala Butcher scope drift")
+    return {"status": "scoped-attribution-candidate-review-open",
+            "redcar_initial_equals_vala_initial": True,
+            "redcar_historical_grant_continuity": True,
+            "java_grant_excerpt_exact": True, "butcher_mit_witness": True,
+            "java_shared_unique": len(java_shared),
+            "java_witnesses": [pattern_digest(p) for p in witnesses],
+            "lucraft_retained_exact_unique": len(original),
+            "lucraft_distinctive_non_java_exact_unique": 0,
+            "butcher_adaptations": adaptations,
+            "limitations": ["Literal-field evidence, not semantic or derivative absence.",
+                            "Mixed ancestry and unmapped expression remain residual."]}
+
+
 def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
     """Pinned historical alternatives, bounded marker checks, not authority."""
     current, _ = lexical_patterns(current_raw, line_comments=True, quoted_keys=True)
@@ -1445,6 +1502,10 @@ def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
               "byte_equal_pairs": len(spec["byte_equal"]),
               "byte_different_pairs": len(spec["byte_different"]),
               "status": "bounded-provenance-review-open"}
+    if "vala_inherited_rights" in spec:
+        result["vala_inherited_rights"] = check_vala_inherited_rights(
+            spec["vala_inherited_rights"], cached, current_raw, carrier_raw,
+            read_file(PACKAGE, "third_party/licenses/embedded/textmate-io-bundle-license.txt"))
     if "rust_inherited_rights" in spec:
         result["rust_inherited_rights"] = check_rust_inherited_rights(
             spec["rust_inherited_rights"], cached, current_raw, carrier_raw)

@@ -4051,10 +4051,58 @@
           "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
           "path": "README.md",
           "git_blob": "d7799195aed618a0583db213a538d0d7bf124381"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+          "path": "Bundles/Vala.tmbundle/Syntaxes/Vala.plist",
+          "git_blob": "daa95aebd074b5b48b5ec676b1c9089fdccb7dd6"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+          "path": "LICENSE",
+          "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "91b272855eb1516165e7a9cc9639a075933e0eff",
+          "path": "Bundles/Vala.tmbundle/Syntaxes/Vala.plist",
+          "git_blob": "8375c03b276771f5a9d94769dc735001312f15df"
+        },
+        {
+          "repository": "danlucraft/redcar-bundles",
+          "revision": "91b272855eb1516165e7a9cc9639a075933e0eff",
+          "path": "LICENSE",
+          "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "6ea1cc187c3e1be58ac05624b735b81c0e2dd6f2",
+          "path": "Syntaxes/Vala.plist",
+          "git_blob": "daa95aebd074b5b48b5ec676b1c9089fdccb7dd6"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "cfca3a64285c76857147947139fd31cc2691d68a",
+          "path": "Syntaxes/Vala.plist",
+          "git_blob": "c50c1293274828aa2b210a8bdae82ee6db6fce68"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "3ecfdd7ebd6ce22db0bb1044c91a0072ee30896e",
+          "path": "Syntaxes/Vala.plist",
+          "git_blob": "cb433baf7a2550e2b549fcbe156466c45e9c1b0f"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "7e1943d53b93334d9d8a5dc3b6a84dc4c95e81cc",
+          "path": "Syntaxes/Vala.plist",
+          "git_blob": "048e372ba6fa086edcdc6d30098687b35b0223ad"
         }
       ],
       "disposition": "nested-rights-review-open",
-      "rights": "Original Daniel Lucraft, Java TextMate grammar explicitly inherited, 2013 pre-import grammar; MIT added Nov 2014 after June Ace import and later grammar blob differs. Existing Vala snippet notices do not clear highlighter. Need Java/Redcar grammar comparison and rights scope. R5.7d.6e.5: Matt Butcher 2010-12-08 commit af55cfc7 explicitly restarts grammar from Java bundle, README credits Daniel Lucraft original Vala. 2009 pre-rewrite Java grammar, 2011 license-bearing Java grammar (different blob), 2010 Vala rewrite, 2013 Vala and current Ace mapped. 38 shared unique literal fields across 2009 Java/2010 rewrite/2013 Vala/current Ace in preliminary scan; distinguish exact from converted fragments. Existing 2014 MIT grant Matt Butcher covers his material only; scope inherited Java, Lucraft and later changes separately. Need license-bearing Java witness continuity/exception tree and separate Vala-specific retained mapping before integration.",
+      "rights": "Original Daniel Lucraft, Java TextMate grammar explicitly inherited, 2013 pre-import grammar; MIT added Nov 2014 after June Ace import and later grammar blob differs. Existing Vala snippet notices do not clear highlighter. Need Java/Redcar grammar comparison and rights scope. R5.7d.6e.5: Matt Butcher 2010-12-08 commit af55cfc7 explicitly restarts grammar from Java bundle, README credits Daniel Lucraft original Vala. 2009 pre-rewrite Java grammar, 2011 license-bearing Java grammar (different blob), 2010 Vala rewrite, 2013 Vala and current Ace mapped. 38 shared unique literal fields across 2009 Java/2010 rewrite/2013 Vala/current Ace in preliminary scan; distinguish exact from converted fragments. Existing 2014 MIT grant Matt Butcher covers his material only; scope inherited Java, Lucraft and later changes separately. Need license-bearing Java witness continuity/exception tree and separate Vala-specific retained mapping before integration. R5.7d.6e.5.3: Lucraft-authored Redcar initial 2009 grammar is byte-identical to Butcher 2010 initial import; Redcar var update differs, same root TextMate-style grant in both revisions (scope wording references MacroMates SVN; no blanket grant inference). Eight shared exact pre-rewrite literal fields are also present in Java; no distinctive Lucraft-only retained exact literal identified. Official 2011 Java grant-bearing tree, no inline/adjacent exception found for Java.plist; three exact distinctive retained method/generic witnesses support scoped TextMate attribution candidate only. Butcher's own 2010 assertion/ownership/interpolation changes traced from individual commits through 2013 and 2014 licensed grammar and first/current/delivered Ace conversions. PR #11 explicitly requested permission for GitHub syntax highlighting; author Butcher approved and merged 2014 MIT grant. Scoped MIT candidate for mapped adaptations, not inherited Java, functional words, original Lucraft or full mode. Remaining generic parsing change and all unmapped material residual; no inventory/notice changes in research increment.",
       "direct_descendant_review": {
         "comparison_pins": [
           {
@@ -4142,7 +4190,133 @@
               "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7"
             }
           ]
-        ]
+        ],
+        "vala_inherited_rights": {
+          "redcar_original": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+            "path": "Bundles/Vala.tmbundle/Syntaxes/Vala.plist",
+            "git_blob": "daa95aebd074b5b48b5ec676b1c9089fdccb7dd6"
+          },
+          "redcar_initial_grant": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "21ff196d839c2793c83db9df08160ab1852e07fc",
+            "path": "LICENSE",
+            "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+          },
+          "redcar_updated": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "91b272855eb1516165e7a9cc9639a075933e0eff",
+            "path": "Bundles/Vala.tmbundle/Syntaxes/Vala.plist",
+            "git_blob": "8375c03b276771f5a9d94769dc735001312f15df"
+          },
+          "redcar_updated_grant": {
+            "repository": "danlucraft/redcar-bundles",
+            "revision": "91b272855eb1516165e7a9cc9639a075933e0eff",
+            "path": "LICENSE",
+            "git_blob": "4446030e4815a6abda7152a72dabc028ff7e042f"
+          },
+          "vala_initial": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "6ea1cc187c3e1be58ac05624b735b81c0e2dd6f2",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "daa95aebd074b5b48b5ec676b1c9089fdccb7dd6"
+          },
+          "vala_pre_rewrite": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "cfca3a64285c76857147947139fd31cc2691d68a",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "c50c1293274828aa2b210a8bdae82ee6db6fce68"
+          },
+          "vala_delta1": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "3ecfdd7ebd6ce22db0bb1044c91a0072ee30896e",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "cb433baf7a2550e2b549fcbe156466c45e9c1b0f"
+          },
+          "vala_delta2": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "7e1943d53b93334d9d8a5dc3b6a84dc4c95e81cc",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "048e372ba6fa086edcdc6d30098687b35b0223ad"
+          },
+          "java_early": {
+            "repository": "textmate/java.tmbundle",
+            "revision": "214bd68d7f8532f7602f9856ded7e0c00714a910",
+            "path": "Syntaxes/Java.plist",
+            "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489"
+          },
+          "java_licensed": {
+            "repository": "textmate/java.tmbundle",
+            "revision": "a645180144352db23645086232a5874bfa34d3f6",
+            "path": "Syntaxes/Java.plist",
+            "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7"
+          },
+          "java_grant": {
+            "repository": "textmate/java.tmbundle",
+            "revision": "a645180144352db23645086232a5874bfa34d3f6",
+            "path": "README.mdown",
+            "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+          },
+          "vala_rewrite": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f"
+          },
+          "vala_pre_import": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "40ec6f4f5e1cf921d521d0589fd9e7fc6ba0b305",
+            "path": "Syntaxes/Vala.tmLanguage",
+            "git_blob": "f4e1f6637234a11be71dad97f9a2a745ad3490c9"
+          },
+          "vala_licensed": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "bb84dccd11ef7edd01882367e241bdcbfcf164bc",
+            "path": "Syntaxes/Vala.tmLanguage",
+            "git_blob": "041006fa4346f8b8130c5b4e0eaa9b1a25cc0e1f"
+          },
+          "vala_mit": {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "bb84dccd11ef7edd01882367e241bdcbfcf164bc",
+            "path": "LICENSE",
+            "git_blob": "1ee64503bcb3ae31e5b01f5cf61e9a02846cb3a3"
+          },
+          "first_ace": {
+            "repository": "ajaxorg/ace",
+            "revision": "a7cac9466d563ed31bad9e0fa8d13b463ee5f6d9",
+            "path": "lib/ace/mode/vala_highlight_rules.js",
+            "git_blob": "f199426d38f552876bb031762721d59cad06eaeb"
+          },
+          "java_witnesses": [
+            "(?=\\w.*\\s+\\w+\\s*\\()",
+            "(?=\\w+\\s*\\()",
+            ">|[^\\w\\s,\\[\\]<]"
+          ],
+          "butcher_witnesses": [
+            {
+              "name": "assertion adaptation",
+              "before": "vala_rewrite",
+              "addition": "vala_delta1",
+              "origin": "\\b(assert|requires|ensures)\\s",
+              "converted": "\\b(assert|requires|ensures)(\\s)"
+            },
+            {
+              "name": "ownership adaptation",
+              "before": "vala_rewrite",
+              "addition": "vala_delta1",
+              "origin": "(owned|unowned)",
+              "converted": "owned|unowned"
+            },
+            {
+              "name": "interpolated string escape adaptation",
+              "before": "vala_delta1",
+              "addition": "vala_delta2",
+              "origin": "\\\\.|%[\\w\\.\\-]+|\\$(\\w+|\\([\\w\\s\\+\\-\\*\\/]+\\))",
+              "converted": "\\\\.|%[\\w\\.\\-]+|\\$(?:\\w+|\\([\\w\\s\\+\\-\\*\\/]+\\))"
+            }
+          ]
+        }
       }
     },
     {
