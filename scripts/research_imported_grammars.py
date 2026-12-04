@@ -1175,6 +1175,53 @@ def descendant_json_body(raw):
     return body["uuid"], patterns
 
 
+def check_direct_descendant_review(spec, cached, current_raw, carrier_raw):
+    """Pinned historical alternatives, bounded marker checks, not authority."""
+    current, _ = lexical_patterns(current_raw, line_comments=True, quoted_keys=True)
+    copies = {name: tuple(lexical_patterns(raw, line_comments=True, quoted_keys=True)[0]
+                           for raw in pair)
+              for name, pair in carrier_raw.items()}
+    for key, expected in (("byte_equal", True), ("byte_different", False)):
+        for left, right in spec[key]:
+            if (cached(left) == cached(right)) != expected:
+                raise ValueError("Direct/descendant byte relation drift")
+    comparisons = []
+    for pin in spec["comparison_pins"]:
+        origin = grammar_patterns(cached(pin), pin["path"])
+        comparisons.append({"pin": pin, "comparison": stats(origin, current, copies)})
+    markers = []
+    for group in spec["marker_groups"]:
+        needle = group["needle"].encode("utf-8")
+        if not needle or not group["pins"]:
+            raise ValueError("Empty direct/descendant marker scope")
+        raw_inputs = [cached(pin) for pin in group["pins"]]
+        if group["delivery"]:
+            raw_inputs += [current_raw] + [raw for pair in carrier_raw.values() for raw in pair]
+        if not all(needle in raw for raw in raw_inputs):
+            raise ValueError("Missing direct/descendant marker: " + group["needle"])
+        markers.append({"marker_sha256": digest(needle), "inputs": len(raw_inputs),
+                        "delivery": group["delivery"]})
+    result = {"comparisons": comparisons, "marker_checks": markers,
+              "byte_equal_pairs": len(spec["byte_equal"]),
+              "byte_different_pairs": len(spec["byte_different"]),
+              "status": "bounded-provenance-review-open"}
+    if "descendant_delta" in spec:
+        delta = spec["descendant_delta"]
+        old_uuid, old = descendant_json_body(cached(delta["before"]))
+        new_uuid, new = descendant_json_body(cached(delta["after"]))
+        added = delta["added"]
+        if (old_uuid != new_uuid or added in old or new.count(added) != 1
+                or [p for p in new if p != added] != old
+                or added in current or any(added in values for pair in copies.values()
+                                          for values in pair)):
+            raise ValueError("Descendant additive pattern drift")
+        result["descendant_delta"] = {"uuid": old_uuid, "before_positions": len(old),
+                                     "after_positions": len(new),
+                                     "added_sha256": pattern_digest(added),
+                                     "added_absent_in_current_and_carriers": True}
+    return result
+
+
 def compare_descendant(row, raw, historical_raw, current_raw, carrier_raw):
     """Later same-UUID witness; not the historical input or a license grant."""
     uuid, origin = descendant_json_body(raw)
@@ -1508,6 +1555,17 @@ def run(source, archive, residual_path, output):
                         {filename: (module_bytes(members[plain_prefix+filename], target),
                                     module_bytes(delivered[filename], target))
                          for filename in row["carriers"]})
+            if row.get("direct_descendant_review"):
+                def direct_cached(pin):
+                    raw = cache[(pin["repository"], pin["revision"], pin["path"])]
+                    if git_blob_sha1(raw) != pin["git_blob"]:
+                        raise ValueError("Conflicting direct/descendant historical pin")
+                    return raw
+                result["direct_descendant_review"] = check_direct_descendant_review(
+                    row["direct_descendant_review"], direct_cached, current_raw,
+                    {filename: (module_bytes(members[plain_prefix+filename], target),
+                                module_bytes(delivered[filename], target))
+                     for filename in row["carriers"]})
             if row.get("descendant"):
                 pin = row["descendant"]["pin"]
                 h = row["ace_history"]

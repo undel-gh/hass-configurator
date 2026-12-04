@@ -32,10 +32,44 @@
           "revision": "452f797361b43cbe40847b6b58baaded79f4ba0d",
           "path": "README.md",
           "git_blob": "21ab02cc93ffa09e8c9cedb3867878592a47e6dd"
+        },
+        {
+          "repository": "jimhawkridge/SublimeABC",
+          "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
+          "path": "ABC Notation.tmLanguage",
+          "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
         }
       ],
       "disposition": "retained-lineage-review-open",
-      "rights": "Original license not established; separate Zupfnoter modifications and earlier CLA evidence do not clear Hawkridge grammar. Snippet exclusion does not clear retained mode."
+      "rights": "Original license not established; separate Zupfnoter modifications and earlier CLA evidence do not clear Hawkridge grammar. Snippet exclusion does not clear retained mode. R5.7d.6e.5: Original three-commit 2012 repository tree 0d48e6f2ed0b608f755d2fdb5980787cd5ffea9b contains four files and no license file; README has no express grant. Initial 2012 grammar and later revision differ. First Ace import 2014-12-14 by Bernhard Weichel. Prior three exact retained witnesses, including one 43-character expression; no permission inferred from Zupfnoter CLA or downstream Apache Sfortzando rewrite. Request original Hawkridge grant and separately scope Ace modifications; no exclusion authorized.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "jimhawkridge/SublimeABC",
+            "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
+            "path": "ABC Notation.tmLanguage",
+            "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
+          }
+        ],
+        "marker_groups": [],
+        "byte_equal": [],
+        "byte_different": [
+          [
+            {
+              "repository": "jimhawkridge/SublimeABC",
+              "revision": "b26743b6e0a3397c00a6f90e8d0e4c7c2660cbd8",
+              "path": "ABC Notation.tmLanguage",
+              "git_blob": "e780f1b7cdd89a680033337e1ee9b3c4fbe85ed9"
+            },
+            {
+              "repository": "jimhawkridge/SublimeABC",
+              "revision": "452f797361b43cbe40847b6b58baaded79f4ba0d",
+              "path": "ABC Notation.tmLanguage",
+              "git_blob": "cf9ae518da7631f39c07e2c26834fa5e2793910c"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "actionscript",
@@ -965,10 +999,174 @@
           "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
           "path": "info.plist",
           "git_blob": "42fd27c406e69de76a5384ea9be00a68d181b0b3"
+        },
+        {
+          "repository": "textmate/forth.tmbundle",
+          "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+          "path": "Syntaxes/Forth.tmLanguage",
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+        },
+        {
+          "repository": "textmate/forth.tmbundle",
+          "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+          "path": "Syntaxes/Forth.tmLanguage",
+          "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+        },
+        {
+          "repository": "textmate/forth.tmbundle",
+          "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "textmate/forth.tmbundle",
+          "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+          "path": "info.plist",
+          "git_blob": "0c45c9c8147bb38680e4ae685936edea467afffc"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+          "path": "lib/ace/mode/forth_highlight_rules.js",
+          "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01"
         }
       ],
       "disposition": "retained-lineage-review-open",
-      "rights": "Charles Turner contact credit in bundle info; no license obtained from checked LICENSE/README paths. Explicit source URL and converted boundary/case patterns; exact original Ace import date not established, 2016 witness is later."
+      "rights": "Charles Turner contact credit in bundle info; no license obtained from checked LICENSE/README paths. Explicit source URL and converted boundary/case patterns; exact original Ace import date not established, 2016 witness is later. R5.7d.6e.5: Original official 2008-09-05 bundle sent by Charles Turner; 2016-08-15 README grant added with byte-identical grammar (three-file nontruncated tree), no inline rights marker or sidecar. Author's 2012 independent revision differs; 15 shared unique literal source patterns (preliminary lexical comparison), retained two ordered vocabulary fragments through first 2013-04-05 Ace and current carrier. Candidate scoped original TextMate grant, not newer Turner material or whole-mode clearance. Exact converted field mapping and notice applicability review before integration.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "textmate/forth.tmbundle",
+            "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+            "path": "Syntaxes/Forth.tmLanguage",
+            "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+          },
+          {
+            "repository": "textmate/forth.tmbundle",
+            "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+            "path": "Syntaxes/Forth.tmLanguage",
+            "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Permission to copy, use, modify, sell and distribute",
+            "pins": [
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+                "path": "README.mdown",
+                "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "Charles Turner",
+            "pins": [
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+                "path": "info.plist",
+                "git_blob": "0c45c9c8147bb38680e4ae685936edea467afffc"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "TRUE|FALSE|BL|PI|CELL|C/L|R/O|W/O|R/W",
+            "pins": [
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+              },
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+              },
+              {
+                "repository": "vze26m98/Forth.tmbundle",
+                "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+                "path": "lib/ace/mode/forth_highlight_rules.js",
+                "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01"
+              }
+            ],
+            "delivery": true
+          },
+          {
+            "needle": "2CONSTANT|2VARIABLE|ALIAS|CONSTANT|CREATE-INTERPRET/COMPILE",
+            "pins": [
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+              },
+              {
+                "repository": "textmate/forth.tmbundle",
+                "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+              },
+              {
+                "repository": "vze26m98/Forth.tmbundle",
+                "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+                "path": "Syntaxes/Forth.tmLanguage",
+                "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+                "path": "lib/ace/mode/forth_highlight_rules.js",
+                "git_blob": "aa67ec554b8e1b7b2f5184ff074dbc4296cbbb01"
+              }
+            ],
+            "delivery": true
+          }
+        ],
+        "byte_equal": [
+          [
+            {
+              "repository": "textmate/forth.tmbundle",
+              "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+            },
+            {
+              "repository": "textmate/forth.tmbundle",
+              "revision": "0ea5c8d5bf557dedeba7353dd0270d43c818ae2a",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+            }
+          ]
+        ],
+        "byte_different": [
+          [
+            {
+              "repository": "textmate/forth.tmbundle",
+              "revision": "a5437dbf8c1c5d209d3d8adb3f45e6827db1e2bd",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "9b6da5f2de1797341719880ea2f57af80829ffaf"
+            },
+            {
+              "repository": "vze26m98/Forth.tmbundle",
+              "revision": "2d0a1d6ad4a9ed196614241d2afdbbe671e775d7",
+              "path": "Syntaxes/Forth.tmLanguage",
+              "git_blob": "34437ad47f2dea7b5063d009ab170c6c57cd33fb"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "haskell",
@@ -1684,10 +1882,16 @@
           "revision": "8c450ea2c95e12236f08d0b3868cea1f76c24256",
           "path": "package.json",
           "git_blob": "67eb34f5ee8942d4e06d3ca1c50c1f99b9879e7f"
+        },
+        {
+          "repository": "angie/language-logicblox",
+          "revision": "74ca2af60068ff06f37fe26b65ae120f2f049828",
+          "path": "grammars/logicblox.cson",
+          "git_blob": "729f259cb2283885bcc128ed9dc7494820ed6e7f"
         }
       ],
       "disposition": "descendant-lineage-review-open",
-      "rights": "Original pre-2013 LogicBlox.tmbundle not recovered. Later 2015-09-16 Atom initial commit 8c450ea2 explicitly says conversion from tmBundle and README says ported from LogicBlox.tmBundle. Its grammar has same UUID as first/current Ace; exact distinctive pattern relations support common lineage, not direction of acquisition or original source file identity. package.json declares MIT for later package 0.0.1, checked LICENSE paths unavailable; no independent original contributor permission. No original grant inferred from descendant metadata.",
+      "rights": "Original pre-2013 LogicBlox.tmbundle not recovered. Later 2015-09-16 Atom initial commit 8c450ea2 explicitly says conversion from tmBundle and README says ported from LogicBlox.tmBundle. Its grammar has same UUID as first/current Ace; exact distinctive pattern relations support common lineage, not direction of acquisition or original source file identity. package.json declares MIT for later package 0.0.1, checked LICENSE paths unavailable; no independent original contributor permission. No original grant inferred from descendant metadata. R5.7d.6e.5: Atom grammar change 2016-01-18 adds one named-branch regex, absent in delivered Ace; same UUID and all prior regex fields remain. Initial Atom material explicitly converted from older tmBundle; MIT manifest later cannot alone establish original author authority. Original source acquisition remains blocked. No assignment of later Atom MIT to retained original Ace.",
       "descendant": {
         "pin": {
           "repository": "angie/language-logicblox",
@@ -1696,6 +1900,42 @@
           "git_blob": "27f68989e26e2230b75df5ef785c55d180e971db"
         },
         "uuid": "59bf5022-e261-453f-b1cb-9f9fa0712413"
+      },
+      "direct_descendant_review": {
+        "comparison_pins": [],
+        "marker_groups": [],
+        "byte_equal": [],
+        "byte_different": [
+          [
+            {
+              "repository": "angie/language-logicblox",
+              "revision": "8c450ea2c95e12236f08d0b3868cea1f76c24256",
+              "path": "grammars/logicblox.cson",
+              "git_blob": "27f68989e26e2230b75df5ef785c55d180e971db"
+            },
+            {
+              "repository": "angie/language-logicblox",
+              "revision": "74ca2af60068ff06f37fe26b65ae120f2f049828",
+              "path": "grammars/logicblox.cson",
+              "git_blob": "729f259cb2283885bcc128ed9dc7494820ed6e7f"
+            }
+          ]
+        ],
+        "descendant_delta": {
+          "before": {
+            "repository": "angie/language-logicblox",
+            "revision": "8c450ea2c95e12236f08d0b3868cea1f76c24256",
+            "path": "grammars/logicblox.cson",
+            "git_blob": "27f68989e26e2230b75df5ef785c55d180e971db"
+          },
+          "after": {
+            "repository": "angie/language-logicblox",
+            "revision": "74ca2af60068ff06f37fe26b65ae120f2f049828",
+            "path": "grammars/logicblox.cson",
+            "git_blob": "729f259cb2283885bcc128ed9dc7494820ed6e7f"
+          },
+          "added": "[a-zA-Z_][a-zA-Z_0-9:]*(@[a-zA-Z_0-9:]*)(?=(\\(|\\[))"
+        }
       }
     },
     {
@@ -2139,9 +2379,123 @@
         "path": "lib/ace/mode/prolog_highlight_rules.js",
         "git_blob": "22cdcbb3bbabf1768dd56954c83da170b8bb63fd"
       },
-      "other": [],
+      "other": [
+        {
+          "repository": "textmate/prolog.tmbundle",
+          "revision": "5da9d953980280d7d81f3e21742529e4241a5fde",
+          "path": "Syntaxes/Prolog.tmLanguage",
+          "git_blob": "49844d001d83a8ef7f1124f1f3e0ca0b12d59d95"
+        },
+        {
+          "repository": "textmate/prolog.tmbundle",
+          "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "schinckel/SWI-Prolog.tmbundle",
+          "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+          "path": "Syntaxes/Prolog.tmLanguage",
+          "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+        },
+        {
+          "repository": "schinckel/SWI-Prolog.tmbundle",
+          "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+          "path": "info.plist",
+          "git_blob": "4a658087b9cc326e24dca108a6fc5e80f8e48c2c"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+          "path": "lib/ace/mode/prolog_highlight_rules.js",
+          "git_blob": "fb3fa74fc7d93361462b74704c0d400a39e22574"
+        }
+      ],
       "disposition": "source-acquisition-review-open",
-      "rights": "Named stephenroller/prolog-tmbundle source inaccessible through checked endpoints; historical Ace fix 2013-11-30, source URL survives. Exact input, license and possible alternate fork not established."
+      "rights": "Named stephenroller/prolog-tmbundle source inaccessible through checked endpoints; historical Ace fix 2013-11-30, source URL survives. Exact input, license and possible alternate fork not established. R5.7d.6e.5: First Ace import 2013-04-05 exact pin; explicitly names unavailable stephenroller/prolog-tmbundle. SWI-Prolog 2009-04-26 Matthew Schinckel candidate with 47 literal positions and characteristic duplicate head vocabulary and fact token label; official 2011 TextMate Prolog has different UUID/structure, only limited shared basic syntax. SWI candidate much closer, but no proof of direct copy direction, named source identity or license. Official Prolog grant does not clear SWI or Roller material; no assignment.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "textmate/prolog.tmbundle",
+            "revision": "5da9d953980280d7d81f3e21742529e4241a5fde",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "49844d001d83a8ef7f1124f1f3e0ca0b12d59d95"
+          },
+          {
+            "repository": "schinckel/SWI-Prolog.tmbundle",
+            "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+            "path": "Syntaxes/Prolog.tmLanguage",
+            "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Permission to copy, use, modify, sell and distribute",
+            "pins": [
+              {
+                "repository": "textmate/prolog.tmbundle",
+                "revision": "6b66efc674a056c480cd3092ff13f296ef503238",
+                "path": "README.mdown",
+                "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "head|head|integer",
+            "pins": [
+              {
+                "repository": "schinckel/SWI-Prolog.tmbundle",
+                "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+                "path": "Syntaxes/Prolog.tmLanguage",
+                "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+                "path": "lib/ace/mode/prolog_highlight_rules.js",
+                "git_blob": "fb3fa74fc7d93361462b74704c0d400a39e22574"
+              }
+            ],
+            "delivery": true
+          },
+          {
+            "needle": "entity.name.function.fact.basic.prolog",
+            "pins": [
+              {
+                "repository": "schinckel/SWI-Prolog.tmbundle",
+                "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+                "path": "Syntaxes/Prolog.tmLanguage",
+                "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+                "path": "lib/ace/mode/prolog_highlight_rules.js",
+                "git_blob": "fb3fa74fc7d93361462b74704c0d400a39e22574"
+              }
+            ],
+            "delivery": true
+          }
+        ],
+        "byte_equal": [],
+        "byte_different": [
+          [
+            {
+              "repository": "textmate/prolog.tmbundle",
+              "revision": "5da9d953980280d7d81f3e21742529e4241a5fde",
+              "path": "Syntaxes/Prolog.tmLanguage",
+              "git_blob": "49844d001d83a8ef7f1124f1f3e0ca0b12d59d95"
+            },
+            {
+              "repository": "schinckel/SWI-Prolog.tmbundle",
+              "revision": "0772122dd7da053fec577857cbbd735fc9c7bb5d",
+              "path": "Syntaxes/Prolog.tmLanguage",
+              "git_blob": "4fc3d9361beec49871059e356fb8a34592a0640b"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "rust",
@@ -2170,10 +2524,290 @@
           "revision": "a553a3f4b280a903dfe220790e9fbd234ad3f447",
           "path": "README.md",
           "git_blob": "9836a957ac301c52c01944d524be86cf265f483f"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "cbff8778addc75d0411841ce1214b945988a5b8b",
+          "path": "Rust.tmLanguage",
+          "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+        },
+        {
+          "repository": "rwaldron/Rust.tmbundle-1",
+          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+          "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
+          "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+        },
+        {
+          "repository": "rwaldron/Rust.tmbundle-1",
+          "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+          "path": "license.txt",
+          "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "7ab852395dcf970021d843d3d54c3a2c04b2eaf9",
+          "path": "LICENSE.txt",
+          "git_blob": "6c4e82ca35439fa67ef2387374ae06cf34f837fd"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "76c0c09c998953c86b1cda980ec497cced22f4c4",
+          "path": "LICENSE.txt",
+          "git_blob": "aa58c7809b108ccf7b2fe17cc076c2d8e4eda34d"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+          "path": "Rust.tmLanguage",
+          "git_blob": "23f7f668cfe3dae8c2cdf7f7f1fb1f3365854fa2"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+          "path": "README.md",
+          "git_blob": "15620ceb500828d6fb2199c78d667dac80e6841a"
+        },
+        {
+          "repository": "dbp/sublime-rust",
+          "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+          "path": "LICENSE.txt",
+          "git_blob": "e14c37141c506a74bd4a5e09cbc785ab0ac1bbbd"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "03fe8a35760e2b7ec0bc57e9fc787b4cb733ff52",
+          "path": "lib/ace/mode/rust_highlight_rules.js",
+          "git_blob": "03312a45dbc6112cff5500c723e79071a73b1a08"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+          "path": "src/etc/vim/syntax/rust.vim",
+          "git_blob": "70b8698553ea7873a74dace6df37c4e0626a342b"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+          "path": "src/etc/vim/syntax/rust.vim",
+          "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+        },
+        {
+          "repository": "rust-lang/rust.vim",
+          "revision": "2111663c7d2b1ff9ed0595c25e0ec2d624316a7b",
+          "path": "syntax/rust.vim",
+          "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+          "path": "LICENSE-MIT",
+          "git_blob": "bfa1f40439a8601b988af73814fc78b10703cecd"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+          "path": "LICENSE-APACHE",
+          "git_blob": "16fe87b06e802f094b3fbb0894b137bca2b16ef1"
+        },
+        {
+          "repository": "rust-lang/rust",
+          "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+          "path": "COPYRIGHT",
+          "git_blob": "f0ec45395c3d4df1220a6efe3958a2d47fa9ae9b"
         }
       ],
       "disposition": "nested-rights-review-open",
-      "rights": "README declares MIT, credits Daniel Patterson rewrite of Felix Martini package, primary Vim syntax Patrick Walton/Ben Blum, Tom Ellis TextMate help. Exact historical input and nested rights unresolved; no whole-grammar MIT or Rust compiler identity."
+      "rights": "README declares MIT, credits Daniel Patterson rewrite of Felix Martini package, primary Vim syntax Patrick Walton/Ben Blum, Tom Ellis TextMate help. Exact historical input and nested rights unresolved; no whole-grammar MIT or Rust compiler identity. R5.7d.6e.5: Original Tom Ellis revision d07c9152 recovered from rwaldron/Rust.tmbundle-1 (same Git object named by Felix Martini), byte-identical to Jan 2012 Sublime import, contemporaneous MIT copyright Webmuse/Tom Ellis. First Sublime LICENSE preserves credit; Aug 2012 adds Patterson modification credit, rewrite later removes copyright line while README credits authors and MIT. Exact pre-Ace March 31 2013 grammar and grant pinned; first Ace 2013-04-05. Historical 2012/2013 Rust Vim sources and dual-license project files pinned, 2013 rust.vim mirror byte-identical to compiler-tree Vim source. Root COPYRIGHT restricts express terms to files carrying notice; Vim header credits maintainers but lacks own license line. Tom Ellis Jan 2012 gist explicitly credits built-in JavaScript TextMate; no general MIT clearance of inherited material. Original grant and nested routes improved, but distinctive retained transformation mapping (especially Vim and older JS material) remains open; no compiler/Vim runtime identity.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "dbp/sublime-rust",
+            "revision": "cbff8778addc75d0411841ce1214b945988a5b8b",
+            "path": "Rust.tmLanguage",
+            "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+          },
+          {
+            "repository": "rwaldron/Rust.tmbundle-1",
+            "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+            "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
+            "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+          },
+          {
+            "repository": "dbp/sublime-rust",
+            "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+            "path": "Rust.tmLanguage",
+            "git_blob": "23f7f668cfe3dae8c2cdf7f7f1fb1f3365854fa2"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Copyright (c) 2012 Webmuse | Tom Ellis",
+            "pins": [
+              {
+                "repository": "rwaldron/Rust.tmbundle-1",
+                "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+                "path": "license.txt",
+                "git_blob": "28d7f058a74b575773429e4a8e4314790cf2d357"
+              },
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "7ab852395dcf970021d843d3d54c3a2c04b2eaf9",
+                "path": "LICENSE.txt",
+                "git_blob": "6c4e82ca35439fa67ef2387374ae06cf34f837fd"
+              },
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "76c0c09c998953c86b1cda980ec497cced22f4c4",
+                "path": "LICENSE.txt",
+                "git_blob": "aa58c7809b108ccf7b2fe17cc076c2d8e4eda34d"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "Modified by Daniel Patterson",
+            "pins": [
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "76c0c09c998953c86b1cda980ec497cced22f4c4",
+                "path": "LICENSE.txt",
+                "git_blob": "aa58c7809b108ccf7b2fe17cc076c2d8e4eda34d"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "This package is licensed under the MIT License.",
+            "pins": [
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+                "path": "README.md",
+                "git_blob": "15620ceb500828d6fb2199c78d667dac80e6841a"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "Patrick Walton",
+            "pins": [
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+                "path": "README.md",
+                "git_blob": "15620ceb500828d6fb2199c78d667dac80e6841a"
+              },
+              {
+                "repository": "rust-lang/rust",
+                "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+                "path": "src/etc/vim/syntax/rust.vim",
+                "git_blob": "70b8698553ea7873a74dace6df37c4e0626a342b"
+              },
+              {
+                "repository": "rust-lang/rust",
+                "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+                "path": "src/etc/vim/syntax/rust.vim",
+                "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+              },
+              {
+                "repository": "rust-lang/rust.vim",
+                "revision": "2111663c7d2b1ff9ed0595c25e0ec2d624316a7b",
+                "path": "syntax/rust.vim",
+                "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "Ben Blum",
+            "pins": [
+              {
+                "repository": "dbp/sublime-rust",
+                "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+                "path": "README.md",
+                "git_blob": "15620ceb500828d6fb2199c78d667dac80e6841a"
+              },
+              {
+                "repository": "rust-lang/rust",
+                "revision": "ef32a99f261091c677a0370cc9d0d00098478efd",
+                "path": "src/etc/vim/syntax/rust.vim",
+                "git_blob": "70b8698553ea7873a74dace6df37c4e0626a342b"
+              },
+              {
+                "repository": "rust-lang/rust",
+                "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+                "path": "src/etc/vim/syntax/rust.vim",
+                "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+              },
+              {
+                "repository": "rust-lang/rust.vim",
+                "revision": "2111663c7d2b1ff9ed0595c25e0ec2d624316a7b",
+                "path": "syntax/rust.vim",
+                "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "The Rust Project is dual-licensed under Apache 2.0 and MIT",
+            "pins": [
+              {
+                "repository": "rust-lang/rust",
+                "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+                "path": "COPYRIGHT",
+                "git_blob": "f0ec45395c3d4df1220a6efe3958a2d47fa9ae9b"
+              }
+            ],
+            "delivery": false
+          }
+        ],
+        "byte_equal": [
+          [
+            {
+              "repository": "dbp/sublime-rust",
+              "revision": "cbff8778addc75d0411841ce1214b945988a5b8b",
+              "path": "Rust.tmLanguage",
+              "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+            },
+            {
+              "repository": "rwaldron/Rust.tmbundle-1",
+              "revision": "d07c9152e7be84a0cf2c2cf33e07128615ff6e4",
+              "path": "Rust_tmbundle/Syntaxes/Rust.tmLanguage",
+              "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+            }
+          ],
+          [
+            {
+              "repository": "rust-lang/rust",
+              "revision": "47011e3b710e9ef43a753defc467fefe5dcfd9f3",
+              "path": "src/etc/vim/syntax/rust.vim",
+              "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+            },
+            {
+              "repository": "rust-lang/rust.vim",
+              "revision": "2111663c7d2b1ff9ed0595c25e0ec2d624316a7b",
+              "path": "syntax/rust.vim",
+              "git_blob": "87f4059716b35506f941a5846806c1a1d4fca426"
+            }
+          ]
+        ],
+        "byte_different": [
+          [
+            {
+              "repository": "dbp/sublime-rust",
+              "revision": "cbff8778addc75d0411841ce1214b945988a5b8b",
+              "path": "Rust.tmLanguage",
+              "git_blob": "6b9e824ba3e86ca90a071f34d19726a678cf09ac"
+            },
+            {
+              "repository": "dbp/sublime-rust",
+              "revision": "eb5aef5d9de2a42ed9b525bca23e26ceda80f267",
+              "path": "Rust.tmLanguage",
+              "git_blob": "23f7f668cfe3dae8c2cdf7f7f1fb1f3365854fa2"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "scrypt",
@@ -2256,10 +2890,105 @@
           "revision": "42f274a42cd50c43cd13d261f18a29169865a0b2",
           "path": "lib/ace/mode/smarty_highlight_rules.js",
           "git_blob": "dfc1f5932c0acbac4bb91066bbdd14a22049e703"
+        },
+        {
+          "repository": "textmate/php-smarty.tmbundle",
+          "revision": "44dd7cba8aeb080af000907a54f50faef4d93b99",
+          "path": "Syntaxes/Smarty.plist",
+          "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb"
+        },
+        {
+          "repository": "textmate/php-smarty.tmbundle",
+          "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+          "path": "Syntaxes/Smarty.plist",
+          "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb"
+        },
+        {
+          "repository": "textmate/php-smarty.tmbundle",
+          "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+          "path": "README.mdown",
+          "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433"
         }
       ],
       "disposition": "nested-rights-review-open",
-      "rights": "README credits PHP Smarty TextMate bundle; no express grant in checked README or LICENSE path. Trace earlier grammar and author permissions."
+      "rights": "README credits PHP Smarty TextMate bundle; no express grant in checked README or LICENSE path. Trace earlier grammar and author permissions. R5.7d.6e.5: Official 2005-2014 PHP Smarty grammar and 2014-11-13 standard grant recovered. License-bearing tree 74094e897433e60ed5b781a38c732869498656ee nontruncated, no adjacent grammar exception/inline grant found. 2015-05-08 official TextMate commit 0183152c explicitly imported the Sublime grammar, so cannot clear its prior independent contributions. Distinctive ordered modifier prefix survives original/Sublime/first/current Ace and actual carrier. Scoped original TextMate candidate only; remaining independent Sublime deltas open.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "textmate/php-smarty.tmbundle",
+            "revision": "44dd7cba8aeb080af000907a54f50faef4d93b99",
+            "path": "Syntaxes/Smarty.plist",
+            "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb"
+          },
+          {
+            "repository": "textmate/php-smarty.tmbundle",
+            "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+            "path": "Syntaxes/Smarty.plist",
+            "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Permission to copy, use, modify, sell and distribute",
+            "pins": [
+              {
+                "repository": "textmate/php-smarty.tmbundle",
+                "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+                "path": "README.mdown",
+                "git_blob": "4f1cd1b109c01562b105af6b9817e2d1607b8433"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "capitalize|cat|count_characters|count_paragraphs|count_sentences|count_words|date_format",
+            "pins": [
+              {
+                "repository": "textmate/php-smarty.tmbundle",
+                "revision": "44dd7cba8aeb080af000907a54f50faef4d93b99",
+                "path": "Syntaxes/Smarty.plist",
+                "git_blob": "305cbe5f7acc4ffa52c1d7fb63e7c3c1e2fa67bb"
+              },
+              {
+                "repository": "textmate/php-smarty.tmbundle",
+                "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+                "path": "Syntaxes/Smarty.plist",
+                "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb"
+              },
+              {
+                "repository": "amitsnyderman/sublime-smarty",
+                "revision": "4011d20e5cf50f655ac754ca0409a8c4b8e95ba2",
+                "path": "Syntaxes/Smarty.tmLanguage",
+                "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "99f49fdc4998097d03ba31a32012511dbc045520",
+                "path": "lib/ace/mode/smarty_highlight_rules.js",
+                "git_blob": "f67ee068a5461964e756e5f1bd224571749962db"
+              }
+            ],
+            "delivery": true
+          }
+        ],
+        "byte_equal": [],
+        "byte_different": [
+          [
+            {
+              "repository": "textmate/php-smarty.tmbundle",
+              "revision": "cbcdb59cb3590417d63efd8f30f07ac9eaa8143d",
+              "path": "Syntaxes/Smarty.plist",
+              "git_blob": "82b94acf8ed026602a82fb5e4ddf4d872df6dbbb"
+            },
+            {
+              "repository": "amitsnyderman/sublime-smarty",
+              "revision": "4011d20e5cf50f655ac754ca0409a8c4b8e95ba2",
+              "path": "Syntaxes/Smarty.tmLanguage",
+              "git_blob": "d37b9aaae5dbf3a2af6dfad1fd5bff0806324ac6"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "smithy",
@@ -2375,17 +3104,147 @@
           "revision": "43f1c35602edf42facfeb5aa7c301371045366f5",
           "path": "LICENSE.txt",
           "git_blob": "6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+          "path": "Syntaxes/SoyTemplate.tmLanguage",
+          "git_blob": "2105a82893e586dc2a7424cbfbca6ad0201bb18a"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+          "path": "README.md",
+          "git_blob": "97374ce5b360565ccb817dc35bea9002865b7183"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "66d2cdf7e8f5fec31cf3d0a8c97d1152864b07ba",
+          "path": "Syntaxes/SoyTemplate.tmLanguage",
+          "git_blob": "0c195e2b0703e8a1eb0d3f4de118c2a129d95b9d"
+        },
+        {
+          "repository": "anvie/SoyTemplate",
+          "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+          "path": "Syntaxes/SoyTemplate.tmLanguage",
+          "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
         }
       ],
       "disposition": "retained-lineage-review-open",
-      "rights": "anvie/SoyTemplate historical 2012 and 2014 grammar byte-identical; README invites patches but does not state grant, LICENSE/ LICENSE.txt checked at 2012 pin unavailable. 2012 rewrite by Kris Molendyke (merge #3); exact source acquisition and author scope unresolved. Later downstream Apache-2.0 fork cannot by itself license original material. HTML include separate Ace HTML highlighter. No Closure Templates runtime or TextMate default license inferred. Actual historical 2012 Git tree 80033f29e1da7827fe6c0140770145882cb90379 has no root/adjacent license candidate. Medium 2015 README/grammar lack express grant in checked paths; sgammon commit 43f1c356 on 2020-03-02 adds Apache-2.0 LICENSE.txt and credits earlier authors, does not establish authority for their original material.",
+      "rights": "anvie/SoyTemplate historical 2012 and 2014 grammar byte-identical; README invites patches but does not state grant, LICENSE/ LICENSE.txt checked at 2012 pin unavailable. 2012 rewrite by Kris Molendyke (merge #3); exact source acquisition and author scope unresolved. Later downstream Apache-2.0 fork cannot by itself license original material. HTML include separate Ace HTML highlighter. No Closure Templates runtime or TextMate default license inferred. Actual historical 2012 Git tree 80033f29e1da7827fe6c0140770145882cb90379 has no root/adjacent license candidate. Medium 2015 README/grammar lack express grant in checked paths; sgammon commit 43f1c356 on 2020-03-02 adds Apache-2.0 LICENSE.txt and credits earlier authors, does not establish authority for their original material. R5.7d.6e.5: Initial Aug 2011 robin grammar; January 2012 pre-rewrite; Kris Molendyke PR #3 explicitly rewrote definition and added print directives, private template parameters, special characters and SoyDoc. Final PR commit 498afe62 byte-identical to canonical imported historical grammar. Original README invites patches but no grant. Brett Slatkin 2011 commit adds parameter highlighting; authority for prior authors and own rewrite not established by downstream Apache. Scope original and rewrite separately; no author outreach or Apache assignment.",
       "retained_witnesses": [
         {
           "origin": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
           "current": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
           "relation": "exact"
         }
-      ]
+      ],
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "anvie/SoyTemplate",
+            "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "2105a82893e586dc2a7424cbfbca6ad0201bb18a"
+          },
+          {
+            "repository": "anvie/SoyTemplate",
+            "revision": "66d2cdf7e8f5fec31cf3d0a8c97d1152864b07ba",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "0c195e2b0703e8a1eb0d3f4de118c2a129d95b9d"
+          },
+          {
+            "repository": "anvie/SoyTemplate",
+            "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+            "path": "Syntaxes/SoyTemplate.tmLanguage",
+            "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Patches for additions are always welcome.",
+            "pins": [
+              {
+                "repository": "anvie/SoyTemplate",
+                "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+                "path": "README.md",
+                "git_blob": "97374ce5b360565ccb817dc35bea9002865b7183"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "noAutoescape|id|escapeHtml|escapeJs|insertWorkBreaks|truncate",
+            "pins": [
+              {
+                "repository": "anvie/SoyTemplate",
+                "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+                "path": "Syntaxes/SoyTemplate.tmLanguage",
+                "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+              },
+              {
+                "repository": "anvie/SoyTemplate",
+                "revision": "aea6b05767ca92a5ce4ec3ff25257d4c3075766c",
+                "path": "Syntaxes/SoyTemplate.tmLanguage",
+                "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+              },
+              {
+                "repository": "ajaxorg/ace",
+                "revision": "70337ea5bae6f1a5eb07a81beea8020d7f969b95",
+                "path": "lib/ace/mode/soy_template_highlight_rules.js",
+                "git_blob": "aa913fac0851ebbd2e7ca04cc8d1c70c35915873"
+              }
+            ],
+            "delivery": true
+          }
+        ],
+        "byte_equal": [
+          [
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+            },
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "aea6b05767ca92a5ce4ec3ff25257d4c3075766c",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+            }
+          ]
+        ],
+        "byte_different": [
+          [
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "8b8d906e801065733882e36e4e645c20c7a0726a",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "2105a82893e586dc2a7424cbfbca6ad0201bb18a"
+            },
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "66d2cdf7e8f5fec31cf3d0a8c97d1152864b07ba",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "0c195e2b0703e8a1eb0d3f4de118c2a129d95b9d"
+            }
+          ],
+          [
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "66d2cdf7e8f5fec31cf3d0a8c97d1152864b07ba",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "0c195e2b0703e8a1eb0d3f4de118c2a129d95b9d"
+            },
+            {
+              "repository": "anvie/SoyTemplate",
+              "revision": "498afe6200afe0740cf096503be5eb58436c8c18",
+              "path": "Syntaxes/SoyTemplate.tmLanguage",
+              "git_blob": "4fa935b29b457168748d1ed2e2af73c4a3ebd798"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "sparql",
@@ -2772,10 +3631,129 @@
           "revision": "bb84dccd11ef7edd01882367e241bdcbfcf164bc",
           "path": "LICENSE",
           "git_blob": "1ee64503bcb3ae31e5b01f5cf61e9a02846cb3a3"
+        },
+        {
+          "repository": "textmate/java.tmbundle",
+          "revision": "214bd68d7f8532f7602f9856ded7e0c00714a910",
+          "path": "Syntaxes/Java.plist",
+          "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489"
+        },
+        {
+          "repository": "textmate/java.tmbundle",
+          "revision": "a645180144352db23645086232a5874bfa34d3f6",
+          "path": "Syntaxes/Java.plist",
+          "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7"
+        },
+        {
+          "repository": "textmate/java.tmbundle",
+          "revision": "a645180144352db23645086232a5874bfa34d3f6",
+          "path": "README.mdown",
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+          "path": "Syntaxes/Vala.plist",
+          "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f"
+        },
+        {
+          "repository": "technosophos/Vala-TMBundle",
+          "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+          "path": "README.md",
+          "git_blob": "d7799195aed618a0583db213a538d0d7bf124381"
         }
       ],
       "disposition": "nested-rights-review-open",
-      "rights": "Original Daniel Lucraft, Java TextMate grammar explicitly inherited, 2013 pre-import grammar; MIT added Nov 2014 after June Ace import and later grammar blob differs. Existing Vala snippet notices do not clear highlighter. Need Java/Redcar grammar comparison and rights scope."
+      "rights": "Original Daniel Lucraft, Java TextMate grammar explicitly inherited, 2013 pre-import grammar; MIT added Nov 2014 after June Ace import and later grammar blob differs. Existing Vala snippet notices do not clear highlighter. Need Java/Redcar grammar comparison and rights scope. R5.7d.6e.5: Matt Butcher 2010-12-08 commit af55cfc7 explicitly restarts grammar from Java bundle, README credits Daniel Lucraft original Vala. 2009 pre-rewrite Java grammar, 2011 license-bearing Java grammar (different blob), 2010 Vala rewrite, 2013 Vala and current Ace mapped. 38 shared unique literal fields across 2009 Java/2010 rewrite/2013 Vala/current Ace in preliminary scan; distinguish exact from converted fragments. Existing 2014 MIT grant Matt Butcher covers his material only; scope inherited Java, Lucraft and later changes separately. Need license-bearing Java witness continuity/exception tree and separate Vala-specific retained mapping before integration.",
+      "direct_descendant_review": {
+        "comparison_pins": [
+          {
+            "repository": "textmate/java.tmbundle",
+            "revision": "214bd68d7f8532f7602f9856ded7e0c00714a910",
+            "path": "Syntaxes/Java.plist",
+            "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489"
+          },
+          {
+            "repository": "textmate/java.tmbundle",
+            "revision": "a645180144352db23645086232a5874bfa34d3f6",
+            "path": "Syntaxes/Java.plist",
+            "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7"
+          },
+          {
+            "repository": "technosophos/Vala-TMBundle",
+            "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+            "path": "Syntaxes/Vala.plist",
+            "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f"
+          }
+        ],
+        "marker_groups": [
+          {
+            "needle": "Permission to copy, use, modify, sell and distribute",
+            "pins": [
+              {
+                "repository": "textmate/java.tmbundle",
+                "revision": "a645180144352db23645086232a5874bfa34d3f6",
+                "path": "README.mdown",
+                "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "Daniel Lucraft",
+            "pins": [
+              {
+                "repository": "technosophos/Vala-TMBundle",
+                "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+                "path": "README.md",
+                "git_blob": "d7799195aed618a0583db213a538d0d7bf124381"
+              }
+            ],
+            "delivery": false
+          },
+          {
+            "needle": "(?!new)(?=",
+            "pins": [
+              {
+                "repository": "textmate/java.tmbundle",
+                "revision": "214bd68d7f8532f7602f9856ded7e0c00714a910",
+                "path": "Syntaxes/Java.plist",
+                "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489"
+              },
+              {
+                "repository": "technosophos/Vala-TMBundle",
+                "revision": "af55cfc7c0b034c9e032d6a14720deee9fa70cfe",
+                "path": "Syntaxes/Vala.plist",
+                "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f"
+              },
+              {
+                "repository": "technosophos/Vala-TMBundle",
+                "revision": "40ec6f4f5e1cf921d521d0589fd9e7fc6ba0b305",
+                "path": "Syntaxes/Vala.tmLanguage",
+                "git_blob": "f4e1f6637234a11be71dad97f9a2a745ad3490c9"
+              }
+            ],
+            "delivery": true
+          }
+        ],
+        "byte_equal": [],
+        "byte_different": [
+          [
+            {
+              "repository": "textmate/java.tmbundle",
+              "revision": "214bd68d7f8532f7602f9856ded7e0c00714a910",
+              "path": "Syntaxes/Java.plist",
+              "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489"
+            },
+            {
+              "repository": "textmate/java.tmbundle",
+              "revision": "a645180144352db23645086232a5874bfa34d3f6",
+              "path": "Syntaxes/Java.plist",
+              "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7"
+            }
+          ]
+        ]
+      }
     },
     {
       "id": "vbscript",

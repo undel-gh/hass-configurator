@@ -5,6 +5,39 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_direct_descendant_review_requires_bytes_and_all_carriers(self):
+        raw = (b'<plist><dict><key>patterns</key><array><dict>'
+               b'<key>match</key><string>long_marker</string></dict>'
+               b'</array></dict></plist>')
+        pins = {"a": raw, "b": raw, "c": b"grant"}
+        pin = {"path": "fixture.plist", "name": "a"}
+        cached = lambda p: pins[p["name"]]
+        spec = {"comparison_pins": [pin],
+                "marker_groups": [{"needle": "long_marker", "pins": [pin], "delivery": True}],
+                "byte_equal": [[pin, {"name": "b"}]],
+                "byte_different": [[pin, {"name": "c"}]]}
+        js = b'{regex: "long_marker"}'
+        report = audit.check_direct_descendant_review(spec, cached, js, {"file": (js, js)})
+        self.assertEqual(report["comparisons"][0]["comparison"]["exact_all_carriers"], 1)
+        with self.assertRaisesRegex(ValueError, "Missing direct/descendant marker"):
+            audit.check_direct_descendant_review(spec, cached, js, {"file": (js, b'{}')})
+        pins["b"] = b"changed"
+        with self.assertRaisesRegex(ValueError, "byte relation drift"):
+            audit.check_direct_descendant_review(spec, cached, js, {"file": (js, js)})
+
+    def test_direct_descendant_addition_is_not_original_delivery(self):
+        old = b'"uuid":"same","patterns":[{"match":"base"}]'
+        new = b'"uuid":"same","patterns":[{"match":"base"},{"match":"added"}]'
+        spec = {"comparison_pins": [], "marker_groups": [], "byte_equal": [],
+                "byte_different": [], "descendant_delta":
+                    {"before": "old", "after": "new", "added": "added"}}
+        cached = {"old": old, "new": new}.__getitem__
+        js = b'{regex:"base"}'
+        report = audit.check_direct_descendant_review(spec, cached, js, {"file": (js, js)})
+        self.assertEqual(report["descendant_delta"]["after_positions"], 2)
+        with self.assertRaisesRegex(ValueError, "additive pattern drift"):
+            audit.check_direct_descendant_review(spec, cached, js, {"file": (js, b'{regex:"added"}')})
+
     def test_plist_literal_positions_and_reject_entities(self):
         raw = (b'<?xml version="1.0"?><plist version="1.0"><dict>'
                b'<key>patterns</key><array><dict><key>match</key><string>a&lt;b</string>'

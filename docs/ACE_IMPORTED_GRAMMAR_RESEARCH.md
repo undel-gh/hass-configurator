@@ -1772,3 +1772,124 @@ Correction at R5.7d.6e.5 entry: 37dee492 offline/rehearsal PASS, native
 Earlier equality and exact old/new completion assertions passed: pinned AHK
 regex discovery baseline is empty in both modes. Assert zero explicitly;
 no runtime change or weakening of token/mapper equality gates.
+
+### R5.7d.6e.5 — Remaining direct-source and descendant grammar families
+
+Baseline completion fix 3f6fd7ca060502a99e1a0204c6f415713fcea623:
+all three workflows SUCCESS (offline 47350949363, rehearsal 47350949450,
+native 47350949435). Downloaded native 15849922451, 328280 bytes,
+SHA-256 b82605d66d4aff3a0d33153e15f28191cf4ce3c9e21c237b514233873f602489,
+seven CRC-clean members, exact checkout. AutoIt tokenizer 4675 cases,
+2100 expected changes, 2575 unchanged, macro hits zero, completion 101
+to zero, regex discovery zero both sides. Downloaded source 15850453642,
+212660 bytes, SHA-256 0f540bf78c751072cac1d81075bbdbb66e5dd31c0ce6370dae2591ecf1f85953,
+nine CRC-clean members. Prior remediation remains verified, no runtime changes.
+
+ABC: original 2012 Hawkridge repository nontruncated tree
+0d48e6f2ed0b608f755d2fdb5980787cd5ffea9b: four files, no LICENSE.
+Initial b26743b6 grammar differs from later 452f7973. README contains
+no express grant. Ace first import 2014-12-14 Bernhard Weichel;
+prior native report three exact all-carrier witnesses, longest 43.
+Sfortzando describes itself as a rewrite of SublimeABC
+(https://github.com/lewdlime/Sfortzando); its Apache-2.0 grant is
+not original authority. CLA evidence concerns contributor's own work;
+request Hawkridge grant in eventual batch, no new outreach/exclusion.
+
+Forth: official textmate/forth.tmbundle a5437dbf (2008-09-05)
+initial commit explicitly says sent by Charles Turner. Official
+0ea5c8d5 2016-08-15 adds standard TextMate grant; selected grammar
+unchanged (blob 9b6da5f2), nontruncated tree b7cec3ef7e1f582fb84c2eb90414e7e17310deb4
+has three files, no adjacent exception. 2012 Turner repository has
+different grammar with 15 shared unique literal fields on preliminary
+scan; first Ace 03fe8a35 2013-04-05, not 2016. Two characteristic
+ordered vocabulary fragments persist across both original sources,
+first/current Ace and delivered. Transformation changes lookbehind,
+case flags, captures and whitespace boundaries. Scope candidate
+LicenseRef-TextMate-Bundle only to mapped 2008 material; 2012 additions
+not cleared by 2016 official grant. No attribution assigned here.
+
+Smarty: official PHP Smarty bundle history 2005; 2006 44dd7cba
+grammar and license-bearing cbcdb59c 2014-11-13 pinned. Official
+tree 74094e897433e60ed5b781a38c732869498656ee nontruncated, no
+grammar-sidecar candidate; no inline rights marker observed.
+Official 2015-05-08 commit 0183152c22cdc5aeff8064c31c73faaab34faa94
+explicitly imports grammar from amitsnyderman/sublime-smarty.
+Do not reason backwards from that later grant. Long ordered original
+modifier prefix mapped through Sublime, first/current Ace and vendor.
+Candidate scoped original TextMate attribution; separate Sublime
+contribution and other transformed/expanded rules remain open.
+
+Prolog: named stephenroller/prolog-tmbundle inaccessible (404).
+First Ace 03fe8a35 April 5 2013 pinned. Official TextMate source
+5da9d953 and 2011 README grant, distinct UUID C0E2ADB0-1706-4A28-8DB7-263BDC8B5C5C.
+SWI-Prolog 0772122d 2009-04-26 from Matthew Schinckel is a much
+closer 47-position historical candidate, UUID 8F6F5A72-EB1A-4774-8053-37715C925860.
+Duplicate head builtin selection and distinctive fact token label
+occur in SWI, first/current Ace and vendor. Official 13-position
+grammar shares mostly basic syntax; SWI source relationship and
+rights not established, no inference of direction, direct source
+identity or license. Need named original or authoritative fork/grant.
+
+Rust: original Felix Martini import cbff8778 explicitly names
+Tom Ellis source revision d07c9152e7be84a0cf2c2cf33e07128615ff6e4.
+Recovered exact revision in rwaldron/Rust.tmbundle-1; Rust grammar
+blob 6b9e824b byte-identical to Felix import and original MIT grant
+(2012 Webmuse | Tom Ellis) survives in same tree. Felix license
+7ab85239 carries same credit; 76c0c09c adds Patterson modification
+credit; rewrite 1680b1ae removes copyright line but README credits
+all antecedents and declares MIT. March 31 2013 grammar eb5aef5d,
+README and MIT grant predate Ace first import April 5 2013. Later
+2013-12 grammar is not exact input. Original Tom Ellis gist Jan 25
+2012 https://gist.github.com/tomgrohl/1678423 explicitly credits
+built-in JavaScript TextMate bundle. More recent Eclipse review
+https://projects.eclipse.org/projects/tools.corrosion/reviews/creation-review
+identifies Rust bundle MIT but not historical nested scope.
+Vim 2012 Aug ef32a99f and 2013 March 47011e3b from Rust compiler
+tree pinned; latter identical to 2111663c rust.vim mirror. Historical
+COPYRIGHT states dual MIT/Apache-2.0 and references files carrying
+notice; Vim header names Patrick Walton and Ben Blum, no own license
+line. Root grants pinned, file-specific exception/authority and
+distinctive Vim -> Sublime -> retained Ace mapping not established.
+Do not infer compiler identity or full grant from package README.
+Exact raw earlier lineage is stronger than simple punctuation matches,
+but residual protected expression and JavaScript ancestry need review.
+
+Vala: 2010-12-08 Matt Butcher af55cfc7 commit explicitly restarts
+grammar from Java bundle; README credits Daniel Lucraft. Pin 2009
+Java 214bd68d, 2011 license-bearing a6451801 Java grammar (different
+blob) and standard grant, 2010 Vala rewrite, 2013 Vala/current Ace.
+Preliminary literal scan 38 unique common across 2009 Java, 2010
+rewrite, 2013 Vala, current source; native report will quantify
+actual carriers and grant-bearing candidate separately. Existing
+2014 MIT grant for Butcher material, not proof of inherited Java
+or Lucraft authority. Review grant-bearing continuity, file-level
+exceptions, mapped Java and Vala-specific deltas before integration.
+
+SoyTemplate: initial robin 2011 8b8d906e, pre-rewrite 66d2cdf7,
+PR #3 https://github.com/anvie/SoyTemplate/pull/3 Kris Molendyke
+explicit rewrite, including print directives, private template
+parameters, special characters and SoyDoc. Final PR head 498afe62
+byte-identical to canonical 2012 grammar, directive witness survives.
+Earlier Brett Slatkin change 01301c10 adds parameter support.
+Original README invites patches, no explicit grant. Later Apache
+grant on downstream fork does not establish original contributor
+authority. Scope original robin and rewrite authors separately.
+
+LogiQL: later Atom 74ca2af6 2016-01-18 adds named-branch regex
+to original 2015 same-UUID descendant. Deterministic check requires
+only one added literal pattern and absence in actual current
+and all carriers, not a proof of absent arbitrary derivative.
+Original 2015 Atom conversion from older tmBundle and MIT manifest
+do not establish rights for unrecovered pre-2013 input. Earlier
+native 22 exact distinct retained regexes across original Ace,
+current and all carriers are common lineage only. No assignment.
+
+All eight records now carry bounded historical alternatives, byte
+relations, selected markers and/or descendant additive checks.
+New native evidence compares exact literal patterns for pinned
+alternatives against current and both archive/delivered carriers.
+Marker checks are explicitly lexical, not semantic equivalence or
+copyrightability. Earlier evidence pins and review dispositions
+preserved. No runtime, notice, inventory, SBOM, profile or lock change.
+New CI and exact-HEAD artifact inspection pending. PR #36/#32 Draft/HOLD;
+license clearance NOT GRANTED. No author outreach.
