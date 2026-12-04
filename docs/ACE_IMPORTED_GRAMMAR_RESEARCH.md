@@ -1766,3 +1766,9 @@ dictionary completions with loss of snippet/document-word completion.
 Existing upstream AutoHotkey / AutoIt caption is intentionally retained
 (no unrelated modelist overlay); AutoIt-specific dictionary coverage and
 completion are not claimed. New exact-HEAD CI required.
+
+Correction at R5.7d.6e.5 entry: 37dee492 offline/rehearsal PASS, native
+47347893364 failed only the assumed nonempty regex keyword discovery list.
+Earlier equality and exact old/new completion assertions passed: pinned AHK
+regex discovery baseline is empty in both modes. Assert zero explicitly;
+no runtime change or weakening of token/mapper equality gates.

@@ -83,7 +83,9 @@ assert.deepEqual(newCompletions, []);
 const oldCombined = Array.from(left.instance.getKeywords(true));
 const newCombined = Array.from(right.instance.getKeywords(true));
 assert.deepEqual(oldCombined, newCombined.concat(oldCompletions));
-assert(newCombined.length > 0);
+// This mode has no regex-derived keyword discovery entries in the pinned Ace.
+// Equality above still checks that removal has not altered that baseline.
+assert.equal(newCombined.length, 0);
 assert.deepEqual(Array.from(left.instance.getKeywords()), oldCompletions);
 assert.deepEqual(Array.from(right.instance.getKeywords()), []);
 fs.writeFileSync(output, JSON.stringify({
