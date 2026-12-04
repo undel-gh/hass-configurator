@@ -849,6 +849,7 @@ class SupplyChainTests(unittest.TestCase):
             "forth": ("ace-grammar-forth-textmate", "LicenseRef-TextMate-Bundle"),
             "smarty": ("ace-grammar-smarty-textmate", "LicenseRef-TextMate-Bundle"),
             "rust": ("ace-grammar-rust-vim", "MIT"),
+            "vala": ("ace-grammar-vala-java-textmate", "LicenseRef-TextMate-Bundle"),
         }
         components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
         for name, (cid, license_id) in scoped.items():
@@ -873,6 +874,11 @@ class SupplyChainTests(unittest.TestCase):
                     elif name == "mel":
                         self.assertEqual(rows[name]["named_local_review"]["scoped_record_id"], cid)
                         self.assertEqual(rows[name]["named_local_review"]["long_lengths"], [13865, 5703])
+                    elif name == "vala":
+                        scope = rows[name]["direct_descendant_review"]["vala_inherited_rights"]
+                        self.assertEqual(scope["scoped_record_ids"],
+                                         [cid, "ace-grammar-vala-butcher"])
+                        self.assertEqual(len(scope["java_witnesses"]), 3)
                     elif name in {"forth", "smarty"}:
                         scope = rows[name]["direct_descendant_review"]["scoped_textmate"]
                         self.assertEqual(scope["record_id"], cid)
@@ -937,6 +943,54 @@ class SupplyChainTests(unittest.TestCase):
             path = "third_party/licenses/embedded/" + filename
             self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), pin)
             self.assertEqual(inv["embedded"]["notices"][path]["sha256"], pin)
+
+    def test_vala_scoped_attribution_and_residual_boundary(self):
+        inv, vendor = source_inventory()
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        matrix = json.loads((PACKAGE.parent / "docs/ace-imported-grammar-families.json")
+                            .read_text(encoding="utf-8"))
+        row = next(r for r in matrix["rows"] if r["id"] == "vala")
+        spec = row["direct_descendant_review"]["vala_inherited_rights"]
+        ids = ["ace-grammar-vala-java-textmate", "ace-grammar-vala-butcher"]
+        self.assertEqual(spec["scoped_record_ids"], ids)
+        bom = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        notices = ("third_party/licenses/embedded/textmate-io-bundle-license.txt",
+                   "third_party/licenses/embedded/vala-tmbundle-mit.txt")
+        patterns = (spec["java_witnesses"],
+                    [w["converted"] for w in spec["butcher_witnesses"]])
+        for cid, license_id, notice, witnesses in zip(
+                ids, ("LicenseRef-TextMate-Bundle", "MIT"), notices, patterns):
+            record = records[cid]
+            self.assertEqual((record["parent"], record["kind"], record["status"],
+                              record["license"], record["version"], record["ecosystem"]),
+                             ("ace", "library", "partial", license_id, None, None))
+            self.assertEqual(len(witnesses), 3)
+            self.assertEqual(record["locations"], [
+                {"file": "vendor/ace/mode-vala.js", "marker": json.dumps(p)[1:-1]}
+                for p in witnesses])
+            for loc in record["locations"]:
+                self.assertIn(loc["marker"].encode(), read_file(PACKAGE, loc["file"]))
+            self.assertEqual(record["notices"], [notice])
+            self.assertEqual(bom["embedded:" + cid]["licenses"], [{"expression": license_id}])
+            self.assertNotIn("version", bom["embedded:" + cid])
+            self.assertNotIn("purl", bom["embedded:" + cid])
+            self.assertFalse(any(q["package"]["name"] == record["name"]
+                                 for q in scan_queries(inv, [])))
+        for path, digest in zip(notices, (
+                "192c2900d6b509c3f962c377e0c46b0bb39e8615c2b97170bb6607904c2f1ff5",
+                "bd8d484dff2f6915f512e4bd089ac89b5f9787c0946b36a70065075588f71c38")):
+            self.assertEqual(hashlib.sha256(read_file(PACKAGE, path)).hexdigest(), digest)
+            self.assertEqual(inv["embedded"]["notices"][path]["sha256"], digest)
+        snippets = records["ace-textmate-vala-snippets"]
+        self.assertEqual(snippets["license"], "LicenseRef-TextMate-Bundle AND MIT")
+        self.assertEqual(snippets["locations"], [
+            {"file": "vendor/ace/snippets/vala.js", "marker": "ace/snippets/vala"}])
+        self.assertIn(notices[1], snippets["notices"])
+        review = records["ace-imported-grammar-unresolved-review"]
+        self.assertIn({"file": "vendor/ace/mode-vala.js",
+                       "marker": "ace/mode/vala_highlight_rules"}, review["locations"])
+        self.assertIsNone(review["license"])
+        self.assertNotIn("embedded:" + review["id"], bom)
 
     def test_rust_scoped_attribution_and_residual_boundary(self):
         inv, vendor = source_inventory()

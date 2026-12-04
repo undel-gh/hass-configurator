@@ -5,6 +5,19 @@ from scripts import research_imported_grammars as audit
 
 
 class ImportedGrammarResearchTests(unittest.TestCase):
+    def test_vala_reused_scoped_notices_exact_and_identity(self):
+        spec = {"scoped_record_ids": ["ace-grammar-vala-java-textmate",
+                                     "ace-grammar-vala-butcher"]}
+        args = (b"intro\ncomplete grant", b"exact MIT", b"complete grant", b"exact MIT")
+        self.assertTrue(all(audit.check_vala_scoped_notices(spec, *args).values()))
+        for i in (2, 3):
+            bad = list(args)
+            bad[i] += b"\n"
+            with self.assertRaisesRegex(ValueError, "notice mismatch"):
+                audit.check_vala_scoped_notices(spec, *bad)
+        with self.assertRaisesRegex(ValueError, "identity drift"):
+            audit.check_vala_scoped_notices({"scoped_record_ids": ["whole-mode"]}, *args)
+
     def test_vala_inherited_rights_scoped_chain_and_negatives(self):
         import json
         from xml.sax.saxutils import escape

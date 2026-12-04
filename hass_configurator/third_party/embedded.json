@@ -6577,7 +6577,7 @@
         }
       ],
       "name": "Direct-source imported grammar residual rights",
-      "note": "R5.7d.6a / R5.7d.6e.5 / R5.7d.6e.5.1: ABC, Forth, Prolog, Rust, Smarty and Vala residual review. Forth original two TextMate groups and Smarty original three group portions separately attributed; keep both locations for later 2012 Turner, independent Sublime and other unmapped material. ABC grant open; named Prolog source unavailable despite SWI candidate; Rust nested and Vala inherited authority remain open. Vala and ABC snippet dispositions distinct. No new package identity or exclusions. R5.7d.6e.5.2.1: Rust Vim 72 ordered alternatives and Patterson mapped adaptation separately attributed under scoped MIT; Rust residual location remains for other/unmapped and inherited Ellis/JavaScript material.",
+      "note": "R5.7d.6a / R5.7d.6e.5 / R5.7d.6e.5.1: ABC, Forth, Prolog, Rust, Smarty and Vala residual review. Forth original two TextMate groups and Smarty original three group portions separately attributed; keep both locations for later 2012 Turner, independent Sublime and other unmapped material. ABC grant open; named Prolog source unavailable despite SWI candidate; Rust nested and Vala inherited authority remain open. Vala and ABC snippet dispositions distinct. No new package identity or exclusions. R5.7d.6e.5.2.1: Rust Vim 72 ordered alternatives and Patterson mapped adaptation separately attributed under scoped MIT; Rust residual location remains for other/unmapped and inherited Ellis/JavaScript material. R5.7d.6e.5.3.1: Vala three Java TextMate expressions and three Butcher adaptations separately attributed; keep Vala residual location for other inherited/unmapped material, Lucraft provenance and later changes. Separate snippet record unchanged.",
       "notices": [],
       "parent": "ace",
       "status": "partial",
@@ -8307,6 +8307,151 @@
       "notices": [
         "third_party/licenses/embedded/rust-patterson-mit.txt",
         "third_party/licenses/embedded/rust-patterson-readme-credit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "32d8f85a4c5f41b1fd636664c7a4ca776f511b9f",
+          "marker": "Permission to copy, use, modify, sell and distribute",
+          "url": "https://github.com/textmate/java.tmbundle/blob/a645180144352db23645086232a5874bfa34d3f6/README.mdown"
+        },
+        {
+          "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489",
+          "marker": "(?=\\w.*\\s+\\w+\\s*\\()",
+          "url": "https://github.com/textmate/java.tmbundle/blob/214bd68d7f8532f7602f9856ded7e0c00714a910/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7",
+          "marker": "(?=\\w.*\\s+\\w+\\s*\\()",
+          "url": "https://github.com/textmate/java.tmbundle/blob/a645180144352db23645086232a5874bfa34d3f6/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f",
+          "marker": "(?=\\w.*\\s+\\w+\\s*\\()",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/af55cfc7c0b034c9e032d6a14720deee9fa70cfe/Syntaxes/Vala.plist"
+        },
+        {
+          "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489",
+          "marker": "(?=\\w+\\s*\\()",
+          "url": "https://github.com/textmate/java.tmbundle/blob/214bd68d7f8532f7602f9856ded7e0c00714a910/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7",
+          "marker": "(?=\\w+\\s*\\()",
+          "url": "https://github.com/textmate/java.tmbundle/blob/a645180144352db23645086232a5874bfa34d3f6/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f",
+          "marker": "(?=\\w+\\s*\\()",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/af55cfc7c0b034c9e032d6a14720deee9fa70cfe/Syntaxes/Vala.plist"
+        },
+        {
+          "git_blob": "05c8c9defad543a13b75db69793cd386f7e6e489",
+          "marker": "[^\\w\\s,\\[\\]",
+          "url": "https://github.com/textmate/java.tmbundle/blob/214bd68d7f8532f7602f9856ded7e0c00714a910/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "a836ce12d276ac9cbf218071391f61655bdd81a7",
+          "marker": "[^\\w\\s,\\[\\]",
+          "url": "https://github.com/textmate/java.tmbundle/blob/a645180144352db23645086232a5874bfa34d3f6/Syntaxes/Java.plist"
+        },
+        {
+          "git_blob": "8113268c1d1c9b5c3d61d7f068ac078bd7e4464f",
+          "marker": "[^\\w\\s,\\[\\]",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/af55cfc7c0b034c9e032d6a14720deee9fa70cfe/Syntaxes/Vala.plist"
+        }
+      ],
+      "id": "ace-grammar-vala-java-textmate",
+      "kind": "library",
+      "license": "LicenseRef-TextMate-Bundle",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": "(?=\\\\w.*\\\\s+\\\\w+\\\\s*\\\\()"
+        },
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": "(?=\\\\w+\\\\s*\\\\()"
+        },
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": ">|[^\\\\w\\\\s,\\\\[\\\\]<]"
+        }
+      ],
+      "name": "Retained Vala Java TextMate inherited expressions (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.3.1: only three positively mapped inherited method/generic expressions, exact through 2009 Java, 2011 official grant-bearing Java grammar, 2010 Vala Java-based rewrite, 2013/2014 Vala, first/current Ace and plain/delivered carriers. Shared TextMate grant, no reviewed inline/adjacent exception candidate in the checked tree. No grant for all shared fields or entire Java/Vala mode. Other inherited/unmapped material remains residual; no version/PURL/OSV identity. Ace parent BSD remains.",
+      "notices": [
+        "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "1ee64503bcb3ae31e5b01f5cf61e9a02846cb3a3",
+          "marker": "Copyright (C) 2014 Matt Butcher",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/bb84dccd11ef7edd01882367e241bdcbfcf164bc/LICENSE"
+        },
+        {
+          "git_blob": "cb433baf7a2550e2b549fcbe156466c45e9c1b0f",
+          "marker": "\\b(assert|requires|ensures)\\s",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/3ecfdd7ebd6ce22db0bb1044c91a0072ee30896e/Syntaxes/Vala.plist"
+        },
+        {
+          "git_blob": "041006fa4346f8b8130c5b4e0eaa9b1a25cc0e1f",
+          "marker": "\\b(assert|requires|ensures)\\s",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/bb84dccd11ef7edd01882367e241bdcbfcf164bc/Syntaxes/Vala.tmLanguage"
+        },
+        {
+          "git_blob": "cb433baf7a2550e2b549fcbe156466c45e9c1b0f",
+          "marker": "(owned|unowned)",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/3ecfdd7ebd6ce22db0bb1044c91a0072ee30896e/Syntaxes/Vala.plist"
+        },
+        {
+          "git_blob": "041006fa4346f8b8130c5b4e0eaa9b1a25cc0e1f",
+          "marker": "(owned|unowned)",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/bb84dccd11ef7edd01882367e241bdcbfcf164bc/Syntaxes/Vala.tmLanguage"
+        },
+        {
+          "git_blob": "048e372ba6fa086edcdc6d30098687b35b0223ad",
+          "marker": "\\\\.|%[\\w\\.\\-]+|\\$(\\w+|\\([\\w\\s\\+\\-\\*\\/]+\\))",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/7e1943d53b93334d9d8a5dc3b6a84dc4c95e81cc/Syntaxes/Vala.plist"
+        },
+        {
+          "git_blob": "041006fa4346f8b8130c5b4e0eaa9b1a25cc0e1f",
+          "marker": "\\\\.|%[\\w\\.\\-]+|\\$(\\w+|\\([\\w\\s\\+\\-\\*\\/]+\\))",
+          "url": "https://github.com/technosophos/Vala-TMBundle/blob/bb84dccd11ef7edd01882367e241bdcbfcf164bc/Syntaxes/Vala.tmLanguage"
+        }
+      ],
+      "id": "ace-grammar-vala-butcher",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": "\\\\b(assert|requires|ensures)(\\\\s)"
+        },
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": "owned|unowned"
+        },
+        {
+          "file": "vendor/ace/mode-vala.js",
+          "marker": "\\\\\\\\.|%[\\\\w\\\\.\\\\-]+|\\\\$(?:\\\\w+|\\\\([\\\\w\\\\s\\\\+\\\\-\\\\*\\\\/]+\\\\))"
+        }
+      ],
+      "name": "Retained Vala Butcher adaptations (Ace source-family attribution)",
+      "note": "R5.7d.6e.5.3.1: only positively mapped assertion, ownership and interpolated string escape adaptations from Butcher's 2010 changes, retained in 2014 MIT-licensed grammar and converted Ace carriers. Butcher explicitly approved and merged Vala-TMBundle PR #11; post-import grant scoped to his mapped adaptations, not inherited Java or Lucraft material or exclusive ownership of functional keywords. Reuse byte-identical historical MIT notice already shipped for separate Vala snippets. Other/unmapped and later changes remain residual; no entire bundle/mode, version/PURL/OSV identity. Ace parent BSD remains.",
+      "notices": [
+        "third_party/licenses/embedded/vala-tmbundle-mit.txt"
       ],
       "parent": "ace",
       "status": "partial",

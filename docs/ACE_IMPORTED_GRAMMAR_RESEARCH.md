@@ -2162,3 +2162,35 @@ families remain. Preliminary comparison did not execute grammar.
 Local network-dependent full suite unavailable (GitHub DNS); exact
 HEAD CI and artifact inspection pending. No author outreach, merge
 or license clearance.
+
+### R5.7d.6e.5.3.1 — Vala scoped Java TextMate and Butcher MIT attribution integration
+
+Baseline a4b7797277b16717ad7a5eabd8d2f43526e1ac42: all three workflows
+SUCCESS (offline 47369084775, rehearsal 47369084668, native 47369084672).
+Downloaded source ZIP 15857887397, 217049 bytes, SHA-256
+44ece384d9ddbc48e634ff026061c635e56fc65da3b44730030a0aa736c9cb15,
+nine CRC-clean members, 88 CycloneDX components. Native ZIP 15858806665,
+340786 bytes, SHA-256 9ba093f440b1ce1f3df531b4371902771597fc929ce5f79cbf595694f73bab69,
+seven CRC-clean members, exact source_checkout, 310 historical pin occurrences.
+Actual machine report has 36 shared unique Java fields (preliminary 35
+superseded), three selected exact Java witnesses and three Butcher chains,
+eight Lucraft shared fields and zero distinctive non-Java exact fields.
+The broader field count is not a broader rights grant.
+
+Two separate partial records: ace-grammar-vala-java-textmate for the three
+selected exact inherited Java expressions (LicenseRef-TextMate-Bundle),
+and ace-grammar-vala-butcher for the three mapped assertion, ownership and
+interpolated string escape adaptations (MIT). Historical MIT LICENSE
+blob 1ee64503bcb3ae31e5b01f5cf61e9a02846cb3a3 at bb84dccd equals the
+existing vala-tmbundle-mit.txt byte-for-byte; the Java README grant matches
+the existing shared TextMate notice. No new notice bytes; snippet scope
+unchanged. Native gate verifies exact reused MIT notice and scoped record
+identities; tests assert markers, notice digests, SBOM, residual and identity
+boundaries. Daniel Lucraft credit and mixed ancestry remain open; no
+exclusive ownership of language words or whole-mode license assignment.
+
+Expected 95 embedded records / 107 notices / 90 BOM components;
+24/37 scoped families, 13 without; 21 residual review-group families open.
+310 historical pin occurrences unchanged. No runtime, profile, lock,
+vendor or author outreach change. Local full suite not run (GitHub DNS);
+new exact-HEAD CI and actual artifact inspection pending. No clearance.

@@ -632,9 +632,9 @@ Smarty source refers to amitsnyderman/sublime-smarty, itself
 credited as based on PHP Smarty TextMate bundle; original group
 portions separately attributed below; independent Sublime rights open. Vala grammar traces technosophos/Vala-TMBundle,
 Daniel Lucraft's original and Java TextMate grammar material;
-later Butcher MIT notice already retained for the separate Vala
-snippet scope; do not extend that disposition to the grammar
-without resolving inherited material. These six source families retain residual review; local/UUID
+later Butcher MIT notice retained for the separate Vala snippet scope;
+three Java expressions and three Butcher adaptations separately scoped below.
+Do not extend either disposition to unresolved inherited material. These six source families retain residual review; local/UUID
 leads and subsequent scoped records are described below. See
 docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md and
 docs/ace-imported-grammar-families.json. No license clearance,
@@ -890,3 +890,25 @@ Ellis/JavaScript rights remain review-open. No separate JavaScript TextMate
 license assignment, no retrospective Apache-2.0 grant, compiler, libc,
 Vim runtime, full Sublime package or package version/PURL/OSV identity.
 Ace parent BSD remains. No runtime change or license clearance.
+
+R5.7d.6e.5.3.1 — Vala Java TextMate and Butcher adaptations (partial).
+
+Java TextMate bundle contributors: three exact inherited method/generic
+expressions only, through the 2009 and 2011 Java grammar, 2010 Vala rewrite,
+2013/2014 Vala grammar and first/current/plain/delivered Ace carriers.
+Official 2011 Java README grant reproduced in the existing
+third_party/licenses/embedded/textmate-io-bundle-license.txt
+(LicenseRef-TextMate-Bundle). Other inherited expressions remain open.
+
+Copyright (C) 2014 Matt Butcher. MIT: existing exact historical
+third_party/licenses/embedded/vala-tmbundle-mit.txt reused for the
+three positively mapped 2010 assertion, ownership and interpolated string
+escape adaptations only. Butcher approved the MIT grant in Vala-TMBundle
+PR #11 after the Ace import. No ownership claim over language keywords,
+no MIT assignment to inherited Java/Lucraft material or the entire mode.
+Credit Daniel Lucraft for the original Vala grammar, and retain the
+historical provenance of Matt Farina, Janderholm and later Adam Roben changes.
+No separate Lucraft license assignment or claim of derivative absence.
+Separate Vala snippet attribution unchanged; other inherited/unmapped and
+later grammar changes remain residual. Ace parent BSD remains. No package
+version/PURL/OSV identity, runtime change, or release clearance.

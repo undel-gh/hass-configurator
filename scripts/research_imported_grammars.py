@@ -1415,6 +1415,17 @@ def check_rust_inherited_rights(spec, cached, current_raw, carrier_raw):
                             "Functional names are not ownership claims; no whole-mode license assignment."]}
 
 
+def check_vala_scoped_notices(spec, java_grant, mit_grant, java_notice, mit_notice):
+    """Check reused historical grants and exact attribution identities."""
+    if spec["scoped_record_ids"] != [
+            "ace-grammar-vala-java-textmate", "ace-grammar-vala-butcher"]:
+        raise ValueError("Vala scoped record identity drift")
+    if (not java_notice or java_notice not in java_grant
+            or not mit_notice or mit_notice != mit_grant):
+        raise ValueError("Vala scoped notice mismatch")
+    return {"java_grant_excerpt_exact": True, "butcher_mit_notice_exact": True}
+
+
 def check_vala_inherited_rights(spec, cached, current_raw, carrier_raw, notice):
     """Bounded historical Vala expression chains; not whole-mode rights."""
     get = lambda key: cached(spec[key])
@@ -1459,7 +1470,14 @@ def check_vala_inherited_rights(spec, cached, current_raw, carrier_raw, notice):
                             "exact_source_and_carrier_chain": True})
     if len(adaptations) != 3 or len({x["origin_sha256"] for x in adaptations}) != 3:
         raise ValueError("Vala Butcher scope drift")
-    return {"status": "scoped-attribution-candidate-review-open",
+    scoped = None
+    if "scoped_record_ids" in spec:
+        scoped = check_vala_scoped_notices(
+            spec, get("java_grant"), get("vala_mit"), notice,
+            read_file(PACKAGE, "third_party/licenses/embedded/vala-tmbundle-mit.txt"))
+    return {"status": ("scoped-attribution-integrated-review-open" if scoped
+                       else "scoped-attribution-candidate-review-open"),
+            "scoped_notice_checks": scoped,
             "redcar_initial_equals_vala_initial": True,
             "redcar_historical_grant_continuity": True,
             "java_grant_excerpt_exact": True, "butcher_mit_witness": True,
