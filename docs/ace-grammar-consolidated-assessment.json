@@ -1,0 +1,920 @@
+{
+  "schema": 1,
+  "baseline": "b1c0290cba6708fe520ef0ffaf96d9191cda302c",
+  "status": "consolidated-review-open",
+  "scope": "Explicit imported grammar generator markers only; not all Ace payloads.",
+  "counts": {
+    "families": 37,
+    "source_grammar_recovered": 33,
+    "carriers": 40,
+    "module_carrier_occurrences": 41,
+    "historical_pin_occurrences": 316,
+    "scoped_families": 24,
+    "scoped_records": 26,
+    "without_scoped": 13,
+    "explicit_residual_families": 21,
+    "explicit_residual_with_scoped": 8,
+    "embedded_records": 95,
+    "embedded_notices": 107,
+    "baseline_sbom_components": 90
+  },
+  "baseline_artifacts": {
+    "source": {
+      "id": 15860109894,
+      "sha256": "8e7390e8877d5ee0dc53b8a436ee2bc957230def7b7c596df80823480171b038",
+      "bytes": 218617
+    },
+    "native": {
+      "id": 15860247446,
+      "sha256": "6f0fb3d3c7f2b127f14071f90553bacd4715e44411c281db4e638275596e423e",
+      "bytes": 341993
+    }
+  },
+  "rows": [
+    {
+      "id": "abc",
+      "disposition": "retained-lineage-review-open",
+      "carriers": [
+        "mode-abc.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 8,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Original Hawkridge grant; Weichel contribution/CLA scope; later Atom MIT template does not cure original rights.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Jim Hawkridge; Bernhard Weichel / Ace CLA custodian",
+      "remediation_candidate": "Low-priority mode: approved verified replacement or exclusion if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "actionscript",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-actionscript.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-textmate-actionscript",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Exact input revision and earlier contributor authority; bounded official grant with exceptions.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "TextMate bundle contact if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "alda",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-alda.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 20,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-alda-atom",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/alda-atom-mit.txt",
+            "third_party/licenses/embedded/alda-atom-readme-credit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Atom MIT mapped only; intermediate VS Code deltas and MPL source-form obligations if covered material remains.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Jake Russo / abhi18av and relevant intermediate contributor",
+      "remediation_candidate": "Map deltas; fulfill applicable source-form duties or approved removal.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "apache_conf",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-apache_conf.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 3,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-apache-conf",
+          "license": "BSD-2-Clause-Views",
+          "notices": [
+            "third_party/licenses/embedded/apache-conf-grammar-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Direct source/license and mapped material; exact complete conversion/other contributions not cleared.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Colin T.A. Gray if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "assembly_x86",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-assembly_x86.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-assembly-x86",
+          "license": "BSD-3-Clause",
+          "notices": [
+            "third_party/licenses/embedded/assembly-x86-bsd-readme.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical BSD grant; exact input and other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Nessphoro if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "autohotkey",
+      "disposition": "historical-input-candidate-vocabulary-removed-review-open",
+      "carriers": [
+        "mode-autohotkey.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 13,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "GeSHi vocabulary deterministically removed; independent AHK input/grant remains unresolved.",
+      "proposed_route": "remediated-vocabulary-residual",
+      "proposed_contact": "SublimeAutoHotkey historical contributors; Ace importer",
+      "remediation_candidate": "Keep approved overlay and negative gates; consider approved mode replacement/exclusion.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "batchfile",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-batchfile.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Historical mirrors and ebundles lead, original installed Sublime input and grant not established.",
+      "proposed_route": "source-acquisition",
+      "proposed_contact": "Sublime Text Packages / ebundles lineage; Ace PR #1355 contributor",
+      "remediation_candidate": "Recover exact input; approved replacement/exclusion if unavailable.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "clue",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-clue.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-clue-vscode",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/clue-vscode-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Bounded MIT source; exact conversion and other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Felice D'Angelo if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "dart",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-dart.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 10,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-dart-tmbundle",
+          "license": "BSD-3-Clause",
+          "notices": [
+            "third_party/licenses/embedded/dart-tmbundle-bsd-3-clause.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical BSD scope; separate Javadoc/DocCommentHighlightRules lineage and converter review.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Dart bundle / Ace contributors if specific gap remains",
+      "remediation_candidate": "Keep nested doc-comment scope separate.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "elixir",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-elixir.js",
+        "mode-html_elixir.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-elixir-tmbundle",
+          "license": "Apache-2.0",
+          "notices": [
+            "third_party/licenses/embedded/elixir-tmbundle-license-reference.txt",
+            "third_party/licenses/embedded/rex-current-license-reference.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical Apache declaration and full text; exact import and modified-file notice duties need review.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "elixir-editors / historical contributors if specific gap remains",
+      "remediation_candidate": "Review Apache section 4 and actual carrier notice placement.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "erlang",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-erlang.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-textmate-erlang",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "TextMate bundle contact if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "forth",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-forth.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 8,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-forth-textmate",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Original 2008 two ordered groups attributed; 2012-only and unmapped material remain.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Charles Turner / vze26m98",
+      "remediation_candidate": "Map later deltas or obtain specific grant; approved remediation if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "haskell",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-haskell.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-textmate-haskell",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "TextMate bundle contact if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "hjson",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-hjson.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 3,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-hjson",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/hjson-sublime-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical MIT scope; exact conversion and other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Christian Zangl if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "ini",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-ini.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-textmate-ini",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "TextMate bundle contact if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "io",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-io.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-textmate-io",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "TextMate bundle contact if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "jade",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-jade.js",
+        "mode-vue.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 28,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "External original contributions; generated BSD header and Ace transition do not establish grant.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Luke Gallagher; Micheil Smith; historical Jade bundle contributors; Garen Torikian / Ace",
+      "remediation_candidate": "Prefer verified scope or replacement; Vue carrier dependency must be preserved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "jssm",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-jssm.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-jssm",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/jssm-sublime-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical MIT scope; exact conversion and other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "John Haugeland if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "julia",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-julia.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-julia-textmate",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/julia-textmate-mit-reference.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical MIT scope; precise import revision and other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Julia grammar historical contributors if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "logiql",
+      "disposition": "descendant-lineage-review-open",
+      "carriers": [
+        "mode-logiql.js"
+      ],
+      "source_grammar_recovered": false,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Original LogicBlox bundle and grant not recovered; later Atom MIT manifest insufficient.",
+      "proposed_route": "source-acquisition",
+      "proposed_contact": "Angie Merryweather; nightwing; original holder when identified",
+      "remediation_candidate": "Approved verified replacement/exclusion if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "mel",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-mel.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 10,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-mel-textmate",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Two original long TextMate rules attributed; intermediate hoolymama/MayaSublime changes open.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "hoolymama; Justin Israel; original bundle contributors as needed",
+      "remediation_candidate": "Map intermediate deltas or approved remediation.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "mips",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-mips.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 7,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Multiple historical contributors, no express original grant; separate Ace C/C++ reuse.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Manuel Hoffmann; Jan Kasiak; Andrew Meyer",
+      "remediation_candidate": "Approved verified replacement/exclusion if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "nasal",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-nasal.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-nasal-tmbundle",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/nasal-tmbundle-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Immutable input URL and MIT; scope grammar only, other contributions open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "BobDotCom if specific gap remains",
+      "remediation_candidate": "Retain scoped attribution pending review.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "pig",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-pig.js"
+      ],
+      "source_grammar_recovered": false,
+      "historical_pin_occurrences": 7,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-pig-textmate",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/pig-textmate-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Upstream Tommy Chheng MIT scope; Chris Longo intermediate and expansions unresolved.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Chris Longo; Tommy Chheng if specific gap remains",
+      "remediation_candidate": "Recover intermediate and map additions; approved remediation if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "plsql",
+      "disposition": "ace-derived-rules-vocabulary-review-open",
+      "carriers": [
+        "mode-plsql.js"
+      ],
+      "source_grammar_recovered": false,
+      "historical_pin_occurrences": 2,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Ace SQL derivation and PR grant; Oracle/TechOnTheNet vocabulary selection, contract/database rights open.",
+      "proposed_route": "vocabulary-rights",
+      "proposed_contact": "Ace PR #5037 contributor for acquisition; document publishers if needed",
+      "remediation_candidate": "Assess functional/mechanical list and applicable terms; independently specified vocabulary replacement only with approval.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "prisma",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-prisma.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-prisma-vscode",
+          "license": "Apache-2.0",
+          "notices": [
+            "third_party/licenses/embedded/prisma-vscode-apache-2.0.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical Apache grant; original convert.json unavailable, section 4(b) modified-file notices open.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Prisma / historical contributors if specific gap remains",
+      "remediation_candidate": "Check modification notice placement and separate converter scope.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "prolog",
+      "disposition": "source-acquisition-review-open",
+      "carriers": [
+        "mode-prolog.js"
+      ],
+      "source_grammar_recovered": false,
+      "historical_pin_occurrences": 7,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Roller source unavailable; official TextMate grant not authority for distinctive SWI fields.",
+      "proposed_route": "source-acquisition",
+      "proposed_contact": "Stephen Roller; Matthew Schinckel",
+      "remediation_candidate": "Approved verified replacement/exclusion if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "rust",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-rust.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 32,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-rust-vim",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/rust-vim-2012-mit.txt"
+          ]
+        },
+        {
+          "id": "ace-grammar-rust-patterson",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/rust-patterson-mit.txt",
+            "third_party/licenses/embedded/rust-patterson-readme-credit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Vim 30/42 and Patterson adaptation only; Ellis/JS inherited and unmapped material open.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Daniel Patterson; Tom Ellis; relevant Vim/JS contributors if specific gap remains",
+      "remediation_candidate": "Trace residual changes, preserve mixed ancestry; approved remediation if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "scrypt",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-scrypt.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 4,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Original submitted grammar removed before squash; simpler rewrite and Ace Java reuse, external authority unresolved.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Ace PR #4563 contributor",
+      "remediation_candidate": "Confirm rewrite/input scope; approved replacement/exclusion if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "smarty",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-smarty.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 7,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-smarty-textmate",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Original 21/6/17 groups scoped; four and two independent Sublime additions excluded from grant scope, not removed.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "amitsnyderman / historical Sublime contributors",
+      "remediation_candidate": "Clarify additions or approve scoped remediation.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "smithy",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-smithy.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-smithy-vscode",
+          "license": "Apache-2.0",
+          "notices": [
+            "third_party/licenses/embedded/smithy-vscode-apache-2.0.txt",
+            "third_party/licenses/embedded/smithy-vscode-notice.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [],
+      "remaining_scope": "Historical Apache LICENSE/NOTICE; grammar only, not extension; modified-file duties review.",
+      "proposed_route": "review-scoped",
+      "proposed_contact": "Smithy historical contributors if specific gap remains",
+      "remediation_candidate": "Review Apache section 4 and actual carrier notice placement.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "soy_template",
+      "disposition": "retained-lineage-review-open",
+      "carriers": [
+        "mode-soy_template.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 15,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Original Robin/anvie, Slatkin and Molendyke rewrite grants unresolved; downstream Apache not curative.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Robin/anvie; Brett Slatkin; Kris Molendyke",
+      "remediation_candidate": "Approved verified replacement/exclusion; shared HTML/XML separate.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "sparql",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-sparql.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 5,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Coates grammar in licensed tree; short Apache notice names Typesafe, original holder authority unresolved.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Andrew Coates / abcoates; Typesafe rights successor if applicable",
+      "remediation_candidate": "Joint with Turtle; verify holder/notice before scoped integration.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "turtle",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-turtle.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 7,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Same original file before/after short Apache notice; Typesafe authority and notice provenance open.",
+      "proposed_route": "author-clarification",
+      "proposed_contact": "Andrew Coates / abcoates; Typesafe rights successor if applicable",
+      "remediation_candidate": "Joint with SPARQL; verify holder/notice before scoped integration.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "typescript",
+      "disposition": "historical-input-candidate-review-open",
+      "carriers": [
+        "mode-tsx.js",
+        "mode-typescript.js",
+        "mode-vue.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 12,
+      "scoped_records": [],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Exact 2012 Microsoft sample; no specific distribution license, conditional MS-LPL lead only.",
+      "proposed_route": "source-acquisition",
+      "proposed_contact": "Microsoft Open Technologies rights successor / Olivier Bloch; Garen Torikian / Ace",
+      "remediation_candidate": "High functional priority; recover sample terms or approve verified substitute; TSX/Vue shared dependencies.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "vala",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-vala.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 18,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-vala-java-textmate",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        },
+        {
+          "id": "ace-grammar-vala-butcher",
+          "license": "MIT",
+          "notices": [
+            "third_party/licenses/embedded/vala-tmbundle-mit.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-imported-grammar-unresolved-review"
+      ],
+      "remaining_scope": "Three Java and three Butcher adaptation witnesses scoped; Lucraft and unmapped/later rights open.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Daniel Lucraft; Matt Butcher and relevant later contributors if specific gap remains",
+      "remediation_candidate": "Keep distinct snippet scope; trace residual deltas before any approved remediation.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    },
+    {
+      "id": "vbscript",
+      "disposition": "scoped-attribution-integrated-review-open",
+      "carriers": [
+        "mode-vbscript.js"
+      ],
+      "source_grammar_recovered": true,
+      "historical_pin_occurrences": 24,
+      "scoped_records": [
+        {
+          "id": "ace-grammar-vbscript-textmate-asp",
+          "license": "LicenseRef-TextMate-Bundle",
+          "notices": [
+            "third_party/licenses/embedded/textmate-io-bundle-license.txt"
+          ]
+        }
+      ],
+      "residual_review_records": [
+        "ace-generated-grammar-local-input-review"
+      ],
+      "remaining_scope": "Four ASP groups scoped; inherited PHP numeric/variable rules, REM adaptation and unmapped material open.",
+      "proposed_route": "nested-rights",
+      "proposed_contact": "Historical PHP/ASP contributors; basiphobe / Sublime adapter contributors",
+      "remediation_candidate": "Trace nested authority; approve scoped remediation if unresolved.",
+      "clearance": "not-granted",
+      "exclusion_authorized": false
+    }
+  ]
+}

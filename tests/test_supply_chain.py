@@ -816,6 +816,79 @@ class SupplyChainTests(unittest.TestCase):
         self.assertNotIn("purl", component)
         self.assertNotIn("version", component)
 
+    def test_consolidated_grammar_assessment_matches_live_inventory(self):
+        inv, vendor = source_inventory()
+        docs = PACKAGE.parent / "docs"
+        matrix = json.loads((docs / "ace-grammar-consolidated-assessment.json").read_text("utf-8"))
+        register = json.loads((docs / "ace-imported-grammar-families.json").read_text("utf-8"))
+        families = {r["id"]: r for r in register["rows"]}
+        records = {c["id"]: c for c in inv["embedded"]["components"]}
+        scoped = {cid for cid in records if cid.startswith("ace-grammar-")}
+        reviews = ("ace-imported-grammar-unresolved-review",
+                   "ace-generated-grammar-local-input-review")
+        components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        self.assertEqual(matrix["status"], "consolidated-review-open")
+        self.assertEqual(len(matrix["rows"]), len(families))
+        self.assertEqual({r["id"] for r in matrix["rows"]}, set(families))
+        seen = []
+        residual_count = 0
+        residual_scoped = 0
+        for row in matrix["rows"]:
+            source = families[row["id"]]
+            self.assertEqual(row["disposition"], source["disposition"])
+            self.assertEqual(row["carriers"], source["carriers"])
+            self.assertEqual(row["source_grammar_recovered"], source["grammar"] is not None)
+            self.assertEqual(row["historical_pin_occurrences"], sum(
+                p is not None for p in (source["grammar"], source["ace_history"], *source["other"])))
+            self.assertEqual(row["clearance"], "not-granted")
+            self.assertIs(row["exclusion_authorized"], False)
+            self.assertTrue(row["remaining_scope"] and row["proposed_contact"] and row["remediation_candidate"])
+            expected_review = [cid for cid in reviews if any(
+                l["marker"] == "ace/mode/" + row["id"] + "_highlight_rules"
+                for l in records[cid]["locations"])]
+            self.assertEqual(row["residual_review_records"], expected_review)
+            residual_count += bool(expected_review)
+            residual_scoped += bool(expected_review and row["scoped_records"])
+            self.assertEqual(bool(row["scoped_records"]),
+                             source["disposition"] == "scoped-attribution-integrated-review-open")
+            if not row["scoped_records"]:
+                self.assertTrue(expected_review)
+            for item in row["scoped_records"]:
+                cid = item["id"]
+                seen.append(cid)
+                record = records[cid]
+                self.assertEqual((record["status"], record["license"], record["notices"]),
+                                 ("partial", item["license"], item["notices"]))
+                self.assertEqual({l["file"] for l in record["locations"]},
+                                 {"vendor/ace/" + f for f in row["carriers"]})
+                self.assertTrue(all(n in inv["embedded"]["notices"] for n in item["notices"]))
+                comp = components["embedded:" + cid]
+                self.assertEqual(comp["licenses"], [{"expression": item["license"]}])
+                self.assertNotIn("version", comp)
+                self.assertNotIn("purl", comp)
+                self.assertFalse(any(q["package"]["name"] == record["name"] for q in scan_queries(inv, [])))
+        self.assertEqual(len(seen), len(set(seen)))
+        self.assertEqual(set(seen), scoped)
+        for cid in reviews:
+            self.assertIsNone(records[cid]["license"])
+            self.assertNotIn("embedded:" + cid, components)
+        rows = matrix["rows"]
+        self.assertEqual(matrix["counts"], {
+            "families": len(rows),
+            "source_grammar_recovered": sum(r["source_grammar_recovered"] for r in rows),
+            "carriers": len({f for r in rows for f in r["carriers"]}),
+            "module_carrier_occurrences": sum(len(r["carriers"]) for r in rows),
+            "historical_pin_occurrences": sum(r["historical_pin_occurrences"] for r in rows),
+            "scoped_families": sum(bool(r["scoped_records"]) for r in rows),
+            "scoped_records": len(scoped),
+            "without_scoped": sum(not r["scoped_records"] for r in rows),
+            "explicit_residual_families": residual_count,
+            "explicit_residual_with_scoped": residual_scoped,
+            "embedded_records": len(records),
+            "embedded_notices": len(inv["embedded"]["notices"]),
+            "baseline_sbom_components": len(components),
+        })
+
     def test_imported_grammar_scoped_records_and_review_boundaries(self):
         inv, vendor = source_inventory()
         records = {c["id"]: c for c in inv["embedded"]["components"]}

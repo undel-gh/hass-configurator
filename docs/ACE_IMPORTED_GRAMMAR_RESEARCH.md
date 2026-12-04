@@ -2283,3 +2283,14 @@ without, 21 residual review-group families unchanged. Native boundary
 checks and supply-chain review-only regression controls added. No runtime,
 profile, vendor or lock change. New exact-HEAD CI/artifacts pending;
 full local suite not run (GitHub DNS unavailable).
+
+### R5.7d.6f — Consolidated grammar attribution assessment
+
+See [consolidated assessment](ACE_GRAMMAR_CONSOLIDATED_ASSESSMENT.md) and
+[machine register](ace-grammar-consolidated-assessment.json). Baseline
+b1c0290c all three CI SUCCESS; actual source/native ZIPs inspected, 316
+historical pin occurrences, 90 BOM components. 37 families, 24 scoped /
+26 records, 13 without, 21 explicit residual (8 also scoped); remaining
+16 also review-open. Proposed batch clarification and remediation gates,
+no author requests, runtime/notice/inventory change or clearance. New
+exact-HEAD CI pending.
