@@ -18,11 +18,11 @@
     },
     {
       "id": "existing-clarification",
-      "count": 4
+      "count": 5
     },
     {
       "id": "new-clarification-candidate",
-      "count": 8
+      "count": 7
     },
     {
       "id": "excluded-no-restore",
@@ -416,13 +416,13 @@
       "distribution": "retained",
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "action_group": "new-clarification-candidate",
+      "action_group": "existing-clarification",
       "locations": [
         "vendor/ace/theme-iplastic.js"
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_IPLASTIC_ICC_RESEARCH.md",
-      "basis_and_gap": "Historical van der Ham source and official Sublime legacy input, customized intermediate and port/graphics terms open; ICC removal technically scoped approved, not rights clearance.",
+      "basis_and_gap": "R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his contribution, qualified Colorsublime and PNG recollections, not explicit confirmation of all BSD-3-Clause terms or third-party rights. Colorsublime 2013/2015 catalog theme is byte-identical to historical TextMate/Ace and Sublime legacy input; 2015 pre-import BSD-4-Clause-like advertising text and November MIT transition are catalog provenance only, holder authority unresolved. Original fold-widget already in parent Ace editor CSS, initial indent already in parent Monokai CSS (replaced before merge); normal indent personal creation uncertain, 2022 active indent separate shared Ace contribution. Existing ICC-only overlay and elevated retained-review-open preserved; no new license assignment, component, notice bytes, outreach or runtime change.",
       "first_action_contacts": [
         "mortalis13",
         "ace-maintainers"
@@ -930,8 +930,9 @@
         "iplastic"
       ],
       "route": "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
-      "status": "posted-no-new-reply-2026-12-02",
-      "question": "2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC."
+      "status": "reply-received-own-use-permission-scope-open-2026-12-06",
+      "question": "2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC. Reply received: no duplicate request by default. If needed clarify express modification/commercial redistribution/BSD terms for own contribution and actual origin of final normal-indent pixels, not inherited fold or 2022 active guide; distinguish original van der Ham/catalog rights.",
+      "reply_url": "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7458066447"
     },
     {
       "id": "rob-rix",

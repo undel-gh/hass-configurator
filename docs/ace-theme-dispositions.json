@@ -254,7 +254,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2b/.1/.2: original TextMate equals official Sublime legacy input; personal modified input and executed CLA open. Three PNGs traced to 2015/2022; pinned HP sRGB ICC removed from curated source only. Original graphics rights, artifact/browser acceptance and independent review remain open."
+      "remaining_review": "R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his contribution, qualified Colorsublime and PNG recollections, not explicit confirmation of all BSD-3-Clause terms or third-party rights. Colorsublime 2013/2015 catalog theme is byte-identical to historical TextMate/Ace and Sublime legacy input; 2015 pre-import BSD-4-Clause-like advertising text and November MIT transition are catalog provenance only, holder authority unresolved. Original fold-widget already in parent Ace editor CSS, initial indent already in parent Monokai CSS (replaced before merge); normal indent personal creation uncertain, 2022 active indent separate shared Ace contribution. Existing ICC-only overlay and elevated retained-review-open preserved; no new license assignment, component, notice bytes, outreach or runtime change. Original author grant, personal source, CLA execution, specific scope, final normal-indent origin, later contributor authority, independent new increment review and real HAOS gates open."
     },
     {
       "theme": "katzenmilch",

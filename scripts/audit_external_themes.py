@@ -1735,6 +1735,130 @@ def primer_port_evidence(fetch, source, source_file):
                             "Color overlap alone is not source or rights proof."]}
 
 
+def iplastic_catalog_relation(original, copies, catalog, readme, old_license, new_license):
+    """Exact source-family evidence, not an attribution or authority grant."""
+    import json
+    parsed = plistlib.loads(original)
+    if (parsed.get("author") != "Jeroen van der Ham"
+            or parsed.get("uuid") != "4FCFA210-B247-11D9-9D00-000D93347A42"
+            or not copies or any(raw != original for raw in copies)):
+        raise ValueError("iPlastic catalog input identity drift")
+    rows = [r for r in json.loads(catalog) if r.get("FileName") == "iPlastic.tmTheme"]
+    if (len(rows) != 1 or rows[0].get("Author") != "Jeroen van der Ham"
+            or b"Jeroen van der Ham" not in readme
+            or b"Copyright (c) 2013, Colorsublime.com" not in old_license
+            or b"All advertising materials mentioning features or use of this software" not in old_license
+            or b"<COPYRIGHT HOLDER>" not in old_license
+            or b"Copyright (c) 2015 Colorsublime.com" not in new_license
+            or b"Permission is hereby granted, free of charge" not in new_license
+            or b"All advertising materials" in new_license):
+        raise ValueError("iPlastic catalog attribution/license chronology drift")
+    return {"copies_equal": len(copies), "original_author": parsed["author"],
+            "catalog_license_scope": "review-only", "license_status": "review-open"}
+
+
+def iplastic_research(source, fetch, source_file):
+    """Pin catalog, earlier Ace assets, later additions and exact delivery."""
+    import base64
+    try:
+        from .audit_supply_chain import PACKAGE, read_file
+        from .ace_asset_overlay import transform_iplastic, strip_iplastic_png
+    except ImportError:
+        from audit_supply_chain import PACKAGE, read_file
+        from ace_asset_overlay import transform_iplastic, strip_iplastic_png
+    pins, raw = {}, {}
+    catalog = "Colorsublime/Colorsublime-Themes"
+    theme_blob = "7253df6a7516986b50acb280acb6d8d2959d8b7b"
+    pre_import = "3ed0053d4760da52f37ce9e1146b6949cfd98809"
+    mit = "35bb2455a2167d5c55afdd537caf71f39ae15723"
+    parent = "a2e05ac438e9021d0858f3dffb51fbc2b719d812"
+
+    def pin(key, repo, rev, path, blob):
+        raw[key], pins[key] = reference(repo, rev, path, blob, fetch)
+
+    for key, rev in (
+        ("catalog_initial", "98d89d261d0b5971091a9f2fcd2ebf7e439762b1"),
+        ("catalog_september", "9996485689fa0514c53bc689d29defd3c8b6d9f2"),
+        ("catalog_october", "a2e86ccbd2c7bd4f0258ab42fa814dc705d2e098"),
+        ("catalog_pre_import", pre_import), ("catalog_mit", mit),
+    ):
+        pin(key, catalog, rev, "themes/iPlastic.tmTheme", theme_blob)
+    pin("catalog_metadata", catalog, pre_import, "themes.json", "a0b2bf43f001a6120bc906b5c7d09fe95dc903e2")
+    pin("catalog_readme", catalog, pre_import, "README.md", "d8c0c738ae4e130cdac43416c9f34c45b43aa538")
+    pin("catalog_old_license", catalog, pre_import, "LICENSE", "a7344373fa257f98d9c1165e94cea8bf4b29999d")
+    pin("catalog_new_license", catalog, mit, "LICENSE", "882f8dc49b9015cb3af11c567d4c6f30b1fde5fa")
+    pin("textmate", TEXTMATE, GROUP_TEXTMATE_REV, "Themes/iPlastic.tmTheme", theme_blob)
+    pin("ace_input", "ajaxorg/ace", "cba64d86be96864665b26e109603f021e1141e67",
+        "tool/tmthemes/iPlastic.tmTheme", theme_blob)
+    pin("sublime_legacy", "SublimeText/LegacyColorSchemes", "49e791bf9a76d32b8c354d6c2a7a57ea99faffb2",
+        "iPlastic.tmTheme", theme_blob)
+    current_input, blob = source_file(source, "tool/tmthemes/iPlastic.tmTheme")
+    verify_blob(current_input, theme_blob)
+    if blob != theme_blob:
+        raise ValueError("iPlastic current input tracked pin drift")
+    comparison = iplastic_catalog_relation(raw["textmate"], [
+        raw[k] for k in ("catalog_initial", "catalog_september", "catalog_october",
+                         "catalog_pre_import", "catalog_mit", "ace_input", "sublime_legacy")
+    ] + [current_input], raw["catalog_metadata"], raw["catalog_readme"],
+        raw["catalog_old_license"], raw["catalog_new_license"])
+    for key, rev, path, blob in (
+        ("parent_editor", parent, "lib/ace/css/editor.css", "cef995c8f38992ddbb8ab853f35de19e0ca034e6"),
+        ("parent_monokai", parent, "lib/ace/theme/monokai.css", "a3a063dfdc728ea66c50ee5838a78f841ac783ca"),
+        ("initial_css", "22f802a9ffe3acd91ffde1d235576c4de77134f8",
+         "lib/ace/theme/sublime.css", "1999abf27a86791e29955ab964d855853bbdd9b2"),
+        ("merged_css", "fb5f272f815d4ea44eb0e1279cf858137624f37a",
+         "lib/ace/theme/iplastic.css", "b07dc8f926c47006c1e8d16eb11493170f3dcdff"),
+        ("before_active", "17cce9b9f6b4d3dc7a99003e9a72f09e72ffe612",
+         "src/theme/iplastic.css.js", "7ab01f749c130662272c124518a7703ec0b3eac6"),
+        ("after_active", "f1f6517a30d6819d1c8ca045744cdeb2925ccf0a",
+         "src/theme/iplastic.css.js", "b34f955fadfcbb3bc4013b7bfc04f5204b0c8515"),
+    ):
+        pin(key, "ajaxorg/ace", rev, path, blob)
+    current, blob = source_file(source, "src/theme/iplastic-css.js")
+    if blob != pins["after_active"]["git_blob"] or current != raw["after_active"]:
+        raise ValueError("iPlastic current CSS identity drift")
+    css_comparisons = {}
+    for key, left, right, expected in (
+        ("initial_to_merged", raw["initial_css"], raw["merged_css"], (41, 41, 41, 38)),
+        ("merged_to_current", raw["merged_css"], current, (41, 42, 41, 41)),
+        ("before_active_to_current", raw["before_active"], current, (41, 42, 41, 41)),
+    ):
+        result = compare_standard_theme_css(left, right)
+        if tuple(result[k] for k in ("earlier_rows", "later_rows", "common_rows", "equal_blocks")) != expected:
+            raise ValueError("iPlastic CSS multiset drift: " + key)
+        css_comparisons[key] = result
+
+    def pngs(data):
+        return [base64.b64decode(p, validate=True) for p in
+                re.findall(rb"data:image/png;base64,([A-Za-z0-9+/=]+)", data)]
+
+    initial, merged, before, after = (pngs(raw[k]) for k in
+        ("initial_css", "merged_css", "before_active", "after_active"))
+    if ([len(initial), len(merged), len(before), len(after)] != [2, 2, 2, 3]
+            or initial[0] != merged[0] or initial[0] not in pngs(raw["parent_editor"])
+            or initial[1] not in pngs(raw["parent_monokai"]) or initial[1] in after
+            or merged != before or merged != after[:2]):
+        raise ValueError("iPlastic prior/shared graphic lineage drift")
+    pin("upstream_build", "ajaxorg/ace-builds", "c9ea63c0a0a436fbb477c918d6736644f77cab9f",
+        "src-min-noconflict/theme-iplastic.js", "3acd29655a2e7fcede83d6e42c72e4747d63f171")
+    delivered = read_file(PACKAGE, "vendor/ace/theme-iplastic.js")
+    if (pngs(raw["upstream_build"]) != after
+            or transform_iplastic(raw["upstream_build"]) != delivered
+            or pngs(delivered) != [after[0], strip_iplastic_png(after[1]), after[2]]
+            or after[0] not in pngs(read_file(PACKAGE, "vendor/ace/ace.js"))):
+        raise ValueError("iPlastic actual delivery/overlay lineage drift")
+    return {"pins": pins, "catalog": comparison, "current_input": verify_blob(current_input, theme_blob),
+            "css_comparisons": css_comparisons, "initial_png_sha256": [sha(p) for p in initial],
+            "current_source_png_sha256": [sha(p) for p in after],
+            "delivered_png_sha256": [sha(p) for p in pngs(delivered)],
+            "delivered_sha256": sha(delivered), "overlay_exact": True,
+            "fold_predates_contribution": True, "initial_indent_from_parent_monokai": True,
+            "active_indent_later_contribution": True, "license_status": "review-open",
+            "limitations": ["Catalog equality and public contributor consent do not establish original or third-party authority.",
+                            "CSS multiset is not semantic equivalence or copyrightability.",
+                            "No claim of independent creation or whole-theme grant."]}
+
+
 def sphinx_krtheme_reference(fetch):
     repo = "kennethreitz/kr-sphinx-themes"
     rev = "010ddb33d2aaca5d3ba7e18c372bcb8850d6b07b"
@@ -1823,5 +1947,6 @@ def research(source, work, fetch, source_file):
             "post_bsd_themes": post_bsd_theme_research(fetch, source, source_file),
             "primer_port_evidence": primer_port_evidence(fetch, source, source_file),
             "sphinx_krtheme_reference": sphinx_krtheme_reference(fetch),
+            "iplastic_author_catalog": iplastic_research(source, fetch, source_file),
             "limitations": ["Pinned reference identity and comparisons are not historical lineage or license clearance.",
                             "Differences are evidence, not failures; pin drift fails closed."]}

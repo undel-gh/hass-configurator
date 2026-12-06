@@ -301,7 +301,7 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          {"standard-retain-review": 31,
                           "priority-license-scope": 1, "core-linked-review": 2,
-                          "existing-clarification": 4, "new-clarification-candidate": 8,
+                          "existing-clarification": 5, "new-clarification-candidate": 7,
                           "excluded-no-restore": 2})
         self.assertEqual(canonical["cobalt"]["additional_components"],
                          ["ace-theme-slate-original"])
@@ -319,6 +319,14 @@ class ExternalThemeTests(unittest.TestCase):
         contacts = {item["id"]: item for item in plan["contacts"]}
         self.assertEqual(contacts["slate-miner"]["status"],
                          "attribution-integrated-review-pending")
+        self.assertEqual(contacts["mortalis13"]["reply_url"],
+                         "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7458066447")
+        iplastic = canonical["iplastic"]
+        self.assertEqual((iplastic["distribution"], iplastic["review_priority"],
+                          iplastic["disposition"], iplastic["additional_components"]),
+                         ("retained", "elevated", "retained-review-open", []))
+        self.assertEqual(next(row for row in plan["rows"] if row["theme"] == "iplastic")
+                         ["action_group"], "existing-clarification")
         self.assertEqual(len(contacts), len(plan["contacts"]))
         self.assertEqual(sum(item["phase"] == "proposed-round-1"
                              for item in contacts.values()), 8)
@@ -357,7 +365,7 @@ class ExternalThemeTests(unittest.TestCase):
                 "open-no-reply-2026-12-02"),
             "mortalis13": (
                 "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
-                "posted-no-new-reply-2026-12-02"),
+                "reply-received-own-use-permission-scope-open-2026-12-06"),
             "fredleblanc": (
                 "https://github.com/fredleblanc/Clouds/issues/2#issuecomment-7341048680",
                 "posted-no-new-reply-2026-12-02"),
@@ -375,6 +383,30 @@ class ExternalThemeTests(unittest.TestCase):
                 with self.subTest(contact=contact_id):
                     self.assertTrue(item["status"].startswith("not-sent"))
 
+
+    def test_iplastic_catalog_relation_does_not_assign_license(self):
+        from scripts.audit_external_themes import iplastic_catalog_relation
+        raw = plistlib.dumps({"author": "Jeroen van der Ham",
+                              "uuid": "4FCFA210-B247-11D9-9D00-000D93347A42",
+                              "settings": []})
+        catalog = b'[{"FileName":"iPlastic.tmTheme","Author":"Jeroen van der Ham"}]'
+        readme = b"Jeroen van der Ham"
+        old = (b"Copyright (c) 2013, Colorsublime.com\n"
+               b"All advertising materials mentioning features or use of this software\n"
+               b"<COPYRIGHT HOLDER>")
+        new = b"Copyright (c) 2015 Colorsublime.com\nPermission is hereby granted, free of charge"
+        args = [raw, [raw, raw], catalog, readme, old, new]
+        report = iplastic_catalog_relation(*args)
+        self.assertEqual(report["copies_equal"], 2)
+        self.assertEqual(report["license_status"], "review-open")
+        self.assertEqual(report["catalog_license_scope"], "review-only")
+        for i, bad in ((1, [raw + b" "]), (2, b"[]"), (3, b"Missing"),
+                       (4, old.replace(b"All advertising materials", b"Other")),
+                       (5, old)):
+            with self.subTest(field=i), self.assertRaises(ValueError):
+                changed = args.copy()
+                changed[i] = bad
+                iplastic_catalog_relation(*changed)
 
     def test_standard_css_multiset_does_not_hide_duplicates_or_declarations(self):
         from scripts.audit_external_themes import compare_standard_theme_css

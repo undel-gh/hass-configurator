@@ -262,3 +262,120 @@ No new runtime payload changes, exclusions or rights dispositions. Both
 PRs remain Draft/HOLD; issues #9/#24/#33/#34/#35/#37 remain open. New
 corrective HEAD requires its own CI and scoped re-review; actual Supervisor
 upgrade/rollback and remaining license clearance remain separate gates.
+
+## R5.6e.2b.3 — author clarification and historical Colorsublime lineage (2026-12-06)
+
+Baseline 11c2bbb4920b91a0cf23628c76a028684c23261e, independently reviewed grammar consolidation
+checkpoint. Research and review-only credit update; no whole-theme
+clearance, new license assignment, new outreach, runtime modification
+or exclusion. PR #36/#32 Draft/HOLD.
+
+### Public contributor evidence and limits
+
+[Maintainer request](https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594)
+posted 2026-12-01 21:00:53 UTC asked for precise source, contribution
+scope, modification/redistribution/commercial BSD-3-Clause terms and
+two original graphics, not removed HP ICC. [Reply](https://github.com/ajaxorg/ace/pull/2421#issuecomment-7458066447)
+from mortalis13 (GitHub account ID 10464927, same as original PR
+contributor), 2026-12-06 13:19:24 UTC, created/updated timestamps equal.
+Fetched via authenticated discussion API; comment ID 7458066447.
+Exact permission sentence: “And from my side there's no problem at all
+if you want to use or include this change in any of your projects.”
+The contributor explicitly qualified recollections as assumptions:
+likely Colorsublime plugin/catalog at the time, slight color changes,
+images thought to be created for this project but method forgotten.
+This is positive direct own-contribution consent in context, not an
+unqualified response to every license term, executed CLA proof, or
+permission over original palette, reused graphics or later contributors.
+No separate BSD/MIT assignment. No duplicate author outreach sent.
+
+### Catalog chronology and authority
+
+| Witness | Revision | File | Git blob |
+| --- | --- | --- | --- |
+| Official TextMate | c2fcd871773e33529fecd77fd484f8aa9b66fe8b | Themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Ace 2010 | cba64d86be96864665b26e109603f021e1141e67 | tool/tmthemes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Colorsublime initial | 98d89d261d0b5971091a9f2fcd2ebf7e439762b1 | themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Colorsublime 2013-09-09 | 9996485689fa0514c53bc689d29defd3c8b6d9f2 | themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Colorsublime 2013-10-13 | a2e86ccbd2c7bd4f0258ab42fa814dc705d2e098 | themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Colorsublime pre-import | 3ed0053d4760da52f37ce9e1146b6949cfd98809 | themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Colorsublime MIT transition | 35bb2455a2167d5c55afdd537caf71f39ae15723 | themes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Official Sublime legacy | 49e791bf9a76d32b8c354d6c2a7a57ea99faffb2 | iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+| Current Ace converter input | 68d7fd1c0f5ac50cdb610bf06b86074eab3be652 | tool/tmthemes/iPlastic.tmTheme | 7253df6a7516986b50acb280acb6d8d2959d8b7b |
+
+[Pre-import snapshot](https://github.com/Colorsublime/Colorsublime-Themes/tree/3ed0053d4760da52f37ce9e1146b6949cfd98809)
+2015-03-25 22:02:30 UTC, tree 52b1da6cb13d9b5dfdec647b97506caf1000519e,
+262 entries, nontruncated. Relevant paths: theme above, themes.json
+a0b2bf43f001a6120bc906b5c7d09fe95dc903e2 (unique iPlastic catalog row,
+Title IPlastic, Author Jeroen van der Ham), README.md
+d8c0c738ae4e130cdac43416c9f34c45b43aa538 (catalog purpose and creator
+credit), LICENSE a7344373fa257f98d9c1165e94cea8bf4b29999d. No separate
+iPlastic-specific license candidate found in inspected tree. Original
+plist explicitly credits van der Ham and UUID 4FCFA210-B247-11D9-9D00-000D93347A42.
+Catalog LICENSE is four-clause BSD-like text with advertising condition,
+copyright 2013 Colorsublime.com and placeholder in disclaimer; do not
+silently normalize to canonical SPDX BSD-4-Clause. On 2015-11-06
+[commit 35bb2455](https://github.com/Colorsublime/Colorsublime-Themes/commit/35bb2455a2167d5c55afdd537caf71f39ae15723)
+changes LICENSE to MIT (882f8dc49b9015cb3af11c567d4c6f30b1fde5fa;
+copyright 2015 Colorsublime.com), with unchanged theme blob.
+[Issue #216](https://github.com/Colorsublime/Colorsublime-Themes/issues/216)
+records maintainer approval, not a grant from van der Ham. Neither
+catalog notice proves its authority over every contributed/copied
+theme. Earlier advertising condition and later MIT chronology must
+not be erased or assigned to the entire Ace port. The exact personal
+modified scheme, original author grant and executed CLA remain open.
+The catalog and its LICENSE files are research references, not shipped
+catalog software or new embedded components.
+
+### Bounded CSS and graphics comparisons
+
+Normalized selector/declaration multiset (split comma selectors,
+normalize prefix, old Ace class spelling and whitespace, not cascade):
+initial 2015 CSS 41 rows vs renamed/merged CSS 41: 41 common,
+38 exact; merged 41 vs 2022/current 42: all 41 common/equal,
+one active-indent rule added. Pre-2022 CSS 41 rows and PNG count two.
+Six-digit literal hex comparison alone yields 5 common of 24 current
+six-digit values; does not count alpha-base or shorthand normalization
+as exact (earlier 6/24 used a different bounded comparison).
+Keyword #0000FF, numeric #0066FF, selection #BAD6FD and attribute
+#3366CC plus italic are specific retained role correspondences;
+string #009933 -> #a55f03, comment #0066FF -> #777777, function
+#FF8000 -> #3366cc illustrate differences. No copyrightability or
+percentage-of-derivation conclusion.
+
+| Resource | Earlier lineage and actual delivery |
+| --- | --- |
+| Fold widget | 109 bytes, 5x5 RGBA, SHA-256 d0813bef17881631cd4fccc0a707d46e7c1233d4bb3ce8409f6185262fe1d449. Exact same bytes in parent a2e05ac4 lib/ace/css/editor.css (cef995c8f38992ddbb8ab853f35de19e0ca034e6), first CSS, final/current and actual delivered ace.js and theme. Five distinct RGBA values. Not an independently established mortalis13 original. |
+| Initial indent guide | 75 bytes, 1x2, SHA-256 3a0edd774025ea92b247e69f5d43e693e78728b3db1b3ed10631e059281a711e. Exact in parent lib/ace/theme/monokai.css (a3a063dfdc728ea66c50ee5838a78f841ac783ca), first Sublime CSS only; replaced before merge, absent from delivered iPlastic (not a claim of global absence). |
+| Final normal indent | 2798 bytes originally, 147 delivered after existing ICC-only overlay; exact original SHA-256 57e684600581437dffbfd4e56dad91b9ab9ee9092e4b0bd3e8bfe6040230003b; delivered 04c89454e9be7b06913724f78b478b88b1362d6ebe246f55bcc9bf2346e7eba6. 1x2 RGBA pixels transparent white and opaque gray (130,130,130,255), final 2015 and current source exact. Contributor recollection supports a possible own creation but does not establish method or original rights. Do not revive removed ICC attribution as active component. |
+| Active indent | 147 bytes, 1x2 RGBA, SHA-256 5dcf845557b32e1af2c3a19623209bfef6f335f215d19f46f4d152544acc94d3. Opaque white and red (212,35,35,255). First appears in iPlastic at mkslanc 2022-08-09 f1f6517a PR #4895; separate later contribution, exact source blob b34f955f in current. Not covered by mortalis13's reply. |
+
+Pinned 2015 first CSS 1999abf2, final b07dc8f9, pre-active
+17cce9b9 src/theme/iplastic.css.js blob 7ab01f749c130662272c124518a7703ec0b3eac6,
+2022 source f1f6517a src/theme/iplastic.css.js and current
+src/theme/iplastic-css.js both b34f955fadfcbb3bc4013b7bfc04f5204b0c8515.
+The first fold and Monokai indent exact parent sources supersede
+any inference of independent creation from the qualified recollection.
+The actual source ZIP 15859954302 at baseline has three iPlastic
+PNG occurrences, all ICC-free; fold also in ace.js (two occurrences);
+active digest in ace.js and 16 retained theme files including iPlastic
+(17 occurrences); stripped normal digest only in iPlastic. Baseline
+ZIP SHA-256 de1964f5092d08cbeeceaa5d7be86cbe2b0ad3d7fc7fd8d9d73fdce07381caed,
+CRC clean. Decoded actual delivered PNG base64 from GitHub, verified
+hashes and pixels locally with Pillow. No new runtime modification.
+
+Native research adds immutable catalog/source pins, ordered PNG lineage,
+normalized CSS multiset, and exact overlay replay against shipped bytes.
+Public comment custody recorded by link/account/timestamp, not fetched
+as a mutable build-time license dependency. Tests reject license/source
+drift and preserve review-only status. No new notice bytes, component,
+version/PURL/OSV identity or SPDX assignment; NOTICE acknowledges own
+consent and prior/shared graphic provenance, not a grant beyond scope.
+95 embedded records / 107 notices / 90 baseline BOM components remain.
+Theme retained/elevated/retained-review-open; clarification action moves
+to existing-clarification (5 existing / 7 candidate), all 48 rows remain.
+Conditional original-author inquiry remains unsent. Further questions
+to mortalis13 only if a specific scope gap warrants it; source acquisition,
+van der Ham authority, existing Ace CLA coordination and later graphics
+scope remain open. Independent review of this increment and exact-HEAD
+CI/artifacts pending; full local suite not run.
