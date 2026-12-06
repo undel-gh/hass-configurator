@@ -126,8 +126,15 @@ Author [states copied styles from own modified Sublime theme](https://github.com
 and [identifies iPlastic derivative](https://github.com/ajaxorg/ace/pull/2421#issuecomment-91328248);
 maintainer [requests CLA](https://github.com/ajaxorg/ace/pull/2421#issuecomment-91189482),
 then confirms merge, no executed CLA evidence in thread. Initial
-wrapper BSD. Intermediate exact Sublime input unknown. CSS 6/24
-RGB values shared with current official TextMate input.
+wrapper BSD. Intermediate exact personal Sublime input unknown. CSS 6/24
+RGB values shared with current official TextMate input in the historical bounded comparison.
+R5.6e.2b.3 (2026-12-06): [public contributor reply and Colorsublime/graphics replay](ACE_IPLASTIC_ICC_RESEARCH.md#r56e2b3--author-clarification-and-historical-colorsublime-lineage-2026-12-06)
+now corroborate likely catalog source and own use/include consent, not
+original grant, full BSD confirmation or independent graphics creation.
+The exact first fold/indent PNGs already appear in parent editor/Monokai
+CSS; final normal indent remains a separate origin question and active
+indent was added in 2022. See that report for duplicate-preserving CSS
+multiset comparison, distinct from the older selector-map counts below.
 
 Simple CSS block comparison: remove template/comments, expand selector
 lists, normalize first theme-class prefix, trim whitespace around

@@ -57,8 +57,8 @@ HAOS acceptance performed. Green CI does not determine legal rights.
 | standard-retain-review | 31 | Independent evidence/notice review; no new author query by default |
 | priority-license-scope | 1 | Monokai existing-thread clarification, release gate |
 | core-linked-review | 2 | TextMate/Cloud9 Day joint review and scoped Ace request |
-| existing-clarification | 4 | Maintain existing Cobalt/Legacy GitHub/Xcode threads and Vibrant Ink scoped grant/port follow-up |
-| new-clarification-candidate | 8 | Grouped candidate source/rights inquiries |
+| existing-clarification | 5 | Maintain existing Cobalt/Legacy GitHub/Xcode threads, Vibrant Ink scoped grant/port follow-up and iPlastic own-consent residual scope |
+| new-clarification-candidate | 7 | Grouped candidate source/rights inquiries |
 | excluded-no-restore | 2 | Preserve exclusions; no restoration or outreach by default |
 
 R5.6e.3a completed the seven previously generic CSS provenance checks.
@@ -185,7 +185,7 @@ suitable support channel. Do not expose private contact addresses.
 | mig | merbivore, merbivore_soft | https://github.com/mig/gedit-themes (identity witness; use appropriate verified public contact, not unrelated issue) | Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient. |
 | justin-palmer | vibrant_ink | Private EML response 2026-12-02; custody in ACE_AUTHOR_ARCHIVE_RESEARCH.md | Scoped MIT confirmation integrated; no duplicate outreach by default. Separate Schwartz port/relicensing and syntax addon scope. |
 | eibbors | katzenmilch | https://github.com/eibbors/Bubububububad | Own Katzenmilch/Bubububububad contribution and inherited Coal Graal material, actual source/terms and attribution; distinguish inspiration from copying. |
-| mortalis13 | iplastic | https://github.com/ajaxorg/ace/pull/2421 | 2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC. |
+| mortalis13 | iplastic | https://github.com/ajaxorg/ace/pull/2421#issuecomment-7458066447 | Own use/include consent received 2026-12-06; likely Colorsublime input independently corroborated, inherited fold/first indent and 2022 active guide outside own-origin inference. No duplicate request; clarify only specific remaining scope if needed. Verify executed CLA separately via Ace. No request for rights to removed HP ICC. |
 | rob-rix | mono_industrial | Historical Wiki rbrtrx/yeahnah.org; current identity/contact needs verification | Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work. |
 
 Sequence: seek approval for Monokai same-thread supplement first;
