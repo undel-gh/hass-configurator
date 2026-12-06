@@ -927,3 +927,5 @@ recovered; Angie Merryweather Atom port and MIT manifest are descendant
 lineage evidence only. All four remain review-open, no new license
 assignment, full clearance, package identity or authorized exclusion.
 See docs/ACE_IMPORTED_GRAMMAR_RESEARCH.md for exact scopes and routes.
+
+R5.8a retained workers reconciliation: six retained worker mappings (five exact replacement builds and separate native base source/AST relation), 16 identified npm records and one native review, 21 associated embedded notices. Existing package/notice scopes unchanged. Workspace ESLint rule and MinTextDocument ancestry are explicit residual research leads, not new installed package identities or license grants. See docs/ACE_RETAINED_WORKERS_RECONCILIATION.md. Historical XML worker removal is not blanket nested material absence. All six review-open; no new license assignment or release clearance.

@@ -874,3 +874,14 @@ R5.7d continuation: added pinned source/dual-archive residual census in native r
 [Classification and research queue](ACE_RESIDUAL_CENSUS_CLASSIFICATION.md). Downloaded native ZIP 15593558463; SHA/CRC and exact HEAD verified, 233 dual assets, 492 module paths, 512 tracked sources, 1182 source marker rows. New priority leads RStudio, Indent_Finder, PHP descriptions, Vim ABAP, XML/HTML spec material and 35 non-generic generated grammar headers; generator/keyword/source-only findings separate. Prior marker hits only XQLint in target bundles. Native/rehearsal success; Offline foundation failed exact ext-diff Git blob check before Python tests. Two Git trees and pinned archive match delivered metadata, raw mismatch cause unverified. Improve fail-closed diagnostics only, no pin/runtime/notice/disposition change. Census inspection complete, detailed rights and remaining generic-hit triage open; new HEAD CI pending, Round 15/HOLD.
 
 R5.7d.2: [CodeMirror Vim historical/successor research](ACE_CODEMIRROR_VIM_RESEARCH.md) adds contemporaneous 2014 and later Replit MIT notices and one bounded source relation to existing partial record, no new BOM identity. Diff pin error corrected using actual diagnostic and tree evidence. Expected 58/82/62; exact HEAD CI and independent review pending. No runtime change or clearance.
+
+## R5.8a — Retained workers reconciliation
+
+See [current reconciliation](ACE_RETAINED_WORKERS_RECONCILIATION.md) and
+[machine register](ace-retained-workers-reconciliation.json). Exact baseline
+3f64df82 native/rebuild ZIP verified, five exact minified rebuilds, native
+nine-module closure; repeated Offline foundation HTTP 429 leaves source
+artifact partial. Current 16 npm records and one native review / 21 notices;
+ESLint rule and workspace document ancestry explicit residual research
+leads, no new identities/terms, runtime or notice bytes. New CI and
+independent review pending. HOLD.

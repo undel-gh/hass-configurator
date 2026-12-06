@@ -1,0 +1,75 @@
+"""Retained-worker reconciliation: live inventory, BOM and negative controls."""
+import copy
+import unittest
+
+from scripts.audit_supply_chain import source_inventory, sbom, scan_queries
+from scripts.reconcile_retained_workers import (
+    REGISTER, load, verify_inventory, verify_native,
+)
+
+
+class RetainedWorkerReconciliationTests(unittest.TestCase):
+    def test_live_worker_inventory_and_bom(self):
+        matrix = load(REGISTER)
+        inv, vendor = source_inventory()
+        verify_inventory(matrix, inv["embedded"], vendor)
+        components = {c["bom-ref"]: c for c in sbom(inv, vendor)["components"]}
+        queries = scan_queries(inv, [])
+        for record in matrix["records"]:
+            ref = "embedded:" + record["id"]
+            if record["kind"] == "review":
+                self.assertNotIn(ref, components)
+                self.assertIsNone(record["version"])
+                self.assertIsNone(record["ecosystem"])
+                continue
+            self.assertEqual(record["status"], "identified")
+            comp = components[ref]
+            self.assertEqual(comp["version"], record["version"])
+            self.assertEqual(comp["licenses"], [{"expression": record["license"]}])
+            self.assertIn("purl", comp)
+            self.assertIn({"package": {"ecosystem": "npm", "name": record["name"]},
+                           "version": record["version"]}, queries)
+        self.assertEqual(len(matrix["records"]), 17)
+        self.assertEqual(len(matrix["notice_sha256"]), 21)
+        self.assertEqual(len(matrix["archives"]), 16)
+        self.assertEqual(len({a["record_id"] for a in matrix["archives"].values()}), 15)
+        self.assertEqual(len(matrix["build_only_paths"]), 15)
+        self.assertEqual(sum(r["input_occurrences"] or 0 for r in matrix["workers"]), 231)
+        self.assertEqual(sum(r["archive_verified_input_occurrences"] or 0 for r in matrix["workers"]), 205)
+
+    def test_inventory_rejects_clearance_and_notice_drift(self):
+        original = load(REGISTER)
+        inv, vendor = source_inventory()
+        for field, value in (("clearance", "granted"), ("sha256", "0" * 64)):
+            bad = copy.deepcopy(original)
+            bad["workers"][0][field] = value
+            with self.assertRaisesRegex(ValueError, "Worker file/record/clearance drift"):
+                verify_inventory(bad, inv["embedded"], vendor)
+        bad = copy.deepcopy(original)
+        bad["notice_sha256"][next(iter(bad["notice_sha256"]))] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "Worker notice bytes drift"):
+            verify_inventory(bad, inv["embedded"], vendor)
+
+    def test_native_report_boundary(self):
+        matrix = load(REGISTER)
+        row = next(r for r in matrix["workers"] if r["file"].endswith("/worker-base.js"))
+        report = {
+            "source_checkout": matrix["baseline"],
+            "status": "native-source-mapped-payload-review-open",
+            "ace_source_commit": matrix["ace_source_commit"],
+            "native": {"bootstrap_exact_prefix": True, "all_source_relations_match": True,
+                       "exact_module_closure": True,
+                       "bootstrap_sha256": matrix["native_bootstrap_sha256"],
+                       "top_level_modules": matrix["native_modules"],
+                       "modules": [{"ast_equal": True} for _ in range(9)]},
+            "assets": [{"file": "worker-base.js", "distribution": "retained",
+                        "distribution_relation": "exact", "shipped_minified_sha256": row["sha256"],
+                        "upstream_minified_sha256": row["sha256"],
+                        "published_unminified_sha256": row["published_unminified_sha256"]}],
+        }
+        verify_native(matrix, report, matrix["baseline"])
+        with self.assertRaisesRegex(ValueError, "checkout/status drift"):
+            verify_native(matrix, report, "0" * 40)
+        report["native"]["modules"][0]["ast_equal"] = False
+        with self.assertRaisesRegex(ValueError, "source closure drift"):
+            verify_native(matrix, report, matrix["baseline"])

@@ -10026,27 +10026,27 @@
   ],
   "worker_review": {
     "vendor/ace/worker-base.js": {
-      "note": "Native Ace 1.45.2 parent-owned source mapping verified in research #4; see ace-native-base-source-review. Independent review pending; not ace-code 1.43.6 or linter package.",
+      "note": "Native Ace 1.45.2 parent-owned source mapping verified in research #4; see ace-native-base-source-review. Independent review pending; not ace-code 1.43.6 or linter package. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Native Ace source and bootstrap mapped, no raw native minified rebuild; nested source rights remain open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-css.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-html.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-json.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local MinTextDocument lineage and glob-to-regexp notice scope; Microsoft third-party notices do not identify a specific LGPL dependency.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-yaml.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Own workspace and YAML nested source review; npm yaml 2.8.3 is not standalone js-yaml 4.3.2; HA custom tags and real HAOS acceptance separate.",
       "status": "component-mapping"
     }
   }
