@@ -103,6 +103,7 @@
       "decision_id": "D5",
       "recommended": "keep-existing-request-prepare-dracula-fallback",
       "options": [
+        "keep-existing-request-prepare-dracula-fallback",
         "retain-with-original-holder-permissive-grant",
         "replace-dark-default-and-exclude-monokai",
         "defer-selection-until-alternative-rights-review"
