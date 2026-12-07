@@ -48,6 +48,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_htmlhint_research.py
       - name: Replay retained HTMLHint source, archive and historical vocabulary
         run: python scripts/research_htmlhint_rules.py --source /tmp/hc-retained-rebuild --rebuild /tmp/hc-retained-rebuild-evidence/rebuild.json --nested-css /tmp/hc-retained-rebuild-evidence/nested-css-data.json --output /tmp/hc-retained-rebuild-evidence/htmlhint-rule-lineage.json
+      - name: Test historical HTML and SVG standards extraction boundaries
+        run: python -m unittest discover -s tests -p test_htmlhint_standards.py
+      - name: Replay pinned standards vocabulary and scoped grant candidates
+        run: python scripts/research_htmlhint_standards.py --lineage /tmp/hc-retained-rebuild-evidence/htmlhint-rule-lineage.json --output /tmp/hc-retained-rebuild-evidence/htmlhint-standards-lineage.json
       - name: Retain actual rebuild evidence
         if: always()
         uses: actions/upload-artifact@v4
