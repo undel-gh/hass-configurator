@@ -53,3 +53,18 @@ class NestedDataTests(unittest.TestCase):
         out["properties"][0]["name"] = "b"
         with self.assertRaisesRegex(ValueError, "name drift"):
             replay(props, rules, bcd, schema, out)
+
+    def test_schema_missing_browsers_and_explicit_none(self):
+        # The pinned Microsoft schema has shape-rendering without browsers.
+        schema = {"css": {"properties": {"entry": [
+            {"$": {"name": "shape-rendering"}},
+            {"$": {"name": "hidden", "browsers": "none"}},
+            {"$": {"name": "visible", "browsers": "all"}},
+        ]}, "atDirectives": {"entry": []}}}
+        out = {"properties": [{"name": "shape-rendering"}, {"name": "visible"}],
+               "atDirectives": []}
+        bcd = {"css": {"properties": {}, "at-rules": {}}}
+        self.assertEqual(replay({}, {}, bcd, schema, out)["schema_only"], 2)
+        out["properties"].append({"name": "hidden"})
+        with self.assertRaisesRegex(ValueError, "Property name drift"):
+            replay({}, {}, bcd, schema, out)

@@ -103,7 +103,7 @@ def replay(properties, directives, bcd, schema, output):
         flat.pop(name, None)
     def schema_names(section):
         return {r["$"]["name"] for r in schema["css"][section]["entry"]
-                if r["$"]["browsers"] != "none"}
+                if r["$"].get("browsers") != "none"}
     schema_props = schema_names("properties")
     schema_rules = schema_names("atDirectives")
     actual = {r["name"]: r.get("status") for r in output["properties"]}
