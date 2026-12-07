@@ -867,6 +867,9 @@ for (const variant of ['direct', 'ingress']) {
     expect(evidence.value).toContain('automation:');
     expect(evidence.selected).toContain('trigger:');
     expect(evidence.tokens).toBeGreaterThan(0);
+    // Computed CSS may be ready while the startup overlay still obscures it.
+    await expect(page.locator('.preloader-background')).toBeHidden();
+    await expect(page.locator('.preloader-wrapper')).toBeHidden();
     await testInfo.attach('Ambiance synthetic editor ' + variant, {
       body: await page.locator('#editor').screenshot(), contentType: 'image/png'
     });
