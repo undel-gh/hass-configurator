@@ -159,3 +159,7 @@ PR #36 and parent #32 remain Draft/HOLD.
 ## R5.8a.2 — workspace source and generated data
 
 [Research](ACE_WORKER_WORKSPACE_LINEAGE.md): four partial source-family records, 22 worker records, 23 notices, 38 record-worker pairs. Reuse three historical exact notices; one new Microsoft web-data MIT notice. Exact source/projection relations, no new package identity or whole-worker clearance. R5.8a.1 full CI and actual ZIP verified; new CI pending. Remaining nested data, HTMLHint and whole-runtime review open.
+
+## R5.8a.3.1 — exact nested CSS data replay
+
+[Research](ACE_WORKER_NESTED_DATA_RESEARCH.md): exact lock-integrity MDN and BCD archives and shared CC0 text, complete 888/25 field replay, 34 BCD overrides. Two scoped partial records; 24 worker records, 24 distinct notices, 40 record-worker pairs, 7 scoped records and 97 expected SBOM components. The 16 identified npm records remain unchanged. No runtime or whole-worker clearance. HTMLHint original authority remains elevated review-open. Independent review and new exact-HEAD CI pending.

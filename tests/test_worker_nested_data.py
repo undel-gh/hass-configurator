@@ -68,3 +68,23 @@ class NestedDataTests(unittest.TestCase):
         out["properties"].append({"name": "hidden"})
         with self.assertRaisesRegex(ValueError, "Property name drift"):
             replay({}, {}, bcd, schema, out)
+
+    def test_scoped_cc0_records(self):
+        from scripts.audit_supply_chain import source_inventory, sbom, scan_queries
+        inv, vendor = source_inventory()
+        rows = {r["id"]: r for r in inv["embedded"]["components"]}
+        components = {r["bom-ref"]: r for r in sbom(inv, vendor)["components"]}
+        queries = scan_queries(inv, [])
+        for cid in ("ace-worker-css-mdn-data-source", "ace-worker-css-bcd-data-source"):
+            row = rows[cid]
+            self.assertEqual((row["status"], row["license"], row["ecosystem"], row["version"]),
+                             ("partial", "CC0-1.0", None, None))
+            self.assertEqual(row["notices"], ["third_party/licenses/embedded/mdn-data-bcd-cc0.txt"])
+            self.assertEqual({l["file"] for l in row["locations"]}, {"vendor/ace/worker-css.js"})
+            component = components["embedded:" + cid]
+            self.assertEqual(component["licenses"], [{"expression": "CC0-1.0"}])
+            self.assertNotIn("version", component)
+            self.assertNotIn("purl", component)
+            self.assertFalse(any(q["package"]["name"] == row["name"] for q in queries))
+        self.assertFalse(any(q["package"]["name"] in ("mdn-data", "@mdn/browser-compat-data")
+                             for q in queries))

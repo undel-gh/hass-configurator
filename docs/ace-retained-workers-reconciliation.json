@@ -74,7 +74,9 @@
         "ace-vscode-l10n",
         "ace-vscode-languageserver-textdocument",
         "ace-vscode-languageserver-types",
+        "ace-worker-css-bcd-data-source",
         "ace-worker-css-data-manager-source",
+        "ace-worker-css-mdn-data-source",
         "ace-worker-css-web-data-source",
         "ace-worker-document-bootstrap-source",
         "ace-worker-min-textdocument-source"
@@ -808,6 +810,52 @@
           "marker": "pseudoClasses:[],pseudoElements:[]}"
         }
       ]
+    },
+    {
+      "id": "ace-worker-css-mdn-data-source",
+      "name": "Retained MDN CSS data names and status source (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "CC0-1.0",
+      "notices": [
+        "third_party/licenses/embedded/mdn-data-bcd-cc0.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"additive-symbols\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"@container\"}"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-css-bcd-data-source",
+      "name": "Retained MDN browser compatibility status source (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "CC0-1.0",
+      "notices": [
+        "third_party/licenses/embedded/mdn-data-bcd-cc0.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"box-flex\",status:\"obsolete\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"anchor-name\"}"
+        }
+      ]
     }
   ],
   "notice_sha256": {
@@ -833,7 +881,8 @@
     "third_party/licenses/embedded/npm-yaml-parser-2.8.3-license.txt": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869",
     "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
     "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
-    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b"
+    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
+    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
   },
   "archives": {
     "node_modules/ace-code": {
@@ -1003,7 +1052,7 @@
           "sha256": "f74354663ccd636d5c43dde00cc1bc4115f2d269f02d8676ab6bdc94c1af0b99"
         }
       ],
-      "finding": "R5.8a.2: 35 Document, 4 Mirror, 10 MinTextDocument+2 helpers, 12 CSS manager method body relations; exact bootstrap and full ordered CSS projection. Four partial records; other workspace deltas, nested data rights, HTMLHint nested rules and independent review open.",
+      "finding": "R5.8a.2: 35 Document, 4 Mirror, 10 MinTextDocument+2 helpers, 12 CSS manager method body relations; exact bootstrap and full ordered CSS projection. Four partial records; other workspace deltas, nested data rights, HTMLHint nested rules and independent review open. R5.8a.3.1: nested MDN/BCD scoped CC0 integrated after exact archive replay; original HTMLHint authority and residual third-party rights open.",
       "status": "review-open",
       "license_assignment": null,
       "proposed_action": "Review scoped records and exact replay; assess remaining nested data rights and HTMLHint source in full reconciliation.",
@@ -1011,7 +1060,9 @@
         "ace-worker-document-bootstrap-source",
         "ace-worker-min-textdocument-source",
         "ace-worker-css-data-manager-source",
-        "ace-worker-css-web-data-source"
+        "ace-worker-css-web-data-source",
+        "ace-worker-css-mdn-data-source",
+        "ace-worker-css-bcd-data-source"
       ]
     }
   ],
@@ -1021,8 +1072,8 @@
     "replacement": 5,
     "identified_worker_records": 16,
     "native_review_records": 1,
-    "distinct_notices": 23,
-    "record_worker_occurrences": 38,
+    "distinct_notices": 24,
+    "record_worker_occurrences": 40,
     "contributing_paths": 16,
     "contributing_versions": 15,
     "build_only_paths": 15,
@@ -1030,7 +1081,7 @@
     "archive_verified_input_occurrences": 205,
     "workspace_input_occurrences": 26,
     "baseline_sbom_components": 90,
-    "scoped_worker_records": 5,
-    "current_expected_sbom_components": 95
+    "scoped_worker_records": 7,
+    "current_expected_sbom_components": 97
   }
 }

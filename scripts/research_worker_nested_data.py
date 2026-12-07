@@ -179,7 +179,8 @@ def main():
     require(git_blob_sha1(mdn["css/properties.json"]) == "8c4f7ae90200bf5955261f4f6cad926c0e88b40b"
             and git_blob_sha1(mdn["css/at-rules.json"]) == "6e2bd5016c304f10b004ab87efa48b0de79b8706",
             "MDN data source/archive drift")
-    require(mdn["LICENSE"] == extracted["@mdn/browser-compat-data"]["LICENSE"],
+    require(mdn["LICENSE"] == extracted["@mdn/browser-compat-data"]["LICENSE"]
+            == (PACKAGE / "third_party/licenses/embedded/mdn-data-bcd-cc0.txt").read_bytes(),
             "CC0 notice mismatch")
     result = replay(json.loads(mdn["css/properties.json"]), json.loads(mdn["css/at-rules.json"]),
                     json.loads(extracted["@mdn/browser-compat-data"]["data.json"]), schema, output)

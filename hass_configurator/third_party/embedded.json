@@ -9099,9 +9099,116 @@
         }
       ],
       "name": "Retained Microsoft curated CSS web-data projection (source-family attribution)",
-      "note": "R5.8a.2: MIT attribution limited to Microsoft curated collection layer of exact ordered 888 property name/status and 25 directive name projection, matching full custom data 0.6.3 and CSS service 6.3.10 source dataset, archive generator input and shipped CSS object. No descriptions/relevance/compatibility/baseline/descriptors/syntax/values/pseudos in this projection; do not infer whole-runtime CC absence. Nested MDN/BCD names/statuses and source/data/database rights remain review-open. No installed web-custom-data or MDN package identity; no blanket MIT over upstream constituent data.",
+      "note": "R5.8a.2: MIT attribution limited to Microsoft curated collection layer of exact ordered 888 property name/status and 25 directive name projection, matching full custom data 0.6.3 and CSS service 6.3.10 source dataset, archive generator input and shipped CSS object. No descriptions/relevance/compatibility/baseline/descriptors/syntax/values/pseudos in this projection; do not infer whole-runtime CC absence. Nested MDN/BCD names/statuses and source/data/database rights remain review-open. No installed web-custom-data or MDN package identity; no blanket MIT over upstream constituent data. R5.8a.3.1: MDN/BCD source-family CC0 records integrated after exact archive field replay; residual third-party/schema rights remain open.",
       "notices": [
         "third_party/licenses/embedded/vscode-web-custom-data-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+          "marker": "CC0 1.0 Universal",
+          "url": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/LICENSE"
+        },
+        {
+          "git_blob": "6e2bd5016c304f10b004ab87efa48b0de79b8706",
+          "marker": "\"additive-symbols\"",
+          "url": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/css/at-rules.json"
+        },
+        {
+          "git_blob": "6e2bd5016c304f10b004ab87efa48b0de79b8706",
+          "marker": "\"@container\"",
+          "url": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/css/at-rules.json"
+        },
+        {
+          "git_blob": "8c4f7ae90200bf5955261f4f6cad926c0e88b40b",
+          "marker": "\"shape-rendering\"",
+          "url": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/css/properties.json"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "{name:\"additive-symbols\"}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "{name:\"@container\"}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        }
+      ],
+      "id": "ace-worker-css-mdn-data-source",
+      "kind": "library",
+      "license": "CC0-1.0",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"additive-symbols\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"@container\"}"
+        }
+      ],
+      "name": "Retained MDN CSS data names and status source (source-family attribution)",
+      "note": "R5.8a.3.1: exact lock-integrity archive and field replay; scoped CC0 waiver/fallback for MDN-derived 677 flattened property/descriptor names (292 MDN-only, 385 shared), 19 at-rule names (7 MDN-only, 12 shared), and MDN-derived status inputs, subject to Microsoft generator transformations and BCD overrides. No prose, syntax, values or full dataset claim. No standalone runtime npm identity; underlying third-party rights and independent review remain open.",
+      "notices": [
+        "third_party/licenses/embedded/mdn-data-bcd-cc0.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+          "marker": "CC0 1.0 Universal",
+          "url": "https://github.com/mdn/browser-compat-data/blob/4d8f7b5604bc54b565847cc0d367aaaa3b44ab20/LICENSE"
+        },
+        {
+          "git_blob": "b8164fa158a51f36acdaa37800d0d775b1475fd8",
+          "marker": "\"deprecated\": true",
+          "url": "https://github.com/mdn/browser-compat-data/blob/4d8f7b5604bc54b565847cc0d367aaaa3b44ab20/css/properties/box-flex.json"
+        },
+        {
+          "git_blob": "d746b5e404481c5ac5079677e6ee6554a0f71601",
+          "marker": "\"standard_track\": true",
+          "url": "https://github.com/mdn/browser-compat-data/blob/4d8f7b5604bc54b565847cc0d367aaaa3b44ab20/css/properties/anchor-name.json"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "{name:\"box-flex\",status:\"obsolete\"}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "{name:\"anchor-name\"}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        }
+      ],
+      "id": "ace-worker-css-bcd-data-source",
+      "kind": "library",
+      "license": "CC0-1.0",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"box-flex\",status:\"obsolete\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{name:\"anchor-name\"}"
+        }
+      ],
+      "name": "Retained MDN browser compatibility status source (source-family attribution)",
+      "note": "R5.8a.3.1: exact lock-integrity BCD archive field replay, 34 positive status override witnesses (12 nonstandard-to-obsolete, 22 experimental-to-absent). Scoped CC0 waiver/fallback for BCD-derived status information only; browser compatibility tables, descriptions and full dataset are not retained in this projection. No standalone runtime npm identity or whole-worker grant; underlying third-party rights and independent review remain open.",
+      "notices": [
+        "third_party/licenses/embedded/mdn-data-bcd-cc0.txt"
       ],
       "parent": "ace",
       "status": "partial",
@@ -9161,7 +9268,8 @@
     "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required.",
     "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required.",
     "R5.8a.1: retained ESLint rule and AST utility source-family attribution, exact historical MIT grant and 15 mapped functions plus three constants, 15 delivered markers; no ESLint package/version/PURL/OSV claim. Other adaptations including no-undef, exact source revision and independent review remain open.",
-    "R5.8a.2: four partial workspace source-family attributions, historical Ace BSD and Microsoft MIT scopes; reused exact three notices and one new exact web-data notice. Ordered CSS projection excludes MDN descriptions and Chrome relevance but nested names/status/data rights remain review-open. No additional npm/version/PURL/OSV identity."
+    "R5.8a.2: four partial workspace source-family attributions, historical Ace BSD and Microsoft MIT scopes; reused exact three notices and one new exact web-data notice. Ordered CSS projection excludes MDN descriptions and Chrome relevance but nested names/status/data rights remain review-open. No additional npm/version/PURL/OSV identity.",
+    "R5.8a.3.1: exact MDN/BCD lock-integrity archives, identical CC0 notice, 888 properties/25 at-rules, 34 BCD override witnesses; two partial non-package records. No blanket CC0, MIT or whole-worker clearance. HTMLHint original authority elevated review-open; independent review pending."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -9877,6 +9985,12 @@
       "sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
       "source": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/LICENSE.md",
       "source_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
+    },
+    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": {
+      "kind": "whole-file",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "source": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/LICENSE",
+      "source_blob": "670154e3538863b2d9891fd5483160fbdfc89164"
     }
   },
   "schema": 1,
@@ -10694,11 +10808,11 @@
       "status": "component-mapping"
     },
     "vendor/ace/worker-css.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.2 scoped ace-worker-min-textdocument-source; residual clearance open. R5.8a.2 scoped ace-worker-css-data-manager-source; residual clearance open. R5.8a.2 scoped ace-worker-css-web-data-source; residual clearance open.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.2 scoped ace-worker-min-textdocument-source; residual clearance open. R5.8a.2 scoped ace-worker-css-data-manager-source; residual clearance open. R5.8a.2 scoped ace-worker-css-web-data-source; residual clearance open. R5.8a.3.1 scoped MDN Data and BCD CC0 source-family records; no whole-worker clearance.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-html.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.3.1 BCP 47 expression exact structural relation to earlier Readium and Stack Overflow lead; original authority elevated review-open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {
