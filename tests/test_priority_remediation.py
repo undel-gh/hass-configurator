@@ -6,7 +6,7 @@ import unittest
 
 from scripts.research_priority_remediation import (
     REGISTER, METHODS, read_pinned, check_decisions, texture_candidate,
-    exide_candidate, research, sha,
+    exide_candidate, dark_candidates,
 )
 
 
@@ -69,3 +69,20 @@ class PriorityRemediationTests(unittest.TestCase):
             exide_candidate(raw.replace(b"this.checkOutdent=function(", b"this.checkOutdent=function( ", 1))
         with self.assertRaisesRegex(ValueError, "assignment census drift"):
             exide_candidate(raw + b"this.checkOutdent=function(")
+
+    def test_dark_candidates_distinguish_retained_from_selectable(self):
+        dev = self.data["hass_configurator/dev.html"]
+        rows = dark_candidates(self.data, dev)
+        self.assertEqual({r["id"]: r["selector_present"] for r in rows},
+                         {"dracula": False, "one_dark": False,
+                          "nord_dark": False, "tomorrow_night": True})
+        self.assertTrue(all(r["retained"] and r["clearance"] == "not-granted" for r in rows))
+        with self.assertRaisesRegex(ValueError, "selector drift: dracula"):
+            dark_candidates(self.data, dev + b'<option value="ace/theme/dracula">')
+        with self.assertRaisesRegex(ValueError, "selector drift: tomorrow_night"):
+            dark_candidates(self.data, dev.replace(b'value="ace/theme/tomorrow_night"', b''))
+        bad = dict(self.data)
+        name = "hass_configurator/vendor/ace/theme-dracula.js"
+        bad[name] = bad[name].replace(b"isDark=!0", b"isDark=!1")
+        with self.assertRaisesRegex(ValueError, "module drift: dracula"):
+            dark_candidates(bad, dev)

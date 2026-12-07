@@ -107,6 +107,24 @@ def check_decisions(register):
                 for r in rows), "R5.9a decision authorization drift")
 
 
+def dark_candidates(data, dev):
+    # The retained Ace family is larger than the first-party theme selector.
+    # Record both facts independently, and fail closed on unexpected drift.
+    expected_selector = {"dracula": False, "one_dark": False,
+                         "nord_dark": False, "tomorrow_night": True}
+    alternatives = []
+    for name, selectable in expected_selector.items():
+        raw = data["hass_configurator/vendor/ace/theme-" + name + ".js"]
+        module = ('"ace/theme/' + name + '"').encode()
+        present = ('value="ace/theme/' + name + '"').encode() in dev
+        require(b"isDark=!0" in raw and module in raw,
+                "Dark fallback module drift: " + name)
+        require(present == selectable, "Dark fallback selector drift: " + name)
+        alternatives.append({"id": name, "sha256": sha(raw), "retained": True,
+                             "selector_present": present, "clearance": "not-granted"})
+    return alternatives
+
+
 def research(register, data):
     check_decisions(register)
     parent = json.loads(data["docs/ace-residual-rights-assessment.json"])
@@ -139,13 +157,7 @@ def research(register, data):
     require(dev.count(b"ace/theme/monokai") == 2 and boot.count(b"ace/theme/monokai") == 1
             and b"ace/theme/chrome" in boot and b"hcAceResolveTheme" in dev,
             "Monokai application reference drift")
-    alternatives = []
-    for name in ("dracula", "one_dark", "nord_dark", "tomorrow_night"):
-        raw = data[ace + "theme-" + name + ".js"]
-        require(b"isDark=!0" in raw and ('ace/theme/' + name).encode() in raw
-                and ('value="ace/theme/' + name + '"').encode() in dev,
-                "Dark fallback candidate drift: " + name)
-        alternatives.append({"id": name, "sha256": sha(raw), "clearance": "not-granted"})
+    alternatives = dark_candidates(data, dev)
     require(b"Monokai" in data[ace + "ext-themelist.js"], "Theme metadata witness drift")
     # Read actual application scope (same exclusions as R5.8c); record all
     # marker occurrences, do not infer renamed/encoded semantic absence.
