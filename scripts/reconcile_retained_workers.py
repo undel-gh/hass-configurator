@@ -58,7 +58,7 @@ def verify_inventory(matrix, embedded, vendor, package=PACKAGE):
                     require(loc["marker"].encode() in (package / path).read_bytes(),
                             "Worker marker missing")
     wanted_notices = {n for c in records.values() for n in c["notices"]}
-    require(len(wanted_notices) == 27 and set(matrix["notice_sha256"]) == wanted_notices,
+    require(len(wanted_notices) == 29 and set(matrix["notice_sha256"]) == wanted_notices,
             "Worker notice census drift")
     for path, sha in matrix["notice_sha256"].items():
         require(sha == embedded["notices"][path]["sha256"] == digest(package / path),

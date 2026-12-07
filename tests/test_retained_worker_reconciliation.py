@@ -43,7 +43,7 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
             self.assertIn({"package": {"ecosystem": "npm", "name": record["name"]},
                            "version": record["version"]}, queries)
         self.assertEqual(len(matrix["records"]), 27)
-        self.assertEqual(len(matrix["notice_sha256"]), 27)
+        self.assertEqual(len(matrix["notice_sha256"]), 29)
         self.assertEqual(len(matrix["archives"]), 16)
         self.assertEqual(len({a["record_id"] for a in matrix["archives"].values()}), 15)
         self.assertEqual(len(matrix["build_only_paths"]), 15)
@@ -79,6 +79,8 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
                 self.assertNotIn("purl", components[ref])
         self.assertEqual(rows["ace-htmlhint"]["license"], "MIT")
         self.assertEqual(rows["ace-htmlhint"]["version"], "1.9.2")
+        self.assertIn("third_party/licenses/embedded/htmlhint-2013-root-mit.txt", rows["ace-htmlhint"]["notices"])
+        self.assertIn("third_party/licenses/embedded/htmlhint-2013-parser-header.txt", rows["ace-htmlhint"]["notices"])
 
     def test_inventory_rejects_clearance_and_notice_drift(self):
         original = load(REGISTER)

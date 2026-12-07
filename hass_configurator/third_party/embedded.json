@@ -2023,6 +2023,16 @@
           "git_blob": "5dcf18a56fabe4a892edc6abd25ea3a07ab25f3d",
           "marker": "export default class HTMLParser",
           "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/htmlparser.ts"
+        },
+        {
+          "git_blob": "9dba9f386ac241949bc52d5b9436537ef1b9abdf",
+          "marker": "Copyright (c) 2012 Yanis Wang",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/LICENSE.md"
+        },
+        {
+          "git_blob": "6fda8c21d6762d468689e221537e609a19149c00",
+          "marker": "Copyright (c) 2013, Yanis Wang",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/src/htmlparser.js"
         }
       ],
       "id": "ace-htmlhint",
@@ -2035,9 +2045,11 @@
         }
       ],
       "name": "htmlhint",
-      "note": "Selective rebuild research #1 artifact 15202630304 (HEAD 74fdc6e8046f81000642d2e59536021359b2e8c7, ZIP SHA-256 37fbc3d25be8328a8193af57d8242df512d7c358c42739734c33baca13aca71b) reproduces all five shipped minified workers byte-for-byte from pinned candidate archives at original lock paths, with exact contributing source member hashes; all five unminified forms differ only by 216 CRLF-to-LF conversions, verified against pinned Ace-builds Git files. Identity established by exact reproducible runtime evidence, not source-lock version alone. Independent review and retained nested license clearance pending. Original lock path(s): node_modules/htmlhint.  R5.8a.2 exact historical v1.9.2 root license matches archived notice; 48 actual contributing HTMLHint archive members, no declared CLI dependency contribution; full nested per-rule origins remain open.",
+      "note": "Selective rebuild research #1 artifact 15202630304 (HEAD 74fdc6e8046f81000642d2e59536021359b2e8c7, ZIP SHA-256 37fbc3d25be8328a8193af57d8242df512d7c358c42739734c33baca13aca71b) reproduces all five shipped minified workers byte-for-byte from pinned candidate archives at original lock paths, with exact contributing source member hashes; all five unminified forms differ only by 216 CRLF-to-LF conversions, verified against pinned Ace-builds Git files. Identity established by exact reproducible runtime evidence, not source-lock version alone. Independent review and retained nested license clearance pending. Original lock path(s): node_modules/htmlhint.  R5.8a.2 exact historical v1.9.2 root license matches archived notice; 48 actual contributing HTMLHint archive members, no declared CLI dependency contribution; full nested per-rule origins remain open. R5.8a.3.4 preserves original 2012 root MIT and 2013 parser header (later package notice starts at 2014); historical parser regex continuity and bounded contribution review, not independent authority clearance.",
       "notices": [
-        "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt"
+        "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt",
+        "third_party/licenses/embedded/htmlhint-2013-root-mit.txt",
+        "third_party/licenses/embedded/htmlhint-2013-parser-header.txt"
       ],
       "parent": "ace",
       "status": "identified",
@@ -9602,6 +9614,18 @@
       "source": "https://github.com/aredridel/html5/blob/8e64c248da4028452f0a69c58130cbadbc4e3fc6/COPYING",
       "source_blob": "16e65189257877f5ab15bfb4456a95851e508b2f"
     },
+    "third_party/licenses/embedded/htmlhint-2013-parser-header.txt": {
+      "kind": "source-excerpt",
+      "sha256": "ce43c3ba3e83536561e2f333ed3a398e60d897d93bf3ece3b11295bd06951afe",
+      "source": "https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/src/htmlparser.js",
+      "source_blob": "6fda8c21d6762d468689e221537e609a19149c00"
+    },
+    "third_party/licenses/embedded/htmlhint-2013-root-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "359e9f830a6246f0a8d2b43ee2a1034a8d9c0aef669dcad642d28debc8144472",
+      "source": "https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/LICENSE.md",
+      "source_blob": "9dba9f386ac241949bc52d5b9436537ef1b9abdf"
+    },
     "third_party/licenses/embedded/indent-finder-bsd-reference.txt": {
       "kind": "whole-file",
       "sha256": "20d8460b036ea3e23c581efd2c42202036910894d4edb6760dda8b278a6626ad",
@@ -10962,7 +10986,7 @@
       "status": "component-mapping"
     },
     "vendor/ace/worker-html.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.3.1 BCP 47 expression exact structural relation to earlier Readium and Stack Overflow lead; original authority elevated review-open. R5.8a.3.3 scoped obsolete vocabulary and attribute-order attribution; JSON-js declaration review, no new grant for BCP 47 or SVG selection.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.3.1 BCP 47 expression exact structural relation to earlier Readium and Stack Overflow lead; original authority elevated review-open. R5.8a.3.3 scoped obsolete vocabulary and attribute-order attribution; JSON-js declaration review, no new grant for BCP 47 or SVG selection. R5.8a.3.4 historical parser MIT notices restored; consolidated disposition remains review-open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {

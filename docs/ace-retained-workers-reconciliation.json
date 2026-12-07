@@ -107,7 +107,7 @@
         "ace-worker-html-json-js-unsafe-class-review",
         "ace-worker-html-whatwg-obsolete-source"
       ],
-      "remaining_scope": "HTMLHint scoped obsolete vocabulary and attribute order integrated; JSON-js historical declaration only, SVG selection/compatibility, BCP 47 original authority, residual parser history and independent review open; own workspace sources.",
+      "remaining_scope": "HTMLHint parser contribution history reviewed within two paths; 2012/2013 notices restored. BCP 47 original authority, SVG selection/compatibility, JSON-js declaration scope, remaining rule/core per-contribution authority and independent review open.",
       "clearance": "not-granted"
     },
     {
@@ -449,7 +449,9 @@
       "ecosystem": "npm",
       "license": "MIT",
       "notices": [
-        "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt"
+        "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt",
+        "third_party/licenses/embedded/htmlhint-2013-root-mit.txt",
+        "third_party/licenses/embedded/htmlhint-2013-parser-header.txt"
       ],
       "locations": [
         {
@@ -923,6 +925,8 @@
     "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
     "third_party/licenses/embedded/esrecurse-4.3.0.txt": "f5928c2e80ca2fb0c64e8709946c1e25dbee92f4d9ec8309123426ef0a3f3a34",
     "third_party/licenses/embedded/estraverse-5.3.0-source-reference.txt": "7ad30269805e5b54b84f1041836d55881afc0c73133d6ac85fa0e5d2ddd5ced5",
+    "third_party/licenses/embedded/htmlhint-2013-parser-header.txt": "ce43c3ba3e83536561e2f333ed3a398e60d897d93bf3ece3b11295bd06951afe",
+    "third_party/licenses/embedded/htmlhint-2013-root-mit.txt": "359e9f830a6246f0a8d2b43ee2a1034a8d9c0aef669dcad642d28debc8144472",
     "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt": "cf8f25b9a9d259b6cc67179f118e91121c04cde7e19f377e74e98743c53521dd",
     "third_party/licenses/embedded/llvm-libcxx-2012-credits.txt": "500246be8cea6777f79d8ae099dafa0c12633e63f53bdcdb1e98552550bddd3f",
     "third_party/licenses/embedded/llvm-libcxx-2012-reference.txt": "9297a42b68c913a66b60c47e5075a67e4b0eda506ea3101e66f4a5f5b03352da",
@@ -1135,7 +1139,7 @@
     "replacement": 5,
     "identified_worker_records": 16,
     "native_review_records": 1,
-    "distinct_notices": 27,
+    "distinct_notices": 29,
     "record_worker_occurrences": 43,
     "contributing_paths": 16,
     "contributing_versions": 15,
