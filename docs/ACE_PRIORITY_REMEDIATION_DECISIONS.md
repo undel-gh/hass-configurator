@@ -29,3 +29,7 @@ Maintainer posted [Porges/Fastre #2 — BCP 47 historical licensing clarificatio
 ## R5.9a.2 checkpoint
 
 Maintainer explicitly requested the deterministic replacement and physical absence verification after R5.9a.1. D1 texture-only overlay integrated with existing MIT project distribution terms; no assertion of exclusive ownership over procedural noise. New delivered carrier 4f4e1a5668f1d65e4499f8a58293bc7a044f6c022f77107a5a640118fb19bdc0; upstream unchanged. [Replacement record](ACE_AMBIANCE_TEXTURE_REPLACEMENT.md). Source/installed/layer/browser CI and independent review remain acceptance gates. D2–D5 decisions unchanged; no additional outreach.
+
+## R5.9a.3 — D4 proportional assessment
+
+[SVG proportional rights assessment](ACE_SVG_PROPORTIONAL_ASSESSMENT.md): recommend retaining existing 71 attribute / 32 element exceptions unchanged with low residual rights risk, no separate mandatory generator or author outreach solely for this exact vocabulary. Actual MDN mechanical filtering 63/65, both arrays ASCII lexically sorted, 1501 serialized bytes, independent BCD/WHATWG/SMIL evidence and separate nine compatibility-policy names. Copyright and database-rights uncertainty explicitly bounded. Recommendation pending maintainer acceptance and independent review; no new license grant, runtime authorization or overall HTMLHint clearance.
