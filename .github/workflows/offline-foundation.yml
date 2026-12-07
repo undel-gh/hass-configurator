@@ -98,6 +98,8 @@ jobs:
         run: python scripts/scan_retained_ace.py --ace /tmp/ace-builds-1.45.2.tgz --output e2e/artifacts/supply-chain/ace-retained-markers.json
       - name: Whole-application Lodash evidence and historical positive controls
         run: python scripts/research_lodash_runtime.py source --ace /tmp/ace-builds-1.45.2.tgz --source-lock /tmp/ace-linters-source-lock.json --output e2e/artifacts/supply-chain/lodash-runtime-disposition.json
+      - name: Research priority remediation in-memory candidates (syntax only)
+        run: python scripts/research_priority_remediation.py --output e2e/artifacts/supply-chain/priority-remediation.json
       - name: Bounded regression probes against shipped js-yaml
         run: node e2e/yaml-migration-probe.cjs hass_configurator/js-yaml.min.js
       - name: Validate curated Ace worker profile and source closure
