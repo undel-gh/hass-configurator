@@ -126,9 +126,10 @@
         "ace-esrecurse",
         "ace-estraverse",
         "ace-globals",
-        "ace-legacy-linters"
+        "ace-legacy-linters",
+        "ace-worker-eslint-rule-adaptations"
       ],
-      "remaining_scope": "Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package.",
+      "remaining_scope": "Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 mapped MIT subset now separately attributed; no-undef, other/unmapped adaptations and exact revision remain review-open.",
       "clearance": "not-granted"
     },
     {
@@ -583,6 +584,81 @@
           "marker": "ace/worker/mirror"
         }
       ]
+    },
+    {
+      "id": "ace-worker-eslint-rule-adaptations",
+      "name": "Retained ESLint rule and AST utility adaptations (Ace source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "MIT",
+      "notices": [
+        "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "/^(?:Function(?:Declaration|Expression)|ArrowFunctionExpression)$/u,Pe=/^(?:DoWhile|For|ForIn|ForOf|While)Statement$/u,Se=new Set([\"&&=\",\"||=\",\"??=\"])"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function be(e){return Boolean(e&&ge.test(e.type))}function Ee(e){return Boolean(e&&Pe.test(e.type))}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(let t=e;t&&!be(t);t=t.parent)if(Ee(t))return!0;return!1"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(let t=e;t;t=t.parent)if(ge.test(t.type))return t;return null"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "!Se.has(r)"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "if(\"ForInStatement\"!==t.type&&\"ForOfStatement\"!==t.type)return!1;t=\"BlockStatement\"===t.body.type?t.body.body[0]:t.body;if(!t)return!1;return\"ReturnStatement\"===t.type"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function(e){return e.isRead()}(e)&&!r"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(;s;){if(t.includes(s.block))return!0;s=s.upper}return!1"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function Ie(e){const t=e.parent;if(\"ExpressionStatement\"===t.type)return!0;if(\"SequenceExpression\"===t.type){return!(t.expressions.at(-1)===e)||Ie(t)}return!1}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "case\"CallExpression\":case\"NewExpression\":return i.callee!==s;case\"AssignmentExpression\":case\"TaggedTemplateExpression\":case\"YieldExpression\":return!0;default:if(ve.test(i.type))return!0"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function ke(e){const t=e.defs[0];if(t){let e=t.node;if(\"VariableDeclarator\"===e.type)e=e.parent;else if(\"Parameter\"===t.type)return!1;return 0===e.parent.type.indexOf(\"Export\")}return!1}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "e.defs.forEach((e=>{const{type:s,node:i}=e;\"FunctionName\"===s&&t.push(i),\"Variable\"!==s||!i.init||\"FunctionExpression\"!==i.init.type&&\"ArrowFunctionExpression\"!==i.init.type||t.push(i.init)}))"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "r=e.from.variableScope,n=e.resolved.scope.variableScope,a=r!==n"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function Ne(e,t){return e.range[0]>=t.range[0]&&e.range[1]<=t.range[1]}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "return s&&Ne(s,t)&&function(e,t){let s=e,i=e.parent;"
+        }
+      ]
     }
   ],
   "notice_sha256": {
@@ -606,7 +682,8 @@
     "third_party/licenses/embedded/npm-vscode-languageserver-types-3.17.5-thirdpartynotices.txt.txt": "a89123562fe364dc8e969e85614eb6c1f8452afe131d6e42bd1314bb2d092b04",
     "third_party/licenses/embedded/npm-vscode-uri-3.1.0-license.md.txt": "c669138cb1eb01fbb745e8e460b291e4f2869c14a40061390b6095d845ed4c82",
     "third_party/licenses/embedded/npm-yaml-parser-2.8.3-license.txt": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869",
-    "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
   },
   "archives": {
     "node_modules/ace-code": {
@@ -745,10 +822,11 @@
           "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
         }
       ],
-      "finding": "19 shared named functions in no-unused-vars, five shared named functions in ast-utils (bounded lexical function-name comparison); explicit eslint issue #14324 reference in local rule. Historical MIT reference, exact input revision/retained expression scope not established.",
+      "finding": "R5.8a.1: 15 historical function relations (11 normalized exact, 4 explicit bundler syntax changes), three constants and 15 exact unique minified markers; historic MIT notice integrated for mapped subset. no-undef short message/traversal, other/unmapped expressions and exact revision/authority remain open.",
       "status": "review-open",
       "license_assignment": null,
-      "proposed_action": "R5.8a.1 compare historical rule inputs, preserve applicable scoped notices only after positive mapping; no ESLint package identity."
+      "proposed_action": "Review scoped attribution and remaining adaptations; no whole-worker clearance or ESLint package identity.",
+      "scoped_record": "ace-worker-eslint-rule-adaptations"
     },
     {
       "id": "vscode-text-document-adaptation",
@@ -787,14 +865,16 @@
     "replacement": 5,
     "identified_worker_records": 16,
     "native_review_records": 1,
-    "distinct_notices": 21,
-    "record_worker_occurrences": 28,
+    "distinct_notices": 22,
+    "record_worker_occurrences": 29,
     "contributing_paths": 16,
     "contributing_versions": 15,
     "build_only_paths": 15,
     "contributing_input_occurrences": 231,
     "archive_verified_input_occurrences": 205,
     "workspace_input_occurrences": 26,
-    "baseline_sbom_components": 90
+    "baseline_sbom_components": 90,
+    "scoped_worker_records": 1,
+    "current_expected_sbom_components": 91
   }
 }

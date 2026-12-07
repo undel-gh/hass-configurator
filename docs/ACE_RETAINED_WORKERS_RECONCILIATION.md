@@ -151,3 +151,7 @@ component-mapping (not clearance). New CI pending; full local
 suite not run. Recommend address the two scoped source leads before
 R5.8b final reconciliation; no independent review requested yet.
 PR #36 and parent #32 remain Draft/HOLD.
+
+## R5.8a.1 — scoped ESLint rule source-family attribution
+
+[Research](ACE_ESLINT_RULE_RESEARCH.md): 15 functions and three constants positively mapped, MIT historical full notice integrated; 16 identified npm records unchanged, one new partial non-package record, one native review, 22 notices and 29 record-worker pairs. Residual no-undef, exact revision and unmapped expression remain open. Prior baseline counts above historical; current matrix updated. No runtime or OSV identity change. New CI pending.

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "baseline": "7a2bfe231cee9f3f2c5152994b138de10bbdd1ff",
+  "status": "scoped-attribution-review-open",
+  "record_id": "ace-worker-eslint-rule-adaptations",
+  "carrier": "vendor/ace/worker-javascript.js",
+  "license": "MIT",
+  "clearance": "not-granted",
+  "notice": "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt",
+  "notice_sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
+  "pins": {
+    "license": {
+      "repository": "eslint/eslint",
+      "revision": "e2772811a8595d161870835ff04822b25a2cdf45",
+      "path": "LICENSE",
+      "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
+    },
+    "late_unused_license": {
+      "repository": "eslint/eslint",
+      "revision": "6aa1afe6694f3fd7f82116109a5ef2ad18ece074",
+      "path": "LICENSE",
+      "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
+    },
+    "late_utils_license": {
+      "repository": "eslint/eslint",
+      "revision": "1f42bd7876ae4192cf7f7f4faf73b4ef3d2563cb",
+      "path": "LICENSE",
+      "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
+    },
+    "unused": {
+      "repository": "eslint/eslint",
+      "revision": "e2772811a8595d161870835ff04822b25a2cdf45",
+      "path": "lib/rules/no-unused-vars.js",
+      "git_blob": "da5361fa774504858112f1a7a94f2854fa506034"
+    },
+    "unused_late": {
+      "repository": "eslint/eslint",
+      "revision": "6aa1afe6694f3fd7f82116109a5ef2ad18ece074",
+      "path": "lib/rules/no-unused-vars.js",
+      "git_blob": "5527d43f037a627d614a3110aa8e9ce735a67590"
+    },
+    "utils": {
+      "repository": "eslint/eslint",
+      "revision": "e2772811a8595d161870835ff04822b25a2cdf45",
+      "path": "lib/rules/utils/ast-utils.js",
+      "git_blob": "dff0945d3c3cfceae5148381495507a07276cd0d"
+    },
+    "utils_late": {
+      "repository": "eslint/eslint",
+      "revision": "1f42bd7876ae4192cf7f7f4faf73b4ef3d2563cb",
+      "path": "lib/rules/utils/ast-utils.js",
+      "git_blob": "9d00e7b5e55a726a05fa50e3f6cc8cb65b10e3aa"
+    },
+    "undef": {
+      "repository": "eslint/eslint",
+      "revision": "e2772811a8595d161870835ff04822b25a2cdf45",
+      "path": "lib/rules/no-undef.js",
+      "git_blob": "fbda877330743a65d7c55438dbbafd247d21f155"
+    },
+    "local_unused_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "2d353eb49b29d9258067d37fa8c42470882ff579",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/no-unused-vars.js",
+      "git_blob": "7a623258e7bca306692072125b3db00aec7928cd"
+    },
+    "local_unused": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/no-unused-vars.js",
+      "git_blob": "524c92a8ac0739d387b999eac60ed2fd65be779d"
+    },
+    "local_utils_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "2d353eb49b29d9258067d37fa8c42470882ff579",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/ast-utils.js",
+      "git_blob": "dd30573b5d1b1b882cfdb97ee320d1783b63c068"
+    },
+    "local_utils": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/ast-utils.js",
+      "git_blob": "9e99ddb7af692a028754c2db61c7971b2d32ae9e"
+    },
+    "local_undef_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "5d33cc8ede9062aa3f77f7647a6463e1ce82b0e6",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/no-undef.js",
+      "git_blob": "c0fb1ce2fdd110b67f39ba82760e959d2d503f36"
+    },
+    "local_undef": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/workers/eslint-rules/no-undef.js",
+      "git_blob": "c0fb1ce2fdd110b67f39ba82760e959d2d503f36"
+    },
+    "plain": {
+      "repository": "ajaxorg/ace-builds",
+      "revision": "c9ea63c0a0a436fbb477c918d6736644f77cab9f",
+      "path": "src-noconflict/worker-javascript.js",
+      "git_blob": "03fb19fd0cd3053da5d23b1aac19b9f0fefe7afa"
+    },
+    "mini": {
+      "repository": "ajaxorg/ace-builds",
+      "revision": "c9ea63c0a0a436fbb477c918d6736644f77cab9f",
+      "path": "src-min-noconflict/worker-javascript.js",
+      "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3"
+    }
+  },
+  "mapping": [
+    {
+      "name": "isFunction",
+      "family": "utils",
+      "relation": "exact",
+      "minified_marker": "function be(e){return Boolean(e&&ge.test(e.type))}function Ee(e){return Boolean(e&&Pe.test(e.type))}"
+    },
+    {
+      "name": "isLoop",
+      "family": "utils",
+      "relation": "exact",
+      "minified_marker": "function be(e){return Boolean(e&&ge.test(e.type))}function Ee(e){return Boolean(e&&Pe.test(e.type))}"
+    },
+    {
+      "name": "isInLoop",
+      "family": "utils",
+      "relation": "exact",
+      "minified_marker": "for(let t=e;t&&!be(t);t=t.parent)if(Ee(t))return!0;return!1"
+    },
+    {
+      "name": "getUpperFunction",
+      "family": "utils",
+      "relation": "exact",
+      "minified_marker": "for(let t=e;t;t=t.parent)if(ge.test(t.type))return t;return null"
+    },
+    {
+      "name": "isLogicalAssignmentOperator",
+      "family": "utils",
+      "relation": "exact",
+      "minified_marker": "!Se.has(r)"
+    },
+    {
+      "name": "isForInOfRef",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "if(\"ForInStatement\"!==t.type&&\"ForOfStatement\"!==t.type)return!1;t=\"BlockStatement\"===t.body.type?t.body.body[0]:t.body;if(!t)return!1;return\"ReturnStatement\"===t.type"
+    },
+    {
+      "name": "isReadRef",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "function(e){return e.isRead()}(e)&&!r"
+    },
+    {
+      "name": "isSelfReference",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "for(;s;){if(t.includes(s.block))return!0;s=s.upper}return!1"
+    },
+    {
+      "name": "isUnusedExpression",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "function Ie(e){const t=e.parent;if(\"ExpressionStatement\"===t.type)return!0;if(\"SequenceExpression\"===t.type){return!(t.expressions.at(-1)===e)||Ie(t)}return!1}"
+    },
+    {
+      "name": "isStorableFunction",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "case\"CallExpression\":case\"NewExpression\":return i.callee!==s;case\"AssignmentExpression\":case\"TaggedTemplateExpression\":case\"YieldExpression\":return!0;default:if(ve.test(i.type))return!0"
+    },
+    {
+      "name": "isExported",
+      "family": "unused",
+      "relation": "exact",
+      "minified_marker": "function ke(e){const t=e.defs[0];if(t){let e=t.node;if(\"VariableDeclarator\"===e.type)e=e.parent;else if(\"Parameter\"===t.type)return!1;return 0===e.parent.type.indexOf(\"Export\")}return!1}"
+    },
+    {
+      "name": "getFunctionDefinitions",
+      "family": "unused",
+      "relation": "arrow-parameter-parentheses",
+      "minified_marker": "e.defs.forEach((e=>{const{type:s,node:i}=e;\"FunctionName\"===s&&t.push(i),\"Variable\"!==s||!i.init||\"FunctionExpression\"!==i.init.type&&\"ArrowFunctionExpression\"!==i.init.type||t.push(i.init)}))"
+    },
+    {
+      "name": "getRhsNode",
+      "family": "unused",
+      "relation": "namespace-removal",
+      "minified_marker": "r=e.from.variableScope,n=e.resolved.scope.variableScope,a=r!==n"
+    },
+    {
+      "name": "isInside",
+      "family": "unused",
+      "relation": "return-parentheses-removal",
+      "minified_marker": "function Ne(e,t){return e.range[0]>=t.range[0]&&e.range[1]<=t.range[1]}"
+    },
+    {
+      "name": "isInsideOfStorableFunction",
+      "family": "unused",
+      "relation": "namespace-and-return-parentheses-removal",
+      "minified_marker": "return s&&Ne(s,t)&&function(e,t){let s=e,i=e.parent;"
+    }
+  ],
+  "constant_marker": "/^(?:Function(?:Declaration|Expression)|ArrowFunctionExpression)$/u,Pe=/^(?:DoWhile|For|ForIn|ForOf|While)Statement$/u,Se=new Set([\"&&=\",\"||=\",\"??=\"])",
+  "constants": [
+    "anyFunctionPattern",
+    "anyLoopPattern",
+    "LOGICAL_ASSIGNMENT_OPERATORS"
+  ],
+  "counts": {
+    "functions": 15,
+    "normalized_exact": 11,
+    "bounded_transforms": 4,
+    "constants": 3,
+    "minified_markers": 15
+  },
+  "source_file_sha256": {
+    "packages/ace-legacy-linters/src/workers/eslint-rules/no-unused-vars.js": "acbd8f46126c4d70bc17278a3e2bf06aa361c6f4ed8e78dd3061eaa8f4e4b89c",
+    "packages/ace-legacy-linters/src/workers/eslint-rules/ast-utils.js": "567672d4439decdcd171498aa38d20af2ef4ed83b5c08a695f64e558126573e2",
+    "packages/ace-legacy-linters/src/workers/eslint-rules/no-undef.js": "d8e936eb29ef86b715440411a56363fc06bb66d72c9e3536c90c2d98ed84fe3b"
+  },
+  "minified_sha256": "d14cd1905179ab98dcc37e47023352421617f10a081899c29f17fb1e3fc53535",
+  "unminified_sha256": "d5cc296f0965881dd92a9de86423201bc8e0fb0ff4d516055935a72c4d9e46ec",
+  "baseline_rebuild": {
+    "id": 16001477064,
+    "sha256": "9766a770dabb432510557a2388f4731e837ee25d4afdab76b6e4d71b7dc8ca24"
+  },
+  "limitations": [
+    "Comparison revisions are pre-import witnesses, not the exact copied ESLint revision.",
+    "Normalized comparisons remove bounded layout/comment/export differences; not semantic equivalence or copyrightability.",
+    "Only mapped material is attributed; no-undef message and traversal, other adaptations and nested rights remain open.",
+    "No installed ESLint package, version, PURL or vulnerability query."
+  ]
+}

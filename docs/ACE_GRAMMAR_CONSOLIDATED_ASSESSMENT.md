@@ -153,3 +153,5 @@ finding; no blanket author-contact requirement or risk acceptance.
 Local full suite not run (GitHub DNS unavailable). New exact-HEAD CI and
 actual artifacts pending. This assessment is ready for independent
 review only after technical verification; it is not release clearance.
+
+R5.8a.1 live cross-check update: global embedded records/notices/BOM count fields in the machine grammar matrix advance to 96/108/91 (expected new CI), due solely to a non-grammar ESLint worker source-family record. Original baseline artifacts and all 37 grammar-family rows, 26 scoped grammar records and clearance dispositions unchanged.

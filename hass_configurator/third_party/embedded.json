@@ -8456,6 +8456,224 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a",
+          "marker": "Copyright OpenJS Foundation and other contributors",
+          "url": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/LICENSE"
+        },
+        {
+          "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a",
+          "marker": "Permission is hereby granted",
+          "url": "https://github.com/eslint/eslint/blob/6aa1afe6694f3fd7f82116109a5ef2ad18ece074/LICENSE"
+        },
+        {
+          "git_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a",
+          "marker": "Permission is hereby granted",
+          "url": "https://github.com/eslint/eslint/blob/1f42bd7876ae4192cf7f7f4faf73b4ef3d2563cb/LICENSE"
+        },
+        {
+          "git_blob": "da5361fa774504858112f1a7a94f2854fa506034",
+          "marker": "@author Ilya Volodin",
+          "url": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/lib/rules/no-unused-vars.js"
+        },
+        {
+          "git_blob": "dff0945d3c3cfceae5148381495507a07276cd0d",
+          "marker": "@author Gyandeep Singh",
+          "url": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/lib/rules/utils/ast-utils.js"
+        },
+        {
+          "git_blob": "5527d43f037a627d614a3110aa8e9ce735a67590",
+          "marker": "function isStorableFunction(",
+          "url": "https://github.com/eslint/eslint/blob/6aa1afe6694f3fd7f82116109a5ef2ad18ece074/lib/rules/no-unused-vars.js"
+        },
+        {
+          "git_blob": "9d00e7b5e55a726a05fa50e3f6cc8cb65b10e3aa",
+          "marker": "function getUpperFunction(",
+          "url": "https://github.com/eslint/eslint/blob/1f42bd7876ae4192cf7f7f4faf73b4ef3d2563cb/lib/rules/utils/ast-utils.js"
+        },
+        {
+          "git_blob": "7a623258e7bca306692072125b3db00aec7928cd",
+          "marker": "function isStorableFunction(",
+          "url": "https://github.com/mkslanc/ace-linters/blob/2d353eb49b29d9258067d37fa8c42470882ff579/packages/ace-legacy-linters/src/workers/eslint-rules/no-unused-vars.js"
+        },
+        {
+          "git_blob": "dd30573b5d1b1b882cfdb97ee320d1783b63c068",
+          "marker": "function getUpperFunction(",
+          "url": "https://github.com/mkslanc/ace-linters/blob/2d353eb49b29d9258067d37fa8c42470882ff579/packages/ace-legacy-linters/src/workers/eslint-rules/ast-utils.js"
+        },
+        {
+          "git_blob": "524c92a8ac0739d387b999eac60ed2fd65be779d",
+          "marker": "function isStorableFunction(",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/workers/eslint-rules/no-unused-vars.js"
+        },
+        {
+          "git_blob": "9e99ddb7af692a028754c2db61c7971b2d32ae9e",
+          "marker": "function getUpperFunction(",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/workers/eslint-rules/ast-utils.js"
+        },
+        {
+          "git_blob": "03fb19fd0cd3053da5d23b1aac19b9f0fefe7afa",
+          "marker": "// src/workers/eslint-rules/no-unused-vars.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "03fb19fd0cd3053da5d23b1aac19b9f0fefe7afa",
+          "marker": "// src/workers/eslint-rules/ast-utils.js",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "/^(?:Function(?:Declaration|Expression)|ArrowFunctionExpression)$/u,Pe=/^(?:DoWhile|For|ForIn|ForOf|While)Statement$/u,Se=new Set([\"&&=\",\"||=\",\"??=\"])",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "function be(e){return Boolean(e&&ge.test(e.type))}function Ee(e){return Boolean(e&&Pe.test(e.type))}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "for(let t=e;t&&!be(t);t=t.parent)if(Ee(t))return!0;return!1",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "for(let t=e;t;t=t.parent)if(ge.test(t.type))return t;return null",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "!Se.has(r)",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "if(\"ForInStatement\"!==t.type&&\"ForOfStatement\"!==t.type)return!1;t=\"BlockStatement\"===t.body.type?t.body.body[0]:t.body;if(!t)return!1;return\"ReturnStatement\"===t.type",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "function(e){return e.isRead()}(e)&&!r",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "for(;s;){if(t.includes(s.block))return!0;s=s.upper}return!1",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "function Ie(e){const t=e.parent;if(\"ExpressionStatement\"===t.type)return!0;if(\"SequenceExpression\"===t.type){return!(t.expressions.at(-1)===e)||Ie(t)}return!1}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "case\"CallExpression\":case\"NewExpression\":return i.callee!==s;case\"AssignmentExpression\":case\"TaggedTemplateExpression\":case\"YieldExpression\":return!0;default:if(ve.test(i.type))return!0",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "function ke(e){const t=e.defs[0];if(t){let e=t.node;if(\"VariableDeclarator\"===e.type)e=e.parent;else if(\"Parameter\"===t.type)return!1;return 0===e.parent.type.indexOf(\"Export\")}return!1}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "e.defs.forEach((e=>{const{type:s,node:i}=e;\"FunctionName\"===s&&t.push(i),\"Variable\"!==s||!i.init||\"FunctionExpression\"!==i.init.type&&\"ArrowFunctionExpression\"!==i.init.type||t.push(i.init)}))",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "r=e.from.variableScope,n=e.resolved.scope.variableScope,a=r!==n",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "function Ne(e,t){return e.range[0]>=t.range[0]&&e.range[1]<=t.range[1]}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "return s&&Ne(s,t)&&function(e,t){let s=e,i=e.parent;",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        }
+      ],
+      "id": "ace-worker-eslint-rule-adaptations",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "/^(?:Function(?:Declaration|Expression)|ArrowFunctionExpression)$/u,Pe=/^(?:DoWhile|For|ForIn|ForOf|While)Statement$/u,Se=new Set([\"&&=\",\"||=\",\"??=\"])"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function be(e){return Boolean(e&&ge.test(e.type))}function Ee(e){return Boolean(e&&Pe.test(e.type))}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(let t=e;t&&!be(t);t=t.parent)if(Ee(t))return!0;return!1"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(let t=e;t;t=t.parent)if(ge.test(t.type))return t;return null"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "!Se.has(r)"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "if(\"ForInStatement\"!==t.type&&\"ForOfStatement\"!==t.type)return!1;t=\"BlockStatement\"===t.body.type?t.body.body[0]:t.body;if(!t)return!1;return\"ReturnStatement\"===t.type"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function(e){return e.isRead()}(e)&&!r"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "for(;s;){if(t.includes(s.block))return!0;s=s.upper}return!1"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function Ie(e){const t=e.parent;if(\"ExpressionStatement\"===t.type)return!0;if(\"SequenceExpression\"===t.type){return!(t.expressions.at(-1)===e)||Ie(t)}return!1}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "case\"CallExpression\":case\"NewExpression\":return i.callee!==s;case\"AssignmentExpression\":case\"TaggedTemplateExpression\":case\"YieldExpression\":return!0;default:if(ve.test(i.type))return!0"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function ke(e){const t=e.defs[0];if(t){let e=t.node;if(\"VariableDeclarator\"===e.type)e=e.parent;else if(\"Parameter\"===t.type)return!1;return 0===e.parent.type.indexOf(\"Export\")}return!1}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "e.defs.forEach((e=>{const{type:s,node:i}=e;\"FunctionName\"===s&&t.push(i),\"Variable\"!==s||!i.init||\"FunctionExpression\"!==i.init.type&&\"ArrowFunctionExpression\"!==i.init.type||t.push(i.init)}))"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "r=e.from.variableScope,n=e.resolved.scope.variableScope,a=r!==n"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "function Ne(e,t){return e.range[0]>=t.range[0]&&e.range[1]<=t.range[1]}"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "return s&&Ne(s,t)&&function(e,t){let s=e,i=e.parent;"
+        }
+      ],
+      "name": "Retained ESLint rule and AST utility adaptations (Ace source-family attribution)",
+      "note": "R5.8a.1: conservative MIT attribution for positively mapped 15 historical no-unused-vars and ast-utils functions (11 normalized source/unminified exact, four specified bundler syntax transformations) and three AST utility constants, present in pre-import ESLint v9.39.1 and later pre-import witnesses, first local import and exact published/rebuilt JavaScript worker. Preserve historical OpenJS LICENSE and upstream file credits. Not an exact imported ESLint revision, not entire ESLint/worker/other rules, no npm version/PURL/OSV identity. no-undef short diagnostic and traversal are comparison leads only; other adapted/unmapped expression, contributor/third-party ancestry and independent review remain open.",
+      "notices": [
+        "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -8509,7 +8727,8 @@
     "R5.7d.6e.4.1: MEL original TextMate and Pig original MIT source-family records partial; both retain residual review locations. Alda Atom MIT predecessor and GeSHi AutoIt vocabulary rights reviewed, no copyleft clearance/assignment, no new ecosystem identity or runtime change. Exact-HEAD independent review and technical gates pending.",
     "R5.7d.6e.4.3: scoped original Alda MIT source-family record, historical placeholder and separate README credit preserved; residual remains. New exact-HEAD tests/artifact verification required.",
     "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required.",
-    "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required."
+    "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required.",
+    "R5.8a.1: retained ESLint rule and AST utility source-family attribution, exact historical MIT grant and 15 mapped functions plus three constants, 15 delivered markers; no ESLint package/version/PURL/OSV claim. Other adaptations including no-undef, exact source revision and independent review remain open."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -9213,6 +9432,12 @@
       "sha256": "d1e3655eb5b7ff81f26bfa20e1c9331cf8d1bbd061581ab7e93f8217c428dc36",
       "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.txt",
       "source_blob": "50cb1e898b46ac3dde498945bfdeb8fe3b27c669"
+    },
+    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
+      "source": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/LICENSE",
+      "source_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
     }
   },
   "schema": 1,
@@ -10038,7 +10263,7 @@
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 scoped MIT source-family record ace-worker-eslint-rule-adaptations; no exact ESLint package identity or whole-worker clearance.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-json.js": {
