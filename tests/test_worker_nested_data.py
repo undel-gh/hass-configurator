@@ -1,0 +1,55 @@
+"""Negative controls for inert nested CSS archive replay."""
+import io
+import tarfile
+import unittest
+
+from scripts.research_worker_nested_data import members, replay, sri, status_of
+
+
+class NestedDataTests(unittest.TestCase):
+    def test_archive_integrity_and_duplicate(self):
+        def archive(duplicate=False):
+            out = io.BytesIO()
+            with tarfile.open(fileobj=out, mode="w:gz") as tar:
+                for _ in range(2 if duplicate else 1):
+                    info = tarfile.TarInfo("package/LICENSE")
+                    info.size = 3
+                    tar.addfile(info, io.BytesIO(b"CC0"))
+            return out.getvalue()
+        raw = archive()
+        self.assertEqual(members(raw, sri(raw), ["LICENSE"]), {"LICENSE": b"CC0"})
+        with self.assertRaisesRegex(ValueError, "integrity"):
+            members(raw, "sha512-invalid", ["LICENSE"])
+        with self.assertRaisesRegex(ValueError, "Missing"):
+            members(raw, sri(raw), ["data.json"])
+        raw = archive(True)
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            members(raw, sri(raw), ["LICENSE"])
+
+    def test_status_precedence(self):
+        compat = {"__compat": {"status": {"experimental": True,
+                                           "deprecated": True, "standard_track": True}}}
+        self.assertIsNone(status_of({"status": "standard"}, compat))
+        self.assertEqual(status_of({"status": "nonstandard"}, compat), "experimental")
+        compat["__compat"]["status"]["experimental"] = False
+        self.assertEqual(status_of({"status": "experimental"}, compat), "obsolete")
+        compat["__compat"]["status"]["deprecated"] = False
+        self.assertIsNone(status_of({"status": "experimental"}, compat))
+
+    def test_replay_collision_and_literal_at_rule_lookup(self):
+        props = {"a": {"status": "standard"}}
+        rules = {"@font-face": {"descriptors": {"a": {"status": "obsolete"}}}}
+        bcd = {"css": {"properties": {}, "at-rules": {"font-face": {
+            "a": {"__compat": {"status": {"experimental": True,
+                   "deprecated": False, "standard_track": True}}}}}}}
+        schema = {"css": {"properties": {"entry": []}, "atDirectives": {"entry": []}}}
+        out = {"properties": [{"name": "a", "status": "obsolete"}],
+               "atDirectives": [{"name": "@font-face"}]}
+        self.assertEqual(replay(props, rules, bcd, schema, out)["collisions"],
+                         [["@font-face", "a"]])
+        out["properties"][0]["status"] = "experimental"
+        with self.assertRaisesRegex(ValueError, "status drift"):
+            replay(props, rules, bcd, schema, out)
+        out["properties"][0]["name"] = "b"
+        with self.assertRaisesRegex(ValueError, "name drift"):
+            replay(props, rules, bcd, schema, out)
