@@ -76,7 +76,7 @@ def compare_vocab(ts, js, shipped, var, count, occurrences):
 
 
 def unsafe_class(text, name):
-    hits = re.findall(r"\b" + name + r"\s*=\s*/(\[[^\n/]+\])/", text)
+    hits = re.findall(r"\b" + name + r"\s*=\s*(?://[^\n]*\n\s*)?/\s*(\[[^\n/]+\])/", text)
     require(len(hits) == 1, "Unsafe class boundary drift")
     return hits[0]
 

@@ -1,6 +1,6 @@
 """Bounded HTMLHint rule replay negative controls."""
 import unittest
-from scripts.research_htmlhint_rules import camel, svg_keys, vocabulary, compare_vocab, class_members
+from scripts.research_htmlhint_rules import camel, svg_keys, vocabulary, compare_vocab, class_members, unsafe_class
 
 
 class HTMLHintResearchTests(unittest.TestCase):
@@ -27,3 +27,8 @@ class HTMLHintResearchTests(unittest.TestCase):
         self.assertEqual(class_members(r"[\u0000-\u0002\x04]"), {0, 1, 2, 4})
         with self.assertRaises(ValueError):
             class_members("[a-z]")
+
+    def test_source_regex_comment(self):
+        pattern = r"[\u0000-\u0002]"
+        self.assertEqual(unsafe_class("const regUnsafe =\n// lint comment\n/" + pattern + "/", "regUnsafe"), pattern)
+        self.assertEqual(unsafe_class("const regUnsafe = /" + pattern + "/", "regUnsafe"), pattern)
