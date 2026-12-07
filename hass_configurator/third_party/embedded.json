@@ -9213,6 +9213,137 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "22b44d96197a885e7752eb8e46a0068b5a3917ce",
+          "marker": "Public Domain.",
+          "url": "https://github.com/douglascrockford/JSON-js/blob/11c7bdf47c3f21b014b1e984be52211142d8d8b7/json2.js"
+        },
+        {
+          "git_blob": "22b44d96197a885e7752eb8e46a0068b5a3917ce",
+          "marker": "escapable = /[\\\\\\\"\\x00-\\x1f\\x7f-\\x9f\\u00ad\\u0600-\\u0604\\u070f\\u17b4\\u17b5\\u200c-\\u200f\\u2028-\\u202f\\u2060-\\u206f\\ufeff\\ufff0-\\uffff]/g,",
+          "url": "https://github.com/douglascrockford/JSON-js/blob/11c7bdf47c3f21b014b1e984be52211142d8d8b7/json2.js"
+        },
+        {
+          "git_blob": "d228673efa902e03cadd1c341ba16858f6fc8bd3",
+          "marker": "/[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f-\\u009f\\u00ad\\u0600-\\u0604\\u070f\\u17b4\\u17b5\\u200c-\\u200f\\u2028-\\u202f\\u2060-\\u206f\\ufeff\\ufff0-\\uffff]/",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/rules/attr-unsafe-chars.ts"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "/[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f-\\u009f\\u00ad\\u0600-\\u0604\\u070f\\u17b4\\u17b5\\u200c-\\u200f\\u2028-\\u202f\\u2060-\\u206f\\ufeff\\ufff0-\\uffff]/",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        }
+      ],
+      "id": "ace-worker-html-json-js-unsafe-class-review",
+      "kind": "review",
+      "license": null,
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "/[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f-\\u009f\\u00ad\\u0600-\\u0604\\u070f\\u17b4\\u17b5\\u200c-\\u200f\\u2028-\\u202f\\u2060-\\u206f\\ufeff\\ufff0-\\uffff]/"
+        }
+      ],
+      "name": "JSON-js historical unsafe-character class (Public Domain declaration; review)",
+      "note": "R5.8a.3.3: scoped historical declaration attribution only, not a license expression or proof of direct copying. 2010 json2.js declaration predates original HTMLHint rule; exhaustive 121/119/116 UTF-16 memberships with two and then three removals. Public Domain is not CC0; jurisdictional fallback/original-authority and direct import remain review-open. Only the class is in scope, not the HTMLHint listener or JSON implementation.",
+      "notices": [
+        "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "f2dcda46deccefd245749202a88a7837e35c6daa",
+          "marker": "such portions in the source code are licensed under the BSD 3-Clause License instead.",
+          "url": "https://github.com/whatwg/html/blob/c51fdd0eb76a60c2b9706a7017b4307b47b7bab6/LICENSE"
+        },
+        {
+          "git_blob": "76f5806c1cd438982f59b215c944eb29b6bcc004",
+          "marker": "Elements in the following list are entirely obsolete",
+          "url": "https://github.com/whatwg/html/blob/c51fdd0eb76a60c2b9706a7017b4307b47b7bab6/source"
+        },
+        {
+          "git_blob": "a34bca3d219c2919141057d9fb1067a447704d5c",
+          "marker": "const OBSOLETE_TAGS = [",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/rules/tag-no-obsolete.ts"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "[\"applet\",\"acronym\",\"bgsound\",\"dir\",\"frame\",\"frameset\",\"noframes\",\"isindex\",\"keygen\",\"listing\",\"menuitem\",\"nextid\",\"noembed\",\"plaintext\",\"rb\",\"rtc\",\"strike\",\"xmp\",\"basefont\",\"big\",\"blink\",\"center\",\"font\",\"marquee\",\"multicol\",\"nobr\",\"spacer\",\"tt\"]",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        }
+      ],
+      "id": "ace-worker-html-whatwg-obsolete-source",
+      "kind": "library",
+      "license": "BSD-3-Clause",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "[\"applet\",\"acronym\",\"bgsound\",\"dir\",\"frame\",\"frameset\",\"noframes\",\"isindex\",\"keygen\",\"listing\",\"menuitem\",\"nextid\",\"noembed\",\"plaintext\",\"rb\",\"rtc\",\"strike\",\"xmp\",\"basefont\",\"big\",\"blink\",\"center\",\"font\",\"marquee\",\"multicol\",\"nobr\",\"spacer\",\"tt\"]"
+        }
+      ],
+      "name": "Retained WHATWG obsolete HTML vocabulary (source-family attribution)",
+      "note": "R5.8a.3.3: scoped attribution to 28 ordered obsolete names exactly matching the 2021 WHATWG snapshot and retained rule. Historical LICENSE grants BSD-3-Clause for portions incorporated into source code; document CC BY 4.0 remains separate. No claim of direct historical import, comparator/listener copying, whole rule grant or SVG selection authority. Independent review remains open.",
+      "notices": [
+        "third_party/licenses/embedded/whatwg-html-2021-license.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "112d85e9d43947f64e3b07c3c499e6e61d159d73",
+          "marker": "Copyright (c) Mark Otto.",
+          "url": "https://github.com/mdo/code-guide/blob/16c13213f8556cf8535d7c6184f71fac8ea88ffb/LICENSE.md"
+        },
+        {
+          "git_blob": "1ab0af0bf164f9596a29ae68e0f03e1da8be2e43",
+          "marker": "id=\"html-attribute-order\"",
+          "url": "https://github.com/mdo/code-guide/blob/16c13213f8556cf8535d7c6184f71fac8ea88ffb/index.html"
+        },
+        {
+          "git_blob": "707c0bfbe7ab70272d5f8b54bc172356219518b2",
+          "marker": "var sortOrder = [",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/bb9a51e407b2ee1cc0173e70326b3ba786cdad69/src/rules/attr-sorted.js"
+        },
+        {
+          "git_blob": "b73b7b27d8ad9d89037acaf9bb9c28ebd6b9aecd",
+          "marker": "const sortOrder = [",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/rules/attr-sorted.ts"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "[\"class\",\"id\",\"name\",\"src\",\"for\",\"type\",\"rel\",\"href\",\"value\",\"title\",\"alt\",\"role\"]",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        }
+      ],
+      "id": "ace-worker-html-code-guide-order-source",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "[\"class\",\"id\",\"name\",\"src\",\"for\",\"type\",\"rel\",\"href\",\"value\",\"title\",\"alt\",\"role\"]"
+        }
+      ],
+      "name": "Retained Mark Otto Code Guide attribute-order convention (source-family attribution)",
+      "note": "R5.8a.3.3: historical MIT grant expressly covers software and associated documentation. Eleven original fixed attribute names match relative order; current rule adds rel and handles data-* differently. Scoped to shared ordering convention, not comparator implementation, prose, or direct historical copying. Independent review and other inherited rights remain open.",
+      "notices": [
+        "third_party/licenses/embedded/mark-otto-code-guide-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -9269,7 +9400,8 @@
     "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required.",
     "R5.8a.1: retained ESLint rule and AST utility source-family attribution, exact historical MIT grant and 15 mapped functions plus three constants, 15 delivered markers; no ESLint package/version/PURL/OSV claim. Other adaptations including no-undef, exact source revision and independent review remain open.",
     "R5.8a.2: four partial workspace source-family attributions, historical Ace BSD and Microsoft MIT scopes; reused exact three notices and one new exact web-data notice. Ordered CSS projection excludes MDN descriptions and Chrome relevance but nested names/status/data rights remain review-open. No additional npm/version/PURL/OSV identity.",
-    "R5.8a.3.1: exact MDN/BCD lock-integrity archives, identical CC0 notice, 888 properties/25 at-rules, 34 BCD override witnesses; two partial non-package records. No blanket CC0, MIT or whole-worker clearance. HTMLHint original authority elevated review-open; independent review pending."
+    "R5.8a.3.1: exact MDN/BCD lock-integrity archives, identical CC0 notice, 888 properties/25 at-rules, 34 BCD override witnesses; two partial non-package records. No blanket CC0, MIT or whole-worker clearance. HTMLHint original authority elevated review-open; independent review pending.",
+    "R5.8a.3.3: two bounded HTMLHint source-family attributions (WHATWG BSD-3-Clause obsolete vocabulary and Mark Otto MIT attribute ordering) plus JSON-js Public Domain historical declaration review record. No additional npm identities or whole-rule clearance; SVG selection, BCP 47 original authority, parser residual and independent review remain open."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -9392,6 +9524,12 @@
       "source": "https://github.com/sergeche/emmet-sublime/blob/6741431234947a7f35d9ef5f2b0ebb424ef86648/LICENSE",
       "source_blob": "e94c2b4932850938b9d011bc8ab566ca6f63c2ab"
     },
+    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
+      "source": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/LICENSE",
+      "source_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
+    },
     "third_party/licenses/embedded/esrecurse-4.3.0.txt": {
       "kind": "source-excerpt",
       "sha256": "f5928c2e80ca2fb0c64e8709946c1e25dbee92f4d9ec8309123426ef0a3f3a34",
@@ -9494,6 +9632,12 @@
       "source": "https://github.com/jshint/jshint/blob/b7dd7d8f93244abb874fdb616c7a5725209e36b0/LICENSE",
       "source_blob": "0e247b19fcde7369e8d249cded2f4e209fb41434"
     },
+    "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt": {
+      "kind": "source-excerpt",
+      "sha256": "cf8f25b9a9d259b6cc67179f118e91121c04cde7e19f377e74e98743c53521dd",
+      "source": "https://github.com/douglascrockford/JSON-js/blob/11c7bdf47c3f21b014b1e984be52211142d8d8b7/json2.js",
+      "source_blob": "22b44d96197a885e7752eb8e46a0068b5a3917ce"
+    },
     "third_party/licenses/embedded/json-parser-attribution.txt": {
       "kind": "source-excerpt",
       "sha256": "fba0843b53ed467356fa5565acfd43ebe0d8f60c559c751a73259ac68ff74ae6",
@@ -9541,6 +9685,18 @@
       "sha256": "bedf97319fd3fb51c22dc5a44daf603ca4b2515ae75cae8ac677fb6bd40ec34e",
       "source": "https://github.com/fstirlitz/luaparse/blob/fa4ba476841b9ca4891848dfe96e42336f54f932/LICENSE",
       "source_blob": "14f9f84f4b7951b32a766d1ccf37fc3f0d14081a"
+    },
+    "third_party/licenses/embedded/mark-otto-code-guide-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "b0cca8c929f9b59c348ab5450b795ab84f3fba8412523e3e028bf0ef1fbd2b7c",
+      "source": "https://github.com/mdo/code-guide/blob/16c13213f8556cf8535d7c6184f71fac8ea88ffb/LICENSE.md",
+      "source_blob": "112d85e9d43947f64e3b07c3c499e6e61d159d73"
+    },
+    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": {
+      "kind": "whole-file",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+      "source": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/LICENSE",
+      "source_blob": "670154e3538863b2d9891fd5483160fbdfc89164"
     },
     "third_party/licenses/embedded/microsoft-ssms-templates-mit.txt": {
       "kind": "whole-file",
@@ -9926,11 +10082,23 @@
       "source": "https://github.com/microsoft/vscode-l10n/blob/fc7e3d79ddb91a2cc24a9730aad912026a43dbf2/LICENSE",
       "source_blob": "9e841e7a26e4eb057b24511e7b92d42b257a80e5"
     },
+    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
+      "source": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/LICENSE.md",
+      "source_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
+    },
     "third_party/licenses/embedded/waves.txt": {
       "kind": "whole-file",
       "sha256": "27d1feafdc04612114d41d260404d40aa56462a69269c940d35bda0f3a8c8bf3",
       "source": "https://github.com/fians/Waves/blob/231fa264674b67c31bc7cbaea218ec4afdfe4db2/LICENSE",
       "source_blob": "e05282848f44ff346cfd8ba6ebb7aaff0ce9dd68"
+    },
+    "third_party/licenses/embedded/whatwg-html-2021-license.txt": {
+      "kind": "whole-file",
+      "sha256": "85dc6f5ccb57a6fe8c33d158f9fc8fc7ee5655a5d3db2cdd131c6a3d0f48a864",
+      "source": "https://github.com/whatwg/html/blob/c51fdd0eb76a60c2b9706a7017b4307b47b7bab6/LICENSE",
+      "source_blob": "f2dcda46deccefd245749202a88a7837e35c6daa"
     },
     "third_party/licenses/embedded/xmldom-reference.txt": {
       "kind": "whole-file",
@@ -9973,24 +10141,6 @@
       "sha256": "d1e3655eb5b7ff81f26bfa20e1c9331cf8d1bbd061581ab7e93f8217c428dc36",
       "source": "https://github.com/28msec/zorba/blob/860e0a5804647787bd0052d0ab8fe82fe1b16313/NOTICE.txt",
       "source_blob": "50cb1e898b46ac3dde498945bfdeb8fe3b27c669"
-    },
-    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": {
-      "kind": "whole-file",
-      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
-      "source": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/LICENSE",
-      "source_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
-    },
-    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": {
-      "kind": "whole-file",
-      "sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
-      "source": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/LICENSE.md",
-      "source_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
-    },
-    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": {
-      "kind": "whole-file",
-      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
-      "source": "https://github.com/mdn/data/blob/8b1079528c02bd3eb6f180e47011cf2075849961/LICENSE",
-      "source_blob": "670154e3538863b2d9891fd5483160fbdfc89164"
     }
   },
   "schema": 1,
@@ -10812,7 +10962,7 @@
       "status": "component-mapping"
     },
     "vendor/ace/worker-html.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.3.1 BCP 47 expression exact structural relation to earlier Readium and Stack Overflow lead; original authority elevated review-open.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.3.1 BCP 47 expression exact structural relation to earlier Readium and Stack Overflow lead; original authority elevated review-open. R5.8a.3.3 scoped obsolete vocabulary and attribute-order attribution; JSON-js declaration review, no new grant for BCP 47 or SVG selection.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {

@@ -102,9 +102,12 @@
         "ace-code",
         "ace-htmlhint",
         "ace-legacy-linters",
-        "ace-worker-document-bootstrap-source"
+        "ace-worker-document-bootstrap-source",
+        "ace-worker-html-code-guide-order-source",
+        "ace-worker-html-json-js-unsafe-class-review",
+        "ace-worker-html-whatwg-obsolete-source"
       ],
-      "remaining_scope": "HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution.",
+      "remaining_scope": "HTMLHint scoped obsolete vocabulary and attribute order integrated; JSON-js historical declaration only, SVG selection/compatibility, BCP 47 original authority, residual parser history and independent review open; own workspace sources.",
       "clearance": "not-granted"
     },
     {
@@ -856,14 +859,75 @@
           "marker": "{name:\"anchor-name\"}"
         }
       ]
+    },
+    {
+      "id": "ace-worker-html-json-js-unsafe-class-review",
+      "name": "JSON-js historical unsafe-character class (Public Domain declaration; review)",
+      "kind": "review",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": null,
+      "notices": [
+        "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "/[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f-\\u009f\\u00ad\\u0600-\\u0604\\u070f\\u17b4\\u17b5\\u200c-\\u200f\\u2028-\\u202f\\u2060-\\u206f\\ufeff\\ufff0-\\uffff]/"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-html-whatwg-obsolete-source",
+      "name": "Retained WHATWG obsolete HTML vocabulary (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "BSD-3-Clause",
+      "notices": [
+        "third_party/licenses/embedded/whatwg-html-2021-license.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "[\"applet\",\"acronym\",\"bgsound\",\"dir\",\"frame\",\"frameset\",\"noframes\",\"isindex\",\"keygen\",\"listing\",\"menuitem\",\"nextid\",\"noembed\",\"plaintext\",\"rb\",\"rtc\",\"strike\",\"xmp\",\"basefont\",\"big\",\"blink\",\"center\",\"font\",\"marquee\",\"multicol\",\"nobr\",\"spacer\",\"tt\"]"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-html-code-guide-order-source",
+      "name": "Retained Mark Otto Code Guide attribute-order convention (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "MIT",
+      "notices": [
+        "third_party/licenses/embedded/mark-otto-code-guide-mit.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "[\"class\",\"id\",\"name\",\"src\",\"for\",\"type\",\"rel\",\"href\",\"value\",\"title\",\"alt\",\"role\"]"
+        }
+      ]
     }
   ],
   "notice_sha256": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": "33d28673699c4240c72143daf1fb349e39d0b0cd703d21c300bc4e0cdf2a3433",
+    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
     "third_party/licenses/embedded/esrecurse-4.3.0.txt": "f5928c2e80ca2fb0c64e8709946c1e25dbee92f4d9ec8309123426ef0a3f3a34",
     "third_party/licenses/embedded/estraverse-5.3.0-source-reference.txt": "7ad30269805e5b54b84f1041836d55881afc0c73133d6ac85fa0e5d2ddd5ced5",
+    "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt": "cf8f25b9a9d259b6cc67179f118e91121c04cde7e19f377e74e98743c53521dd",
     "third_party/licenses/embedded/llvm-libcxx-2012-credits.txt": "500246be8cea6777f79d8ae099dafa0c12633e63f53bdcdb1e98552550bddd3f",
     "third_party/licenses/embedded/llvm-libcxx-2012-reference.txt": "9297a42b68c913a66b60c47e5075a67e4b0eda506ea3101e66f4a5f5b03352da",
+    "third_party/licenses/embedded/mark-otto-code-guide-mit.txt": "b0cca8c929f9b59c348ab5450b795ab84f3fba8412523e3e028bf0ef1fbd2b7c",
+    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
     "third_party/licenses/embedded/npm-babel-parser-7.29.2-license.txt": "2e97627cb278aa7556fb9e8817368302301a595b6c7582512b8d74c57b773652",
     "third_party/licenses/embedded/npm-code-1.43.6-license.txt": "850f545c5254e8c08204edb2a6d50bbb72727c38a82982c17a84bebf6064cdf8",
     "third_party/licenses/embedded/npm-eslint-scope-9.1.2-license.txt": "d3a724e2ed749f172ff70b62a1d0631b7d4b0ea273782365a3464d4e2d6b6dbd",
@@ -880,9 +944,8 @@
     "third_party/licenses/embedded/npm-vscode-uri-3.1.0-license.md.txt": "c669138cb1eb01fbb745e8e460b291e4f2869c14a40061390b6095d845ed4c82",
     "third_party/licenses/embedded/npm-yaml-parser-2.8.3-license.txt": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869",
     "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
-    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
     "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
-    "third_party/licenses/embedded/mdn-data-bcd-cc0.txt": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    "third_party/licenses/embedded/whatwg-html-2021-license.txt": "85dc6f5ccb57a6fe8c33d158f9fc8fc7ee5655a5d3db2cdd131c6a3d0f48a864"
   },
   "archives": {
     "node_modules/ace-code": {
@@ -1072,8 +1135,8 @@
     "replacement": 5,
     "identified_worker_records": 16,
     "native_review_records": 1,
-    "distinct_notices": 24,
-    "record_worker_occurrences": 40,
+    "distinct_notices": 27,
+    "record_worker_occurrences": 43,
     "contributing_paths": 16,
     "contributing_versions": 15,
     "build_only_paths": 15,
@@ -1081,7 +1144,8 @@
     "archive_verified_input_occurrences": 205,
     "workspace_input_occurrences": 26,
     "baseline_sbom_components": 90,
-    "scoped_worker_records": 7,
-    "current_expected_sbom_components": 97
+    "scoped_worker_records": 9,
+    "current_expected_sbom_components": 99,
+    "nested_review_records": 1
   }
 }

@@ -40,7 +40,7 @@ def verify_inventory(matrix, embedded, vendor, package=PACKAGE):
             "Excluded worker returned")
     records = {c["id"]: c for c in embedded["components"]
                if any(l["file"].startswith("vendor/ace/worker-") for l in c["locations"])}
-    require(len(records) == len(matrix["records"]) == 24
+    require(len(records) == len(matrix["records"]) == 27
             and {c["id"] for c in matrix["records"]} == set(records), "Worker record census drift")
     for row in matrix["records"]:
         require(row == {k: records[row["id"]][k] for k in row}, "Worker record identity drift")
@@ -58,7 +58,7 @@ def verify_inventory(matrix, embedded, vendor, package=PACKAGE):
                     require(loc["marker"].encode() in (package / path).read_bytes(),
                             "Worker marker missing")
     wanted_notices = {n for c in records.values() for n in c["notices"]}
-    require(len(wanted_notices) == 24 and set(matrix["notice_sha256"]) == wanted_notices,
+    require(len(wanted_notices) == 27 and set(matrix["notice_sha256"]) == wanted_notices,
             "Worker notice census drift")
     for path, sha in matrix["notice_sha256"].items():
         require(sha == embedded["notices"][path]["sha256"] == digest(package / path),

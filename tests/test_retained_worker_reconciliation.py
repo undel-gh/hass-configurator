@@ -27,7 +27,8 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
                 self.assertIn(record["id"], {"ace-worker-eslint-rule-adaptations",
                     "ace-worker-document-bootstrap-source", "ace-worker-min-textdocument-source",
                     "ace-worker-css-data-manager-source", "ace-worker-css-web-data-source",
-                    "ace-worker-css-mdn-data-source", "ace-worker-css-bcd-data-source"})
+                    "ace-worker-css-mdn-data-source", "ace-worker-css-bcd-data-source",
+                    "ace-worker-html-whatwg-obsolete-source", "ace-worker-html-code-guide-order-source"})
                 self.assertEqual(comp["licenses"], [{"expression": record["license"]}])
                 self.assertIsNone(record["version"])
                 self.assertIsNone(record["ecosystem"])
@@ -41,13 +42,43 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
             self.assertIn("purl", comp)
             self.assertIn({"package": {"ecosystem": "npm", "name": record["name"]},
                            "version": record["version"]}, queries)
-        self.assertEqual(len(matrix["records"]), 24)
-        self.assertEqual(len(matrix["notice_sha256"]), 24)
+        self.assertEqual(len(matrix["records"]), 27)
+        self.assertEqual(len(matrix["notice_sha256"]), 27)
         self.assertEqual(len(matrix["archives"]), 16)
         self.assertEqual(len({a["record_id"] for a in matrix["archives"].values()}), 15)
         self.assertEqual(len(matrix["build_only_paths"]), 15)
         self.assertEqual(sum(r["input_occurrences"] or 0 for r in matrix["workers"]), 231)
         self.assertEqual(sum(r["archive_verified_input_occurrences"] or 0 for r in matrix["workers"]), 205)
+
+    def test_htmlhint_scoped_authority_boundary(self):
+        inv, vendor = source_inventory()
+        rows = {r["id"]: r for r in inv["embedded"]["components"]}
+        bom = sbom(inv, vendor)
+        components = {r["bom-ref"]: r for r in bom["components"]}
+        queries = scan_queries(inv, [])
+        expected = {
+            "ace-worker-html-json-js-unsafe-class-review": ("review", None, "third_party/licenses/embedded/json-js-2010-public-domain-reference.txt"),
+            "ace-worker-html-whatwg-obsolete-source": ("library", "BSD-3-Clause", "third_party/licenses/embedded/whatwg-html-2021-license.txt"),
+            "ace-worker-html-code-guide-order-source": ("library", "MIT", "third_party/licenses/embedded/mark-otto-code-guide-mit.txt"),
+        }
+        for cid, (kind, license_id, notice) in expected.items():
+            row = rows[cid]
+            self.assertEqual((row["kind"], row["license"], row["status"],
+                              row["ecosystem"], row["version"]),
+                             (kind, license_id, "partial", None, None))
+            self.assertEqual(row["notices"], [notice])
+            self.assertEqual({l["file"] for l in row["locations"]},
+                             {"vendor/ace/worker-html.js"})
+            self.assertFalse(any(q["package"]["name"] == row["name"] for q in queries))
+            ref = "embedded:" + cid
+            if kind == "review":
+                self.assertNotIn(ref, components)
+            else:
+                self.assertEqual(components[ref]["licenses"], [{"expression": license_id}])
+                self.assertNotIn("version", components[ref])
+                self.assertNotIn("purl", components[ref])
+        self.assertEqual(rows["ace-htmlhint"]["license"], "MIT")
+        self.assertEqual(rows["ace-htmlhint"]["version"], "1.9.2")
 
     def test_inventory_rejects_clearance_and_notice_drift(self):
         original = load(REGISTER)
