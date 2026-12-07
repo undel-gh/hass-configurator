@@ -1199,8 +1199,32 @@ def installed_evidence(label, locked=False, os_packages=False):
     except ImportError:
         from research_lodash_runtime import installed_comparison
     runtime_lodash = installed_comparison(PACKAGE, installed)
+    try:
+        from .ambiance_texture_overlay import removed_hits, verify_delivered, DELIVERED_TEXTURE, GUIDES
+    except ImportError:
+        from ambiance_texture_overlay import removed_hits, verify_delivered, DELIVERED_TEXTURE, GUIDES
+    def ambiance_scan(root):
+        verify_delivered(read_file(root, "vendor/ace/theme-ambiance.js"))
+        count = 0
+        for path in sorted(root.rglob("*")):
+            if path.is_symlink():
+                raise ValueError("Unexpected application symlink during Ambiance scan")
+            if not path.is_file() or "__pycache__" in path.parts or path.suffix in {".pyc", ".pyo"}:
+                continue
+            if path.stat().st_size > 16 * 1024 * 1024 or removed_hits(path.read_bytes()):
+                raise ValueError("Removed Ambiance payload or oversized member: " + str(path.relative_to(root)))
+            count += 1
+        return count
+    source_files = ambiance_scan(PACKAGE)
+    installed_files = ambiance_scan(installed)
+    if source_files != installed_files:
+        raise ValueError("Ambiance installed application file count drift")
+    runtime_ambiance = {"status": "bounded-application-absence", "files": installed_files,
+                        "texture_sha256": DELIVERED_TEXTURE, "guide_sha256": list(GUIDES),
+                        "hits": [], "scope": "Exact raw PNG/canonical contiguous base64 and carrier digest; no arbitrary nested/dynamic encodings."}
     result = {"label": label, "python": sys.version.split()[0],
               "runtime_lodash": runtime_lodash,
+              "runtime_ambiance": runtime_ambiance,
               "application_resources_verified": len(paths),
               "curated_vendor_closure_verified": True,
               "first_party_resources_verified": len(inv["first_party_assets"]) + 1,

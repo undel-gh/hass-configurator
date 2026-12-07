@@ -160,6 +160,7 @@ class MigrationRehearsalTests(unittest.TestCase):
             # the fixture substitution to this context; production pins stay strict.
             stack.enter_context(patch.object(ace_worker_profile, "PHP_PINS", {}))
             stack.enter_context(patch.object(ace_worker_profile, "AUTOIT_PINS", {}))
+            stack.enter_context(patch.object(ace_worker_profile, "AMBIANCE_PINS", {}))
             stack.enter_context(patch("sys.argv", argv))
             stack.enter_context(patch.object(migration, "inspect_candidate", return_value=(ace, family)))
             yaml = stack.enter_context(patch.object(migration, "inspect_yaml",

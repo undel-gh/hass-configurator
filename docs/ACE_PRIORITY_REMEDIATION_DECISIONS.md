@@ -25,3 +25,7 @@ Maintainer posted [Porges/Fastre #2 — BCP 47 historical licensing clarificatio
 ## R5.9a.1 checkpoint
 
 [Independent texture generation and provenance](ACE_AMBIANCE_TEXTURE_PROVENANCE.md): approved D1 direction developed as a research candidate only; generated output 1196 bytes SHA-256 961b10c3f9f8370b7e6d93af56fe8c337a839f092fb85af005e7f40711113d1f, candidate overlay in memory, no delivered asset or license change. Corrected prior claim that all dark alternatives are selectable: Dracula/One Dark/Nord Dark retained but not in app selector; Tomorrow Night retained and selectable. No D5 change authorized.
+
+## R5.9a.2 checkpoint
+
+Maintainer explicitly requested the deterministic replacement and physical absence verification after R5.9a.1. D1 texture-only overlay integrated with existing MIT project distribution terms; no assertion of exclusive ownership over procedural noise. New delivered carrier 4f4e1a5668f1d65e4499f8a58293bc7a044f6c022f77107a5a640118fb19bdc0; upstream unchanged. [Replacement record](ACE_AMBIANCE_TEXTURE_REPLACEMENT.md). Source/installed/layer/browser CI and independent review remain acceptance gates. D2–D5 decisions unchanged; no additional outreach.

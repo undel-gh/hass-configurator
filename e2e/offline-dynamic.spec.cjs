@@ -782,3 +782,103 @@ for (const name of ['php', 'php_laravel_blade']) {
     expect(errors).toEqual([]);
   });
 }
+
+
+for (const variant of ['direct', 'ingress']) {
+  test('Ace curated theme Ambiance independent texture via ' + variant, async ({ page }, testInfo) => {
+    const { createHash } = require('node:crypto');
+    const digest = value => createHash('sha256').update(Buffer.from(value, 'base64')).digest('hex');
+    const external = [], errors = [], violations = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.addInitScript(() => {
+      window.hcAmbianceViolations = [];
+      document.addEventListener('securitypolicyviolation', e => {
+        if (e.disposition === 'enforce') window.hcAmbianceViolations.push(e.effectiveDirective);
+      });
+    });
+    await page.route('**/*', async route => {
+      const url = new URL(route.request().url());
+      if (url.origin !== origin) {
+        external.push(url.origin);
+        return route.abort('blockedbyclient');
+      }
+      if (variant === 'ingress' && /^\/ingress\/test\//.test(url.pathname)) {
+        url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
+        return route.fulfill({ response: await route.fetch({ url: url.toString() }) });
+      }
+      return route.continue();
+    });
+    await page.goto(server + (variant === 'ingress' ? '/ingress/test/' : '/'), { waitUntil: 'domcontentloaded' });
+    await expect.poll(() => page.evaluate(() => Boolean(window.editor))).toBe(true);
+    await expect(page.locator('#theme option[value="ace/theme/ambiance"]')).toHaveCount(1);
+    // Let startup theme preferences settle before selecting a specific theme.
+    await page.evaluate(() => {
+      editor.session.setUseWorker(false);
+      editor.session.setMode('ace/mode/yaml');
+      editor.setOptions({displayIndentGuides:true, showGutter:true});
+      editor.setValue('automation:\n  - alias: test\n    trigger:\n      - platform: state\n', -1);
+      editor.setTheme('ace/theme/ambiance');
+      editor.moveCursorTo(2, 4);
+      editor.selection.selectLine();
+      editor.renderer.updateFull(true);
+    });
+    await expect.poll(() => page.evaluate(() => {
+      const root = editor.container;
+      return root.classList.contains('ace-ambiance') && editor.session.getMode().$id === 'ace/mode/yaml'
+        && ['.ace_gutter-layer','.ace_text-layer'].every(sel => {
+          const element = root.querySelector(sel);
+          return element && getComputedStyle(element).backgroundImage.startsWith('url(');
+        });
+    })).toBe(true);
+    const evidence = await page.evaluate(async () => {
+      const root = editor.container;
+      function encoded(element) {
+        const match = getComputedStyle(element).backgroundImage.match(/^url\(["']?data:image\/png;base64,([A-Za-z0-9+/=]+)["']?\)$/);
+        if (!match) throw new Error('Expected computed literal PNG');
+        return match[1];
+      }
+      const gutter = encoded(root.querySelector('.ace_gutter-layer'));
+      const text = encoded(root.querySelector('.ace_text-layer'));
+      // Independently inspect exact CSS guide rules (active guide may not be
+      // materialized for this cursor position). Probe nodes removed immediately.
+      const guides = [];
+      for (const klass of ['ace_indent-guide', 'ace_indent-guide-active']) {
+        const probe = document.createElement('span');
+        probe.className = klass;
+        root.appendChild(probe);
+        try { guides.push(encoded(probe)); } finally { probe.remove(); }
+      }
+      const decoded = new Image();
+      decoded.src = 'data:image/png;base64,' + gutter;
+      await decoded.decode();
+      return {gutter, text, guides, dimensions:[decoded.naturalWidth, decoded.naturalHeight],
+              selected:editor.getSelectedText(), value:editor.getValue(),
+              tokens:editor.session.getTokens(0).length,
+              actualGuides:root.querySelectorAll('.ace_indent-guide').length,
+              selection:root.querySelectorAll('.ace_selection').length};
+    });
+    expect(digest(evidence.gutter)).toBe('961b10c3f9f8370b7e6d93af56fe8c337a839f092fb85af005e7f40711113d1f');
+    expect(evidence.text).toBe(evidence.gutter);
+    expect(evidence.guides.map(digest)).toEqual([
+      'b4de62917e8dbc886834b47f0af620bf0c6252f090ad0c29acfd0d10abf12fe7',
+      '7302a6836a6f8913089eeca3d4b0ccb43179cfa1b475f9708987e339fd257ae8'
+    ]);
+    expect(evidence.dimensions).toEqual([64,64]);
+    expect(evidence.value).toContain('automation:');
+    expect(evidence.selected).toContain('trigger:');
+    expect(evidence.tokens).toBeGreaterThan(0);
+    await testInfo.attach('Ambiance synthetic editor ' + variant, {
+      body: await page.locator('#editor').screenshot(), contentType: 'image/png'
+    });
+    // Preserve text and selection through theme switches.
+    for (const theme of ['chrome','monokai','ambiance']) {
+      await page.evaluate(theme => editor.setTheme('ace/theme/' + theme), theme);
+      await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/' + theme);
+      expect(await page.evaluate(() => editor.getValue())).toBe(evidence.value);
+    }
+    violations.push(...await page.evaluate(() => window.hcAmbianceViolations));
+    expect(external).toEqual([]);
+    expect(errors).toEqual([]);
+    expect(violations).toEqual([]);
+  });
+}

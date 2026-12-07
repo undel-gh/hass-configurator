@@ -7,7 +7,7 @@
   "runtime_change_authorized": false,
   "outreach_authorized": false,
   "source_pins": {
-    "hass_configurator/vendor/ace/theme-ambiance.js": "90373604f4b32b5116c4d1ca815867837a11933b",
+    "hass_configurator/vendor/ace/theme-ambiance.js": "5e0637d52cc2621a8b4fae2227bd36f648e82a43",
     "hass_configurator/vendor/ace/mode-xquery.js": "4d2b8f6870eab5e565d059a78c3758b97124f5c2",
     "hass_configurator/vendor/ace/mode-jsoniq.js": "afb8381588080c01ba4566cbaf7427075447bed8",
     "hass_configurator/vendor/ace/theme-monokai.js": "824a528ddd5edb6c3ff523ca885567cbe4dc25af",
@@ -19,7 +19,7 @@
     "hass_configurator/vendor/ace/ext-themelist.js": "1c9bb5ab5e645f802b27f649b24a5a7233bc9fad",
     "hass_configurator/ace-bootstrap.js": "46c7e01828c60e7ac47618b3fd9c5c860e23d4a4",
     "hass_configurator/dev.html": "7ad7078f9ede9d0bb39511e621dbfe323445aa88",
-    "docs/ace-residual-rights-assessment.json": "566054c03f38beb94ebed76326be678c157dcd7f"
+    "docs/ace-residual-rights-assessment.json": "4d18c4dc903cbab4ca2268989cdd0e16e3894929"
   },
   "decisions": [
     {
@@ -338,5 +338,14 @@
     "BCP47 syntax contract is not an implemented parser; SVG projection is not a new generator or selection grant.",
     "Monokai alternatives remain review-open; no selection or fallback change authorized.",
     "Task priorities and recommendations are planning judgments; separate maintainer authorization required."
-  ]
+  ],
+  "live_pin_reconciliation": {
+    "checkpoint": "R5.9a.2",
+    "original_register_git_blob": "2a44530770876f1decc652f807e4a6b06b844fd9",
+    "prior_source_pins": {
+      "hass_configurator/vendor/ace/theme-ambiance.js": "90373604f4b32b5116c4d1ca815867837a11933b",
+      "docs/ace-residual-rights-assessment.json": "566054c03f38beb94ebed76326be678c157dcd7f"
+    },
+    "note": "Historical proposals not rewritten. Current Ambiance carrier checked against delivered pin; old carrier available only from independently pinned upstream archive."
+  }
 }

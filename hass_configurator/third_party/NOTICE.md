@@ -940,6 +940,10 @@ R5.8a.3.3 — WHATWG (Apple, Google, Mozilla, Microsoft), BSD-3-Clause scoped on
 
 R5.8a.3.4 — HTMLHint historical MIT copyright retention: exact original root license (2012 Yanis Wang) https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/LICENSE.md in third_party/licenses/embedded/htmlhint-2013-root-mit.txt, and original parser header (2013 Yanis Wang, MIT) https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/src/htmlparser.js in third_party/licenses/embedded/htmlhint-2013-parser-header.txt. Both supplement, do not replace, the existing exact HTMLHint 1.9.2 npm MIT notice. Scoped to historical retained parser lineage; no new library/package identity, no original-author or whole-worker clearance. See docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md.
 
+## R5.9a.2 — Ambiance texture replacement
+
+The historical 17,742-byte noise PNG is not retained in the delivered Ambiance theme. A deterministic first-party procedural texture is distributed with the project under its existing MIT terms; the original carrier/texture hashes remain historical evidence. The two existing indent-guide PNGs and all other CSS/JS are unchanged. This is a texture-specific remediation, not clearance of Ambiance CSS or the historical source-family review. See `docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md` for exact pins and pending acceptance gates.
+
 <!-- BEGIN GENERATED SUPPLY CHAIN INDEX -->
 
 ## Current inventory-to-SBOM attribution index

@@ -196,6 +196,22 @@ def check_iplastic_delivered(report):
             "profile_occurrences": 0, "license_status": "review-open"}
 
 
+def check_ambiance_delivered(report):
+    try:
+        from .ambiance_texture_overlay import ORIGINAL_TEXTURE, DELIVERED_TEXTURE, GUIDES
+    except ImportError:
+        from ambiance_texture_overlay import ORIGINAL_TEXTURE, DELIVERED_TEXTURE, GUIDES
+    images = report["images"]
+    target = [row for row in images if row["path"] == "vendor/ace/theme-ambiance.js"]
+    if ([row["sha256"] for row in target] != [DELIVERED_TEXTURE, *GUIDES]
+            or any(row["sha256"] == ORIGINAL_TEXTURE for row in images)
+            or sum(row["sha256"] == DELIVERED_TEXTURE for row in images) != 1
+            or any(row.get("profiles") or row.get("trailing_bytes") for row in target)):
+        raise ValueError("Delivered Ambiance PNG identity/absence drift")
+    return {"texture_sha256": DELIVERED_TEXTURE, "guide_sha256": list(GUIDES),
+            "old_texture_occurrences": 0, "license_status": "review-open"}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1] / "hass_configurator")
@@ -203,6 +219,7 @@ def main():
     checks = parser.add_mutually_exclusive_group()
     checks.add_argument("--check-iplastic-baseline", action="store_true")
     checks.add_argument("--check-iplastic-delivered", action="store_true")
+    parser.add_argument("--check-ambiance-delivered", action="store_true")
     args = parser.parse_args()
     report = scan_tree(args.root)
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -212,6 +229,9 @@ def main():
         args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     if args.check_iplastic_delivered:
         report["iplastic_delivered"] = check_iplastic_delivered(report)
+        args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    if args.check_ambiance_delivered:
+        report["ambiance_delivered"] = check_ambiance_delivered(report)
         args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print("Image inventory:", len(report["images"]), "images;", len(report["issues"]), "review candidates")
 

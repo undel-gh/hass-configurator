@@ -1,4 +1,4 @@
-"""Bounded negative gate for identified iPlastic ICC, PHP and AutoIt payloads.
+"""Bounded negative gate for identified iPlastic ICC, PHP, AutoIt and Ambiance payloads.
 
 Inspect every supplied regular member, regardless of filename. Literal
 base64 PNGs and standalone PNGs are parsed; arbitrary nested archives and
@@ -20,6 +20,11 @@ except ImportError:
         DATA_BASE64, PNG, PROFILE_SHA, ORIGINAL_SHA, inspect_png, digest,
     )
     from ace_asset_overlay import UPSTREAM_SHA, PHP_PINS, PHP_INTERMEDIATE, removed_php_rows, AUTOIT_PINS, removed_autoit_vocabulary
+
+try:
+    from .ambiance_texture_overlay import removed_hits as removed_ambiance_hits
+except ImportError:
+    from ambiance_texture_overlay import removed_hits as removed_ambiance_hits
 
 MAX_MEMBER = 32 * 1024 * 1024
 BLOCK = 1024 * 1024
@@ -46,7 +51,7 @@ def png_hit(raw):
 
 def inspect_bytes(raw):
     """Known original JS/PNG/profile or an ICC inside a literal PNG URI."""
-    hits = set()
+    hits = set(removed_ambiance_hits(raw))
     value = digest(raw)
     if value == UPSTREAM_SHA:
         hits.add("original iPlastic JS")

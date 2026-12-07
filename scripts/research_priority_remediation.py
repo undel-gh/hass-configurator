@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""R5.9a research-only probes. Candidate bytes exist only in memory."""
+"""R5.9a historical probes and exact live D1 overlay check; no new authorization."""
 import argparse
 import base64
 import hashlib
@@ -7,6 +7,11 @@ import json
 from pathlib import Path
 import re
 import subprocess
+
+try:
+    from .ambiance_texture_overlay import historical_ambiance, verify_delivered, transform_ambiance, removed_hits
+except ImportError:
+    from ambiance_texture_overlay import historical_ambiance, verify_delivered, transform_ambiance, removed_hits
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / "hass_configurator"
@@ -125,14 +130,19 @@ def dark_candidates(data, dev):
     return alternatives
 
 
-def research(register, data):
+def research(register, data, original_ambiance):
     check_decisions(register)
     parent = json.loads(data["docs/ace-residual-rights-assessment.json"])
     require({r["id"] for r in parent["tasks"] if r["priority"] == "A"} ==
             {r["id"] for r in register["decisions"]} | set(register["remaining_A_tasks"]),
             "R5.9a parent priority coverage drift")
     ace = "hass_configurator/vendor/ace/"
-    candidate, texture = texture_candidate(data[ace + "theme-ambiance.js"])
+    require(blob(original_ambiance) == register["live_pin_reconciliation"]["prior_source_pins"][ace + "theme-ambiance.js"],
+            "Ambiance historical proposal blob drift")
+    delivered_ambiance = data[ace + "theme-ambiance.js"]
+    verify_delivered(delivered_ambiance)
+    require(transform_ambiance(original_ambiance) == delivered_ambiance, "Ambiance live overlay drift")
+    candidate, texture = texture_candidate(original_ambiance)
     texture["syntax"] = syntax_only(candidate)
     require(texture["texture_bytes"] == 17742, "Ambiance texture size drift")
     modes, spans = [], []
@@ -172,15 +182,7 @@ def research(register, data):
         raw = (PACKAGE / name).read_bytes()
         if spans[0] in raw:
             span_hits.append({"file": name, "count": raw.count(spans[0])})
-        # Decode only PNG literals; the general image census remains separate.
-        for m in PNG_LITERAL.finditer(raw):
-            try:
-                image = base64.b64decode(m[1], validate=True)
-            except ValueError:
-                continue
-            if sha(image) == TEXTURE:
-                texture_hits.append(name)
-        if sha(raw) == TEXTURE:
+        if removed_hits(raw):
             texture_hits.append(name)
         markers = {x.decode(): raw.count(x) for x in
                    (b"ace/theme/monokai", b"ace-monokai", b"Monokai") if x in raw}
@@ -189,16 +191,18 @@ def research(register, data):
     require(span_hits == [{"file": "vendor/ace/mode-jsoniq.js", "count": 1},
                           {"file": "vendor/ace/mode-xquery.js", "count": 1}],
             "eXide additional exact span carrier requires review")
-    require(texture_hits == ["vendor/ace/theme-ambiance.js"],
+    require(texture_hits == [],
             "Ambiance additional texture carrier requires review")
-    return {"status": "in-memory-candidate-syntax-only", "clearance": "not-granted",
-            "runtime_change_authorized": False, "application_files": len(files),
-            "ambiance": texture, "exide": modes, "exide_exact_span_hits": span_hits,
+    return {"status": "historical-candidate-probes-and-delivered-D1-verification", "clearance": "not-granted",
+            "runtime_change_authorized": False, "authorization_scope": "Historical R5.9a proposal snapshot; D1 implemented separately under R5.9a.2.",
+            "application_files": len(files),
+            "ambiance_historical_removal_candidate": texture,
+            "ambiance_delivered_sha256": sha(delivered_ambiance), "exide": modes, "exide_exact_span_hits": span_hits,
             "ambiance_texture_hits": texture_hits, "html_worker_default_options":
             [x.decode() for x in defaults], "html_rule_marker_counts":
             {x.decode(): worker.count(x) for x in rules}, "monokai_references": monokai_refs,
             "dark_candidates": alternatives, "limitations": [
-                "No candidate execution or persisted bundle, no behavior or license acceptance.",
+                "Historical removal candidates remain in memory; D1 delivered overlay independently checked. No behavior or license acceptance.",
                 "Exact spans, image bytes, and literal references only; no arbitrary encoded/semantic proof.",
                 "HTML worker inspected; no new BCP47 parser or SVG generator implemented.",
                 "Other standard themes, candidate rights and four remaining A tasks still open."]}
@@ -207,9 +211,10 @@ def research(register, data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--ace", type=Path, required=True)
     args = parser.parse_args()
     register = json.loads(REGISTER.read_text("utf-8"))
-    report = research(register, read_pinned(register))
+    report = research(register, read_pinned(register), historical_ambiance(args.ace))
     report["source_checkout"] = subprocess.check_output(
         ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     args.output.parent.mkdir(parents=True, exist_ok=True)

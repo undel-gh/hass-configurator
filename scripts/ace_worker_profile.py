@@ -11,6 +11,13 @@ try:
 except ImportError:
     from ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA, PHP_PINS, AUTOIT_PINS
 
+try:
+    from .ambiance_texture_overlay import AMBIANCE, ORIGINAL_CARRIER, DELIVERED_CARRIER
+except ImportError:
+    from ambiance_texture_overlay import AMBIANCE, ORIGINAL_CARRIER, DELIVERED_CARRIER
+
+AMBIANCE_PINS = {AMBIANCE: (ORIGINAL_CARRIER, DELIVERED_CARRIER)}
+
 ROOT = Path(__file__).resolve().parents[1]
 BOOTSTRAP = ROOT / "hass_configurator/ace-bootstrap.js"
 LOCK = ROOT / "docs/ace-builds-1.45.2-lock.json"
@@ -79,6 +86,10 @@ def delivered_family(profile, lock):
         if selected[THEME] != UPSTREAM_SHA:
             raise ValueError("Unexpected iPlastic upstream lock digest")
         selected[THEME] = DELIVERED_SHA
+    for name, (original, delivered) in AMBIANCE_PINS.items():
+        if selected.get(name) != original:
+            raise ValueError("Unexpected Ambiance upstream lock digest: " + name)
+        selected[name] = delivered
     for name, (original, delivered) in PHP_PINS.items():
         if selected.get(name) != original:
             raise ValueError("Unexpected PHP upstream lock digest: " + name)

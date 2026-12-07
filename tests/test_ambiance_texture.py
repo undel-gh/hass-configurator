@@ -1,6 +1,8 @@
 """Independent texture generation and bounded carrier replacement probes."""
 import hashlib
 import json
+import os
+from scripts.ambiance_texture_overlay import historical_ambiance, transform_ambiance, verify_delivered
 from pathlib import Path
 import unittest
 
@@ -27,9 +29,15 @@ class AmbianceTextureTests(unittest.TestCase):
 
     def test_candidate_exact_only_one_payload(self):
         data = read_pinned(json.loads(REGISTER.read_text("utf-8")))
-        original = data["hass_configurator/vendor/ace/theme-ambiance.js"]
+        archive = os.environ.get("HC_ACE_UPSTREAM_ARCHIVE")
+        if not archive:
+            self.skipTest("Set HC_ACE_UPSTREAM_ARCHIVE to pinned historical archive")
+        original = historical_ambiance(archive)
         output, report = candidate(original, generator.generate())
         self.assertEqual(report["syntax"], "node-check-pass")
+        self.assertEqual(output, transform_ambiance(original))
+        self.assertEqual(output, data["hass_configurator/vendor/ace/theme-ambiance.js"])
+        verify_delivered(output)
         self.assertEqual([x[1] for x in pngs(output)][1:],
                          [x[1] for x in pngs(original)][1:])
         self.assertLess(len(output), len(original))

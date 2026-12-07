@@ -11,6 +11,7 @@ import zlib
 
 try:
     from . import generate_ambiance_texture as generator
+    from .ambiance_texture_overlay import historical_ambiance, transform_ambiance, verify_delivered, removed_hits
     from .audit_embedded_image_profiles import png_chunks
     from .research_priority_remediation import (
         ROOT, REGISTER, TEXTURE, read_pinned, pngs, require, sha, syntax_only,
@@ -18,6 +19,7 @@ try:
     )
 except ImportError:
     import generate_ambiance_texture as generator
+    from ambiance_texture_overlay import historical_ambiance, transform_ambiance, verify_delivered, removed_hits
     from audit_embedded_image_profiles import png_chunks
     from research_priority_remediation import (
         ROOT, REGISTER, TEXTURE, read_pinned, pngs, require, sha, syntax_only,
@@ -76,23 +78,42 @@ def candidate(original, generated):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--ace", type=Path, required=True)
     args = parser.parse_args()
     require(sha(Path(generator.__file__).read_bytes()) == GENERATOR_SHA, "Generator source drift")
     generated = generator.generate()
     require(generated == generator.generate(), "Texture reproducibility drift")
     report = verify_texture(generated)
     data = read_pinned(json.loads(REGISTER.read_text("utf-8")))
-    _, carrier = candidate(data["hass_configurator/vendor/ace/theme-ambiance.js"], generated)
+    original = historical_ambiance(args.ace)
+    live = data["hass_configurator/vendor/ace/theme-ambiance.js"]
+    derived, carrier = candidate(original, generated)
+    require(derived == transform_ambiance(original) == live, "Ambiance delivered/research overlay mismatch")
+    verify_delivered(live)
+    # Full regular application-tree scan; include metadata/notices, not caches.
+    hits = []
+    files = 0
+    for path in sorted((ROOT / "hass_configurator").rglob("*")):
+        require(not path.is_symlink(), "Unexpected application symlink")
+        if not path.is_file() or "__pycache__" in path.parts or path.suffix in {".pyc", ".pyo"}:
+            continue
+        require(path.stat().st_size <= 16 * 1024 * 1024, "Oversized application member")
+        files += 1
+        reasons = removed_hits(path.read_bytes())
+        if reasons:
+            hits.append({"path": path.relative_to(ROOT).as_posix(), "reasons": reasons})
+    require(not hits, "Original Ambiance texture remains in application")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     preview = args.output.with_name("ambiance-independent-texture.png")
     preview.write_bytes(generated)
     result = {"source_checkout": subprocess.check_output(
         ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
-        "status": "generated-research-candidate-not-delivered", "clearance": "not-granted",
+        "status": "delivered-texture-overlay-verified", "clearance": "not-granted",
+        "application_scan": {"files": files, "hits": hits},
         "generator_sha256": GENERATOR_SHA, "texture": report, "carrier": carrier,
         "inputs": ["first-party functional specification", "fixed public seed", "Python standard library"],
         "limitations": ["Original pixels not used by generator; overlay probe reads only to verify exact target.",
-                        "Candidate not installed, no browser/packaging acceptance or legal signoff."]}
+                        "Source overlay and bounded application scan only; installed, layer, browser and legal review separate."]}
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 

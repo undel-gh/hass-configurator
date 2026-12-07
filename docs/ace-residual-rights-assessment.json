@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "5f6e6450fb5d8c1f791e3e12b93d8711f1f2921e"
+      "git_blob": "785abe70162c8caf08ddbe539521908b06dbc137"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "16c1923a5ba6e56966e53fe6fd724665449fe9ca"
+      "git_blob": "8223cfcb2c82b29437437795d9bf06aac601729d"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -34,11 +34,11 @@
     },
     "embedded": {
       "path": "hass_configurator/third_party/embedded.json",
-      "git_blob": "88529e67002f533aeb17a745e388f95abbf51cea"
+      "git_blob": "d844d37222037a6d34ecaf69f417ebd0c4ae5f80"
     },
     "parents": {
       "path": "hass_configurator/third_party/inventory.json",
-      "git_blob": "af310d6c66067632bc9dda3a0fcc7728ceb4d056"
+      "git_blob": "31db2560251f09b4dfd0868376be96f19f40c532"
     }
   },
   "counts": {
@@ -4105,5 +4105,28 @@
     "Candidate contacts are leads, not verified present authority/delivery. No new requests sent.",
     "Proposed priorities and actions require maintainer decisions; no runtime changes, license assignment, exclusions, or release signoff.",
     "Residual census includes leads outside the 37-family register; generic markers are not evidence of copying."
-  ]
+  ],
+  "live_pin_reconciliation": {
+    "checkpoint": "R5.9a.2",
+    "original_register_git_blob": "566054c03f38beb94ebed76326be678c157dcd7f",
+    "prior_source_pins": {
+      "themes": {
+        "path": "docs/ace-theme-clarification-plan.json",
+        "git_blob": "5f6e6450fb5d8c1f791e3e12b93d8711f1f2921e"
+      },
+      "theme_dispositions": {
+        "path": "docs/ace-theme-dispositions.json",
+        "git_blob": "16c1923a5ba6e56966e53fe6fd724665449fe9ca"
+      },
+      "embedded": {
+        "path": "hass_configurator/third_party/embedded.json",
+        "git_blob": "88529e67002f533aeb17a745e388f95abbf51cea"
+      },
+      "parents": {
+        "path": "hass_configurator/third_party/inventory.json",
+        "git_blob": "af310d6c66067632bc9dda3a0fcc7728ceb4d056"
+      }
+    },
+    "note": "R5.9 catalogs and pending decisions are historical proposals. Live source pins rebound after approved D1 texture replacement; current implementation and acceptance recorded separately in ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. No new clearance or authorization implied."
+  }
 }

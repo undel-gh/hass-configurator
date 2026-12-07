@@ -2,10 +2,16 @@
 
 Remove only the pinned PNG iCCP chunk and nine reviewed PHP completion
 rows (four DOM repairs, two deletions, three metadata corrections), and the
-two reviewed GeSHi-derived AutoIt dictionaries. No generic sanitization or upstream lock change.
+two reviewed GeSHi-derived AutoIt dictionaries, and replace the pinned Ambiance
+noise texture. No generic sanitization or upstream lock change.
 """
 import base64
 import re
+
+try:
+    from .ambiance_texture_overlay import AMBIANCE, transform_ambiance
+except ImportError:
+    from ambiance_texture_overlay import AMBIANCE, transform_ambiance
 
 try:
     from .audit_embedded_image_profiles import (
@@ -244,6 +250,8 @@ def transform_autoit(raw):
 
 def apply_overlay(name, raw):
     """Transform only approved upstream members; all others are exact."""
+    if name == AMBIANCE:
+        return transform_ambiance(raw)
     if name == THEME:
         return transform_iplastic(raw)
     if name in PHP_PINS:

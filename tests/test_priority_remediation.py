@@ -2,6 +2,8 @@
 import base64
 import copy
 import json
+import os
+from scripts.ambiance_texture_overlay import historical_ambiance
 import unittest
 
 from scripts.research_priority_remediation import (
@@ -29,8 +31,14 @@ class PriorityRemediationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "source pin drift"):
             read_pinned(bad)
 
+    def original_texture_carrier(self):
+        archive = os.environ.get("HC_ACE_UPSTREAM_ARCHIVE")
+        if not archive:
+            self.skipTest("Set HC_ACE_UPSTREAM_ARCHIVE to pinned historical archive")
+        return historical_ambiance(archive)
+
     def test_texture_exact_declaration_and_guides(self):
-        raw = self.data["hass_configurator/vendor/ace/theme-ambiance.js"]
+        raw = self.original_texture_carrier()
         candidate, row = texture_candidate(raw)
         self.assertEqual(row["texture_bytes"], 17742)
         self.assertEqual(len(row["other_png_sha256"]), 2)
@@ -42,7 +50,7 @@ class PriorityRemediationTests(unittest.TestCase):
             texture_candidate(raw.replace(b"background-image: url(", b"background: url(", 1))
 
     def test_texture_duplicate_or_wrong_identity_rejected(self):
-        raw = self.data["hass_configurator/vendor/ace/theme-ambiance.js"]
+        raw = self.original_texture_carrier()
         with self.assertRaisesRegex(ValueError, "identity drift"):
             texture_candidate(raw, "0" * 64)
         with self.assertRaisesRegex(ValueError, "image census drift"):

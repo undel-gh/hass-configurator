@@ -43,7 +43,7 @@
         "ace-theme-gozalishvili-wrappers"
       ],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights.",
+      "basis_and_gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. R5.9a.2: original noise PNG removed from the delivered carrier and replaced with the independently generated project texture; historical upstream lineage remains evidence only. Exact source/target pins and pending distribution/browser gates: docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. CSS rights remain review-open.",
       "first_action_contacts": []
     },
     {
