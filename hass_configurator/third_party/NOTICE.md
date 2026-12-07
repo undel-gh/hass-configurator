@@ -939,3 +939,138 @@ R5.8a.3.1 — MDN Data and MDN Browser Compatibility Data contributors: CC0-1.0,
 R5.8a.3.3 — WHATWG (Apple, Google, Mozilla, Microsoft), BSD-3-Clause scoped only to the 28-name obsolete HTML vocabulary correspondence in HTMLHint tag-no-obsolete, historical https://github.com/whatwg/html/blob/c51fdd0eb76a60c2b9706a7017b4307b47b7bab6/LICENSE; full original dual-scope text in third_party/licenses/embedded/whatwg-html-2021-license.txt. Mark Otto, MIT, scoped only to the shared attribute-order convention in attr-sorted, historical https://github.com/mdo/code-guide/blob/16c13213f8556cf8535d7c6184f71fac8ea88ffb/LICENSE.md; full original notice in third_party/licenses/embedded/mark-otto-code-guide-mit.txt. JSON-js historical Public Domain declaration, https://github.com/douglascrockford/JSON-js/blob/11c7bdf47c3f21b014b1e984be52211142d8d8b7/json2.js; exact declaration and disclaimer excerpt in third_party/licenses/embedded/json-js-2010-public-domain-reference.txt, scoped historical character-class attribution, not CC0 or an assigned license expression. Direct import paths not proved, comparator/listener code and whole rule grants not asserted, HTMLHint MIT package unchanged. BCP 47, SVG selection, residual parser and independent review remain open. See docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md.
 
 R5.8a.3.4 — HTMLHint historical MIT copyright retention: exact original root license (2012 Yanis Wang) https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/LICENSE.md in third_party/licenses/embedded/htmlhint-2013-root-mit.txt, and original parser header (2013 Yanis Wang, MIT) https://github.com/htmlhint/HTMLHint/blob/a4c1b11be6d8068bdc6499259408dec4c06f9164/src/htmlparser.js in third_party/licenses/embedded/htmlhint-2013-parser-header.txt. Both supplement, do not replace, the existing exact HTMLHint 1.9.2 npm MIT notice. Scoped to historical retained parser lineage; no new library/package identity, no original-author or whole-worker clearance. See docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md.
+
+<!-- BEGIN GENERATED SUPPLY CHAIN INDEX -->
+
+## Current inventory-to-SBOM attribution index
+
+Generated from `inventory.json` and `embedded.json`; regenerate with `python scripts/reconcile_supply_chain.py --refresh-notice-index` after an approved inventory change. This index is the current mapping; preceding dated research notes are historical checkpoints, not current package identities.
+
+`review` records are not SBOM components; `partial` is not clearance. An indicated license is the inventory's bounded attribution, not an opinion on all original rights. A version without an ecosystem does not establish a package identity. Notice paths are relative to the installed `hass_configurator/` package. An em dash means no assigned value or separate notice; review evidence and parent notices remain in the inventory.
+
+| Inventory record | Parent | Kind / status | Scoped license | Version | Ecosystem | SBOM ref | Notice paths |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `ace` | — | asset | `BSD-3-Clause` | `1.45.2` | `npm` | `asset:ace` | `vendor/licenses/ace.txt` |
+| `jquery` | — | asset | `MIT` | `3.6.0` | `npm` | `asset:jquery` | `third_party/licenses/jquery.txt` |
+| `js-yaml` | — | asset | `MIT` | `4.3.2` | `npm` | `asset:js-yaml` | `third_party/licenses/js-yaml.txt` |
+| `material-icons` | — | asset | `Apache-2.0` | `1.017` | — | `asset:material-icons` | `third_party/licenses/material-icons.txt` |
+| `materialize` | — | asset | `MIT` | `0.100.2` | `npm` | `asset:materialize` | `vendor/licenses/materialize.txt` |
+| `mdi` | — | asset | `OFL-1.1 AND Apache-2.0` | `3.4.93` | `npm` | `asset:mdi` | `vendor/licenses/mdi.txt`, `third_party/licenses/material-icons.txt` |
+| `roboto` | — | asset | `Apache-2.0` | `2.136` | — | `asset:roboto` | `third_party/licenses/roboto.txt` |
+| `ace-ambiance-codemirror-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/codemirror-ambiance-mit-reference.txt` |
+| `ace-babel-parser` | `ace` | library / identified | `MIT` | `7.29.2` | `npm` | `embedded:ace-babel-parser` | `third_party/licenses/embedded/npm-babel-parser-7.29.2-license.txt` |
+| `ace-browser-pack-prelude` | `ace` | library / identified | `MIT` | — | — | `embedded:ace-browser-pack-prelude` | `third_party/licenses/embedded/browser-pack-prelude-reference.txt` |
+| `ace-code` | `ace` | library / identified | `BSD-3-Clause` | `1.43.6` | `npm` | `embedded:ace-code` | `third_party/licenses/embedded/npm-code-1.43.6-license.txt` |
+| `ace-codemirror-vim` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-codemirror-vim` | `third_party/licenses/embedded/codemirror-vim-mit-reference.txt`, `third_party/licenses/embedded/codemirror-vim-2014-mit.txt`, `third_party/licenses/embedded/codemirror-vim-replit-mit.txt` |
+| `ace-emmet-sublime-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/emmet-sublime-mit-reference.txt` |
+| `ace-eslint-scope` | `ace` | library / identified | `BSD-2-Clause` | `9.1.2` | `npm` | `embedded:ace-eslint-scope` | `third_party/licenses/embedded/npm-eslint-scope-9.1.2-license.txt` |
+| `ace-esrecurse` | `ace` | library / identified | `BSD-2-Clause` | `4.3.0` | `npm` | `embedded:ace-esrecurse` | `third_party/licenses/embedded/esrecurse-4.3.0.txt` |
+| `ace-estraverse` | `ace` | library / identified | `BSD-2-Clause AND MIT` | `5.3.0` | `npm` | `embedded:ace-estraverse` | `third_party/licenses/embedded/npm-estraverse-5.3.0-license.bsd.txt`, `third_party/licenses/embedded/estraverse-5.3.0-source-reference.txt`, `third_party/licenses/embedded/llvm-libcxx-2012-reference.txt`, `third_party/licenses/embedded/llvm-libcxx-2012-credits.txt` |
+| `ace-exide-mode-lineage-review` | `ace` | review / partial | — | — | — | — | — |
+| `ace-generated-grammar-local-input-review` | `ace` | review / partial | — | — | — | — | — |
+| `ace-globals` | `ace` | library / identified | `MIT` | `14.0.0` | `npm` | `embedded:ace-globals` | `third_party/licenses/embedded/npm-globals-14.0.0-license.txt` |
+| `ace-grammar-alda-atom` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-alda-atom` | `third_party/licenses/embedded/alda-atom-mit.txt`, `third_party/licenses/embedded/alda-atom-readme-credit.txt` |
+| `ace-grammar-apache-conf` | `ace` | library / partial | `BSD-2-Clause-Views` | — | — | `embedded:ace-grammar-apache-conf` | `third_party/licenses/embedded/apache-conf-grammar-license.txt` |
+| `ace-grammar-assembly-x86` | `ace` | library / partial | `BSD-3-Clause` | — | — | `embedded:ace-grammar-assembly-x86` | `third_party/licenses/embedded/assembly-x86-bsd-readme.txt` |
+| `ace-grammar-clue-vscode` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-clue-vscode` | `third_party/licenses/embedded/clue-vscode-mit.txt` |
+| `ace-grammar-dart-tmbundle` | `ace` | library / partial | `BSD-3-Clause` | — | — | `embedded:ace-grammar-dart-tmbundle` | `third_party/licenses/embedded/dart-tmbundle-bsd-3-clause.txt` |
+| `ace-grammar-elixir-tmbundle` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-grammar-elixir-tmbundle` | `third_party/licenses/embedded/elixir-tmbundle-license-reference.txt`, `third_party/licenses/embedded/rex-current-license-reference.txt` |
+| `ace-grammar-forth-textmate` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-forth-textmate` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-hjson` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-hjson` | `third_party/licenses/embedded/hjson-sublime-mit.txt` |
+| `ace-grammar-jssm` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-jssm` | `third_party/licenses/embedded/jssm-sublime-mit.txt` |
+| `ace-grammar-julia-textmate` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-julia-textmate` | `third_party/licenses/embedded/julia-textmate-mit-reference.txt` |
+| `ace-grammar-mel-textmate` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-mel-textmate` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-nasal-tmbundle` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-nasal-tmbundle` | `third_party/licenses/embedded/nasal-tmbundle-mit.txt` |
+| `ace-grammar-pig-textmate` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-pig-textmate` | `third_party/licenses/embedded/pig-textmate-mit.txt` |
+| `ace-grammar-prisma-vscode` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-grammar-prisma-vscode` | `third_party/licenses/embedded/prisma-vscode-apache-2.0.txt` |
+| `ace-grammar-rust-patterson` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-rust-patterson` | `third_party/licenses/embedded/rust-patterson-mit.txt`, `third_party/licenses/embedded/rust-patterson-readme-credit.txt` |
+| `ace-grammar-rust-vim` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-rust-vim` | `third_party/licenses/embedded/rust-vim-2012-mit.txt` |
+| `ace-grammar-smarty-textmate` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-smarty-textmate` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-smithy-vscode` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-grammar-smithy-vscode` | `third_party/licenses/embedded/smithy-vscode-apache-2.0.txt`, `third_party/licenses/embedded/smithy-vscode-notice.txt` |
+| `ace-grammar-textmate-actionscript` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-textmate-actionscript` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-textmate-erlang` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-textmate-erlang` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-textmate-haskell` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-textmate-haskell` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-textmate-ini` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-textmate-ini` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-textmate-io` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-textmate-io` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-vala-butcher` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-grammar-vala-butcher` | `third_party/licenses/embedded/vala-tmbundle-mit.txt` |
+| `ace-grammar-vala-java-textmate` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-vala-java-textmate` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-grammar-vbscript-textmate-asp` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-grammar-vbscript-textmate-asp` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-historical-notice-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/chevrotain-7.1.1.txt`, `third_party/licenses/embedded/coffee.txt`, `third_party/licenses/embedded/csslint.txt`, `third_party/licenses/embedded/html5-reference.txt`, `third_party/licenses/embedded/jshint-json.txt`, `third_party/licenses/embedded/jshint.txt`, `third_party/licenses/embedded/json-parser-attribution.txt`, `third_party/licenses/embedded/lodash-4.17.21.txt`, `third_party/licenses/embedded/lodash-reference.txt`, `third_party/licenses/embedded/luaparse.txt`, `third_party/licenses/embedded/parserlib.txt`, `third_party/licenses/embedded/phpjs-attribution.txt`, `third_party/licenses/embedded/xmldom-reference.txt`, `third_party/licenses/embedded/yaml-lint-reference.txt` |
+| `ace-html-specification-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/html4-iso-entity-notice-reference.txt` |
+| `ace-htmlhint` | `ace` | library / identified | `MIT` | `1.9.2` | `npm` | `embedded:ace-htmlhint` | `third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt`, `third_party/licenses/embedded/htmlhint-2013-root-mit.txt`, `third_party/licenses/embedded/htmlhint-2013-parser-header.txt` |
+| `ace-imported-grammar-unresolved-review` | `ace` | review / partial | — | — | — | — | — |
+| `ace-indent-finder-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/indent-finder-bsd-reference.txt` |
+| `ace-jsonc-parser` | `ace` | library / identified | `MIT` | `3.3.1` | `npm` | `embedded:ace-jsonc-parser` | `third_party/licenses/embedded/npm-jsonc-parser-3.3.1-license.md.txt` |
+| `ace-legacy-linters` | `ace` | library / identified | `MIT` | `1.0.2` | `npm` | `embedded:ace-legacy-linters` | `third_party/licenses/embedded/ace-legacy-linters.txt` |
+| `ace-merbivore-railscasts-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/railscasts-mit-reference.txt` |
+| `ace-native-base-source-review` | `ace` | review / partial | `BSD-3-Clause` | — | — | — | — |
+| `ace-php-manual-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/php-manual-cc-by-3.0.xml.txt` |
+| `ace-php-proto-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/php-source-3.01-reference.txt`, `third_party/licenses/embedded/php-zend-2026-bsd-reference.txt` |
+| `ace-rex-generated-tokenizers` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-rex-generated-tokenizers` | `third_party/licenses/embedded/rex-2014-xquery-generator-notice.txt`, `third_party/licenses/embedded/rex-2014-jsoniq-generator-notice.txt`, `third_party/licenses/embedded/rex-current-license-reference.txt` |
+| `ace-rstudio-mode-contributions` | `ace` | library / partial | `BSD-3-Clause` | — | — | `embedded:ace-rstudio-mode-contributions` | `vendor/licenses/ace.txt` |
+| `ace-snipmate-snippets` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-snipmate-snippets` | `third_party/licenses/embedded/snipmate-snippets-mit.txt`, `third_party/licenses/embedded/snipmate-snippets-authors.txt` |
+| `ace-sqlserver-microsoft-template-material` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-sqlserver-microsoft-template-material` | `third_party/licenses/embedded/microsoft-ssms-templates-mit.txt` |
+| `ace-textmate-io-snippets` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-textmate-io-snippets` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
+| `ace-textmate-vala-snippets` | `ace` | library / partial | `LicenseRef-TextMate-Bundle AND MIT` | — | — | `embedded:ace-textmate-vala-snippets` | `third_party/licenses/embedded/vala-tmbundle-mit.txt`, `third_party/licenses/embedded/redcar-vala-bundle-license.txt` |
+| `ace-theme-dracula` | `ace` | library / identified | `MIT` | — | — | `embedded:ace-theme-dracula` | `third_party/licenses/embedded/dracula-theme-mit.txt` |
+| `ace-theme-github-gollum` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-github-gollum` | `third_party/licenses/embedded/gollum-theme-mit.txt` |
+| `ace-theme-github-light-default` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-github-light-default` | `third_party/licenses/embedded/github-vscode-theme-mit.txt` |
+| `ace-theme-github-smeagol` | `ace` | library / partial | `BSD-2-Clause` | — | — | `embedded:ace-theme-github-smeagol` | `third_party/licenses/embedded/smeagol-theme-license-reference.txt`, `third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt` |
+| `ace-theme-gozalishvili-wrappers` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-gozalishvili-wrappers` | `third_party/licenses/embedded/gozalishvili-theme-wrapper-reference.txt` |
+| `ace-theme-gruvbox-hard` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-gruvbox-hard` | `third_party/licenses/embedded/gruvbox-hard-theme-mit.txt` |
+| `ace-theme-gruvbox-original` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-gruvbox-original` | `third_party/licenses/embedded/gruvbox-original-license-reference.txt`, `third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt` |
+| `ace-theme-nord` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-nord` | `third_party/licenses/embedded/nord-theme-mit.txt` |
+| `ace-theme-one-dark` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-one-dark` | `third_party/licenses/embedded/one-dark-theme-mit.txt` |
+| `ace-theme-slate-original` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-slate-original` | `third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt` |
+| `ace-theme-snippet-attribution` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/ace-tmthemes-reference.txt` |
+| `ace-theme-solarized` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-solarized` | `third_party/licenses/embedded/solarized-theme-mit.txt` |
+| `ace-theme-tomorrow` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-tomorrow` | `third_party/licenses/embedded/tomorrow-theme-mit.txt` |
+| `ace-theme-vibrant-ink-original` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-vibrant-ink-original` | `third_party/licenses/embedded/gruvbox-original-mit-standard-reference.txt` |
+| `ace-vim-abap-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/vim-abap-2012-license-reference.txt` |
+| `ace-vscode-css-languageservice` | `ace` | library / identified | `MIT` | `6.3.10` | `npm` | `embedded:ace-vscode-css-languageservice` | `third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt` |
+| `ace-vscode-diff-bundle` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-vscode-diff-bundle` | `third_party/licenses/embedded/vscode-diff-mit.txt` |
+| `ace-vscode-json-languageservice` | `ace` | library / identified | `MIT AND BSD-2-Clause` | `5.7.2` | `npm` | `embedded:ace-vscode-json-languageservice` | `third_party/licenses/embedded/npm-vscode-json-languageservice-5.7.2-license.md.txt` |
+| `ace-vscode-l10n` | `ace` | library / identified | `MIT` | `0.0.18` | `npm` | `embedded:ace-vscode-l10n` | `third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt` |
+| `ace-vscode-languageserver-textdocument` | `ace` | library / identified | `MIT` | `1.0.12` | `npm` | `embedded:ace-vscode-languageserver-textdocument` | `third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt`, `third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-thirdpartynotices.txt.txt` |
+| `ace-vscode-languageserver-types` | `ace` | library / identified | `MIT` | `3.17.5` | `npm` | `embedded:ace-vscode-languageserver-types` | `third_party/licenses/embedded/npm-vscode-languageserver-types-3.17.5-license.txt.txt`, `third_party/licenses/embedded/npm-vscode-languageserver-types-3.17.5-thirdpartynotices.txt.txt` |
+| `ace-vscode-uri` | `ace` | library / identified | `MIT` | `3.1.0` | `npm` | `embedded:ace-vscode-uri` | `third_party/licenses/embedded/npm-vscode-uri-3.1.0-license.md.txt` |
+| `ace-w3c-grammar-lineage-review` | `ace` | review / partial | — | — | — | — | — |
+| `ace-worker-css-bcd-data-source` | `ace` | library / partial | `CC0-1.0` | — | — | `embedded:ace-worker-css-bcd-data-source` | `third_party/licenses/embedded/mdn-data-bcd-cc0.txt` |
+| `ace-worker-css-data-manager-source` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-worker-css-data-manager-source` | `third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt` |
+| `ace-worker-css-mdn-data-source` | `ace` | library / partial | `CC0-1.0` | — | — | `embedded:ace-worker-css-mdn-data-source` | `third_party/licenses/embedded/mdn-data-bcd-cc0.txt` |
+| `ace-worker-css-web-data-source` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-worker-css-web-data-source` | `third_party/licenses/embedded/vscode-web-custom-data-mit.txt` |
+| `ace-worker-document-bootstrap-source` | `ace` | library / partial | `BSD-3-Clause` | — | — | `embedded:ace-worker-document-bootstrap-source` | `third_party/licenses/embedded/npm-code-1.43.6-license.txt` |
+| `ace-worker-eslint-rule-adaptations` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-worker-eslint-rule-adaptations` | `third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt` |
+| `ace-worker-html-code-guide-order-source` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-worker-html-code-guide-order-source` | `third_party/licenses/embedded/mark-otto-code-guide-mit.txt` |
+| `ace-worker-html-json-js-unsafe-class-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/json-js-2010-public-domain-reference.txt` |
+| `ace-worker-html-whatwg-obsolete-source` | `ace` | library / partial | `BSD-3-Clause` | — | — | `embedded:ace-worker-html-whatwg-obsolete-source` | `third_party/licenses/embedded/whatwg-html-2021-license.txt` |
+| `ace-worker-min-textdocument-source` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-worker-min-textdocument-source` | `third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt` |
+| `ace-xml-specification-lineage-review` | `ace` | review / partial | — | — | — | — | — |
+| `ace-xqlint` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-xqlint` | `third_party/licenses/embedded/xqlint-reference.txt` |
+| `ace-yaml-parser` | `ace` | library / identified | `ISC` | `2.8.3` | `npm` | `embedded:ace-yaml-parser` | `third_party/licenses/embedded/npm-yaml-parser-2.8.3-license.txt` |
+| `ace-zend-proto-lineage-review` | `ace` | review / partial | — | — | — | — | `third_party/licenses/embedded/zend-engine-2.00-reference.txt`, `third_party/licenses/embedded/php-zend-2026-bsd-reference.txt` |
+| `ace-zorba-jsoniq-grammar-material` | `ace` | library / partial | `Apache-2.0` | — | — | `embedded:ace-zorba-jsoniq-grammar-material` | `third_party/licenses/embedded/zorba-jsoniq-apache-2.0.txt`, `third_party/licenses/embedded/zorba-jsoniq-scanner-header.txt`, `third_party/licenses/embedded/zorba-master-notice.txt` |
+| `jquery-sizzle` | `jquery` | library / identified | `MIT` | `2.3.6` | `npm` | `embedded:jquery-sizzle` | `third_party/licenses/embedded/sizzle.txt` |
+| `mat-clockpicker` | `materialize` | library / identified | `MIT` | `0.0.7` | `npm` | `embedded:mat-clockpicker` | `third_party/licenses/embedded/clockpicker.txt` |
+| `mat-easing` | `materialize` | library / identified | `BSD-3-Clause` | `1.4.0` | `npm` | `embedded:mat-easing` | `third_party/licenses/embedded/jquery-easing.txt` |
+| `mat-hammer` | `materialize` | library / identified | `MIT` | `2.0.4` | `npm` | `embedded:mat-hammer` | `third_party/licenses/embedded/hammer.txt` |
+| `mat-jquery-hammer` | `materialize` | library / partial | `MIT` | — | — | `embedded:mat-jquery-hammer` | `third_party/licenses/embedded/jquery-hammer.txt` |
+| `mat-pickadate` | `materialize` | library / identified | `MIT` | `3.5.0` | `npm` | `embedded:mat-pickadate` | `third_party/licenses/embedded/pickadate.txt` |
+| `mat-raf` | `materialize` | library / partial | `MIT` | — | — | `embedded:mat-raf` | `third_party/licenses/embedded/raf.txt` |
+| `mat-scrollspy` | `materialize` | library / partial | `MIT` | `0.1.2` | — | `embedded:mat-scrollspy` | `third_party/licenses/embedded/scrollspy.txt` |
+| `mat-underscore` | `materialize` | library / partial | `MIT` | — | — | `embedded:mat-underscore` | `third_party/licenses/embedded/underscore.txt` |
+| `mat-velocity` | `materialize` | library / partial | `MIT` | — | — | `embedded:mat-velocity` | `third_party/licenses/embedded/velocity.txt` |
+| `mat-velocity-shim` | `materialize` | library / partial | `MIT` | `1.0.1` | — | `embedded:mat-velocity-shim` | `third_party/licenses/embedded/velocity-shim-attribution.txt` |
+| `mat-waves` | `materialize` | library / identified | `MIT` | `0.6.4` | — | `embedded:mat-waves` | `third_party/licenses/embedded/waves.txt` |
+
+Locked Python runtime: declared license identifiers below; actual wheel/installed distribution notices are inspected separately.
+
+| Distribution | Declared license | SBOM ref |
+| --- | --- | --- |
+| `gitdb` | `BSD-3-Clause` | `python:gitdb` |
+| `gitpython` | `BSD-3-Clause` | `python:gitpython` |
+| `legacy-cgi` | `PSF-2.0` | `python:legacy-cgi` |
+| `pyotp` | `MIT` | `python:pyotp` |
+| `smmap` | `BSD-3-Clause` | `python:smmap` |
+
+<!-- END GENERATED SUPPLY CHAIN INDEX -->

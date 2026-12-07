@@ -18,8 +18,10 @@ from urllib.request import Request, urlopen
 
 try:
     from .check_docker_runtime_lock import read_lock, normalize
+    from .reconcile_supply_chain import NOTICE_PATH, unique_properties, verify_notice_index, verify_metadata
 except ImportError:  # direct script execution
     from check_docker_runtime_lock import read_lock, normalize
+    from reconcile_supply_chain import NOTICE_PATH, unique_properties, verify_notice_index, verify_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / "hass_configurator"
@@ -950,6 +952,7 @@ def source_inventory(root=PACKAGE):
         raise ValueError("Snippet disposition Markdown drift")
     inv["embedded"] = embedded
     inv["license_notices"] = notices
+    verify_notice_index(read_file(root, NOTICE_PATH).decode("utf-8"), inv, embedded)
     # Router's explicit first-party boundary must remain synchronized.
     # Import only here; installed evidence never starts the editor.
     from hass_configurator.http_routing import PACKAGE_ASSETS
@@ -1044,6 +1047,7 @@ def sbom(inv, vendor):
                                                        evidence["git_blob"]))
         component["externalReferences"] = [{"type": "vcs", "url": url} for url in sorted({
             evidence["url"] for evidence in item["evidence"]})]
+        component["properties"] = unique_properties(component["properties"])
         components.append(component)
         embedded_dependencies.setdefault("asset:" + item["parent"], []).append(ref)
     for name, (version, digest) in sorted(read_lock().items()):
@@ -1292,7 +1296,14 @@ def main():
     args = parser.parse_args()
     if args.command == "source":
         inv, vendor = source_inventory()
-        write(args.output, sbom(inv, vendor))
+        bom = sbom(inv, vendor)
+        report = verify_metadata(inv, vendor, bom, scan_queries(inv, []), read_lock())
+        write(args.output, bom)
+        report["source_checkout"] = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        report["source_bom_sha256"] = sha(args.output.read_bytes())
+        report["input_sha256"] = {name: sha(read_file(PACKAGE, name))
+                                  for name in (NOTICE, EMBEDDED, NOTICE_PATH, MANIFEST)}
+        write(args.output.with_name("source-reconciliation.json"), report)
         if args.archives:
             write(args.output.with_name("legacy-archive-evidence.json"), legacy_archives(args.archives))
         if args.fonts:
