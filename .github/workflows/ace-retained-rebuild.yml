@@ -32,6 +32,8 @@ jobs:
           python scripts/rebuild_retained_ace.py --source /tmp/hc-retained-rebuild --report /tmp/hc-retained-rebuild-evidence/rebuild.json
       - name: Reconcile exact retained-worker rebuild and live inventory
         run: python scripts/reconcile_retained_workers.py --rebuild /tmp/hc-retained-rebuild-evidence/rebuild.json
+      - name: Reconcile Lodash family against exact rebuilt contributing inputs
+        run: python scripts/research_lodash_runtime.py rebuild --rebuild /tmp/hc-retained-rebuild-evidence/rebuild.json --source-lock /tmp/hc-retained-rebuild/package-lock.json --output /tmp/hc-retained-rebuild-evidence/lodash-rebuild-disposition.json
       - name: Test bounded historical ESLint comparisons
         run: python -m unittest discover -s tests -p test_eslint_rule_research.py
       - name: Replay scoped ESLint source lineage and retained markers

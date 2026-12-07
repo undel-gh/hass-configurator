@@ -885,3 +885,8 @@ artifact partial. Current 16 npm records and one native review / 21 notices;
 ESLint rule and workspace document ancestry explicit residual research
 leads, no new identities/terms, runtime or notice bytes. New CI and
 independent review pending. HOLD.
+
+
+## R5.8c — whole-runtime Lodash disposition
+
+See [ACE_LODASH_RUNTIME_DISPOSITION.md](ACE_LODASH_RUNTIME_DISPOSITION.md) for exact prior artifact checks, full-family positive-control research, source-lock family census, advisory recheck, and new source/rebuild/installed application gates. Prior scoped XML-worker removal disposition preserved, no blanket absence, risk acceptance or VEX. New exact-HEAD CI and independent review pending.

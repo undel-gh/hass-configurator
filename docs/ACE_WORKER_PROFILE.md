@@ -113,3 +113,8 @@ review 2 grants scoped technical approval with two P4 documentation
 findings. These approvals do not transfer to a corrective commit.
 Real HAOS upgrade/rollback, remaining attribution and release gates are
 open; no automatic restoration, license clearance or merge approval.
+
+
+## R5.8c — whole-runtime Lodash disposition
+
+See [ACE_LODASH_RUNTIME_DISPOSITION.md](ACE_LODASH_RUNTIME_DISPOSITION.md) for exact prior artifact checks, full-family positive-control research, source-lock family census, advisory recheck, and new source/rebuild/installed application gates. Prior scoped XML-worker removal disposition preserved, no blanket absence, risk acceptance or VEX. New exact-HEAD CI and independent review pending.

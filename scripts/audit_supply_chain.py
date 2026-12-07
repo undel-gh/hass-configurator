@@ -1194,7 +1194,13 @@ def installed_evidence(label, locked=False, os_packages=False):
         raise ValueError("Missing installed runtime dependencies")
     if locked and any(seen[name] != value[0] for name, value in pins.items()):
         raise ValueError("Installed versions differ from reviewed lock")
+    try:
+        from .research_lodash_runtime import installed_comparison
+    except ImportError:
+        from research_lodash_runtime import installed_comparison
+    runtime_lodash = installed_comparison(PACKAGE, installed)
     result = {"label": label, "python": sys.version.split()[0],
+              "runtime_lodash": runtime_lodash,
               "application_resources_verified": len(paths),
               "curated_vendor_closure_verified": True,
               "first_party_resources_verified": len(inv["first_party_assets"]) + 1,
