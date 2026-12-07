@@ -2008,6 +2008,21 @@
           "git_blob": "17e9297cb3a744c12b1bd2a6c55a7b3138b39918",
           "marker": "\"node_modules/htmlhint\": {",
           "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/package-lock.json"
+        },
+        {
+          "git_blob": "09b58e03bf8bdac27a7d4e8375023bd6f97d6efc",
+          "marker": "Yanis Wang",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/LICENSE.md"
+        },
+        {
+          "git_blob": "1cdb369570b9b6ebe49d8c665b103d563f790352",
+          "marker": "\"version\": \"1.9.2\"",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/package.json"
+        },
+        {
+          "git_blob": "5dcf18a56fabe4a892edc6abd25ea3a07ab25f3d",
+          "marker": "export default class HTMLParser",
+          "url": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/htmlparser.ts"
         }
       ],
       "id": "ace-htmlhint",
@@ -2020,7 +2035,7 @@
         }
       ],
       "name": "htmlhint",
-      "note": "Selective rebuild research #1 artifact 15202630304 (HEAD 74fdc6e8046f81000642d2e59536021359b2e8c7, ZIP SHA-256 37fbc3d25be8328a8193af57d8242df512d7c358c42739734c33baca13aca71b) reproduces all five shipped minified workers byte-for-byte from pinned candidate archives at original lock paths, with exact contributing source member hashes; all five unminified forms differ only by 216 CRLF-to-LF conversions, verified against pinned Ace-builds Git files. Identity established by exact reproducible runtime evidence, not source-lock version alone. Independent review and retained nested license clearance pending. Original lock path(s): node_modules/htmlhint. ",
+      "note": "Selective rebuild research #1 artifact 15202630304 (HEAD 74fdc6e8046f81000642d2e59536021359b2e8c7, ZIP SHA-256 37fbc3d25be8328a8193af57d8242df512d7c358c42739734c33baca13aca71b) reproduces all five shipped minified workers byte-for-byte from pinned candidate archives at original lock paths, with exact contributing source member hashes; all five unminified forms differ only by 216 CRLF-to-LF conversions, verified against pinned Ace-builds Git files. Identity established by exact reproducible runtime evidence, not source-lock version alone. Independent review and retained nested license clearance pending. Original lock path(s): node_modules/htmlhint.  R5.8a.2 exact historical v1.9.2 root license matches archived notice; 48 actual contributing HTMLHint archive members, no declared CLI dependency contribution; full nested per-rule origins remain open.",
       "notices": [
         "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt"
       ],
@@ -8674,6 +8689,423 @@
       "parent": "ace",
       "status": "partial",
       "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e",
+          "marker": "Copyright (c) 2010, Ajax.org B.V.",
+          "url": "https://github.com/ajaxorg/ace/blob/b8f7b909b64adfe13e5fa5a092b1986ef2dd3068/LICENSE"
+        },
+        {
+          "git_blob": "8501e1027fc2ce68c62e747c3a7e93ce2c1973f1",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace/blob/b8f7b909b64adfe13e5fa5a092b1986ef2dd3068/src/document.js"
+        },
+        {
+          "git_blob": "bd7210497704f457a834669ff31835ee5ddbff70",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/mkslanc/ace-linters/blob/6e9764a567a9ee57f6bac76bb330753ea00efd4c/packages/ace-legacy-linters/src/min-document.ts"
+        },
+        {
+          "git_blob": "11d13a0950f16feef050a50bb06da7bbd1e8b5f5",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/min-document.ts"
+        },
+        {
+          "git_blob": "37d8db7d48768d012c81c2a2dbc36dcaf3746bdd",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace/blob/b8f7b909b64adfe13e5fa5a092b1986ef2dd3068/lib/ace/worker/mirror.js"
+        },
+        {
+          "git_blob": "66cdfcdec9e5774b79e04444fa0b8bc5d8664172",
+          "marker": "Invalid delta",
+          "url": "https://github.com/mkslanc/ace-linters/blob/84d45efcc1b1cdab3ea4be544092f6ea977bc82f/packages/ace-legacy-linters/src/mirror.ts"
+        },
+        {
+          "git_blob": "3602c36244fc587e43310d6173108ebad7415377",
+          "marker": "Invalid delta",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/mirror.ts"
+        },
+        {
+          "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575",
+          "marker": "worker.js require() accepts only",
+          "url": "https://github.com/ajaxorg/ace/blob/b8f7b909b64adfe13e5fa5a092b1986ef2dd3068/lib/ace/worker/worker.js"
+        },
+        {
+          "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575",
+          "marker": "worker.js require() accepts only",
+          "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/lib/ace/worker/worker.js"
+        },
+        {
+          "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575",
+          "marker": "worker.js require() accepts only",
+          "url": "https://github.com/mkslanc/ace-linters/blob/84d45efcc1b1cdab3ea4be544092f6ea977bc82f/packages/ace-legacy-linters/src/worker.js"
+        },
+        {
+          "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575",
+          "marker": "worker.js require() accepts only",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/worker.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        },
+        {
+          "git_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-html.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "1beece92ae3317ce6453fb693afa7503a13285e3",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-javascript.js"
+        },
+        {
+          "git_blob": "72b056dfd9ee8f48c3a4ff234a6f078c3bda132b",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-json.js"
+        },
+        {
+          "git_blob": "72b056dfd9ee8f48c3a4ff234a6f078c3bda132b",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-json.js"
+        },
+        {
+          "git_blob": "72b056dfd9ee8f48c3a4ff234a6f078c3bda132b",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-json.js"
+        },
+        {
+          "git_blob": "d640dd3456722a4b6c56edc39beae695ea6c757f",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-yaml.js"
+        },
+        {
+          "git_blob": "d640dd3456722a4b6c56edc39beae695ea6c757f",
+          "marker": "Invalid delta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-yaml.js"
+        },
+        {
+          "git_blob": "d640dd3456722a4b6c56edc39beae695ea6c757f",
+          "marker": "$splitAndapplyLargeDelta",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-yaml.js"
+        }
+      ],
+      "id": "ace-worker-document-bootstrap-source",
+      "kind": "library",
+      "license": "BSD-3-Clause",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "$splitAndapplyLargeDelta"
+        }
+      ],
+      "name": "Retained Ace Document, Mirror and worker bootstrap adaptations (source-family attribution)",
+      "note": "R5.8a.2: 35 bounded normalized Document method bodies, four Mirror methods and bounded change callback, exact historic bootstrap bytes across Ace 1.43.6 and 1.45.2 and first/current linter source; five exact replacement worker rebuilds. Preserve Ajax.org BSD-3-Clause for mapped inherited material only; distinct from exact ace-code npm inputs and native base, not whole workspace grant. Other deltas/nested authority open.",
+      "notices": [
+        "third_party/licenses/embedded/npm-code-1.43.6-license.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "a07e3ae825f86b6d1f966659954bffc0768bef66",
+          "marker": "Copyright (c) Microsoft Corporation",
+          "url": "https://github.com/microsoft/vscode-languageserver-node/blob/b51c6d57975e84c688daeb84111578580a2cb147/textDocument/License.txt"
+        },
+        {
+          "git_blob": "8cc624c93baf591e225369ab6e0c8f54d03c1545",
+          "marker": "class FullTextDocument",
+          "url": "https://github.com/microsoft/vscode-languageserver-node/blob/b51c6d57975e84c688daeb84111578580a2cb147/textDocument/src/main.ts"
+        },
+        {
+          "git_blob": "8cc624c93baf591e225369ab6e0c8f54d03c1545",
+          "marker": "function computeLineOffsets(",
+          "url": "https://github.com/microsoft/vscode-languageserver-node/blob/b51c6d57975e84c688daeb84111578580a2cb147/textDocument/src/main.ts"
+        },
+        {
+          "git_blob": "e8f69b38dfa380ea7f0339f9e9c9468bb9080bb8",
+          "marker": "export class MinTextDocument",
+          "url": "https://github.com/mkslanc/ace-linters/blob/f1ecfc02f1dc42751e315e29ef3f15c1960570a8/packages/ace-legacy-linters/src/vscode-text-document-min.ts"
+        },
+        {
+          "git_blob": "e8f69b38dfa380ea7f0339f9e9c9468bb9080bb8",
+          "marker": "export class MinTextDocument",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/vscode-text-document-min.ts"
+        },
+        {
+          "git_blob": "e8f69b38dfa380ea7f0339f9e9c9468bb9080bb8",
+          "marker": "function computeLineOffsets(",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/vscode-text-document-min.ts"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&I(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function I(e){return 13===e||10===e}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "72b056dfd9ee8f48c3a4ff234a6f078c3bda132b",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&Rr(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function Rr(e){return 13===e||10===e}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-json.js"
+        }
+      ],
+      "id": "ace-worker-min-textdocument-source",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&I(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function I(e){return 13===e||10===e}"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&Rr(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function Rr(e){return 13===e||10===e}"
+        }
+      ],
+      "name": "Retained Microsoft MinTextDocument adaptation (source-family attribution)",
+      "note": "R5.8a.2: ten normalized method bodies and two helper bodies mapped to historical Microsoft TextDocument 1.0.12 source, first/current local copy equal. CSS/JSON contain this reduced adaptation and full npm package separately; reuse exact historical MIT notice. No independent package identity, whole-class/full worker clearance or authority over unmapped changes.",
+      "notices": [
+        "third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "1c65de1db32e326f2bd84b036db911248779eaa7",
+          "marker": "Copyright (c) Microsoft",
+          "url": "https://github.com/microsoft/vscode-css-languageservice/blob/3cc501502dd8af1e0b75d78895c795cbc5c6075a/LICENSE.md"
+        },
+        {
+          "git_blob": "bec293ca58b9d84a04009b6b4c305f553c792a62",
+          "marker": "Collect all data  & handle duplicates",
+          "url": "https://github.com/microsoft/vscode-css-languageservice/blob/3cc501502dd8af1e0b75d78895c795cbc5c6075a/src/languageFacts/dataManager.ts"
+        },
+        {
+          "git_blob": "0bfa5e66ec24675a529a75ef1469afafeb929e30",
+          "marker": "Collect all data  & handle duplicates",
+          "url": "https://github.com/mkslanc/ace-linters/blob/2840fbad0637448e2509242a1fc8d827ead17c41/packages/ace-legacy-linters/src/workers/css-diagnostics-service.ts"
+        },
+        {
+          "git_blob": "0bfa5e66ec24675a529a75ef1469afafeb929e30",
+          "marker": "Collect all data  & handle duplicates",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/src/workers/css-diagnostics-service.ts"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "collectData(){this._propertySet={},this._atDirectiveSet={},this._pseudoClassSet={},this._pseudoElementSet={},this.dataProviders.forEach",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        }
+      ],
+      "id": "ace-worker-css-data-manager-source",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "collectData(){this._propertySet={},this._atDirectiveSet={},this._pseudoClassSet={},this._pseudoElementSet={},this.dataProviders.forEach"
+        }
+      ],
+      "name": "Retained Microsoft CSS diagnostics data-manager adaptation (source-family attribution)",
+      "note": "R5.8a.2: eight multiline and four inline getter bodies mapped from historical CSS service 6.3.10 to first/current local manager; CSS carrier only. Exact historical MIT notice reused. Constructor/facade and other nested code/data not assigned by this mapping; separate from actual npm dependency.",
+      "notices": [
+        "third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
+    },
+    {
+      "ecosystem": null,
+      "evidence": [
+        {
+          "git_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7",
+          "marker": "Copyright (c) Microsoft Corporation.",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/LICENSE.md"
+        },
+        {
+          "git_blob": "c9a2a2bd4988a05700989e64b8e3df03bfb1d130",
+          "marker": "CC BY-SA 2.5",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/README.md"
+        },
+        {
+          "git_blob": "c9a2a2bd4988a05700989e64b8e3df03bfb1d130",
+          "marker": "CC Attribution 2.5",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/README.md"
+        },
+        {
+          "git_blob": "5c22045a30adb33091e629c34a9013da0788fe41",
+          "marker": "\"name\": \"additive-symbols\"",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/data/browsers.css-data.json"
+        },
+        {
+          "git_blob": "8d6c5a71cc1a0dcbfcba6d7819d22f32b6b87f9d",
+          "marker": "file generated from @vscode/web-custom-data NPM package",
+          "url": "https://github.com/microsoft/vscode-css-languageservice/blob/3cc501502dd8af1e0b75d78895c795cbc5c6075a/src/data/webCustomData.ts"
+        },
+        {
+          "git_blob": "f0187acde541d9ea8e9fe77a66a101e2b59103a4",
+          "marker": "browsers.css-data.json",
+          "url": "https://github.com/microsoft/vscode-css-languageservice/blob/3cc501502dd8af1e0b75d78895c795cbc5c6075a/build/generateData.js"
+        },
+        {
+          "git_blob": "f3d492f6c09d57a148deff523c30ea8ce4416f21",
+          "marker": "\"node_modules/@vscode/web-custom-data\"",
+          "url": "https://github.com/microsoft/vscode-css-languageservice/blob/3cc501502dd8af1e0b75d78895c795cbc5c6075a/package-lock.json"
+        },
+        {
+          "git_blob": "864a62977458ca8a35909345073fcca213d1d615",
+          "marker": "stripProperties",
+          "url": "https://github.com/mkslanc/ace-linters/blob/e0d223c5a880cb2f258c96ccd22feaaffb29e5a5/packages/ace-legacy-linters/generate-css-diagnostics-data.js"
+        },
+        {
+          "git_blob": "f9d357f6d491f19f330103ca60a4a7be5d905dd3",
+          "marker": "\"node_modules/mdn-data\"",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/package-lock.json"
+        },
+        {
+          "git_blob": "77d3b22089a2464a8b76b4765fbeb6c8f3a78da7",
+          "marker": "function abbreviateStatus",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/css/mdn/mdn-data-importer.mjs"
+        },
+        {
+          "git_blob": "5c26adb777994724c574fa04c0143d8ec595d95e",
+          "marker": "addAtRuleDescriptors",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/css/add-atrule-descriptors.mjs"
+        },
+        {
+          "git_blob": "f862b7e899ed5b0aa539c898e740df434ebc5aec",
+          "marker": "applyRelevance",
+          "url": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/css/chromestatus/applyRelevance.mjs"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "{version:1.1,properties:[{name:\"-moz-animation\"}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        },
+        {
+          "git_blob": "ef3eb06052f1f2ff941aff408021280de9d6d0ed",
+          "marker": "pseudoClasses:[],pseudoElements:[]}",
+          "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/worker-css.js"
+        }
+      ],
+      "id": "ace-worker-css-web-data-source",
+      "kind": "library",
+      "license": "MIT",
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{version:1.1,properties:[{name:\"-moz-animation\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "pseudoClasses:[],pseudoElements:[]}"
+        }
+      ],
+      "name": "Retained Microsoft curated CSS web-data projection (source-family attribution)",
+      "note": "R5.8a.2: MIT attribution limited to Microsoft curated collection layer of exact ordered 888 property name/status and 25 directive name projection, matching full custom data 0.6.3 and CSS service 6.3.10 source dataset, archive generator input and shipped CSS object. No descriptions/relevance/compatibility/baseline/descriptors/syntax/values/pseudos in this projection; do not infer whole-runtime CC absence. Nested MDN/BCD names/statuses and source/data/database rights remain review-open. No installed web-custom-data or MDN package identity; no blanket MIT over upstream constituent data.",
+      "notices": [
+        "third_party/licenses/embedded/vscode-web-custom-data-mit.txt"
+      ],
+      "parent": "ace",
+      "status": "partial",
+      "version": null
     }
   ],
   "font_provenance": {
@@ -8728,7 +9160,8 @@
     "R5.7d.6e.4.3: scoped original Alda MIT source-family record, historical placeholder and separate README credit preserved; residual remains. New exact-HEAD tests/artifact verification required.",
     "R5.7d.6e.4.3: deterministic AutoIt dictionary removal, no wholesale mode exclusion or GPL assignment; original AHK grammar review-open. New exact-HEAD tests/artifact verification required.",
     "R5.7d.6e.5.1: two partial original TextMate source-family records, exact shared grant excerpt reused; Forth and Smarty residual locations retained. No whole-mode grant, new notice bytes, runtime or ecosystem identity. Exact-HEAD CI and independent review required.",
-    "R5.8a.1: retained ESLint rule and AST utility source-family attribution, exact historical MIT grant and 15 mapped functions plus three constants, 15 delivered markers; no ESLint package/version/PURL/OSV claim. Other adaptations including no-undef, exact source revision and independent review remain open."
+    "R5.8a.1: retained ESLint rule and AST utility source-family attribution, exact historical MIT grant and 15 mapped functions plus three constants, 15 delivered markers; no ESLint package/version/PURL/OSV claim. Other adaptations including no-undef, exact source revision and independent review remain open.",
+    "R5.8a.2: four partial workspace source-family attributions, historical Ace BSD and Microsoft MIT scopes; reused exact three notices and one new exact web-data notice. Ordered CSS projection excludes MDN descriptions and Chrome relevance but nested names/status/data rights remain review-open. No additional npm/version/PURL/OSV identity."
   ],
   "notices": {
     "third_party/licenses/embedded/ace-legacy-linters.txt": {
@@ -9438,6 +9871,12 @@
       "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
       "source": "https://github.com/eslint/eslint/blob/e2772811a8595d161870835ff04822b25a2cdf45/LICENSE",
       "source_blob": "b607bb36e96c33fd8ef50897db0336c585b6137a"
+    },
+    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": {
+      "kind": "whole-file",
+      "sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
+      "source": "https://github.com/microsoft/vscode-custom-data/blob/23b85b992e52a06bebee444bd788ccaa549ae5a1/web-data/LICENSE.md",
+      "source_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
     }
   },
   "schema": 1,
@@ -10255,23 +10694,23 @@
       "status": "component-mapping"
     },
     "vendor/ace/worker-css.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.2 scoped ace-worker-min-textdocument-source; residual clearance open. R5.8a.2 scoped ace-worker-css-data-manager-source; residual clearance open. R5.8a.2 scoped ace-worker-css-web-data-source; residual clearance open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-html.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-javascript.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 scoped MIT source-family record ace-worker-eslint-rule-adaptations; no exact ESLint package identity or whole-worker clearance.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 scoped MIT source-family record ace-worker-eslint-rule-adaptations; no exact ESLint package identity or whole-worker clearance. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-json.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local MinTextDocument lineage and glob-to-regexp notice scope; Microsoft third-party notices do not identify a specific LGPL dependency.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Local MinTextDocument lineage and glob-to-regexp notice scope; Microsoft third-party notices do not identify a specific LGPL dependency. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open. R5.8a.2 scoped ace-worker-min-textdocument-source; residual clearance open.",
       "status": "component-mapping"
     },
     "vendor/ace/worker-yaml.js": {
-      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Own workspace and YAML nested source review; npm yaml 2.8.3 is not standalone js-yaml 4.3.2; HA custom tags and real HAOS acceptance separate.",
+      "note": "Exact ace-legacy-linters 1.0.2 published forms and byte-identical reconstructed minified runtime; 15 nested versions identified across original paths, #360/#17/research #2 artifacts verified. Additional source-level license terms and independent review remain. R5.8a: current exact baseline matrix and artifact checks, retained worker reconciliation review-open. Own workspace and YAML nested source review; npm yaml 2.8.3 is not standalone js-yaml 4.3.2; HA custom tags and real HAOS acceptance separate. R5.8a.2 scoped ace-worker-document-bootstrap-source; residual clearance open.",
       "status": "component-mapping"
     }
   }

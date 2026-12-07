@@ -14,9 +14,9 @@
     "without_scoped": 13,
     "explicit_residual_families": 21,
     "explicit_residual_with_scoped": 8,
-    "embedded_records": 96,
-    "embedded_notices": 108,
-    "baseline_sbom_components": 91
+    "embedded_records": 100,
+    "embedded_notices": 109,
+    "baseline_sbom_components": 95
   },
   "baseline_artifacts": {
     "source": {

@@ -73,7 +73,11 @@
         "ace-vscode-css-languageservice",
         "ace-vscode-l10n",
         "ace-vscode-languageserver-textdocument",
-        "ace-vscode-languageserver-types"
+        "ace-vscode-languageserver-types",
+        "ace-worker-css-data-manager-source",
+        "ace-worker-css-web-data-source",
+        "ace-worker-document-bootstrap-source",
+        "ace-worker-min-textdocument-source"
       ],
       "remaining_scope": "CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope.",
       "clearance": "not-granted"
@@ -95,7 +99,8 @@
       "record_ids": [
         "ace-code",
         "ace-htmlhint",
-        "ace-legacy-linters"
+        "ace-legacy-linters",
+        "ace-worker-document-bootstrap-source"
       ],
       "remaining_scope": "HTMLHint nested source and rules/data lineage; own workspace sources; no inference from HTML mode grammar attribution.",
       "clearance": "not-granted"
@@ -127,6 +132,7 @@
         "ace-estraverse",
         "ace-globals",
         "ace-legacy-linters",
+        "ace-worker-document-bootstrap-source",
         "ace-worker-eslint-rule-adaptations"
       ],
       "remaining_scope": "Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 mapped MIT subset now separately attributed; no-undef, other/unmapped adaptations and exact revision remain review-open.",
@@ -159,7 +165,9 @@
         "ace-vscode-l10n",
         "ace-vscode-languageserver-textdocument",
         "ace-vscode-languageserver-types",
-        "ace-vscode-uri"
+        "ace-vscode-uri",
+        "ace-worker-document-bootstrap-source",
+        "ace-worker-min-textdocument-source"
       ],
       "remaining_scope": "Local MinTextDocument lineage and glob-to-regexp notice scope; Microsoft third-party notices do not identify a specific LGPL dependency.",
       "clearance": "not-granted"
@@ -181,6 +189,7 @@
       "record_ids": [
         "ace-code",
         "ace-legacy-linters",
+        "ace-worker-document-bootstrap-source",
         "ace-yaml-parser"
       ],
       "remaining_scope": "Own workspace and YAML nested source review; npm yaml 2.8.3 is not standalone js-yaml 4.3.2; HA custom tags and real HAOS acceptance separate.",
@@ -659,6 +668,146 @@
           "marker": "return s&&Ne(s,t)&&function(e,t){let s=e,i=e.parent;"
         }
       ]
+    },
+    {
+      "id": "ace-worker-document-bootstrap-source",
+      "name": "Retained Ace Document, Mirror and worker bootstrap adaptations (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "BSD-3-Clause",
+      "notices": [
+        "third_party/licenses/embedded/npm-code-1.43.6-license.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-html.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-javascript.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "$splitAndapplyLargeDelta"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "worker.js require() accepts only (parentId, id) as arguments"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "Invalid delta"
+        },
+        {
+          "file": "vendor/ace/worker-yaml.js",
+          "marker": "$splitAndapplyLargeDelta"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-min-textdocument-source",
+      "name": "Retained Microsoft MinTextDocument adaptation (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "MIT",
+      "notices": [
+        "third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&I(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function I(e){return 13===e||10===e}"
+        },
+        {
+          "file": "vendor/ace/worker-json.js",
+          "marker": "ensureBeforeEOL(e,t){for(;e>t&&Rr(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function Rr(e){return 13===e||10===e}"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-css-data-manager-source",
+      "name": "Retained Microsoft CSS diagnostics data-manager adaptation (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "MIT",
+      "notices": [
+        "third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "collectData(){this._propertySet={},this._atDirectiveSet={},this._pseudoClassSet={},this._pseudoElementSet={},this.dataProviders.forEach"
+        }
+      ]
+    },
+    {
+      "id": "ace-worker-css-web-data-source",
+      "name": "Retained Microsoft curated CSS web-data projection (source-family attribution)",
+      "kind": "library",
+      "parent": "ace",
+      "status": "partial",
+      "version": null,
+      "ecosystem": null,
+      "license": "MIT",
+      "notices": [
+        "third_party/licenses/embedded/vscode-web-custom-data-mit.txt"
+      ],
+      "locations": [
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "{version:1.1,properties:[{name:\"-moz-animation\"}"
+        },
+        {
+          "file": "vendor/ace/worker-css.js",
+          "marker": "pseudoClasses:[],pseudoElements:[]}"
+        }
+      ]
     }
   ],
   "notice_sha256": {
@@ -683,7 +832,8 @@
     "third_party/licenses/embedded/npm-vscode-uri-3.1.0-license.md.txt": "c669138cb1eb01fbb745e8e460b291e4f2869c14a40061390b6095d845ed4c82",
     "third_party/licenses/embedded/npm-yaml-parser-2.8.3-license.txt": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869",
     "third_party/licenses/embedded/vscode-l10n-0.0.18-reference.txt": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
-    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    "third_party/licenses/embedded/eslint-openjs-rule-source-mit.txt": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c",
+    "third_party/licenses/embedded/vscode-web-custom-data-mit.txt": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b"
   },
   "archives": {
     "node_modules/ace-code": {
@@ -853,10 +1003,16 @@
           "sha256": "f74354663ccd636d5c43dde00cc1bc4115f2d269f02d8676ab6bdc94c1af0b99"
         }
       ],
-      "finding": "MinTextDocument shape and names suggest VS Code source adaptation; local MinDocument imports Ace and references historical gist. Exact upstream comparison not completed; attempted textdocument/1.0.12 tag did not resolve. Existing exact package notice not automatically a grant for local copied source.",
+      "finding": "R5.8a.2: 35 Document, 4 Mirror, 10 MinTextDocument+2 helpers, 12 CSS manager method body relations; exact bootstrap and full ordered CSS projection. Four partial records; other workspace deltas, nested data rights, HTMLHint nested rules and independent review open.",
       "status": "review-open",
       "license_assignment": null,
-      "proposed_action": "R5.8a.2 recover exact source/notice ancestry, compare workspace copies and shared Ace document/mirror, CSS data generator."
+      "proposed_action": "Review scoped records and exact replay; assess remaining nested data rights and HTMLHint source in full reconciliation.",
+      "scoped_records": [
+        "ace-worker-document-bootstrap-source",
+        "ace-worker-min-textdocument-source",
+        "ace-worker-css-data-manager-source",
+        "ace-worker-css-web-data-source"
+      ]
     }
   ],
   "counts": {
@@ -865,8 +1021,8 @@
     "replacement": 5,
     "identified_worker_records": 16,
     "native_review_records": 1,
-    "distinct_notices": 22,
-    "record_worker_occurrences": 29,
+    "distinct_notices": 23,
+    "record_worker_occurrences": 38,
     "contributing_paths": 16,
     "contributing_versions": 15,
     "build_only_paths": 15,
@@ -874,7 +1030,7 @@
     "archive_verified_input_occurrences": 205,
     "workspace_input_occurrences": 26,
     "baseline_sbom_components": 90,
-    "scoped_worker_records": 1,
-    "current_expected_sbom_components": 91
+    "scoped_worker_records": 5,
+    "current_expected_sbom_components": 95
   }
 }

@@ -155,3 +155,7 @@ PR #36 and parent #32 remain Draft/HOLD.
 ## R5.8a.1 — scoped ESLint rule source-family attribution
 
 [Research](ACE_ESLINT_RULE_RESEARCH.md): 15 functions and three constants positively mapped, MIT historical full notice integrated; 16 identified npm records unchanged, one new partial non-package record, one native review, 22 notices and 29 record-worker pairs. Residual no-undef, exact revision and unmapped expression remain open. Prior baseline counts above historical; current matrix updated. No runtime or OSV identity change. New CI pending.
+
+## R5.8a.2 — workspace source and generated data
+
+[Research](ACE_WORKER_WORKSPACE_LINEAGE.md): four partial source-family records, 22 worker records, 23 notices, 38 record-worker pairs. Reuse three historical exact notices; one new Microsoft web-data MIT notice. Exact source/projection relations, no new package identity or whole-worker clearance. R5.8a.1 full CI and actual ZIP verified; new CI pending. Remaining nested data, HTMLHint and whole-runtime review open.

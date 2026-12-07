@@ -24,8 +24,10 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
                 continue
             comp = components[ref]
             if record["status"] == "partial":
-                self.assertEqual(record["id"], "ace-worker-eslint-rule-adaptations")
-                self.assertEqual(comp["licenses"], [{"expression": "MIT"}])
+                self.assertIn(record["id"], {"ace-worker-eslint-rule-adaptations",
+                    "ace-worker-document-bootstrap-source", "ace-worker-min-textdocument-source",
+                    "ace-worker-css-data-manager-source", "ace-worker-css-web-data-source"})
+                self.assertEqual(comp["licenses"], [{"expression": record["license"]}])
                 self.assertIsNone(record["version"])
                 self.assertIsNone(record["ecosystem"])
                 self.assertNotIn("version", comp)
@@ -38,8 +40,8 @@ class RetainedWorkerReconciliationTests(unittest.TestCase):
             self.assertIn("purl", comp)
             self.assertIn({"package": {"ecosystem": "npm", "name": record["name"]},
                            "version": record["version"]}, queries)
-        self.assertEqual(len(matrix["records"]), 18)
-        self.assertEqual(len(matrix["notice_sha256"]), 22)
+        self.assertEqual(len(matrix["records"]), 22)
+        self.assertEqual(len(matrix["notice_sha256"]), 23)
         self.assertEqual(len(matrix["archives"]), 16)
         self.assertEqual(len({a["record_id"] for a in matrix["archives"].values()}), 15)
         self.assertEqual(len(matrix["build_only_paths"]), 15)

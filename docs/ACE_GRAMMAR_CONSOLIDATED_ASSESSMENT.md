@@ -155,3 +155,5 @@ actual artifacts pending. This assessment is ready for independent
 review only after technical verification; it is not release clearance.
 
 R5.8a.1 live cross-check update: global embedded records/notices/BOM count fields in the machine grammar matrix advance to 96/108/91 (expected new CI), due solely to a non-grammar ESLint worker source-family record. Original baseline artifacts and all 37 grammar-family rows, 26 scoped grammar records and clearance dispositions unchanged.
+
+R5.8a.2 live cross-check update: expected global 100 embedded records / 109 notices / 95 BOM components solely due to four non-grammar workspace source-family records and one new notice. All 37 grammar-family rows and 26 scoped grammar records unchanged; historical baseline artifacts unchanged.

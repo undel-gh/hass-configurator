@@ -36,6 +36,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_eslint_rule_research.py
       - name: Replay scoped ESLint source lineage and retained markers
         run: python scripts/research_eslint_rules.py --source /tmp/hc-retained-rebuild --rebuild /tmp/hc-retained-rebuild-evidence/rebuild.json --output /tmp/hc-retained-rebuild-evidence/eslint-rule-lineage.json
+      - name: Test bounded workspace and CSS projection comparisons
+        run: python -m unittest discover -s tests -p test_worker_workspace_lineage.py
+      - name: Replay retained workspace and generated CSS data lineage
+        run: python scripts/research_worker_workspace.py --source /tmp/hc-retained-rebuild --rebuild /tmp/hc-retained-rebuild-evidence/rebuild.json --output /tmp/hc-retained-rebuild-evidence/workspace-lineage.json
       - name: Retain actual rebuild evidence
         if: always()
         uses: actions/upload-artifact@v4
