@@ -299,10 +299,18 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          Counter({group["id"]: group["count"] for group in plan["groups"]}))
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
-                         {"standard-retain-review": 31,
-                          "priority-license-scope": 1, "core-linked-review": 2,
+                         {"standard-retain-review": 30,
+                          "priority-license-scope": 2, "core-linked-review": 2,
                           "existing-clarification": 5, "new-clarification-candidate": 7,
                           "excluded-no-restore": 2})
+        dracula = canonical["dracula"]
+        self.assertEqual((dracula["distribution"], dracula["review_priority"],
+                          dracula["disposition"], dracula["additional_components"]),
+                         ("retained", "elevated", "retained-review-open", ["ace-theme-dracula"]))
+        dracula_plan = next(row for row in plan["rows"] if row["theme"] == "dracula")
+        self.assertEqual(dracula_plan["action_group"], "priority-license-scope")
+        self.assertEqual(dracula_plan["first_action_contacts"], [])
+        self.assertEqual(dracula_plan["evidence_document"], "docs/ACE_DRACULA_INHERITED_RIGHTS.md")
         self.assertEqual(canonical["cobalt"]["additional_components"],
                          ["ace-theme-slate-original"])
         self.assertEqual(canonical["cobalt"]["disposition"], "retained-review-open")

@@ -11,7 +11,7 @@ Canonical matrix remains [ace-theme-dispositions.json](ace-theme-dispositions.js
 This action plan is separate from historical declaration, review priority and
 disposition; no change to these fields. Machine-readable companion:
 [ace-theme-clarification-plan.json](ace-theme-clarification-plan.json).
-48 historical theme IDs, 46 retained, 31 standard and 15 elevated;
+48 historical theme IDs, 46 retained, 30 standard and 16 elevated (R5.9a.5.2; earlier counts below are historical);
 two excluded. Root Ace BSD and file-level historical declarations
 are not blanket grants over original themes. Compare actual retained CSS,
 wrapper, input and embedded assets, not only names or palette overlap.
@@ -54,8 +54,8 @@ HAOS acceptance performed. Green CI does not determine legal rights.
 
 | ID | Count | Proposed next action |
 | --- | ---: | --- |
-| standard-retain-review | 31 | Independent evidence/notice review; no new author query by default |
-| priority-license-scope | 1 | Monokai existing-thread clarification, release gate |
+| standard-retain-review | 30 | Independent evidence/notice review; no new author query by default |
+| priority-license-scope | 2 | Monokai existing-thread clarification and linked Dracula inherited-material review; release gates |
 | core-linked-review | 2 | TextMate/Cloud9 Day joint review and scoped Ace request |
 | existing-clarification | 5 | Maintain existing Cobalt/Legacy GitHub/Xcode threads, Vibrant Ink scoped grant/port follow-up and iPlastic own-consent residual scope |
 | new-clarification-candidate | 7 | Grouped candidate source/rights inquiries |
@@ -92,7 +92,7 @@ delivery location.
 | cobalt | existing-clarification | — | Official Rus contribution and exact Ace input; Slate raw source and retained CSS comparison; existing Rus/Miner queries. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
 | crimson_editor | standard-retain-review | — | R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | dawn | standard-retain-review | — | Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
-| dracula | standard-retain-review | ace-theme-dracula | MIT notice actually present in payload; verify final mapping and notices. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
+| dracula | priority-license-scope | ace-theme-dracula | R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md. [Evidence](ACE_DRACULA_INHERITED_RIGHTS.md) |
 | dreamweaver | standard-retain-review | — | Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | eclipse | standard-retain-review | — | R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | github | existing-clarification | ace-theme-github-gollum, ace-theme-github-smeagol | Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
@@ -414,3 +414,7 @@ PR #36/#32 Draft/HOLD.
 ## R5.6e.2b.3 — iPlastic public author clarification (2026-12-06)
 
 R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his contribution, qualified Colorsublime and PNG recollections, not explicit confirmation of all BSD-3-Clause terms or third-party rights. Colorsublime 2013/2015 catalog theme is byte-identical to historical TextMate/Ace and Sublime legacy input; 2015 pre-import BSD-4-Clause-like advertising text and November MIT transition are catalog provenance only, holder authority unresolved. Original fold-widget already in parent Ace editor CSS, initial indent already in parent Monokai CSS (replaced before merge); normal indent personal creation uncertain, 2022 active indent separate shared Ace contribution. Existing ICC-only overlay and elevated retained-review-open preserved; no new license assignment, component, notice bytes, outreach or runtime change. [Public reply](https://github.com/ajaxorg/ace/pull/2421#issuecomment-7458066447). [Detailed research](ACE_IPLASTIC_ICC_RESEARCH.md#r56e2b3--author-clarification-and-historical-colorsublime-lineage-2026-12-06). Supersedes earlier no-reply checkpoint. Move iPlastic to existing-clarification (5 existing / 7 new candidate, 48 rows); elevated/retained-review-open unchanged. No additional outreach. Seven of nine communications sent; Swasey/Rix pending. Own use consent not express confirmation of every requested BSD term or original author grant; no scoped library record introduced. Actual baseline source artifact inspected for three PNGs; two exact earlier Ace graphics witnesses, one normal-indent candidate and separate 2022 active guide. New CI and independent review pending; no merge/release approval.
+
+## R5.9a.5.2 — Dracula linked inherited rights disposition
+
+[Detailed assessment](ACE_DRACULA_INHERITED_RIGHTS.md). Current canonical totals 30 standard / 16 elevated / 2 excluded, and 30 standard-retain-review / 2 priority-license-scope; earlier historical snapshots and outreach counts remain historical. Dracula elevated and linked to existing Monokai release question, not an assertion that the already-posted request expressly covers Dracula. No new contact authorization; no license, runtime, exclusion or additional component change. Conditional recommendation: if compatible authority or proportionate independent review cannot resolve retained expression, prefer separately approved optional Dracula exclusion rather than piecemeal recolor. Tomorrow Night remains primary D5 research candidate. PR #36/#32 Draft/HOLD.

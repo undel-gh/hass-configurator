@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Pinned scoped lineage witnesses; no copyright or license conclusion."""
+import ast
 import hashlib
 import json
 import plistlib
@@ -10,6 +11,9 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 PINS = {
+    "originalMonokaiMirror": ("pluton1/vibrant-ink-textmate", "0ef01203b304de02afdc610d16a8d3c964aa5965", "others/Monokai.tmTheme", "c7e77687990a26c389a6408783908fc47082fc30"),
+    "aceMonokaiCurrent": ("ajaxorg/ace", "68d7fd1c0f5ac50cdb610bf06b86074eab3be652", "src/theme/monokai-css.js", "26b925e3f929baa0a7dd74cc8340c2316bc16146"),
+    "aceTomorrowCurrent": ("ajaxorg/ace", "68d7fd1c0f5ac50cdb610bf06b86074eab3be652", "src/theme/tomorrow_night-css.js", "abea28029c47b8023f658160c4eaed4cad44e729"),
     "credit": ("dracula/dracula-theme", "bcdf954e7de8295e23791f7bc5ac781f5561156e", "README.md", "f3dd9ec6e30466af6b374b319c29c76e66a037b5"),
     "dracula2013": ("dracula/dracula-theme", "bcdf954e7de8295e23791f7bc5ac781f5561156e", "Dracula.tmTheme", "3cd876b9603bd3f3cccc5d3bbbc3c95f0852b994"),
     "gallery": ("aziz/tmTheme-Editor", "5657e6fd0b0ca468b10fb2c72ca713084e5a0a57", "public/gallery.json", "aa76a6d0b70f2aefdc2108bb2bda3b9876937c50"),
@@ -47,17 +51,98 @@ def norm(value):
         return value.lower() if re.fullmatch(r"#[0-9a-fA-F]+", value) else value
     return value
 
+def source_css(text):
+    match = re.fullmatch(r"module\.exports = `([\s\S]*)`;\s*", text)
+    require(match is not None, "unexpected pinned CSS wrapper")
+    return match.group(1)
+
+
+def delivered_css(text):
+    match = re.search(r"n\.exports=('(?:\\.|[^'\\])*')\}\),ace\.define", text)
+    require(match is not None, "unexpected Dracula carrier")
+    # Pinned carrier uses only ordinary quoted-string escapes.
+    # Parse a literal, never execute vendor JavaScript.
+    return ast.literal_eval(match.group(1))
+
+
 def blocks(css, prefix):
+    """Bounded flat-rule comparator for these pinned inputs, not a CSS parser."""
     css = re.sub(r"/\*[\s\S]*?\*/", "", css)
     result = {}
     for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
-        declarations = tuple(sorted(re.sub(r"\s+", "", item).lower()
-                                    for item in body.split(";") if item.strip()))
+        declarations = []
+        # Preserve the data URI semicolon and case; these pinned rules have
+        # only simple flat declarations and nonnested URL parentheses.
+        for item in re.split(r";(?![^()]*\))", body):
+            if not item.strip():
+                continue
+            key, value = item.split(":", 1)
+            key, value = key.strip(), re.sub(r"\s+", " ", value.strip())
+            if re.fullmatch(r"#[0-9a-fA-F]{6}", value):
+                value = value.lower()
+            declarations.append((key, value))
         for part in selector.split(","):
             part = part.strip()
             if part == prefix or part.startswith(prefix + " ") or part.startswith(prefix + "."):
-                result[part[len(prefix):].strip()] = declarations
+                suffix = part[len(prefix):]
+                require(suffix not in result, "duplicate pinned selector: " + suffix)
+                result[suffix] = tuple(sorted(declarations))
     return result
+
+
+# Each entry maps one original plist value to one actual Ace declaration.
+# Deliberately omit unsupported/implicit scopes rather than infer a mapping
+# from an incidental color match.
+COLOR_ROLES = (
+    (0, "background", "", "background-color"),
+    (0, "caret", " .ace_cursor", "color"),
+    (0, "foreground", "", "color"),
+    (0, "invisibles", " .ace_invisible", "color"),
+    (0, "lineHighlight", " .ace_marker-layer .ace_active-line", "background"),
+    (0, "selection", " .ace_marker-layer .ace_selection", "background"),
+    (1, "foreground", " .ace_comment", "color"),
+    (2, "foreground", " .ace_string", "color"),
+    (3, "foreground", " .ace_constant.ace_numeric", "color"),
+    (4, "foreground", " .ace_constant.ace_language", "color"),
+    (5, "foreground", " .ace_constant.ace_character", "color"),
+    (5, "foreground", " .ace_constant.ace_other", "color"),
+    (7, "foreground", " .ace_keyword", "color"),
+    (8, "foreground", " .ace_storage", "color"),
+    (9, "foreground", " .ace_storage.ace_type", "color"),
+    (12, "foreground", " .ace_entity.ace_name.ace_function", "color"),
+    (13, "foreground", " .ace_variable.ace_parameter", "color"),
+    (14, "foreground", " .ace_entity.ace_name.ace_tag", "color"),
+    (15, "foreground", " .ace_entity.ace_other.ace_attribute-name", "color"),
+    (16, "foreground", " .ace_support.ace_function", "color"),
+    (17, "foreground", " .ace_support.ace_constant", "color"),
+    (18, "foreground", " .ace_support.ace_class", "color"),
+    (18, "foreground", " .ace_support.ace_type", "color"),
+    (20, "foreground", " .ace_invalid", "color"),
+    (20, "background", " .ace_invalid", "background-color"),
+    (21, "foreground", " .ace_invalid.ace_deprecated", "color"),
+    (21, "background", " .ace_invalid.ace_deprecated", "background-color"),
+)
+STYLE_ROLES = (
+    (9, "fontStyle", " .ace_storage.ace_type", "font-style"),
+    (13, "fontStyle", " .ace_variable.ace_parameter", "font-style"),
+    (18, "fontStyle", " .ace_support.ace_class", "font-style"),
+    (18, "fontStyle", " .ace_support.ace_type", "font-style"),
+)
+
+
+def role_census(original, historical, initial, current, mapping):
+    rows = []
+    for index, key, selector, prop in mapping:
+        before = norm(original[index]["settings"][key])
+        intermediate = norm(historical[index]["settings"][key])
+        now = dict(current[selector])[prop]
+        rows.append(dict(index=index, scope=original[index].get("scope", "global"),
+                         source_key=key, selector=".ace-dracula"+selector,
+                         property=prop, original=before, dracula2013=intermediate,
+                         ace2017=dict(initial.get(selector, ())).get(prop),
+                         current=now, same_original=before == now))
+    return rows
+
 
 def main():
     raw, evidence = {}, {}
@@ -75,23 +160,71 @@ def main():
     normalized = [i for i, (a, b) in enumerate(zip(m, d)) if norm(a) == norm(b)]
     require(len(m[0]["settings"]) == len(d[0]["settings"]) == 15 and len(global_matches) == 14, "global settings drift")
     require(normalized == [6, 18, 19, 22, 26, 28, 29], "normalized ordered dictionary drift")
-    initial = blocks(raw["aceDraculaInitial"].decode(), ".ace-dracula")
+    original = plist(raw["originalMonokaiMirror"])
+    require(len(original) == 22, "original mirror dictionary count")
+    require(all(norm(original[i]) == norm(m[i]) for i in range(1, 22)),
+            "original-to-gallery ordered scope drift")
+    original_global = sorted(k for k, v in original[0]["settings"].items()
+                             if norm(v) == norm(m[0]["settings"].get(k))
+                             and norm(v) == norm(d[0]["settings"].get(k)))
+    original_equal = [i for i in range(1, 22) if norm(original[i]) == norm(d[i])]
+    require(len(original_global) == 5 and original_equal == [6, 18, 19],
+            "original-to-Dracula scope drift")
+
+    initial_css = raw["aceDraculaInitial"].decode()
+    require("\nace-dracula .ace_gutter {" in initial_css, "historical malformed selector drift")
+    initial = blocks(initial_css, ".ace-dracula")
     parent = blocks(raw["aceMonokaiParent"].decode(), ".ace-monokai")
     tomorrow = blocks(raw["aceTomorrowParent"].decode(), ".ace-tomorrow-night")
-    current = blocks(raw["aceDraculaCurrent"].decode(), ".ace-dracula")
+    css = source_css(raw["aceDraculaCurrent"].decode())
+    local_path = ROOT / "hass_configurator/vendor/ace/theme-dracula.js"
+    local = local_path.read_bytes()
+    require(blob(local) == "75ad12708e8827f8f50963c5e1c788633a04bfd0",
+            "delivered Dracula pin drift")
+    require(delivered_css(local.decode()) == css, "source/delivered CSS drift")
+    current = blocks(css, ".ace-dracula")
+    current_monokai = blocks(source_css(raw["aceMonokaiCurrent"].decode()), ".ace-monokai")
+    current_tomorrow = blocks(source_css(raw["aceTomorrowCurrent"].decode()), ".ace-tomorrow-night")
     shared = sorted(initial.keys() & parent.keys())
     equal = sorted(k for k in shared if initial[k] == parent[k])
-    require(len(shared) == 32 and equal == [".ace_cursor", ".ace_support.ace_class", ".ace_support.ace_type"], "initial CSS witness drift")
+    require(len(initial) == 32 and len(shared) == 31 and
+            equal == [" .ace_cursor", " .ace_support.ace_class", " .ace_support.ace_type"],
+            "initial CSS witness drift")
     require(all(current.get(k) == initial[k] for k in equal), "current CSS role drift")
     t_shared = sorted(initial.keys() & tomorrow.keys())
     t_equal = sorted(k for k in t_shared if initial[k] == tomorrow[k])
-    require(len(t_shared) == 32 and not t_equal, "Tomorrow negative comparison drift")
+    require(len(t_shared) == 31 and not t_equal, "Tomorrow negative comparison drift")
+    current_shared = sorted(current.keys() & current_monokai.keys())
+    current_equal = sorted(k for k in current_shared if current[k] == current_monokai[k])
+    current_t_shared = sorted(current.keys() & current_tomorrow.keys())
+    current_t_equal = sorted(k for k in current_t_shared if current[k] == current_tomorrow[k])
+    require(len(current) == 36 and len(current_shared) == 35 and current_equal == equal,
+            "current Monokai CSS census drift")
+    require(len(current_t_shared) == 35 and current_t_equal == [" .ace_indent-guide"],
+            "current Tomorrow CSS census drift")
+    colors = role_census(original, d, initial, current, COLOR_ROLES)
+    styles = role_census(original, d, initial, current, STYLE_ROLES)
+    require(len(colors) == 27 and sum(x["same_original"] for x in colors) == 6,
+            "mapped original color role drift")
+    require(len(styles) == 4 and all(x["same_original"] for x in styles),
+            "mapped original style role drift")
     print(json.dumps({
         "sourceCheckout": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
         "status": "research-only", "clearance": "not-granted", "witnesses": evidence,
         "historical": {"settings": [len(m), len(d)], "globalMatches": global_matches, "exactDictionaryIndices": exact, "normalizedDictionaryIndices": normalized},
-        "ace": {"initialMonokaiSharedSelectors": len(shared), "equalRetainedRoles": {key: initial[key] for key in equal}, "initialTomorrowSharedSelectors": len(t_shared), "initialTomorrowEqual": t_equal},
-        "recommendation": "Tomorrow Night primary research candidate; Dracula inherited Monokai scope unresolved",
+        "originalMirror": {"originalSettings": len(original), "nonGlobalGalleryEqual": 21,
+                           "nonGlobalDraculaEqualIndices": original_equal,
+                           "globalEqualKeys": original_global},
+        "ace": {"initialMalformedGutterExcluded": True, "initialValidSelectors": len(initial),
+                "initialMonokaiSharedSelectors": len(shared),
+                "equalRetainedRoles": {key: initial[key] for key in equal},
+                "initialTomorrowSharedSelectors": len(t_shared), "initialTomorrowEqual": t_equal,
+                "currentSelectors": len(current), "currentMonokaiShared": len(current_shared),
+                "currentMonokaiEqual": current_equal, "currentTomorrowShared": len(current_t_shared),
+                "currentTomorrowEqual": current_t_equal,
+                "deliveredGitBlob": blob(local), "deliveredSha256": hashlib.sha256(local).hexdigest(),
+                "colorRoles": colors, "styleRoles": styles},
+        "recommendation": "Elevated linked review; await existing Monokai scope answer, otherwise prefer separately approved optional Dracula exclusion over partial recolor; no independent clearance",
         "limitations": ["Author credit plus pinned gallery snapshot, not proof of the exact HTTP response received in 2013.", "Normalized scoped settings and flat CSS declaration equality, not copyright protectability or semantic equivalence.", "No new license, runtime, exclusion or author outreach."]
     }, indent=2))
 

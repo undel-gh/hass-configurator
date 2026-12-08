@@ -137,9 +137,9 @@
       "additional_components": [
         "ace-theme-dracula"
       ],
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "MIT CSS notice retained; independent review of final notice/payload mapping."
+      "remaining_review": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md."
     },
     {
       "theme": "dreamweaver",

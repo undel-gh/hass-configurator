@@ -6,11 +6,11 @@
   "groups": [
     {
       "id": "standard-retain-review",
-      "count": 31
+      "count": 30
     },
     {
       "id": "priority-license-scope",
-      "count": 1
+      "count": 2
     },
     {
       "id": "core-linked-review",
@@ -236,17 +236,17 @@
     {
       "theme": "dracula",
       "distribution": "retained",
-      "review_priority": "standard",
+      "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "action_group": "standard-retain-review",
+      "action_group": "priority-license-scope",
       "locations": [
         "vendor/ace/theme-dracula.js"
       ],
       "additional_components": [
         "ace-theme-dracula"
       ],
-      "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "MIT notice actually present in payload; verify final mapping and notices.",
+      "evidence_document": "docs/ACE_DRACULA_INHERITED_RIGHTS.md",
+      "basis_and_gap": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md.",
       "first_action_contacts": []
     },
     {
