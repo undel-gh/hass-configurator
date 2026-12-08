@@ -100,6 +100,11 @@ jobs:
         run: python scripts/research_lodash_runtime.py source --ace /tmp/ace-builds-1.45.2.tgz --source-lock /tmp/ace-linters-source-lock.json --output e2e/artifacts/supply-chain/lodash-runtime-disposition.json
       - name: Research priority remediation in-memory candidates (syntax only)
         run: python scripts/research_priority_remediation.py --ace /tmp/ace-builds-1.45.2.tgz --output e2e/artifacts/supply-chain/priority-remediation.json
+      - name: Research independent BCP47 syntax and exact retained expression behavior
+        run: |
+          HC_RESEARCH_HEAD="$(git rev-parse HEAD)" node scripts/research_bcp47_syntax.cjs \
+            --legacy-worker hass_configurator/vendor/ace/worker-html.js \
+            > e2e/artifacts/supply-chain/bcp47-syntax-research.json
       - name: Verify independent Ambiance texture and source absence
         run: python scripts/research_ambiance_texture.py --ace /tmp/ace-builds-1.45.2.tgz --output e2e/artifacts/supply-chain/ambiance-texture-provenance.json
       - name: Bounded regression probes against shipped js-yaml
