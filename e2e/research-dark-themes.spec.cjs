@@ -77,7 +77,11 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    await page.evaluate(({start,end})=>{const e=editor,R=ace.require('ace/range').Range;e.clearSelection();e.moveCursorTo(0,0);e.selection.setSelectionRange(new R(start.row,start.column,end.row,end.column));e.session.setScrollTop(0);e.session.setScrollLeft(0);e.renderer.updateFull(true);e.renderer.updateBackMarkers();e.renderer.updateFrontMarkers()},baseline.range);
    await expect.poll(()=>page.evaluate(()=>editor.container.querySelectorAll('.ace_text-layer .ace_line').length),'all fixture rows: '+name).toBeGreaterThanOrEqual(lines.length);
    await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_selection')),'selection marker: '+name).toBe(true);
-   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'active-line marker: '+name).toBe(true);
+   // Ace intentionally suppresses active-line highlighting with a nonempty
+   // selection when the loaded theme declares $selectionColorConflict.
+   const selectionConflict=await page.evaluate(()=>Boolean(editor.renderer.theme.$selectionColorConflict));
+   expect(selectionConflict).toBe(name==='dracula');
+   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'selected active-line policy: '+name).toBe(!selectionConflict);
    await expect.poll(()=>page.evaluate(()=>editor.container.querySelectorAll('.ace_gutter-cell.ace_warning,.ace_gutter-cell.ace_error').length)).toBeGreaterThanOrEqual(2);
    if(mode!=='json')await expect.poll(()=>page.evaluate(()=>[...editor.container.querySelectorAll('.ace_text-layer .ace_comment')].map(e=>getComputedStyle(e).color))).toContain(comments[name]);
    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
@@ -105,6 +109,15 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    await expect(page.locator('.preloader-background')).toBeHidden();await expect(page.locator('.preloader-wrapper')).toBeHidden();
    const file=variant+'-'+mode+'-'+name+'.png',png=await page.locator('#editor').screenshot({animations:'disabled',caret:'hide'});
    fs.writeFileSync(path.join(out,file),png);await testInfo.attach(file,{body:png,contentType:'image/png'});
+   // Inspect the active-line state separately; do not require mutually
+   // exclusive markers to coexist in Dracula.
+   await page.evaluate(()=>{editor.clearSelection();editor.renderer.updateFull(true);editor.renderer.updateBackMarkers();editor.renderer.updateFrontMarkers()});
+   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_selection')),'cleared selection: '+name).toBe(false);
+   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'unselected active line: '+name).toBe(true);
+   const unselected=await page.evaluate(()=>{const el=editor.container.querySelector('.ace_active-line'),s=getComputedStyle(el);return{background:s.backgroundColor,color:s.color,selectionEmpty:editor.selection.isEmpty()}});
+   expect(unselected.selectionEmpty).toBe(true);
+   await page.evaluate(({start,end})=>{const e=editor,R=ace.require('ace/range').Range;e.selection.setSelectionRange(new R(start.row,start.column,end.row,end.column));e.renderer.updateFull(true)},baseline.range);
+   await expect.poll(()=>page.evaluate(()=>editor.getSelectedText())).toBe(baseline.selected);
    // Exercise real fold API on a known multiline range, independent of mode policy.
    await page.evaluate(()=>{const s=editor.session,R=ace.require('ace/range').Range;window.hcResearchFold=s.addFold('...',new R(4,0,6,0));editor.renderer.updateFull(true)});
    await expect.poll(()=>page.evaluate(()=>editor.session.getAllFolds().length)).toBe(1);
@@ -113,7 +126,7 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    expect(fold.value).toBe(baseline.value);
    await page.evaluate(({start,end})=>{editor.session.removeFold(window.hcResearchFold);delete window.hcResearchFold;const R=ace.require('ace/range').Range;editor.selection.setSelectionRange(new R(start.row,start.column,end.row,end.column));editor.renderer.updateFull(true)},baseline.range);
    await expect.poll(()=>page.evaluate(()=>editor.session.getAllFolds().length)).toBe(0);
-   rows.push({name,evidence,fold,screenshot:{file,sha256:sha(png)}});
+   rows.push({name,evidence,selectionConflict,unselectedActiveLine:unselected,fold,screenshot:{file,sha256:sha(png)}});
   }
   await page.evaluate(()=>editor.undo());await expect.poll(()=>page.evaluate(()=>editor.getValue())).toBe(value);
   await Promise.all(reads);
