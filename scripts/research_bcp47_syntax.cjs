@@ -82,6 +82,10 @@ function inspectTag(value) {
   return i === tokens.length ? { wellFormed: true, unique } : fail;
 }
 const valid = [
+  "sr-Qaaa-RS",
+  "en-US-u-islamcal",
+  "zh-CN-a-myext-x-private",
+  "en-a-myext-b-another",
   "de",
   "fr",
   "ja",
@@ -189,6 +193,8 @@ const valid = [
   "ZH-XIANG"
 ];
 const malformed = [
+  "de-419-DE",
+  "a-DE",
   "",
   "e",
   "abcdefghi",
@@ -249,6 +255,7 @@ const malformed = [
   "en-abc-def-ghi-jkl-MN"
 ];
 const duplicates = [
+  "ar-a-aaa-b-bbb-a-ccc",
   "de-1901-1901",
   "en-abcde-ABCDE",
   "en-a-foo-A-bar",
@@ -296,8 +303,47 @@ function runResearch() {
   for(const row of cases.values()) counts[!row.wellFormed?"malformed":row.unique?"accepted":"duplicates"]++;
   return {cases:[...cases.values()],counts,nonStringCases:6,longInputLength:long.length};
 }
+function extractLegacyExpression(workerText) {
+  const marker = '"../../node_modules/htmlhint/dist/core/rules/html-lang-require.js"';
+  const sections = workerText.split(marker);
+  if (sections.length !== 2) throw Error("HTMLHint rule marker drift");
+  const section = sections[1].split('"../../node_modules/htmlhint/dist/core/rules/')[0];
+  const matches = [...section.matchAll(/new RegExp\(("(?:[^"\\]|\\.)*"),"g"\)/g)];
+  if (matches.length !== 1) throw Error("HTMLHint expression shape drift");
+  const expression = JSON.parse(matches[0][1]);
+  if (expression.length !== 590) throw Error("HTMLHint expression length drift");
+  return expression;
+}
+function compareLegacy(workerText, cases) {
+  const expression = extractLegacyExpression(workerText);
+  const counts = {bothAccept:0,bothReject:0,oldAcceptNewReject:0,oldRejectNewAccept:0,excludedLong:0};
+  const newlyAccepted = [];
+  for (const row of cases) {
+    // This is a bounded correctness replay, not an old-expression stress benchmark.
+    if (row.tag.length > 1000) { counts.excludedLong++; continue; }
+    const before = new RegExp(expression, "g").test(row.tag);
+    const after = row.wellFormed && row.unique;
+    counts[before ? (after ? "bothAccept" : "oldAcceptNewReject") :
+      (after ? "oldRejectNewAccept" : "bothReject")]++;
+    if (!before && after) newlyAccepted.push(row.tag);
+  }
+  return {counts,newlyAccepted};
+}
 if (require.main === module) {
   const {cases, ...report} = runResearch();
-  process.stdout.write(JSON.stringify({schema: 1, status: "research-only", clearance: "not-granted", ...report, totalStringCases: cases.length}, null, 2) + "\n");
+  const evidence = {schema: 1, status: "research-only", clearance: "not-granted",
+    sourceCheckout: process.env.HC_RESEARCH_HEAD || null,
+    nodeVersion: process.version, ...report, totalStringCases: cases.length};
+  const args = process.argv.slice(2);
+  if (args.length) {
+    if (args.length !== 2 || args[0] !== "--legacy-worker") throw Error("Usage: node scripts/research_bcp47_syntax.cjs [--legacy-worker PATH]");
+    const bytes = require("node:fs").readFileSync(args[1]);
+    const crypto = require("node:crypto");
+    const sha = crypto.createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");
+    if (sha !== "63e2c21f5fbe7987bae23da5abacb78bf9f4131b") throw Error("Legacy worker Git blob drift");
+    evidence.legacyWorkerGitBlob = sha;
+    evidence.legacyComparison = compareLegacy(bytes.toString("utf8"), cases);
+  }
+  process.stdout.write(JSON.stringify(evidence, null, 2) + "\n");
 }
-module.exports = {inspectTag, runResearch};
+module.exports = {inspectTag, runResearch, extractLegacyExpression, compareLegacy};
