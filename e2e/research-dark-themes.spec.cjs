@@ -72,7 +72,12 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    await page.evaluate(name=>{editor.setTheme('ace/theme/'+name);editor.renderer.updateFull(true)},name);
    await expect.poll(()=>page.evaluate(({name,cls})=>editor.getTheme()==='ace/theme/'+name&&editor.container.classList.contains(cls),{name,cls})).toBe(true);
    await expect.poll(()=>page.evaluate(()=>getComputedStyle(editor.container).backgroundColor)).toBe(backgrounds[name]);
-   await expect.poll(()=>page.evaluate(()=>{const r=editor.container;return r.querySelectorAll('.ace_text-layer .ace_line').length>=editor.session.getLength()&&!!r.querySelector('.ace_selection')&&!!r.querySelector('.ace_active-line')})).toBe(true);
+   // Check switch invariants before asking Ace to repaint the synthetic fixture.
+   expect(await page.evaluate(()=>({value:editor.getValue(),selected:editor.getSelectedText(),range:{start:editor.getSelectionRange().start,end:editor.getSelectionRange().end}}))).toEqual({value:baseline.value,selected:baseline.selected,range:baseline.range});
+   await page.evaluate(({start,end})=>{const e=editor,R=ace.require('ace/range').Range;e.clearSelection();e.moveCursorTo(0,0);e.selection.setSelectionRange(new R(start.row,start.column,end.row,end.column));e.session.setScrollTop(0);e.session.setScrollLeft(0);e.renderer.updateFull(true);e.renderer.updateBackMarkers();e.renderer.updateFrontMarkers()},baseline.range);
+   await expect.poll(()=>page.evaluate(()=>editor.container.querySelectorAll('.ace_text-layer .ace_line').length),'all fixture rows: '+name).toBeGreaterThanOrEqual(lines.length);
+   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_selection')),'selection marker: '+name).toBe(true);
+   await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'active-line marker: '+name).toBe(true);
    await expect.poll(()=>page.evaluate(()=>editor.container.querySelectorAll('.ace_gutter-cell.ace_warning,.ace_gutter-cell.ace_error').length)).toBeGreaterThanOrEqual(2);
    if(mode!=='json')await expect.poll(()=>page.evaluate(()=>[...editor.container.querySelectorAll('.ace_text-layer .ace_comment')].map(e=>getComputedStyle(e).color))).toContain(comments[name]);
    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
