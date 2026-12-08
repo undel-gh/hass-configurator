@@ -69,6 +69,12 @@ def blocks(css, prefix):
     """Bounded flat-rule comparator for these pinned inputs, not a CSS parser."""
     css = re.sub(r"/\*[\s\S]*?\*/", "", css)
     result = {}
+    repeated = {}
+    # Only the two exact ordered repeats in pinned Tomorrow Night CSS.
+    expected_repeats = {
+        " .ace_support.ace_type": (("color", "#b294bb"), ("color", "#f0c674")),
+        " .ace_variable": (("color", "#81a2be"), ("color", "#cc6666")),
+    } if prefix == ".ace-tomorrow-night" else {}
     for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
         declarations = []
         # Preserve the data URI semicolon and case; these pinned rules have
@@ -85,8 +91,19 @@ def blocks(css, prefix):
             part = part.strip()
             if part == prefix or part.startswith(prefix + " ") or part.startswith(prefix + "."):
                 suffix = part[len(prefix):]
-                require(suffix not in result, "duplicate pinned selector: " + suffix)
-                result[suffix] = tuple(sorted(declarations))
+                normalized = tuple(sorted(declarations))
+                require(len(dict(declarations)) == len(declarations),
+                        "duplicate declaration property: " + suffix)
+                if suffix in result:
+                    expected = expected_repeats.get(suffix)
+                    require(expected is not None and suffix not in repeated and
+                            result[suffix] == (expected[0],) and
+                            normalized == (expected[1],),
+                            "duplicate pinned selector: " + suffix)
+                    repeated[suffix] = (result[suffix], normalized)
+                result[suffix] = normalized
+    require(set(repeated) == set(expected_repeats),
+            "expected Tomorrow Night repeated selector drift")
     return result
 
 

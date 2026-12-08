@@ -111,6 +111,8 @@ jobs:
         run: node scripts/research_dark_theme_provenance.cjs > e2e/artifacts/supply-chain/dark-theme-provenance.json
       - name: Research historical Dracula and Monokai lineage
         run: python scripts/research_dracula_monokai_lineage.py > e2e/artifacts/supply-chain/dracula-monokai-lineage.json
+      - name: Research combined dark theme exclusion and migration
+        run: node scripts/research_combined_dark_theme_migration.cjs > e2e/artifacts/supply-chain/combined-dark-theme-migration.json
       - name: Verify independent Ambiance texture and source absence
         run: python scripts/research_ambiance_texture.py --ace /tmp/ace-builds-1.45.2.tgz --output e2e/artifacts/supply-chain/ambiance-texture-provenance.json
       - name: Bounded regression probes against shipped js-yaml
