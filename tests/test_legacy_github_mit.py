@@ -8,7 +8,8 @@ class LegacyGithubMitTests(unittest.TestCase):
         old = ".highlight .c {color: #999988; font-style: italic}"
         new = "#template .highlight .c {font-style: italic; color: #998}"
         self.assertEqual(blocks(old, ".highlight"), blocks(new, "#template .highlight"))
-        self.assertEqual(value("#800080"), "#808")
+        self.assertEqual(value("#800080"), "#800080")
+        self.assertEqual(value("#880088"), "#808")
         self.assertEqual(value("teal"), "#008080")
         self.assertEqual(value("url(data:image/png;base64,AbC)"), "url(data:image/png;base64,AbC)")
         self.assertEqual(blocks(".ace-github.ace_focus {color:red} .ace-github .ace_focus {color:blue}",

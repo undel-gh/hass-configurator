@@ -111,7 +111,7 @@ def assess(raw, carrier, notice, excerpt):
             "historical selector coverage drift")
     diff = sorted(k for k in base if base[k] != smeagol[k])
     require(diff == [" .gu"] and base[" .gu"] == {"color": "#aaa"}
-            and smeagol[" .gu"] == {"color": "#808", "font-weight": "bold"},
+            and smeagol[" .gu"] == {"color": "#800080", "font-weight": "bold"},
             "historical distinct .gu drift")
     require(len(later) == 61 and all(later.get(k) == v for k, v in smeagol.items()),
             "2012 Gollum inherited rules drift")
