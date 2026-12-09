@@ -1,0 +1,4153 @@
+{
+  "schema": 1,
+  "baseline": "80f6c2b59a253165cb307d76b4146bce601baad7",
+  "last_independently_reviewed": "3b9368e8021644a96991805366ac1d57d568040c",
+  "status": "consolidated-assessment-review-open",
+  "clearance": "not-granted",
+  "merge": "hold",
+  "outreach_authorized": false,
+  "runtime_change_authorized": false,
+  "source_pins": {
+    "themes": {
+      "path": "docs/ace-theme-clarification-plan.json",
+      "git_blob": "914a1e8aa6ecdbd662b4da4e0d689f67a4e0e051"
+    },
+    "theme_dispositions": {
+      "path": "docs/ace-theme-dispositions.json",
+      "git_blob": "37fa0f096d2622fa3f81498e89a8380bef2bbed8"
+    },
+    "snippets": {
+      "path": "docs/ace-snippet-dispositions.json",
+      "git_blob": "58d2305f6140c741c9e8b065c456a0dbff5a844c"
+    },
+    "grammars": {
+      "path": "docs/ace-grammar-consolidated-assessment.json",
+      "git_blob": "d7ccc584fdd519091538561d75278c26aaee7e2d"
+    },
+    "workers": {
+      "path": "docs/ace-retained-workers-reconciliation.json",
+      "git_blob": "e0098d4e2df159ab07cde06559c8d5dac1cbcefc"
+    },
+    "htmlhint": {
+      "path": "docs/ace-htmlhint-parser-disposition.json",
+      "git_blob": "abbed81e6076f59d60c86f5f1747148818798c4b"
+    },
+    "embedded": {
+      "path": "hass_configurator/third_party/embedded.json",
+      "git_blob": "0e49d01addb37018268beef7a0d0ce922c4dfb9f"
+    },
+    "parents": {
+      "path": "hass_configurator/third_party/inventory.json",
+      "git_blob": "31db2560251f09b4dfd0868376be96f19f40c532"
+    }
+  },
+  "counts": {
+    "themes": 48,
+    "snippets": 202,
+    "grammars": 37,
+    "workers": 11,
+    "htmlhint": 44,
+    "parents": 7,
+    "python": 5,
+    "embedded": 105
+  },
+  "task_counts": {
+    "A": 9,
+    "B": 14,
+    "C": 7
+  },
+  "priority_definition": {
+    "A": "Resolve concrete material/default/shared-carrier rights and evaluate narrowly scoped remediation first; not P1 defect severity.",
+    "B": "Targeted residual/source/authority review and conditional outreach.",
+    "C": "Bounded retention, historical exclusions or separate release gate; not cleared."
+  },
+  "catalogs": {
+    "themes": [
+      {
+        "id": "ambiance",
+        "distribution": "retained",
+        "task": "ambiance-texture",
+        "gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. R5.9a.2: original noise PNG removed from the delivered carrier and replaced with the independently generated project texture; historical upstream lineage remains evidence only. Exact source/target pins and pending distribution/browser gates: docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. CSS rights remain review-open.",
+        "contact_ids": []
+      },
+      {
+        "id": "chaos",
+        "distribution": "retained",
+        "task": "chaos-authority",
+        "gap": "R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. Explicit release gate: establish identity/authority and downstream BSD redistribution scope of Space Editor #9 permission; author_association NONE and absent repository license do not establish contributor-wide rights.",
+        "contact_ids": []
+      },
+      {
+        "id": "chrome",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role.",
+        "contact_ids": []
+      },
+      {
+        "id": "cloud9_day",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; evaluate actual core source rather than requesting separate Cloud9 author grant.",
+        "contact_ids": [
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "cloud9_night",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice.",
+        "contact_ids": []
+      },
+      {
+        "id": "cloud9_night_low_color",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same SDK/PR route and Tomorrow-family MIT notice; bounded CSS relation.",
+        "contact_ids": []
+      },
+      {
+        "id": "cloud_editor",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Root BSD/CONTRIBUTING and PR #5404; no explicit contributor grant in PR, no proven external CSS import; verify retained source.",
+        "contact_ids": []
+      },
+      {
+        "id": "cloud_editor_dark",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same root and PR route; only limited palette/One Dark similarities; no proven external import.",
+        "contact_ids": []
+      },
+      {
+        "id": "clouds",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Exact author input, Atom-specific 2014 consent and author credit; clarify current redistribution and derivative scope.",
+        "contact_ids": [
+          "fredleblanc",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "clouds_midnight",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Exact author input; Clouds consent may not cover Midnight; ask both in one request.",
+        "contact_ids": [
+          "fredleblanc",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "cobalt",
+        "distribution": "retained",
+        "task": "theme-existing",
+        "gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped attribution integrated in ace-theme-slate-original (NOTICE plus existing full MIT text); independent custody/scope/attribution review pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
+        "contact_ids": [
+          "cobalt-rus",
+          "slate-miner"
+        ]
+      },
+      {
+        "id": "crimson_editor",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import.",
+        "contact_ids": []
+      },
+      {
+        "id": "dawn",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights.",
+        "contact_ids": []
+      },
+      {
+        "id": "dracula",
+        "distribution": "retained",
+        "task": "monokai",
+        "gap": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md.",
+        "contact_ids": []
+      },
+      {
+        "id": "dreamweaver",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence.",
+        "contact_ids": []
+      },
+      {
+        "id": "eclipse",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient.",
+        "contact_ids": []
+      },
+      {
+        "id": "github",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance.",
+        "contact_ids": [
+          "github-port",
+          "smeagol"
+        ]
+      },
+      {
+        "id": "github_dark",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Explicit PR grant and Tomorrow MIT; isolated #9fcef6 uncertainty not standalone blocker absent additional retained expression.",
+        "contact_ids": []
+      },
+      {
+        "id": "github_light_default",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Primer MIT and PR grant; exact variant unresolved, no unsupported version claim.",
+        "contact_ids": []
+      },
+      {
+        "id": "gob",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact.",
+        "contact_ids": []
+      },
+      {
+        "id": "gruvbox",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Pertsev MIT/X11 original, Gozalishvili header; re-addition after missing CLA revert, assess independence and obligations, not proof signed CLA.",
+        "contact_ids": []
+      },
+      {
+        "id": "gruvbox_dark_hard",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Original and Briles MIT evidence and notices; exact port version unresolved.",
+        "contact_ids": []
+      },
+      {
+        "id": "gruvbox_light_hard",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same scoped original/port MIT evidence; exact port version unresolved.",
+        "contact_ids": []
+      },
+      {
+        "id": "idle_fingers",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Exact author input evolution, DOCTYPE-only import; original grant unresolved.",
+        "contact_ids": [
+          "idlefingers",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "iplastic",
+        "distribution": "retained",
+        "task": "theme-existing",
+        "gap": "R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his contribution, qualified Colorsublime and PNG recollections, not explicit confirmation of all BSD-3-Clause terms or third-party rights. Colorsublime 2013/2015 catalog theme is byte-identical to historical TextMate/Ace and Sublime legacy input; 2015 pre-import BSD-4-Clause-like advertising text and November MIT transition are catalog provenance only, holder authority unresolved. Original fold-widget already in parent Ace editor CSS, initial indent already in parent Monokai CSS (replaced before merge); normal indent personal creation uncertain, 2022 active indent separate shared Ace contribution. Existing ICC-only overlay and elevated retained-review-open preserved; no new license assignment, component, notice bytes, outreach or runtime change.",
+        "contact_ids": [
+          "mortalis13",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "katzenmilch",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant.",
+        "contact_ids": [
+          "eibbors",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "kr_theme",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed.",
+        "contact_ids": []
+      },
+      {
+        "id": "kuroir",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "gap": "Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval.",
+        "contact_ids": []
+      },
+      {
+        "id": "merbivore",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Swasey authorship/2008 development and old Wiki color inspiration; Railscasts MIT review-only reference and Schwartz port; source/permission unresolved.",
+        "contact_ids": [
+          "mig",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "merbivore_soft",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Same author/family; separate Soft scope included; old Wiki source and own grant open.",
+        "contact_ids": [
+          "mig",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "mono_industrial",
+        "distribution": "retained",
+        "task": "theme-new",
+        "gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open.",
+        "contact_ids": [
+          "rob-rix",
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "monokai",
+        "distribution": "retained",
+        "task": "monokai",
+        "gap": "Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback.",
+        "contact_ids": [
+          "monokai-existing"
+        ]
+      },
+      {
+        "id": "nord_dark",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Original MIT and explicit PR #4203 grant; exact revision/intermediate open.",
+        "contact_ids": []
+      },
+      {
+        "id": "one_dark",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Original MIT and explicit PR #4415 grant; exact revision/intermediate open.",
+        "contact_ids": []
+      },
+      {
+        "id": "pastel_on_dark",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. Explicit release gate: establish applicable official bundle grant/authority for 2005 contribution and inherited Twilight expression.",
+        "contact_ids": []
+      },
+      {
+        "id": "solarized_dark",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Schoonover MIT and historical port credit; PR #917 BSD wrapper; exact revision/individual relicensing scope open.",
+        "contact_ids": []
+      },
+      {
+        "id": "solarized_light",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same original/port evidence and notice.",
+        "contact_ids": []
+      },
+      {
+        "id": "sqlserver",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding.",
+        "contact_ids": []
+      },
+      {
+        "id": "terminal",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library.",
+        "contact_ids": []
+      },
+      {
+        "id": "textmate",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. Official bundle evidence favorable but not sufficient alone.",
+        "contact_ids": [
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "tomorrow",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Kempson direct contribution PR #432 and MIT notice; exact original version/CLA execution unresolved, not automatic blocker.",
+        "contact_ids": []
+      },
+      {
+        "id": "tomorrow_night",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+        "contact_ids": []
+      },
+      {
+        "id": "tomorrow_night_blue",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+        "contact_ids": []
+      },
+      {
+        "id": "tomorrow_night_bright",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+        "contact_ids": []
+      },
+      {
+        "id": "tomorrow_night_eighties",
+        "distribution": "retained",
+        "task": "theme-scoped",
+        "gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+        "contact_ids": []
+      },
+      {
+        "id": "twilight",
+        "distribution": "retained",
+        "task": "official-theme",
+        "gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant.",
+        "contact_ids": []
+      },
+      {
+        "id": "vibrant_ink",
+        "distribution": "retained",
+        "task": "theme-existing",
+        "gap": "Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded.",
+        "contact_ids": [
+          "ace-maintainers"
+        ]
+      },
+      {
+        "id": "xcode",
+        "distribution": "retained",
+        "task": "theme-existing",
+        "gap": "Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope.",
+        "contact_ids": [
+          "xcode-existing"
+        ]
+      }
+    ],
+    "snippets": [
+      {
+        "id": "abap",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "abc",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "actionscript",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "ada",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "alda",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "apache_conf",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "apex",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "applescript",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "aql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "asciidoc",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "asl",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "assembly_arm32",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "assembly_x86",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "astro",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "autohotkey",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "basic",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "batchfile",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "bibtex",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "c9search",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "c_cpp",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "cedar",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "cedarschema",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "cirru",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "clojure",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "clue",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "cobol",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "coffee",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "coldfusion",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "crystal",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "csharp",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "csound_document",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "csound_orchestra",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "csound_score",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "csp",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "css",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "csv",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "curly",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "cuttlefish",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "d",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "dart",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "diff",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "django",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "dockerfile",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "dot",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "drools",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "edifact",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "eiffel",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "ejs",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "elixir",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "elm",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "erlang",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "flix",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "forth",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "fortran",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "fsharp",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "fsl",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "ftl",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gcode",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gdresource",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gdscript",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gdshader",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gherkin",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gitignore",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "glsl",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "gobstones",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "golang",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "graphqlschema",
+        "distribution": "retained",
+        "task": "snippet-other",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "groovy",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "groq",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "haml",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "handlebars",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "haskell",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "haskell_cabal",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "haxe",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "hjson",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "html",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "html_elixir",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "html_ruby",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "ini",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "io",
+        "distribution": "retained",
+        "task": "snippet-other",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "ion",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "jack",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "jade",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "java",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "javascript",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "jexl",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "json",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "json5",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "jsoniq",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "jsp",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "jssm",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "jsx",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "julia",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "kotlin",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "latex",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "latte",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "less",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "liquid",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "lisp",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "livescript",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "logiql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "logtalk",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "lsl",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "lua",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "luapage",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "lucene",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "makefile",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "mariadb",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "markdown",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "mask",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "matlab",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "maze",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "mediawiki",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "mel",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "mips",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "mixal",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "mushcode",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "mysql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nasal",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nginx",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nim",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nix",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nsis",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "nunjucks",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "objectivec",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "ocaml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "odin",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "partiql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "pascal",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "perl",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "pgsql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "php",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "php_laravel_blade",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "pig",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "plain_text",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "plsql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "powershell",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "praat",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "prisma",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "prolog",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "properties",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "protobuf",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "prql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "puppet",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "python",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "qml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "r",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "raku",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "razor",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "rdoc",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "red",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "redshift",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "rhtml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "robot",
+        "distribution": "retained",
+        "task": "snippet-other",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "rst",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "ruby",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "rust",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "sac",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "sass",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "scad",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "scala",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "scheme",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "scrypt",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "scss",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "sh",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "sjs",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "slim",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "smarty",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "smithy",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "snippets",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "soy_template",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "space",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "sparql",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "sql",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "sqlserver",
+        "distribution": "retained",
+        "task": "snippet-sqlserver",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "stylus",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "svg",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "swift",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "tcl",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "terraform",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "tex",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "text",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "textile",
+        "distribution": "retained",
+        "task": "snippet-snipmate",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "toml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "tsv",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "tsx",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "turtle",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "twig",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "typescript",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "vala",
+        "distribution": "retained",
+        "task": "snippet-other",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "vbscript",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "velocity",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "verilog",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "vhdl",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "visualforce",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "vue",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "wollok",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "xml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "xquery",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "payload_kind": "nonempty"
+      },
+      {
+        "id": "yaml",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "zeek",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      },
+      {
+        "id": "zig",
+        "distribution": "retained",
+        "task": "snippet-stubs",
+        "payload_kind": "empty-stub"
+      }
+    ],
+    "grammars": [
+      {
+        "id": "abc",
+        "task": "grammar-author",
+        "gap": "Original Hawkridge grant; Weichel contribution/CLA scope; later Atom MIT template does not cure original rights.",
+        "contact_candidate": "Jim Hawkridge; Bernhard Weichel / Ace CLA custodian",
+        "remediation": "Low-priority mode: approved verified replacement or exclusion if unresolved.",
+        "carriers": [
+          "mode-abc.js"
+        ]
+      },
+      {
+        "id": "actionscript",
+        "task": "grammar-scoped",
+        "gap": "Exact input revision and earlier contributor authority; bounded official grant with exceptions.",
+        "contact_candidate": "TextMate bundle contact if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-actionscript.js"
+        ]
+      },
+      {
+        "id": "alda",
+        "task": "grammar-nested",
+        "gap": "Atom MIT mapped only; intermediate VS Code deltas and MPL source-form obligations if covered material remains.",
+        "contact_candidate": "Jake Russo / abhi18av and relevant intermediate contributor",
+        "remediation": "Map deltas; fulfill applicable source-form duties or approved removal.",
+        "carriers": [
+          "mode-alda.js"
+        ]
+      },
+      {
+        "id": "apache_conf",
+        "task": "grammar-scoped",
+        "gap": "Direct source/license and mapped material; exact complete conversion/other contributions not cleared.",
+        "contact_candidate": "Colin T.A. Gray if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-apache_conf.js"
+        ]
+      },
+      {
+        "id": "assembly_x86",
+        "task": "grammar-scoped",
+        "gap": "Historical BSD grant; exact input and other contributions open.",
+        "contact_candidate": "Nessphoro if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-assembly_x86.js"
+        ]
+      },
+      {
+        "id": "autohotkey",
+        "task": "grammar-nested",
+        "gap": "GeSHi vocabulary deterministically removed; independent AHK input/grant remains unresolved.",
+        "contact_candidate": "SublimeAutoHotkey historical contributors; Ace importer",
+        "remediation": "Keep approved overlay and negative gates; consider approved mode replacement/exclusion.",
+        "carriers": [
+          "mode-autohotkey.js"
+        ]
+      },
+      {
+        "id": "batchfile",
+        "task": "grammar-source",
+        "gap": "Historical mirrors and ebundles lead, original installed Sublime input and grant not established.",
+        "contact_candidate": "Sublime Text Packages / ebundles lineage; Ace PR #1355 contributor",
+        "remediation": "Recover exact input; approved replacement/exclusion if unavailable.",
+        "carriers": [
+          "mode-batchfile.js"
+        ]
+      },
+      {
+        "id": "clue",
+        "task": "grammar-scoped",
+        "gap": "Bounded MIT source; exact conversion and other contributions open.",
+        "contact_candidate": "Felice D'Angelo if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-clue.js"
+        ]
+      },
+      {
+        "id": "dart",
+        "task": "grammar-scoped",
+        "gap": "Historical BSD scope; separate Javadoc/DocCommentHighlightRules lineage and converter review.",
+        "contact_candidate": "Dart bundle / Ace contributors if specific gap remains",
+        "remediation": "Keep nested doc-comment scope separate.",
+        "carriers": [
+          "mode-dart.js"
+        ]
+      },
+      {
+        "id": "elixir",
+        "task": "grammar-scoped",
+        "gap": "Historical Apache declaration and full text; exact import and modified-file notice duties need review.",
+        "contact_candidate": "elixir-editors / historical contributors if specific gap remains",
+        "remediation": "Review Apache section 4 and actual carrier notice placement.",
+        "carriers": [
+          "mode-elixir.js",
+          "mode-html_elixir.js"
+        ]
+      },
+      {
+        "id": "erlang",
+        "task": "grammar-scoped",
+        "gap": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+        "contact_candidate": "TextMate bundle contact if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-erlang.js"
+        ]
+      },
+      {
+        "id": "forth",
+        "task": "grammar-nested",
+        "gap": "Original 2008 two ordered groups attributed; 2012-only and unmapped material remain.",
+        "contact_candidate": "Charles Turner / vze26m98",
+        "remediation": "Map later deltas or obtain specific grant; approved remediation if unresolved.",
+        "carriers": [
+          "mode-forth.js"
+        ]
+      },
+      {
+        "id": "haskell",
+        "task": "grammar-scoped",
+        "gap": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+        "contact_candidate": "TextMate bundle contact if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-haskell.js"
+        ]
+      },
+      {
+        "id": "hjson",
+        "task": "grammar-scoped",
+        "gap": "Historical MIT scope; exact conversion and other contributions open.",
+        "contact_candidate": "Christian Zangl if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-hjson.js"
+        ]
+      },
+      {
+        "id": "ini",
+        "task": "grammar-scoped",
+        "gap": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+        "contact_candidate": "TextMate bundle contact if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-ini.js"
+        ]
+      },
+      {
+        "id": "io",
+        "task": "grammar-scoped",
+        "gap": "Exact official grant excerpt; input revision and earlier contributor authority open.",
+        "contact_candidate": "TextMate bundle contact if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-io.js"
+        ]
+      },
+      {
+        "id": "jade",
+        "task": "grammar-vue",
+        "gap": "External original contributions; generated BSD header and Ace transition do not establish grant.",
+        "contact_candidate": "Luke Gallagher; Micheil Smith; historical Jade bundle contributors; Garen Torikian / Ace",
+        "remediation": "Prefer verified scope or replacement; Vue carrier dependency must be preserved.",
+        "carriers": [
+          "mode-jade.js",
+          "mode-vue.js"
+        ]
+      },
+      {
+        "id": "jssm",
+        "task": "grammar-scoped",
+        "gap": "Historical MIT scope; exact conversion and other contributions open.",
+        "contact_candidate": "John Haugeland if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-jssm.js"
+        ]
+      },
+      {
+        "id": "julia",
+        "task": "grammar-scoped",
+        "gap": "Historical MIT scope; precise import revision and other contributions open.",
+        "contact_candidate": "Julia grammar historical contributors if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-julia.js"
+        ]
+      },
+      {
+        "id": "logiql",
+        "task": "grammar-source",
+        "gap": "Original LogicBlox bundle and grant not recovered; later Atom MIT manifest insufficient.",
+        "contact_candidate": "Angie Merryweather; nightwing; original holder when identified",
+        "remediation": "Approved verified replacement/exclusion if unresolved.",
+        "carriers": [
+          "mode-logiql.js"
+        ]
+      },
+      {
+        "id": "mel",
+        "task": "grammar-nested",
+        "gap": "Two original long TextMate rules attributed; intermediate hoolymama/MayaSublime changes open.",
+        "contact_candidate": "hoolymama; Justin Israel; original bundle contributors as needed",
+        "remediation": "Map intermediate deltas or approved remediation.",
+        "carriers": [
+          "mode-mel.js"
+        ]
+      },
+      {
+        "id": "mips",
+        "task": "grammar-author",
+        "gap": "Multiple historical contributors, no express original grant; separate Ace C/C++ reuse.",
+        "contact_candidate": "Manuel Hoffmann; Jan Kasiak; Andrew Meyer",
+        "remediation": "Approved verified replacement/exclusion if unresolved.",
+        "carriers": [
+          "mode-mips.js"
+        ]
+      },
+      {
+        "id": "nasal",
+        "task": "grammar-scoped",
+        "gap": "Immutable input URL and MIT; scope grammar only, other contributions open.",
+        "contact_candidate": "BobDotCom if specific gap remains",
+        "remediation": "Retain scoped attribution pending review.",
+        "carriers": [
+          "mode-nasal.js"
+        ]
+      },
+      {
+        "id": "pig",
+        "task": "grammar-nested",
+        "gap": "Upstream Tommy Chheng MIT scope; Chris Longo intermediate and expansions unresolved.",
+        "contact_candidate": "Chris Longo; Tommy Chheng if specific gap remains",
+        "remediation": "Recover intermediate and map additions; approved remediation if unresolved.",
+        "carriers": [
+          "mode-pig.js"
+        ]
+      },
+      {
+        "id": "plsql",
+        "task": "grammar-plsql",
+        "gap": "Ace SQL derivation and PR grant; Oracle/TechOnTheNet vocabulary selection, contract/database rights open.",
+        "contact_candidate": "Ace PR #5037 contributor for acquisition; document publishers if needed",
+        "remediation": "Assess functional/mechanical list and applicable terms; independently specified vocabulary replacement only with approval.",
+        "carriers": [
+          "mode-plsql.js"
+        ]
+      },
+      {
+        "id": "prisma",
+        "task": "grammar-scoped",
+        "gap": "Historical Apache grant; original convert.json unavailable, section 4(b) modified-file notices open.",
+        "contact_candidate": "Prisma / historical contributors if specific gap remains",
+        "remediation": "Check modification notice placement and separate converter scope.",
+        "carriers": [
+          "mode-prisma.js"
+        ]
+      },
+      {
+        "id": "prolog",
+        "task": "grammar-source",
+        "gap": "Roller source unavailable; official TextMate grant not authority for distinctive SWI fields.",
+        "contact_candidate": "Stephen Roller; Matthew Schinckel",
+        "remediation": "Approved verified replacement/exclusion if unresolved.",
+        "carriers": [
+          "mode-prolog.js"
+        ]
+      },
+      {
+        "id": "rust",
+        "task": "grammar-nested",
+        "gap": "Vim 30/42 and Patterson adaptation only; Ellis/JS inherited and unmapped material open.",
+        "contact_candidate": "Daniel Patterson; Tom Ellis; relevant Vim/JS contributors if specific gap remains",
+        "remediation": "Trace residual changes, preserve mixed ancestry; approved remediation if unresolved.",
+        "carriers": [
+          "mode-rust.js"
+        ]
+      },
+      {
+        "id": "scrypt",
+        "task": "grammar-author",
+        "gap": "Original submitted grammar removed before squash; simpler rewrite and Ace Java reuse, external authority unresolved.",
+        "contact_candidate": "Ace PR #4563 contributor",
+        "remediation": "Confirm rewrite/input scope; approved replacement/exclusion if unresolved.",
+        "carriers": [
+          "mode-scrypt.js"
+        ]
+      },
+      {
+        "id": "smarty",
+        "task": "grammar-nested",
+        "gap": "Original 21/6/17 groups scoped; four and two independent Sublime additions excluded from grant scope, not removed.",
+        "contact_candidate": "amitsnyderman / historical Sublime contributors",
+        "remediation": "Clarify additions or approve scoped remediation.",
+        "carriers": [
+          "mode-smarty.js"
+        ]
+      },
+      {
+        "id": "smithy",
+        "task": "grammar-scoped",
+        "gap": "Historical Apache LICENSE/NOTICE; grammar only, not extension; modified-file duties review.",
+        "contact_candidate": "Smithy historical contributors if specific gap remains",
+        "remediation": "Review Apache section 4 and actual carrier notice placement.",
+        "carriers": [
+          "mode-smithy.js"
+        ]
+      },
+      {
+        "id": "soy_template",
+        "task": "grammar-author",
+        "gap": "Original Robin/anvie, Slatkin and Molendyke rewrite grants unresolved; downstream Apache not curative.",
+        "contact_candidate": "Robin/anvie; Brett Slatkin; Kris Molendyke",
+        "remediation": "Approved verified replacement/exclusion; shared HTML/XML separate.",
+        "carriers": [
+          "mode-soy_template.js"
+        ]
+      },
+      {
+        "id": "sparql",
+        "task": "grammar-author",
+        "gap": "Coates grammar in licensed tree; short Apache notice names Typesafe, original holder authority unresolved.",
+        "contact_candidate": "Andrew Coates / abcoates; Typesafe rights successor if applicable",
+        "remediation": "Joint with Turtle; verify holder/notice before scoped integration.",
+        "carriers": [
+          "mode-sparql.js"
+        ]
+      },
+      {
+        "id": "turtle",
+        "task": "grammar-author",
+        "gap": "Same original file before/after short Apache notice; Typesafe authority and notice provenance open.",
+        "contact_candidate": "Andrew Coates / abcoates; Typesafe rights successor if applicable",
+        "remediation": "Joint with SPARQL; verify holder/notice before scoped integration.",
+        "carriers": [
+          "mode-turtle.js"
+        ]
+      },
+      {
+        "id": "typescript",
+        "task": "grammar-vue",
+        "gap": "Exact 2012 Microsoft sample; no specific distribution license, conditional MS-LPL lead only.",
+        "contact_candidate": "Microsoft Open Technologies rights successor / Olivier Bloch; Garen Torikian / Ace",
+        "remediation": "High functional priority; recover sample terms or approve verified substitute; TSX/Vue shared dependencies.",
+        "carriers": [
+          "mode-tsx.js",
+          "mode-typescript.js",
+          "mode-vue.js"
+        ]
+      },
+      {
+        "id": "vala",
+        "task": "grammar-nested",
+        "gap": "Three Java and three Butcher adaptation witnesses scoped; Lucraft and unmapped/later rights open.",
+        "contact_candidate": "Daniel Lucraft; Matt Butcher and relevant later contributors if specific gap remains",
+        "remediation": "Keep distinct snippet scope; trace residual deltas before any approved remediation.",
+        "carriers": [
+          "mode-vala.js"
+        ]
+      },
+      {
+        "id": "vbscript",
+        "task": "grammar-nested",
+        "gap": "Four ASP groups scoped; inherited PHP numeric/variable rules, REM adaptation and unmapped material open.",
+        "contact_candidate": "Historical PHP/ASP contributors; basiphobe / Sublime adapter contributors",
+        "remediation": "Trace nested authority; approve scoped remediation if unresolved.",
+        "carriers": [
+          "mode-vbscript.js"
+        ]
+      }
+    ],
+    "workers": [
+      {
+        "id": "vendor/ace/worker-base.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [],
+        "gap": "Native Ace source and bootstrap mapped, no raw native minified rebuild; nested source rights remain open."
+      },
+      {
+        "id": "vendor/ace/worker-css.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [],
+        "gap": "CSS generated webCustomData origin/terms and locally adapted text-document sources; Microsoft third-party notices scope."
+      },
+      {
+        "id": "vendor/ace/worker-html.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [
+          "bcp47",
+          "svg",
+          "jsonjs",
+          "htmlhint-scoped"
+        ],
+        "gap": "HTMLHint parser contribution history reviewed within two paths; 2012/2013 notices restored. BCP 47 original authority, SVG selection/compatibility, JSON-js declaration scope, remaining rule/core per-contribution authority and independent review open."
+      },
+      {
+        "id": "vendor/ace/worker-javascript.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [],
+        "gap": "Local ESLint rule adaptations, source-level grants/retained expressions and existing estraverse/libc++ scope; not an installed ESLint package. R5.8a.1 mapped MIT subset now separately attributed; no-undef, other/unmapped adaptations and exact revision remain review-open."
+      },
+      {
+        "id": "vendor/ace/worker-json.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [],
+        "gap": "Local MinTextDocument lineage and glob-to-regexp notice scope; Microsoft third-party notices do not identify a specific LGPL dependency."
+      },
+      {
+        "id": "vendor/ace/worker-yaml.js",
+        "distribution": "retained",
+        "task": "worker-core",
+        "related_tasks": [],
+        "gap": "Own workspace and YAML nested source review; npm yaml 2.8.3 is not standalone js-yaml 4.3.2; HA custom tags and real HAOS acceptance separate."
+      },
+      {
+        "id": "vendor/ace/worker-coffee.js",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "related_tasks": []
+      },
+      {
+        "id": "vendor/ace/worker-lua.js",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "related_tasks": []
+      },
+      {
+        "id": "vendor/ace/worker-php.js",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "related_tasks": []
+      },
+      {
+        "id": "vendor/ace/worker-xml.js",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "related_tasks": []
+      },
+      {
+        "id": "vendor/ace/worker-xquery.js",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "related_tasks": []
+      }
+    ],
+    "htmlhint": [
+      {
+        "id": "alt-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-lowercase",
+        "task": "svg",
+        "focused": true,
+        "disposition": "BCD-WHATWG-generation-and-nine-exceptions-review-open"
+      },
+      {
+        "id": "attr-no-duplication",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-no-unnecessary-whitespace",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-sorted",
+        "task": "htmlhint-scoped",
+        "focused": true,
+        "disposition": "scoped-MIT-integrated-review-open"
+      },
+      {
+        "id": "attr-unsafe-chars",
+        "task": "jsonjs",
+        "focused": true,
+        "disposition": "public-domain-declaration-review-open"
+      },
+      {
+        "id": "attr-value-double-quotes",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-value-no-duplication",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-value-not-empty",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-value-single-quotes",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "attr-whitespace",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "button-type-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "doctype-first",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "doctype-html5",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "empty-tag-not-self-closed",
+        "task": "htmlhint-scoped",
+        "focused": true,
+        "disposition": "internal-lineage-retain-review-open"
+      },
+      {
+        "id": "form-method-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "frame-title-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "h1-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "head-script-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "href-abs-or-rel",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "html-lang-require",
+        "task": "bcp47",
+        "focused": true,
+        "disposition": "elevated-original-authority-open"
+      },
+      {
+        "id": "id-class-ad-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "id-class-value",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "id-unique",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "inline-script-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "inline-style-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "input-requires-label",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "link-rel-canonical-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "main-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "meta-charset-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "meta-description-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "meta-viewport-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "script-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "space-tab-mixed-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "spec-char-escape",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "src-not-empty",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "style-disabled",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "tag-no-obsolete",
+        "task": "htmlhint-scoped",
+        "focused": true,
+        "disposition": "scoped-BSD-3-Clause-integrated-review-open"
+      },
+      {
+        "id": "tag-pair",
+        "task": "htmlhint-scoped",
+        "focused": true,
+        "disposition": "historical-policy-retain-review-open"
+      },
+      {
+        "id": "tag-self-close",
+        "task": "htmlhint-scoped",
+        "focused": true,
+        "disposition": "historical-policy-retain-review-open"
+      },
+      {
+        "id": "tagname-lowercase",
+        "task": "svg",
+        "focused": true,
+        "disposition": "independent-BCD-generation-candidate"
+      },
+      {
+        "id": "tagname-specialchars",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "tags-check",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      },
+      {
+        "id": "title-require",
+        "task": "htmlhint-scoped",
+        "focused": false,
+        "disposition": "archive-identity-only-review-open"
+      }
+    ],
+    "parents": [
+      {
+        "id": "ace",
+        "task": "worker-core"
+      },
+      {
+        "id": "materialize",
+        "task": "legacy"
+      },
+      {
+        "id": "mdi",
+        "task": "legacy"
+      },
+      {
+        "id": "roboto",
+        "task": "legacy"
+      },
+      {
+        "id": "jquery",
+        "task": "legacy"
+      },
+      {
+        "id": "js-yaml",
+        "task": "legacy"
+      },
+      {
+        "id": "material-icons",
+        "task": "legacy"
+      }
+    ],
+    "python": [
+      {
+        "id": "gitdb",
+        "task": "release"
+      },
+      {
+        "id": "gitpython",
+        "task": "release"
+      },
+      {
+        "id": "legacy-cgi",
+        "task": "release"
+      },
+      {
+        "id": "pyotp",
+        "task": "release"
+      },
+      {
+        "id": "smmap",
+        "task": "release"
+      }
+    ],
+    "embedded": [
+      {
+        "id": "mat-hammer",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-velocity",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-velocity-shim",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-easing",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-waves",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-pickadate",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-clockpicker",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-scrollspy",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-jquery-hammer",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-raf",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "mat-underscore",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "ace-xqlint",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-theme-snippet-attribution",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "jquery-sizzle",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "legacy"
+        ]
+      },
+      {
+        "id": "ace-legacy-linters",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-babel-parser",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-yaml-parser",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-historical-notice-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "historical-exclusions"
+        ]
+      },
+      {
+        "id": "ace-esrecurse",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-l10n",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-code",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-eslint-scope",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-estraverse",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-globals",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-htmlhint",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "htmlhint-scoped"
+        ]
+      },
+      {
+        "id": "ace-jsonc-parser",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-css-languageservice",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-json-languageservice",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-languageserver-textdocument",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-languageserver-types",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-vscode-uri",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-theme-dracula",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-browser-pack-prelude",
+        "kind": "library",
+        "status": "identified",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-native-base-source-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-theme-tomorrow",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-solarized",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-gruvbox-hard",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-gozalishvili-wrappers",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "ambiance-texture",
+          "chaos-authority",
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-gruvbox-original",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-nord",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-one-dark",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-github-light-default",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-snipmate-snippets",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "snippet-snipmate"
+        ]
+      },
+      {
+        "id": "ace-textmate-io-snippets",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "snippet-other"
+        ]
+      },
+      {
+        "id": "ace-textmate-vala-snippets",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "snippet-other"
+        ]
+      },
+      {
+        "id": "ace-sqlserver-microsoft-template-material",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "snippet-sqlserver"
+        ]
+      },
+      {
+        "id": "ace-exide-mode-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-zorba-jsoniq-grammar-material",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-theme-github-gollum",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-theme-github-smeagol",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-scoped"
+        ]
+      },
+      {
+        "id": "ace-merbivore-railscasts-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "theme-new"
+        ]
+      },
+      {
+        "id": "ace-ambiance-codemirror-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "ambiance-texture"
+        ]
+      },
+      {
+        "id": "ace-theme-slate-original",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-existing"
+        ]
+      },
+      {
+        "id": "ace-rex-generated-tokenizers",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-w3c-grammar-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "xquery-exide"
+        ]
+      },
+      {
+        "id": "ace-codemirror-vim",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "extensions"
+        ]
+      },
+      {
+        "id": "ace-vscode-diff-bundle",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "extensions"
+        ]
+      },
+      {
+        "id": "ace-emmet-sublime-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "extensions"
+        ]
+      },
+      {
+        "id": "ace-rstudio-mode-contributions",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "extensions"
+        ]
+      },
+      {
+        "id": "ace-indent-finder-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "extensions"
+        ]
+      },
+      {
+        "id": "ace-php-proto-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "php-data"
+        ]
+      },
+      {
+        "id": "ace-zend-proto-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "php-data"
+        ]
+      },
+      {
+        "id": "ace-php-manual-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "php-data"
+        ]
+      },
+      {
+        "id": "ace-vim-abap-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "abap"
+        ]
+      },
+      {
+        "id": "ace-xml-specification-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "standards-residual"
+        ]
+      },
+      {
+        "id": "ace-html-specification-lineage-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "standards-residual"
+        ]
+      },
+      {
+        "id": "ace-theme-vibrant-ink-original",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "theme-existing"
+        ]
+      },
+      {
+        "id": "ace-grammar-apache-conf",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-elixir-tmbundle",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-julia-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-nasal-tmbundle",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-smithy-vscode",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-imported-grammar-unresolved-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "grammar-author",
+          "grammar-nested",
+          "grammar-source"
+        ]
+      },
+      {
+        "id": "ace-generated-grammar-local-input-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "grammar-author",
+          "grammar-nested",
+          "grammar-plsql",
+          "grammar-source",
+          "grammar-vue"
+        ]
+      },
+      {
+        "id": "ace-grammar-textmate-actionscript",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-textmate-erlang",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-textmate-haskell",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-textmate-ini",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-textmate-io",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-assembly-x86",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-clue-vscode",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-hjson",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-jssm",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-prisma-vscode",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-dart-tmbundle",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-scoped"
+        ]
+      },
+      {
+        "id": "ace-grammar-vbscript-textmate-asp",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-mel-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-pig-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-alda-atom",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-forth-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-smarty-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-rust-vim",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-rust-patterson",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-vala-java-textmate",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-grammar-vala-butcher",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "grammar-nested"
+        ]
+      },
+      {
+        "id": "ace-worker-eslint-rule-adaptations",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-document-bootstrap-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-min-textdocument-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-css-data-manager-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-css-web-data-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-css-mdn-data-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-css-bcd-data-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "worker-core"
+        ]
+      },
+      {
+        "id": "ace-worker-html-json-js-unsafe-class-review",
+        "kind": "review",
+        "status": "partial",
+        "tasks": [
+          "jsonjs"
+        ]
+      },
+      {
+        "id": "ace-worker-html-whatwg-obsolete-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "htmlhint-scoped"
+        ]
+      },
+      {
+        "id": "ace-worker-html-code-guide-order-source",
+        "kind": "library",
+        "status": "partial",
+        "tasks": [
+          "htmlhint-scoped"
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "monokai",
+      "priority": "A",
+      "route": "existing-thread",
+      "functional_value": "High: dark default and krTheme fallback",
+      "gap": "2006 article CC BY-NC-SA 1.0 NL link; application to original plist and separate permissive grant unresolved. R5.9a.5.2 links retained Dracula to the same inherited-rights question; both remain in distribution.",
+      "proposal": "Wait on existing request; in parallel assess an already reviewed dark replacement, selector and saved-settings migration. Do not select/remove until approved. R5.9a.5.3 combined exclusion and Tomorrow Night migration feasible in model; no decision or runtime change.",
+      "acceptance": "Original-holder authority for retained expression including commercial redistribution/modification, or approved physical removal plus dark-default/fallback/rollback tests. Include Dracula scope if a grant is obtained, otherwise separately approve any combined physical exclusion.",
+      "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",
+      "contacts": [
+        {
+          "target": "Wimer Hazenberg",
+          "route": "https://github.com/Monokai/monokai/issues/2",
+          "status": "existing-no-new-reply"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "official-theme",
+      "priority": "A",
+      "route": "coordinated-existing",
+      "functional_value": "High: TextMate and shared/default-linked CSS",
+      "gap": "Historical official TextMate directory grant/authority (Dawn, Pastel on Dark, Twilight, inherited Gob, TextMate/Cloud9 Day); early Eclipse and historic Ace tri-license/BSD transition; CLA scope not receipt.",
+      "proposal": "One coordinated Ace request already open. Use dated source-specific evidence, not general retrospective BSD; assess replacement only if unresolved.",
+      "acceptance": "Specific applicable grant/authority or approved scoped replacement; shared CSS, themes and fallbacks checked.",
+      "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",
+      "contacts": [
+        {
+          "target": "Ace maintainers",
+          "route": "https://github.com/ajaxorg/ace/issues/6038",
+          "status": "existing-no-new-reply"
+        },
+        {
+          "target": "TextMate maintainers",
+          "route": "https://github.com/textmate/themes.tmbundle",
+          "status": "conditional"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "ambiance-texture",
+      "priority": "A",
+      "route": "remediation-feasibility",
+      "functional_value": "Optional theme; texture removable in principle",
+      "gap": "17742-byte pre-Sky noise image origin/rights not established.",
+      "proposal": "Investigate asset-specific rights or propose texture-only replacement/removal, not removal of the entire theme by default.",
+      "acceptance": "Independent licensed texture or physical removal; no original PNG/encoded copy in source and packages/layers; visual tests.",
+      "source": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "chaos-authority",
+      "priority": "A",
+      "route": "authority-verification",
+      "functional_value": "Optional theme",
+      "gap": "Space Editor #9 permission to include/modify does not establish contributor-wide downstream BSD authority.",
+      "proposal": "Confirm permission-giver identity and exact downstream scope; optional theme exclusion if disproportionate.",
+      "acceptance": "Applicable express grant or approved removal; preserve existing permission evidence.",
+      "source": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "theme-existing",
+      "priority": "B",
+      "route": "existing-and-conditional",
+      "functional_value": "Optional themes; preserve appearance if justified",
+      "gap": "Cobalt/Rus, Xcode, Vibrant Ink port and iPlastic residual scope; scoped grants do not cover whole themes. Legacy GitHub moved to bounded standard review in R5.6c.4; retain existing unanswered port query and independent scope review.",
+      "proposal": "Keep existing threads; ask only new bounded scope questions if needed. No repeat request to Palmer or Miner by default; mortalis13 consent is not executed CLA.",
+      "acceptance": "Resolve each remaining original/port/graphics question or approved replacement/exclusion; retain all scoped notices.",
+      "source": "docs/ace-theme-clarification-plan.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "theme-new",
+      "priority": "B",
+      "route": "candidate-contact",
+      "functional_value": "Optional themes",
+      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights.",
+      "proposal": "Preserve posted threads; verify Matthew Swasey channel and original-author identity for Mono Industrial. Contact mirror only for provenance, not grant.",
+      "acceptance": "Grant for exact retained own expression or approved removal; no presumed delivery, no duplicate posts.",
+      "source": "docs/ace-theme-clarification-plan.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "theme-scoped",
+      "priority": "C",
+      "route": "bounded-review",
+      "functional_value": "Preserve supported theme family",
+      "gap": "Remaining standard retained themes: exact inputs, contributor authority and notice duties where identified.",
+      "proposal": "Review canonical per-theme evidence proportionately; escalate concrete unresolved rights, no mandatory blanket author outreach.",
+      "acceptance": "Independent scope/notice assessment; no unresolved substantive right waived.",
+      "source": "docs/ace-theme-dispositions.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "historical-exclusions",
+      "priority": "C",
+      "route": "carry-forward",
+      "functional_value": "Not shipped",
+      "gap": "2 excluded themes, 16 excluded snippets, 5 excluded workers; historical references and Lodash leads.",
+      "proposal": "Keep current physical exclusions and historical evidence, no automatic restore.",
+      "acceptance": "Reopen on any profile/overlay/version/rollback change; source/wheel/sdist/layer checks and appropriate review.",
+      "source": "docs/ACE_WORKER_PROFILE.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "snippet-stubs",
+      "priority": "C",
+      "route": "bounded-review",
+      "functional_value": "Empty loader stubs support editor infrastructure",
+      "gap": "150 exact generated empty stubs; parent Ace BSD template only.",
+      "proposal": "Retain shared parent attribution; independent review, no individual author contact.",
+      "acceptance": "Exact generator/template and stub closure.",
+      "source": "docs/ACE_SNIPPET_DISPOSITIONS.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "snippet-snipmate",
+      "priority": "C",
+      "route": "bounded-review",
+      "functional_value": "Editor completion; per-language utility varies",
+      "gap": "Historical SnipMate MIT/AUTHORS, retained modifications, Liquid prefix and Markdown Octopress templates.",
+      "proposal": "Retain scoped notices; review individual deltas, external examples, escalate only concrete gaps.",
+      "acceptance": "No extension of historical grant to external or later unverified expression.",
+      "source": "docs/ACE_SNIPPET_RESEARCH.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "snippet-other",
+      "priority": "B",
+      "route": "bounded-review",
+      "functional_value": "Optional language snippets",
+      "gap": "Io and Vala TextMate source scope; GraphQLSchema and Robot original contribution authority.",
+      "proposal": "Retain candidates under existing scoped evidence. Separate grammar rights; check GraphQLSchema CLA scope, Robot grant and Vala inherited license.",
+      "acceptance": "Review exact original payload and later deltas, no claim of signed CLA.",
+      "source": "docs/ACE_SNIPPET_DISPOSITIONS.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "snippet-sqlserver",
+      "priority": "B",
+      "route": "retain-candidate",
+      "functional_value": "Useful SQL templates",
+      "gap": "12 triggers, scoped Microsoft MIT SSMS template evidence, residual source/CLA scope.",
+      "proposal": "Preserve reviewer-supported option A (retain); no primary replacement unless new blocker; separate theme/grammar.",
+      "acceptance": "Independent rights disposition for residual; maintain 12-trigger behavior and notice.",
+      "source": "docs/ACE_SNIPPET_DISPOSITIONS.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-author",
+      "priority": "B",
+      "route": "candidate-contact",
+      "functional_value": "Varies; optional language modes, some shared carriers",
+      "gap": "ABC, MIPS, Scrypt, SoyTemplate, SPARQL/Turtle and Jade original/contributor authority.",
+      "proposal": "Consolidate SPARQL/Turtle with Andrew Coates; seek precise original grant for other families only after authorization; favor bounded replacement/exclusion for low-use modes if costly.",
+      "acceptance": "Source/holder-specific grant or approved remediation, shared module dependency and mode tests.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-vue",
+      "priority": "A",
+      "route": "source-authority",
+      "functional_value": "High: Jade and TypeScript share mode-vue.js",
+      "gap": "Jade original bundle rights and exact 2012 Microsoft Open Technologies TypeScript sample without specific grant; shared carrier.",
+      "proposal": "Seek original scope and Microsoft rights successor/source clarification. Evaluate independently sourced replacement of only affected modules; never remove mode-vue.js blindly.",
+      "acceptance": "Resolve two independent rights paths and verify mode-vue.js, TSX/Vue/Jade dependency behavior.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [
+        {
+          "target": "Microsoft Open Technologies rights successor / Olivier Bloch",
+          "route": "Historical sample / appropriate official channel to verify",
+          "status": "candidate-unverified"
+        },
+        {
+          "target": "Luke Gallagher / Micheil Smith / Garen Torikian",
+          "route": "Historical Jade contributors / Ace coordination, channel to verify",
+          "status": "candidate-unverified"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-source",
+      "priority": "B",
+      "route": "source-acquisition",
+      "functional_value": "Optional language modes",
+      "gap": "Batchfile, LogiQL, Prolog original source/grant unavailable or unverified.",
+      "proposal": "Acquire specific original source/license, not modern descendant metadata; source-history contacts first. Consider approved replacements/exclusions.",
+      "acceptance": "Original expression mapped to actual retained source or approved removal with dependency tests.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-nested",
+      "priority": "B",
+      "route": "nested-rights",
+      "functional_value": "Varies by language",
+      "gap": "Alda, Forth, MEL, Pig, Rust, Smarty, Vala, VBScript residual inherited material; AutoIt GeSHi removed but AHK lineage remains.",
+      "proposal": "Prioritize actual retained unmapped expressions, consolidate shared author questions; keep already scoped grants, no retroactive or blanket assignment.",
+      "acceptance": "Exact residual mapping and applicable grants/terms or reviewed removal; no regression of previous overlays.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-plsql",
+      "priority": "A",
+      "route": "vocabulary-rights",
+      "functional_value": "SQL-related mode; value to confirm",
+      "gap": "Oracle/TechOnTheNet selection, arrangement and possible contract/database rights; PR grant covers own contribution only.",
+      "proposal": "Trace acquisition via PR #5037; independent factual vocabulary selection from appropriately licensed sources or approved scoped removal if necessary.",
+      "acceptance": "Evidence for new vocabulary authority and independent selection; test all shared syntax/SQL consumers.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [
+        {
+          "target": "Ace PR #5037 contributor",
+          "route": "https://github.com/ajaxorg/ace/pull/5037",
+          "status": "candidate-unverified"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "grammar-scoped",
+      "priority": "C",
+      "route": "bounded-review",
+      "functional_value": "Preserve supported modes",
+      "gap": "Scoped original sources do not clear later conversions and individual/external rights; Apache modified-file notices where applicable.",
+      "proposal": "Review scoped evidence and conditions by actual retained expression, including TextMate exceptions; no generalized grant.",
+      "acceptance": "Document each substantive gap and acceptance, retain notices; escalate when evidence requires.",
+      "source": "docs/ace-grammar-consolidated-assessment.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "xquery-exide",
+      "priority": "A",
+      "route": "existing-thread-or-remediation",
+      "functional_value": "Retain XQuery/JSONiq highlighting and folding; advanced editing optional",
+      "gap": "Four eXide overrides in both retained modes; author grant not obtained; W3C exact-input residual independent.",
+      "proposal": "Keep eXide #939 open; prepare separately approved four-method removal with inherited TextMode or independent functionality specification; preserve XQLint/REx/Zorba/W3C scoped grants.",
+      "acceptance": "Grant or physical removal in both modes, preserved tokenization/folding, undo/comment/indent browser tests, package/layer absence.",
+      "source": "docs/ACE_EXIDE_REMEDIATION_ASSESSMENT.md",
+      "contacts": [
+        {
+          "target": "eXide maintainers",
+          "route": "https://github.com/eXist-db/eXide/issues/939",
+          "status": "existing-no-new-reply"
+        },
+        {
+          "target": "XQLint / REx authors",
+          "route": "Existing grants already integrated; no duplicate outreach",
+          "status": "existing-grant-scoped"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "bcp47",
+      "priority": "A",
+      "route": "candidate-contact-or-remediation",
+      "functional_value": "HTML diagnostics; one rule independently replaceable in principle",
+      "gap": "Porges composed regex via Readium and HTMLHint; CC BY-SA historical posting, permissive original authority unresolved.",
+      "proposal": "Ask Porges original-expression grant and Valerii Baleiko source path separately; if unavailable, independent RFC 5646 parser or approved physical rule exclusion.",
+      "acceptance": "Grant or separately authored parser using reviewed IETF terms, exact rebuild, differential and physical absence controls; disable-only not enough.",
+      "source": "docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md",
+      "contacts": [
+        {
+          "target": "Porges",
+          "route": "https://stackoverflow.com/a/7036171 (source; verify contact channel)",
+          "status": "candidate-unverified"
+        },
+        {
+          "target": "Valerii Baleiko",
+          "route": "https://github.com/htmlhint/HTMLHint/pull/632 (source; verify appropriate channel)",
+          "status": "candidate-unverified"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "svg",
+      "priority": "A",
+      "route": "remediation-feasibility",
+      "functional_value": "HTML/SVG case diagnostics",
+      "gap": "32 element names and 62/71 attribute candidates have BCD/WHATWG basis; nine exceptions and original selection not cleared.",
+      "proposal": "Prefer separate approved independent generator from pinned CC0/BSD code-portion sources; review nine compatibility exceptions; ask selection contributors only if needed.",
+      "acceptance": "Deterministic ordered output and exact set/policy evidence, differential case/regex/diagnostics tests and rebuilt carrier.",
+      "source": "docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md",
+      "contacts": [
+        {
+          "target": "ricealexander / Christian Oliff / Nick Schonning",
+          "route": "Historical HTMLHint selection lineage; channel verification required",
+          "status": "conditional"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "jsonjs",
+      "priority": "B",
+      "route": "authority-review",
+      "functional_value": "HTML unsafe-character diagnostic",
+      "gap": "Historical Public Domain declaration; direct import and jurisdictional fallback unresolved.",
+      "proposal": "Retain bounded declaration pending adequacy review, or independently specified numeric predicate; do not relabel CC0.",
+      "acceptance": "Authority/fallback documented or approved independent predicate and exhaustive UTF-16 differential tests.",
+      "source": "docs/ACE_HTMLHINT_NESTED_RULE_RESEARCH.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "htmlhint-scoped",
+      "priority": "C",
+      "route": "bounded-review",
+      "functional_value": "HTML diagnostics",
+      "gap": "WHATWG obsolete names, Code Guide ordering, historical 19/20 void policy, parser MIT notices and other 35 rule/core inputs; no original-author clearance.",
+      "proposal": "Retain scoped evidence; triage concrete external-source leads; preserve legacy behavior; archive identity not license census.",
+      "acceptance": "Review remaining core/rules proportionately, do not claim 44/44 clearance.",
+      "source": "docs/ace-htmlhint-parser-disposition.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "worker-core",
+      "priority": "B",
+      "route": "bounded-review",
+      "functional_value": "High: YAML/JSON/JS/CSS/HTML background diagnostics",
+      "gap": "Native base, workspace, ESLint no-undef/adaptations, estraverse/libc++, Microsoft notices, CSS MDN/BCD data boundaries, YAML nested source and custom tags.",
+      "proposal": "Keep exact rebuilt package identities and scoped attribution; review unmapped expressions and notice obligations; no new speculative PURL.",
+      "acceptance": "Bounded nested rights adjudication and exact rebuild, HA custom tag compatibility separate.",
+      "source": "docs/ace-retained-workers-reconciliation.json",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "abap",
+      "priority": "B",
+      "route": "candidate-contact-or-remediation",
+      "functional_value": "Optional ABAP highlighting",
+      "gap": "Vim ABAP historical syntax import and applicable modified-port obligations; original standalone script not acquired.",
+      "proposal": "Seek scoped permission from Marius Piedallu van Wyk after route verification or separately approved mode replacement/exclusion.",
+      "acceptance": "Applicable historical/author grant and source-form duties or physical removal; no Vim runtime identity.",
+      "source": "docs/ACE_VIM_ABAP_RESEARCH.md",
+      "contacts": [
+        {
+          "target": "Marius Piedallu van Wyk",
+          "route": "Historical Vim ABAP author, verify appropriate channel",
+          "status": "candidate-unverified"
+        }
+      ],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "php-data",
+      "priority": "B",
+      "route": "residual-corpus",
+      "functional_value": "PHP completion utility; not core HA YAML",
+      "gap": "PHP/Zend scoped BSD successor elections and Manual CC BY distinct; candidate-only signatures/descriptions and 31 nonempty unmatched in historical census not clearance.",
+      "proposal": "Assess remaining actual delivered rows after overlays, independently source or remove only unresolved/malformed rows; preserve notices and provenance.",
+      "acceptance": "Current post-overlay census and explicit row dispositions, exact differential and package/layer tests.",
+      "source": "docs/ACE_PHP_COMPLETIONS_RESEARCH.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "extensions",
+      "priority": "B",
+      "route": "bounded-review",
+      "functional_value": "Optional editing capabilities (Vim, diff, Emmet, indentation, RStudio)",
+      "gap": "Historical Emmet Sublime later MIT timing, CodeMirror Vim, vscode-diff-bundle source availability, RStudio and Indent Finder scope.",
+      "proposal": "Review actual retained source and separate external core loading; seek bounded original permission where needed or approved removal; no npm identity from source lead.",
+      "acceptance": "Complete specific contribution/notice decision and feature dependency checks.",
+      "source": "docs/ACE_MODE_EXTENSION_KEYBINDING_ATTRIBUTION.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "standards-residual",
+      "priority": "B",
+      "route": "data-source-triage",
+      "functional_value": "Shared XML/HTML highlighting, completions, generated modes",
+      "gap": "W3C/ISO document-specific selection, XML heuristics, HTML entities; residual census Ion/PartiQL ligand, Lisp/Stylus/Fortran, Csound, Java/Wollok, PowerShell/SQL Server, JS/QML MDN, ARM, Haskell Cabal, LuaPage.",
+      "proposal": "Separate evidence of actual retained expression from factual keyword/citation leads. Triage unclassified leads against carrier, source and terms before any new contact.",
+      "acceptance": "Explicit lead disposition, no inference from generic URL or keyword; shared carriers protected.",
+      "source": "docs/ACE_RESIDUAL_CENSUS_CLASSIFICATION.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "legacy",
+      "priority": "B",
+      "route": "non-ace-inventory",
+      "functional_value": "High: UI Materialize, fonts, jQuery, js-yaml",
+      "gap": "Six partial Materialize embedded records incl Velocity version mismatch, shim, ScrollSpy, Hammer adapter, raf and Underscore; original Roboto/material icons binary origins, related #34/#35.",
+      "proposal": "Track non-Ace work separately; establish version/notice/source scope and compare actual distributed fonts; no invented npm identity.",
+      "acceptance": "Verified notice/identity or approved replacement, UI/font regressions, upstream and installed checks.",
+      "source": "docs/P1_SUPPLY_CHAIN.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "release",
+      "priority": "C",
+      "route": "separate-release-gates",
+      "functional_value": "Product-wide",
+      "gap": "Locked Python declarations and actual installed dependencies, full image/advisory adjudication, independent review, real HAOS warm-cache upgrade/rollback, #9/#24/#33–#35/#37.",
+      "proposal": "Preserve HOLD, validate actual artifacts and maintainers' decisions before public release; not a legal grant.",
+      "acceptance": "Explicit independent technical and license acceptance, actual image/HAOS checks and maintainer authorization.",
+      "source": "docs/P1_SUPPLY_CHAIN.md",
+      "contacts": [],
+      "decision": "pending-maintainer",
+      "outreach_authorized": false,
+      "runtime_change_authorized": false,
+      "clearance": "not-granted"
+    }
+  ],
+  "theme_contact_register": [
+    {
+      "id": "monokai-existing",
+      "phase": "supplement-existing",
+      "themes": [
+        "monokai"
+      ],
+      "route": "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
+      "source_status": "supplement-posted-no-new-reply-2026-12-01",
+      "question": "Add recovered 2006 article footer CC BY-NC-SA 1.0 NL and exact original download identity; does it cover the plist, and is there a separate permissive grant for original material retained in Ace, including commercial downstream distribution and modifications? Preferred attribution? No Monokai Pro rights requested.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "cobalt-rus",
+      "phase": "existing",
+      "themes": [
+        "cobalt"
+      ],
+      "route": "https://github.com/textmate/themes.tmbundle/issues/16",
+      "source_status": "open-no-reply-2026-12-01",
+      "question": "Already asks Slate terms and Rus own contribution scope. Optional supplement with recovered Slate raw blob and actual retained roles if useful; no duplicate issue.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "slate-miner",
+      "phase": "existing",
+      "themes": [
+        "cobalt"
+      ],
+      "route": "Maintainer-supplied private email response, 2026-12-02 (+03:00); PDF and original EML custody pins in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "source_status": "attribution-integrated-review-pending",
+      "question": "Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. Reply confirms no original license in 2005 and no surviving author copy; permission under MIT for original Slate material to extent Miner owns rights; preferred credit: Slate theme by Wilson Miner. Author-side review of supplied PDF and original EML: receiving-server authentication results recorded, four relaxed DKIM/ARC body hashes independently recomputed locally; RSA signature/DNS key verification and independent reviewer replay still pending. No public grant link. R5.6e.4b scoped MIT notice mapping integrated; Rus own contribution and independent review remain open; no blanket Cobalt MIT assignment.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "github-port",
+      "phase": "existing",
+      "themes": [
+        "github"
+      ],
+      "route": "https://github.com/ajaxorg/ace/pull/799#issuecomment-7282129784",
+      "source_status": "posted-no-new-reply-2026-12-01",
+      "question": "Immediate Gollum/GitHub/other source and terms; parent PR closed, clarification unanswered.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "smeagol",
+      "phase": "existing",
+      "themes": [
+        "github"
+      ],
+      "route": "https://github.com/rubyworks/smeagol/issues/55",
+      "source_status": "reply-received-historical-scope-reconciled-review-pending-2026-12-09",
+      "question": "Original pygment.css source, BSD-2-Clause coverage and upstream notices.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "xcode-existing",
+      "phase": "existing",
+      "themes": [
+        "xcode"
+      ],
+      "route": "https://github.com/crmne/jekyll-vitepress-theme/issues/49",
+      "source_status": "open-no-reply-2026-12-01",
+      "question": "Paolino own historical theme grant, independent recreation or source file, attribution; do not contact Apple absent actual proprietary source evidence.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "ace-maintainers",
+      "phase": "proposed-round-1",
+      "themes": [
+        "textmate",
+        "cloud9_day",
+        "clouds",
+        "clouds_midnight",
+        "idle_fingers",
+        "iplastic",
+        "katzenmilch",
+        "merbivore",
+        "merbivore_soft",
+        "mono_industrial",
+        "vibrant_ink"
+      ],
+      "route": "https://github.com/ajaxorg/ace/issues/6038",
+      "source_status": "open-no-reply-2026-12-01",
+      "question": "One scoped maintainer coordination request referencing exact family reports: 2010 directory license authority/exceptions, 2012 tri-license-to-BSD evidence or applicable contribution grant (especially Schwartz and Jakobs), initial TextMate CSS vs Mac Classic and Cloud9 Day, iPlastic #2421 and Katzenmilch contribution scope; ask only confirmation of relevant grant/scope, not private CLA copies. Separate author rights remain separate. Include early Eclipse CSS grant and coordinated official TextMate chronology/authority review (Dawn, Pastel on Dark, Twilight and inherited Gob CSS); no individual outreach automatically authorized. Published request also explicitly asks about Gruvbox revert/reintroduction and limits Cloud9 Day to inherited TextMate-related CSS; no separate Cloud9-origin grant requested.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "fredleblanc",
+      "phase": "proposed-round-1",
+      "themes": [
+        "clouds",
+        "clouds_midnight"
+      ],
+      "route": "https://github.com/fredleblanc/Clouds/issues/2#issuecomment-7341048680",
+      "source_status": "posted-no-new-reply-2026-12-02",
+      "question": "Confirm whether both exact Clouds and Midnight original inputs and Ace adaptations may be modified and redistributed including commercial use under a permissive license; extend Atom-specific 2014 consent only with author confirmation; preserve requested credit/link. Maintainer posted follow-up in the historical issue; verified on 2026-12-02. No subsequent author reply observed. Alternative Dribbble/LinkedIn candidates documented in docs/ACE_AUTHOR_CONTACT_VERIFICATION.md, not used or delivery-verified; no duplicate outreach by default.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "idlefingers",
+      "phase": "proposed-round-1",
+      "themes": [
+        "idle_fingers"
+      ],
+      "route": "https://github.com/idlefingers/idlefingers_textmate_theme/issues/1",
+      "source_status": "open-no-reply-2026-12-02",
+      "question": "Damien Timewell: original 2008 input grant, Ace DOCTYPE-only import/added collab row, required attribution; repository issue route available, verify suitable channel.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "mig",
+      "phase": "proposed-round-1",
+      "themes": [
+        "merbivore",
+        "merbivore_soft"
+      ],
+      "route": "https://keybase.io/mswasey (Start a chat; reciprocal mig proof); https://twitter.com/mrswasey (linked profile)",
+      "source_status": "not-sent-public-channel-found",
+      "question": "Matthew Swasey: original 2008 grants for both variants, own permission, old Wiki syntax source/terms and whether Railscasts settings were a starting point. Exact original repository/download recovery optional if grant and retained scope sufficient. R5.6e.4a: public Keybase account linked from mig gist and back; no cryptographic replay or current delivery proof. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "justin-palmer",
+      "phase": "proposed-round-1",
+      "themes": [
+        "vibrant_ink"
+      ],
+      "route": "Maintainer-supplied private email response, 2026-12-02; EML custody pin in docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
+      "source_status": "attribution-integrated-review-pending",
+      "question": "Original 2006 exact theme and Ace adaptation, permission and credit. Palmer replies: The license is MIT. Feel free to use, copy and distribute as you wish. Scope limited to original author-owned theme material, excludes Prototype/Script.aculo.us syntax resources. Local body hash matches all four DKIM/ARC tags; receiving-server authentication passes; supplied reviewer 2 reports independently valid DKIM RSA. No raw email or public grant link; no independent sent-message match. No further Palmer outreach by default; Schwartz port/relicensing remains separate. R5.6e.4c attribution integrated, independent integration review pending.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "eibbors",
+      "phase": "proposed-round-1",
+      "themes": [
+        "katzenmilch"
+      ],
+      "route": "https://github.com/eibbors/Bubububububad/issues/4",
+      "source_status": "open-no-reply-2026-12-02",
+      "question": "Own Katzenmilch/Bubububububad contribution and inherited Coal Graal material, actual source/terms and attribution; distinguish inspiration from copying.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "mortalis13",
+      "phase": "proposed-round-1",
+      "themes": [
+        "iplastic"
+      ],
+      "route": "https://github.com/ajaxorg/ace/pull/2421#issuecomment-7325612594",
+      "source_status": "reply-received-own-use-permission-scope-open-2026-12-06",
+      "question": "2015 customized Sublime input and actual source/terms of first two graphics, permission for own retained adaptations; verify via Ace separately whether CLA executed/applied. No request for rights to removed HP ICC. Reply received: no duplicate request by default. If needed clarify express modification/commercial redistribution/BSD terms for own contribution and actual origin of final normal-indent pixels, not inherited fold or 2022 active guide; distinguish original van der Ham/catalog rights.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "rob-rix",
+      "phase": "proposed-round-1",
+      "themes": [
+        "mono_industrial"
+      ],
+      "route": "https://icfp22.sigplan.org/profile/robrix ; https://github.com/robrix (candidate only; rbrtrx linkage and appropriate current channel unresolved)",
+      "source_status": "not-sent-channel-unverified",
+      "question": "Source-history inquiry only: identify original author, surviving source or original terms of solace.homeip.net theme mirrored by Rix. Do not ask mirror publisher to license another author's work. R5.6e.4a: historical TextMate community and modern professional name/handle corroboration, no direct rbrtrx/yeahnah.org identity bridge. Verification-only inquiry if suitable channel available. See docs/ACE_AUTHOR_CONTACT_VERIFICATION.md.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "textmate-maintainers",
+      "phase": "conditional-round-2",
+      "themes": [
+        "dawn",
+        "pastel_on_dark",
+        "twilight",
+        "textmate",
+        "cobalt"
+      ],
+      "route": "https://github.com/textmate/themes.tmbundle",
+      "source_status": "not-sent",
+      "question": "Only if independent review or first Ace response leaves substantive common scope unresolved: historical SVN root license text/date, coverage/exceptions for official contributors. Coordinate with existing Cobalt request; not GPL editor question.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "mjschwart",
+      "phase": "conditional-round-2",
+      "themes": [
+        "merbivore",
+        "merbivore_soft",
+        "vibrant_ink"
+      ],
+      "route": "https://github.com/mjschwart (historical commit identity; verify contact)",
+      "source_status": "not-sent",
+      "question": "One bundled clarification for own ports and original acquisition/permission, if Ace maintainer response does not resolve historical BSD transition.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "baskerville",
+      "phase": "conditional-round-2",
+      "themes": [
+        "katzenmilch"
+      ],
+      "route": "https://github.com/baskerville/Coal-Graal.tmTheme",
+      "source_status": "not-sent",
+      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, ask Dejean specifically about invalid/selection roles and downstream permissions.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "van-der-ham",
+      "phase": "conditional-round-2",
+      "themes": [
+        "iplastic"
+      ],
+      "route": "Historical TextMate mailing list author; verify current appropriate contact",
+      "source_status": "not-sent",
+      "question": "If actual customized source retains original material and official bundle permission judged insufficient, ask own original theme rights and credit; not the Ace graphics.",
+      "authorization": "not-authorized-by-R5.9"
+    },
+    {
+      "id": "mono-original",
+      "phase": "conditional-round-2",
+      "themes": [
+        "mono_industrial"
+      ],
+      "route": "Only if identity verified from Rix/Ace response",
+      "source_status": "not-sent",
+      "question": "Own original theme terms and permission; Nagao/da Silva are only source leads if Rix/Ace cannot identify origin.",
+      "authorization": "not-authorized-by-R5.9"
+    }
+  ],
+  "existing_thread_observations": [
+    {
+      "url": "https://github.com/ajaxorg/ace/issues/6038",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/eXist-db/eXide/issues/939",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/wcandillon/xqlint/issues/131",
+      "state": "closed",
+      "comments": 1,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/Monokai/monokai/issues/2",
+      "state": "open",
+      "comments": 1,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/fredleblanc/Clouds/issues/2",
+      "state": "closed",
+      "comments": 3,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/textmate/themes.tmbundle/issues/16",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/rubyunworks/smeagol/issues/55",
+      "state": "open",
+      "comments": 1,
+      "observed": "2026-12-09",
+      "new_grant_observed": false,
+      "locked": true,
+      "reply_url": "https://github.com/rubyunworks/smeagol/issues/55#issuecomment-7545196565"
+    },
+    {
+      "url": "https://github.com/crmne/jekyll-vitepress-theme/issues/49",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/idlefingers/idlefingers_textmate_theme/issues/1",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    },
+    {
+      "url": "https://github.com/eibbors/Bubububububad/issues/4",
+      "state": "open",
+      "comments": 0,
+      "observed": "2026-12-07",
+      "new_grant_observed": false
+    }
+  ],
+  "limitations": [
+    "Catalogs overlap; counts are not counts of distinct licensing problems.",
+    "Source pins and row projection are bounded to the listed registers, not proof of exhaustive original rights.",
+    "Candidate contacts are leads, not verified present authority/delivery. No new requests sent.",
+    "Proposed priorities and actions require maintainer decisions; no runtime changes, license assignment, exclusions, or release signoff.",
+    "Residual census includes leads outside the 37-family register; generic markers are not evidence of copying."
+  ],
+  "live_pin_reconciliation": {
+    "checkpoint": "R5.6c.4",
+    "original_register_git_blob": "4d18c4dc903cbab4ca2268989cdd0e16e3894929",
+    "prior_source_pins": {
+      "themes": {
+        "path": "docs/ace-theme-clarification-plan.json",
+        "git_blob": "785abe70162c8caf08ddbe539521908b06dbc137"
+      },
+      "theme_dispositions": {
+        "path": "docs/ace-theme-dispositions.json",
+        "git_blob": "8223cfcb2c82b29437437795d9bf06aac601729d"
+      },
+      "embedded": {
+        "path": "hass_configurator/third_party/embedded.json",
+        "git_blob": "d844d37222037a6d34ecaf69f417ebd0c4ae5f80"
+      }
+    },
+    "prior_checkpoint": {
+      "checkpoint": "R5.9a.2",
+      "original_register_git_blob": "566054c03f38beb94ebed76326be678c157dcd7f",
+      "prior_source_pins": {
+        "themes": {
+          "path": "docs/ace-theme-clarification-plan.json",
+          "git_blob": "5f6e6450fb5d8c1f791e3e12b93d8711f1f2921e"
+        },
+        "theme_dispositions": {
+          "path": "docs/ace-theme-dispositions.json",
+          "git_blob": "16c1923a5ba6e56966e53fe6fd724665449fe9ca"
+        },
+        "embedded": {
+          "path": "hass_configurator/third_party/embedded.json",
+          "git_blob": "88529e67002f533aeb17a745e388f95abbf51cea"
+        },
+        "parents": {
+          "path": "hass_configurator/third_party/inventory.json",
+          "git_blob": "af310d6c66067632bc9dda3a0fcc7728ceb4d056"
+        }
+      },
+      "note": "R5.9 catalogs and pending decisions are historical proposals. Live source pins rebound after approved D1 texture replacement; current implementation and acceptance recorded separately in ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. No new clearance or authorization implied."
+    },
+    "note": "Rebind exact updated theme registers and embedded evidence; reconcile Dracula linked A task and Smeagol response, Legacy GitHub standard scoped review, Ambiance prior remediation note. #564 setUpClass failed on stale themes pin. Preserve all pending maintainer decisions, source validation and authorization boundaries."
+  }
+}

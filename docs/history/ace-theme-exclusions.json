@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "baseline": "22d24c4d264f16ef2a13944f863b429be3cebc08",
+  "decision_date": "2026-11-30",
+  "theme": "kuroir",
+  "removed_location": {
+    "file": "vendor/ace/theme-kuroir.js",
+    "marker": "ace/theme/kuroir"
+  },
+  "upstream_sha256": "59e7d61d45d8018be08c23f4483de0e037fed151d499063a128469abe29370ee",
+  "previous_disposition": {
+    "theme": "kuroir",
+    "distribution": "retained",
+    "historical_declaration": "ajax-bsd",
+    "additional_components": [],
+    "review_priority": "elevated",
+    "disposition": "retained-review-open",
+    "remaining_review": "R5.6a: exact 2012 port head/merge raw input; Kevin Yank markup.other addition not supported by 2013 converter and corresponding selectors/colors absent in initial/current CSS. Original Stanley Rost source and Ricalde adaptations remain open; contact Ricalde for ancestry and own grant first."
+  },
+  "decision": "R5.6d.1: maintainer-approved physical exclusion; optional light theme, unresolved Stanley Rost source and Ricalde adaptations, disproportionate outreach cost. Historical pins retained; no infringement finding. Restore only after rights reassessment, independent review and explicit approval.",
+  "evidence": [
+    {
+      "git_blob": "38aace1eb4af77746eed7c296d0c7fcb4b035d9d",
+      "marker": "Stanley Rost",
+      "url": "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/9898a1f309e2790a2bdfaf7fa8b3402868f5fbbd/Kuroir%20Theme.tmTheme"
+    },
+    {
+      "git_blob": "93e2e7179a5f4c15dc3f488122d368db73b4ced5",
+      "marker": "#F5AA0091",
+      "url": "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/c7726c12992ae0b02eae7e8259b7a5821780df0f/Kuroir%20Theme.tmTheme"
+    },
+    {
+      "git_blob": "36acd588d1f636c411071c0d48fefc8c6d1f14d4",
+      "marker": "markup.other",
+      "url": "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/beedeed405a6893ded94cfcd348faf5cdaef5fbf/Kuroir%20Theme.tmTheme"
+    },
+    {
+      "git_blob": "36acd588d1f636c411071c0d48fefc8c6d1f14d4",
+      "marker": "markup.other",
+      "url": "https://github.com/MarioRicalde/TextMate-Kuroir-Theme/blob/142d089b8c09948cbb5bfb1e5ae23490816c471f/Kuroir%20Theme.tmTheme"
+    },
+    {
+      "git_blob": "fe2ba3027bbb64f0e59b0d6812f5ba227b993934",
+      "marker": "467560D0-6ACE-4409-82FD-4791420837AC",
+      "url": "https://github.com/ajaxorg/ace/blob/4d88770435f1700b8de66630d97fef8b3d82b890/lib/ace/theme/kuroir.css"
+    },
+    {
+      "git_blob": "536d4858759abc8d06540ed02d114a4b403b3953",
+      "marker": "467560D0-6ACE-4409-82FD-4791420837AC",
+      "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/kuroir-css.js"
+    }
+  ],
+  "limitations": "Source evidence only; not a redistribution permission or infringement finding. Original upstream lock preserved."
+}

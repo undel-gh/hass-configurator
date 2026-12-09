@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "baseline": "80ba9680183c4cf45b89b89d2b4f2d8485b65d05",
+  "status": "research-and-decision-proposal-only",
+  "clearance": "not-granted",
+  "merge": "hold",
+  "runtime_change_authorized": false,
+  "outreach_authorized": false,
+  "source_pins": {
+    "hass_configurator/vendor/ace/theme-ambiance.js": "5e0637d52cc2621a8b4fae2227bd36f648e82a43",
+    "hass_configurator/vendor/ace/mode-xquery.js": "4d2b8f6870eab5e565d059a78c3758b97124f5c2",
+    "hass_configurator/vendor/ace/mode-jsoniq.js": "afb8381588080c01ba4566cbaf7427075447bed8",
+    "hass_configurator/vendor/ace/theme-monokai.js": "824a528ddd5edb6c3ff523ca885567cbe4dc25af",
+    "hass_configurator/vendor/ace/theme-dracula.js": "75ad12708e8827f8f50963c5e1c788633a04bfd0",
+    "hass_configurator/vendor/ace/theme-one_dark.js": "f8e75072a0c4f0bc3ca09187c2b66aa02da9a75f",
+    "hass_configurator/vendor/ace/theme-nord_dark.js": "07c0428b139283922ddc2eee1a39bde92cb11d46",
+    "hass_configurator/vendor/ace/theme-tomorrow_night.js": "89d6a631a9826fdcad72ad56d2d69526e4ddb439",
+    "hass_configurator/vendor/ace/worker-html.js": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+    "hass_configurator/vendor/ace/ext-themelist.js": "1c9bb5ab5e645f802b27f649b24a5a7233bc9fad",
+    "hass_configurator/ace-bootstrap.js": "46c7e01828c60e7ac47618b3fd9c5c860e23d4a4",
+    "hass_configurator/dev.html": "7ad7078f9ede9d0bb39511e621dbfe323445aa88",
+    "docs/ace-residual-rights-assessment.json": "4d18c4dc903cbab4ca2268989cdd0e16e3894929"
+  },
+  "decisions": [
+    {
+      "id": "ambiance-texture",
+      "decision_id": "D1",
+      "recommended": "remove-texture-only",
+      "options": [
+        "retain-with-asset-specific-grant",
+        "remove-texture-only",
+        "replace-with-independently-created-texture"
+      ],
+      "scope": [
+        "vendor/ace/theme-ambiance.js"
+      ],
+      "basis": "Exact 17742-byte noise PNG appears once in baseline decoded image census (630 inspected files, 111 images, 46 themes); gutter and text layers share one declaration. Two 75-byte indent-guide images are independent and must remain unchanged.",
+      "gate": "Pin original JS and image; replace only background-image declaration with none; two guides byte-identical; verify source/package/layers and real rendering, gutter contrast, selection, fold, indentation and theme switching. No full theme clearance.",
+      "implementation": "not-authorized",
+      "maintainer_decision": null,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "xquery-exide",
+      "decision_id": "D2",
+      "recommended": "remove-four-overrides-both-modes",
+      "options": [
+        "retain-with-scoped-grant",
+        "remove-four-overrides-both-modes",
+        "independently-specify-and-implement-advanced-editing"
+      ],
+      "scope": [
+        "vendor/ace/mode-xquery.js",
+        "vendor/ace/mode-jsoniq.js"
+      ],
+      "basis": "Same 738-byte minified span in two modes, exactly four named assignments; TextMode already supplies baseline indentation/no-op outdent. Neither mode declares comment metadata. Existing createWorker method stays, excluded worker still guarded.",
+      "gate": "Confirm inheritance and dependency closure; remove both spans physically, keep all unrelated bytes, don't transplant disputed helpers. Test actual comment command/no-op policy and undo/text preservation, indentation and paste, tokens/folding/XML constructors, direct/Ingress, no excluded worker/snippet load. Preserve separate XQLint/REx/Zorba/W3C attribution.",
+      "implementation": "not-authorized",
+      "maintainer_decision": null,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "bcp47",
+      "decision_id": "D3",
+      "recommended": "grant-first-independent-syntax-parser-fallback",
+      "options": [
+        "grant-first-independent-syntax-parser-fallback",
+        "presence-empty-only",
+        "exclude-rule-from-build-and-registration"
+      ],
+      "scope": [
+        "vendor/ace/worker-html.js",
+        "HTMLHint dist/core/rules/html-lang-require.js",
+        "HTMLHint dist/core/rules/index.js"
+      ],
+      "basis": "Actual rule uses unanchored 590-character pattern with g flag instantiated inside tagstart listener. Not enabled by either default ruleset; inline directives and custom options can activate it. Bounded replay 26 cases: 11 valid accepted, 12/15 invalid accepted, 3 rejected.",
+      "gate": "Explicit grant for original expression or approved removal/replacement; independent functional specification and author/input record (not claim clean-room for source-exposed implementer); full ASCII case-insensitive syntax, complete input, duplicate variants/singletons, grandfathered/private use, no registry canonicalization; preserve presence/empty warnings and positions. Exact deterministic rebuilt worker, registration and option/inline tests, no original regex in output, preserve remaining rules and default behavior.",
+      "implementation": "not-authorized",
+      "maintainer_decision": null,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "svg",
+      "decision_id": "D4",
+      "recommended": "independent-generator-with-explicit-exception-policy",
+      "options": [
+        "retain-with-established-selection-authority",
+        "independent-generator-with-explicit-exception-policy",
+        "independent-generator-drop-nine-exceptions-after-approval"
+      ],
+      "scope": [
+        "vendor/ace/worker-html.js",
+        "HTMLHint attr-lowercase and tagname-lowercase"
+      ],
+      "basis": "32 element names and 62/71 attribute names have bounded BCD/WHATWG candidate basis; 2 SMIL and 7 noncanonical names require separate policy and provenance. Existing exception checks are global, not SVG-context-limited; user options precede built-ins.",
+      "gate": "Pin data and terms, independently choose extraction criteria and sort/dedupe; separate nine exceptions, independently justify or remove only with approval. Test every name plus case negatives, user string/RegExp options and positions in HTML and SVG, default/fallback/inline rule sets. Build once with D3 if both approved; no reuse of contested arrays as generation input.",
+      "implementation": "not-authorized",
+      "maintainer_decision": null,
+      "clearance": "not-granted"
+    },
+    {
+      "id": "monokai",
+      "decision_id": "D5",
+      "recommended": "keep-existing-request-prepare-dracula-fallback",
+      "options": [
+        "keep-existing-request-prepare-dracula-fallback",
+        "retain-with-original-holder-permissive-grant",
+        "replace-dark-default-and-exclude-monokai",
+        "defer-selection-until-alternative-rights-review"
+      ],
+      "scope": [
+        "vendor/ace/theme-monokai.js",
+        "ace-bootstrap.js",
+        "dev.html",
+        "vendor/ace/ext-themelist.js"
+      ],
+      "basis": "Monokai used in selector, dark/auto server preference mapping, saved krTheme fallback; existing excluded Kuroir maps Chrome. Dracula preferred candidate for scoped existing MIT CSS notice; One Dark/Nord and Tomorrow Night alternatives still review-open. None newly cleared.",
+      "gate": "Approve exact replacement before changes, update selector/default/legacy bare and prefixed resolver (Monokai + krTheme; Kuroir remains Chrome), retain auto/system preference semantics and rollback. Scan all retained files for payload and module definitions; distinguish name-only metadata. Check contrast and editor behavior in direct/Ingress, no automatic requests and explicit 404, layer/packaging exclusion. 471 Ace/491 vendor expected if only one member excluded.",
+      "implementation": "not-authorized",
+      "maintainer_decision": null,
+      "clearance": "not-granted"
+    }
+  ],
+  "observations": {
+    "static_candidate_character_counts": {
+      "ambiance": {
+        "original": 28717,
+        "candidate": 5034,
+        "removed": 23683
+      },
+      "exide": [
+        {
+          "file": "hass_configurator/vendor/ace/mode-xquery.js",
+          "original": 231079,
+          "candidate": 230341,
+          "removed": 738
+        },
+        {
+          "file": "hass_configurator/vendor/ace/mode-jsoniq.js",
+          "original": 233696,
+          "candidate": 232958,
+          "removed": 738
+        }
+      ]
+    },
+    "bcp47": {
+      "source_revision": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+      "source_blob": "dfb20a9237418180fede7fe2360f9c18ac85962c",
+      "source": "https://github.com/htmlhint/HTMLHint/blob/2f60ba4c2e5a93feab8880cbc22d915b46954271/src/core/rules/html-lang-require.ts",
+      "pattern_length": 590,
+      "cases": [
+        {
+          "value": "en",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "en-US",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "zh-Hant-TW",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "sl-rozaj-biske-1994",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "de-CH-1901",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "i-klingon",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "I-KLINGON",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "x-private",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "X-PRIVATE",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "en-a-foo-b-bar-x-test",
+          "legacy": true,
+          "syntax_contract": true
+        },
+        {
+          "value": "en-",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "!en!",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en_US",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-x",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en--US",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "de-1901-1901",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-a-foo-A-bar",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-a",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "x",
+          "legacy": false,
+          "syntax_contract": false
+        },
+        {
+          "value": "-",
+          "legacy": false,
+          "syntax_contract": false
+        },
+        {
+          "value": "123",
+          "legacy": false,
+          "syntax_contract": false
+        },
+        {
+          "value": " en ",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-å",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "abcdefghi",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-a-123456789",
+          "legacy": true,
+          "syntax_contract": false
+        },
+        {
+          "value": "en-us-u-ca-gregory",
+          "legacy": true,
+          "syntax_contract": true
+        }
+      ],
+      "method": "Extracted original constants as literals and template substitutions (no eval), used fresh RegExp(pattern,'g') per case; syntax contract expected only, not a new parser implementation or registry check."
+    },
+    "svg": {
+      "element_count": 32,
+      "bcd_attribute_count": 57,
+      "whatwg_additional": [
+        "keySplines",
+        "keyTimes",
+        "pathLength",
+        "repeatDur",
+        "tableValues"
+      ],
+      "combined_attributes": 62,
+      "smil_candidates": [
+        "allowReorder",
+        "autoReverse"
+      ],
+      "noncanonical_exceptions": [
+        "clipPath",
+        "onBlur",
+        "onChange",
+        "onClick",
+        "onFocus",
+        "onKeyUp",
+        "onLoad"
+      ],
+      "status": "source-candidates-not-license-clearance"
+    },
+    "monokai": {
+      "preferred_candidate": "dracula",
+      "alternatives": [
+        "one_dark",
+        "nord_dark",
+        "tomorrow_night"
+      ],
+      "candidate_clearance": "not-granted",
+      "observed_app_occurrences": {
+        "dev_html": 2,
+        "bootstrap": 1
+      },
+      "metadata_only_candidate": "ext-themelist.js",
+      "expected_counts_if_excluded": {
+        "ace": 471,
+        "vendor": 491
+      }
+    }
+  },
+  "remaining_A_tasks": [
+    "official-theme",
+    "chaos-authority",
+    "grammar-vue",
+    "grammar-plsql"
+  ],
+  "limitations": [
+    "No runtime changes or candidate bundle outputs committed. In-memory candidate probes are syntax-only, not behavior acceptance.",
+    "BCP47 syntax contract is not an implemented parser; SVG projection is not a new generator or selection grant.",
+    "Monokai alternatives remain review-open; no selection or fallback change authorized.",
+    "Task priorities and recommendations are planning judgments; separate maintainer authorization required."
+  ],
+  "live_pin_reconciliation": {
+    "checkpoint": "R5.9a.2",
+    "original_register_git_blob": "2a44530770876f1decc652f807e4a6b06b844fd9",
+    "prior_source_pins": {
+      "hass_configurator/vendor/ace/theme-ambiance.js": "90373604f4b32b5116c4d1ca815867837a11933b",
+      "docs/ace-residual-rights-assessment.json": "566054c03f38beb94ebed76326be678c157dcd7f"
+    },
+    "note": "Historical proposals not rewritten. Current Ambiance carrier checked against delivered pin; old carrier available only from independently pinned upstream archive."
+  }
+}
