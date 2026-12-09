@@ -16,7 +16,7 @@ const pins={
   "hass_configurator/vendor/ace/theme-monokai.js": "824a528ddd5edb6c3ff523ca885567cbe4dc25af",
   "hass_configurator/vendor/ace/theme-dracula.js": "75ad12708e8827f8f50963c5e1c788633a04bfd0",
   "hass_configurator/vendor/ace/theme-tomorrow_night.js": "89d6a631a9826fdcad72ad56d2d69526e4ddb439",
-  "hass_configurator/third_party/embedded.json": "d844d37222037a6d34ecaf69f417ebd0c4ae5f80"
+  "hass_configurator/third_party/embedded.json": "0e49d01addb37018268beef7a0d0ce922c4dfb9f"
 };
 function research(files){
  const check=(v,m)=>{if(!v)throw Error(m)};

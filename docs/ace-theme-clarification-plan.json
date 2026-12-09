@@ -6,7 +6,7 @@
   "groups": [
     {
       "id": "standard-retain-review",
-      "count": 30
+      "count": 31
     },
     {
       "id": "priority-license-scope",
@@ -18,7 +18,7 @@
     },
     {
       "id": "existing-clarification",
-      "count": 5
+      "count": 4
     },
     {
       "id": "new-clarification-candidate",
@@ -280,9 +280,9 @@
     {
       "theme": "github",
       "distribution": "retained",
-      "review_priority": "elevated",
+      "review_priority": "standard",
       "disposition": "retained-review-open",
-      "action_group": "existing-clarification",
+      "action_group": "standard-retain-review",
       "locations": [
         "vendor/ace/theme-github.js"
       ],
@@ -291,7 +291,7 @@
         "ace-theme-github-smeagol"
       ],
       "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
-      "basis_and_gap": "Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved.",
+      "basis_and_gap": "R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance.",
       "first_action_contacts": [
         "github-port",
         "smeagol"
@@ -838,8 +838,10 @@
         "github"
       ],
       "route": "https://github.com/rubyworks/smeagol/issues/55",
-      "status": "open-no-reply-2026-12-01",
-      "question": "Original pygment.css source, BSD-2-Clause coverage and upstream notices."
+      "status": "reply-received-historical-scope-reconciled-review-pending-2026-12-09",
+      "question": "Original pygment.css source, BSD-2-Clause coverage and upstream notices.",
+      "reply_url": "https://github.com/rubyunworks/smeagol/issues/55#issuecomment-7545196565",
+      "reply_summary": "2012 BSD declaration author @trans confirms intended project-wide scope limited to held rights, recommends earlier Gollum MIT, no separate known production GitHub CSS grant; source of Ben Johnson's actual copy not remembered. Not a new grant."
     },
     {
       "id": "xcode-existing",

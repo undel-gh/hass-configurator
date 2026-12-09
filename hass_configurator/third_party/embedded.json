@@ -4588,6 +4588,21 @@
           "git_blob": "ecc574d0f45d3c2ed2c9317726a567e61bb72ca7",
           "marker": "github's default pygments highlighter template",
           "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/github-css.js"
+        },
+        {
+          "git_blob": "2774b7649263d005cb3f20fe10433b2b4a38331c",
+          "marker": "#009926",
+          "url": "https://github.com/mojombo/mojombo.github.io/blob/79eb90d386ce1b66f8ec54fa4ac5099bd4f545dd/css/syntax.css"
+        },
+        {
+          "git_blob": "2774b7649263d005cb3f20fe10433b2b4a38331c",
+          "marker": "#009926",
+          "url": "https://github.com/gollum/gollum/blob/eff6ee1323f8df74ed3cc4136673984df3ad2bbd/lib/gollum/frontend/public/css/syntax.css"
+        },
+        {
+          "git_blob": "54f55516adc9099ad9699e2ad6b1fbbca5759a11",
+          "marker": "Tom Preston-Werner, Rick Olson",
+          "url": "https://github.com/gollum/gollum/blob/eff6ee1323f8df74ed3cc4136673984df3ad2bbd/LICENSE"
         }
       ],
       "id": "ace-theme-github-gollum",
@@ -4600,7 +4615,7 @@
         }
       ],
       "name": "Historical Gollum Pygments CSS (Ace Legacy GitHub attribution)",
-      "note": "Conservative source-family attribution for retained highlighting declarations only; Ace PR #799 and Gollum PR #191 establish strong lineage, not exact immediate input or blanket MIT rights. Gollum v2.0.0 LICENSE retained verbatim; original upstream GitHub CSS rights remain review-open.",
+      "note": "Primary scoped source-family MIT attribution for retained highlighting declarations, not entire Ace theme. Tom Preston-Werner published the exact CSS in 2008 and added it to Gollum in 2010; his 2010-07-13 MIT commit contains the same CSS and exact shipped LICENSE (also v2.0.0). Smeagol 59/60 normalized rules match that licensed snapshot; its sole .gu difference not found in initial/current Ace CSS. See R5.6c.4 in docs/ACE_THEME_LINEAGE_RESEARCH.md. Exact immediate Ace input, earlier production CSS source and independent scope review remain open; no blanket MIT assignment.",
       "notices": [
         "third_party/licenses/embedded/gollum-theme-mit.txt"
       ],
@@ -4614,17 +4629,17 @@
         {
           "git_blob": "e24ea3ec6adaccc4a3cb54fea3067a0f4fee8034",
           "marker": "#009926",
-          "url": "https://github.com/rubyworks/smeagol/blob/028da939b1c5699f806ce8280dc40150440c5631/lib/smeagol/public/smeagol/pygment.css"
+          "url": "https://github.com/rubyunworks/smeagol/blob/028da939b1c5699f806ce8280dc40150440c5631/lib/smeagol/public/smeagol/pygment.css"
         },
         {
           "git_blob": "e24ea3ec6adaccc4a3cb54fea3067a0f4fee8034",
           "marker": "#009926",
-          "url": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/lib/smeagol/public/smeagol/pygment.css"
+          "url": "https://github.com/rubyunworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/lib/smeagol/public/smeagol/pygment.css"
         },
         {
           "git_blob": "0f0527c3240757d8c81d0ed5a8275db95ca01f9b",
           "marker": "BSD-2-Clause",
-          "url": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md"
+          "url": "https://github.com/rubyunworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md"
         },
         {
           "git_blob": "5f662b354cd40cd5339d5aa05d74b15405138230",
@@ -4652,7 +4667,7 @@
         }
       ],
       "name": "Historical Smeagol Pygments CSS (Ace Legacy GitHub attribution)",
-      "note": "Conservative source-family attribution only. Initial Ben Johnson contribution 2010-09-17 and 2012-06-13 declared BSD-2-Clause snapshot share exact CSS blob; 60 normalized Smeagol rules present in Gollum v2.0.0. Exact declaration excerpt plus unmodified SPDX standard template (placeholders, not historical LICENSE); actual copyright in excerpt and NOTICE. Earlier third-party rights, exact immediate Ace source and grant scope remain review-open.",
+      "note": "Conservative historical source-family BSD attribution retained pending independent disposition, not a proven separate grant over upstream GitHub CSS. Initial 2010 and declared 2012 Smeagol snapshots share CSS blob; 59/60 rules already available in earlier MIT Gollum; sole .gu difference not found in initial/current Ace CSS. @trans, author of 2012 declaration, confirms intended project scope only to extent of held rights and recommends Gollum MIT (2026-12-09, issue #55 comment 7545196565). Exact declaration excerpt plus unmodified SPDX standard template (placeholders, not historical LICENSE). No separately retained Smeagol-specific rule established by this bounded comparison; maintain references pending review, no new grant.",
       "notices": [
         "third_party/licenses/embedded/smeagol-theme-license-reference.txt",
         "third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt"
@@ -10019,7 +10034,7 @@
     "third_party/licenses/embedded/smeagol-theme-license-reference.txt": {
       "kind": "source-excerpt",
       "sha256": "dce3ea2403d9b170cd11e7a5c391ab7d994fb69c234952c454ea03093883ae51",
-      "source": "https://github.com/rubyworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md",
+      "source": "https://github.com/rubyunworks/smeagol/blob/b1f51f0ebd164faac32d40a89c96b2a963ce3125/README.md",
       "source_blob": "0f0527c3240757d8c81d0ed5a8275db95ca01f9b"
     },
     "third_party/licenses/embedded/smithy-vscode-apache-2.0.txt": {

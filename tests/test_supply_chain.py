@@ -1300,6 +1300,15 @@ class SupplyChainTests(unittest.TestCase):
                              if c["bom-ref"] == "embedded:" + cid)
             self.assertNotIn("version", component)
             self.assertNotIn("purl", component)
+        gollum = records["ace-theme-github-gollum"]
+        smeagol = records["ace-theme-github-smeagol"]
+        self.assertIn("Primary scoped source-family MIT", gollum["note"])
+        self.assertIn("not a proven separate grant", smeagol["note"])
+        self.assertIn("sole .gu difference not found", smeagol["note"])
+        self.assertIn({"git_blob": "54f55516adc9099ad9699e2ad6b1fbbca5759a11",
+                       "marker": "Tom Preston-Werner, Rick Olson",
+                       "url": "https://github.com/gollum/gollum/blob/eff6ee1323f8df74ed3cc4136673984df3ad2bbd/LICENSE"},
+                      gollum["evidence"])
         self.assertIn(b"Tom Preston-Werner, Rick Olson", read_file(PACKAGE, "third_party/licenses/embedded/gollum-theme-mit.txt"))
         self.assertIn(b"Copyright 2009 Ben Johnson, Rubyworks", read_file(PACKAGE, "third_party/licenses/embedded/smeagol-theme-license-reference.txt"))
         self.assertIn(b"BSD-2-Clause", read_file(PACKAGE, "third_party/licenses/embedded/smeagol-theme-license-reference.txt"))

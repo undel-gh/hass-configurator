@@ -299,9 +299,9 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          Counter({group["id"]: group["count"] for group in plan["groups"]}))
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
-                         {"standard-retain-review": 30,
+                         {"standard-retain-review": 31,
                           "priority-license-scope": 2, "core-linked-review": 2,
-                          "existing-clarification": 5, "new-clarification-candidate": 7,
+                          "existing-clarification": 4, "new-clarification-candidate": 7,
                           "excluded-no-restore": 2})
         dracula = canonical["dracula"]
         self.assertEqual((dracula["distribution"], dracula["review_priority"],
@@ -311,6 +311,15 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(dracula_plan["action_group"], "priority-license-scope")
         self.assertEqual(dracula_plan["first_action_contacts"], [])
         self.assertEqual(dracula_plan["evidence_document"], "docs/ACE_DRACULA_INHERITED_RIGHTS.md")
+        github = canonical["github"]
+        self.assertEqual((github["distribution"], github["review_priority"],
+                          github["disposition"], github["additional_components"]),
+                         ("retained", "standard", "retained-review-open",
+                          ["ace-theme-github-gollum", "ace-theme-github-smeagol"]))
+        github_plan = next(row for row in plan["rows"] if row["theme"] == "github")
+        self.assertEqual(github_plan["action_group"], "standard-retain-review")
+        self.assertEqual(github_plan["first_action_contacts"], ["github-port", "smeagol"])
+        self.assertIn("59/60", github["remaining_review"])
         self.assertEqual(canonical["cobalt"]["additional_components"],
                          ["ace-theme-slate-original"])
         self.assertEqual(canonical["cobalt"]["disposition"], "retained-review-open")
@@ -358,7 +367,13 @@ class ExternalThemeTests(unittest.TestCase):
         # The proposed-round phase records the original queue, not delivery.
         # Pin posted requests and scoped Palmer response while keeping other contacts
         # unsent; delivery alone does not change rights dispositions.
+        self.assertEqual(contacts["smeagol"]["reply_url"],
+                         "https://github.com/rubyunworks/smeagol/issues/55#issuecomment-7545196565")
+        self.assertIn("Not a new grant", contacts["smeagol"]["reply_summary"])
         sent = {
+            "smeagol": (
+                "https://github.com/rubyworks/smeagol/issues/55",
+                "reply-received-historical-scope-reconciled-review-pending-2026-12-09"),
             "monokai-existing": (
                 "https://github.com/Monokai/monokai/issues/2#issuecomment-7324790885",
                 "supplement-posted-no-new-reply-2026-12-01"),

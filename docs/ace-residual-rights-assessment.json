@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "785abe70162c8caf08ddbe539521908b06dbc137"
+      "git_blob": "914a1e8aa6ecdbd662b4da4e0d689f67a4e0e051"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "8223cfcb2c82b29437437795d9bf06aac601729d"
+      "git_blob": "37fa0f096d2622fa3f81498e89a8380bef2bbed8"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -34,7 +34,7 @@
     },
     "embedded": {
       "path": "hass_configurator/third_party/embedded.json",
-      "git_blob": "d844d37222037a6d34ecaf69f417ebd0c4ae5f80"
+      "git_blob": "0e49d01addb37018268beef7a0d0ce922c4dfb9f"
     },
     "parents": {
       "path": "hass_configurator/third_party/inventory.json",
@@ -67,7 +67,7 @@
         "id": "ambiance",
         "distribution": "retained",
         "task": "ambiance-texture",
-        "gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights.",
+        "gap": "R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. R5.9a.2: original noise PNG removed from the delivered carrier and replaced with the independently generated project texture; historical upstream lineage remains evidence only. Exact source/target pins and pending distribution/browser gates: docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. CSS rights remain review-open.",
         "contact_ids": []
       },
       {
@@ -168,8 +168,8 @@
       {
         "id": "dracula",
         "distribution": "retained",
-        "task": "theme-scoped",
-        "gap": "MIT notice actually present in payload; verify final mapping and notices.",
+        "task": "monokai",
+        "gap": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md.",
         "contact_ids": []
       },
       {
@@ -189,8 +189,8 @@
       {
         "id": "github",
         "distribution": "retained",
-        "task": "theme-existing",
-        "gap": "Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved.",
+        "task": "theme-scoped",
+        "gap": "R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance.",
         "contact_ids": [
           "github-port",
           "smeagol"
@@ -2819,7 +2819,7 @@
         "kind": "library",
         "status": "partial",
         "tasks": [
-          "theme-existing"
+          "theme-scoped"
         ]
       },
       {
@@ -2827,7 +2827,7 @@
         "kind": "library",
         "status": "partial",
         "tasks": [
-          "theme-existing"
+          "theme-scoped"
         ]
       },
       {
@@ -3284,9 +3284,9 @@
       "priority": "A",
       "route": "existing-thread",
       "functional_value": "High: dark default and krTheme fallback",
-      "gap": "2006 article CC BY-NC-SA 1.0 NL link; application to original plist and separate permissive grant unresolved.",
-      "proposal": "Wait on existing request; in parallel assess an already reviewed dark replacement, selector and saved-settings migration. Do not select/remove until approved.",
-      "acceptance": "Original-holder authority for retained expression including commercial redistribution/modification, or approved physical removal plus dark-default/fallback/rollback tests.",
+      "gap": "2006 article CC BY-NC-SA 1.0 NL link; application to original plist and separate permissive grant unresolved. R5.9a.5.2 links retained Dracula to the same inherited-rights question; both remain in distribution.",
+      "proposal": "Wait on existing request; in parallel assess an already reviewed dark replacement, selector and saved-settings migration. Do not select/remove until approved. R5.9a.5.3 combined exclusion and Tomorrow Night migration feasible in model; no decision or runtime change.",
+      "acceptance": "Original-holder authority for retained expression including commercial redistribution/modification, or approved physical removal plus dark-default/fallback/rollback tests. Include Dracula scope if a grant is obtained, otherwise separately approve any combined physical exclusion.",
       "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",
       "contacts": [
         {
@@ -3361,7 +3361,7 @@
       "priority": "B",
       "route": "existing-and-conditional",
       "functional_value": "Optional themes; preserve appearance if justified",
-      "gap": "Cobalt/Rus, GitHub early CSS, Xcode, Vibrant Ink port and iPlastic residual scope; scoped grants do not cover whole themes.",
+      "gap": "Cobalt/Rus, Xcode, Vibrant Ink port and iPlastic residual scope; scoped grants do not cover whole themes. Legacy GitHub moved to bounded standard review in R5.6c.4; retain existing unanswered port query and independent scope review.",
       "proposal": "Keep existing threads; ask only new bounded scope questions if needed. No repeat request to Palmer or Miner by default; mortalis13 consent is not executed CLA.",
       "acceptance": "Resolve each remaining original/port/graphics question or approved replacement/exclusion; retain all scoped notices.",
       "source": "docs/ace-theme-clarification-plan.json",
@@ -3850,7 +3850,7 @@
         "github"
       ],
       "route": "https://github.com/rubyworks/smeagol/issues/55",
-      "source_status": "open-no-reply-2026-12-01",
+      "source_status": "reply-received-historical-scope-reconciled-review-pending-2026-12-09",
       "question": "Original pygment.css source, BSD-2-Clause coverage and upstream notices.",
       "authorization": "not-authorized-by-R5.9"
     },
@@ -4071,11 +4071,13 @@
       "new_grant_observed": false
     },
     {
-      "url": "https://github.com/rubyworks/smeagol/issues/55",
+      "url": "https://github.com/rubyunworks/smeagol/issues/55",
       "state": "open",
-      "comments": 0,
-      "observed": "2026-12-07",
-      "new_grant_observed": false
+      "comments": 1,
+      "observed": "2026-12-09",
+      "new_grant_observed": false,
+      "locked": true,
+      "reply_url": "https://github.com/rubyunworks/smeagol/issues/55#issuecomment-7545196565"
     },
     {
       "url": "https://github.com/crmne/jekyll-vitepress-theme/issues/49",
@@ -4107,26 +4109,45 @@
     "Residual census includes leads outside the 37-family register; generic markers are not evidence of copying."
   ],
   "live_pin_reconciliation": {
-    "checkpoint": "R5.9a.2",
-    "original_register_git_blob": "566054c03f38beb94ebed76326be678c157dcd7f",
+    "checkpoint": "R5.6c.4",
+    "original_register_git_blob": "4d18c4dc903cbab4ca2268989cdd0e16e3894929",
     "prior_source_pins": {
       "themes": {
         "path": "docs/ace-theme-clarification-plan.json",
-        "git_blob": "5f6e6450fb5d8c1f791e3e12b93d8711f1f2921e"
+        "git_blob": "785abe70162c8caf08ddbe539521908b06dbc137"
       },
       "theme_dispositions": {
         "path": "docs/ace-theme-dispositions.json",
-        "git_blob": "16c1923a5ba6e56966e53fe6fd724665449fe9ca"
+        "git_blob": "8223cfcb2c82b29437437795d9bf06aac601729d"
       },
       "embedded": {
         "path": "hass_configurator/third_party/embedded.json",
-        "git_blob": "88529e67002f533aeb17a745e388f95abbf51cea"
-      },
-      "parents": {
-        "path": "hass_configurator/third_party/inventory.json",
-        "git_blob": "af310d6c66067632bc9dda3a0fcc7728ceb4d056"
+        "git_blob": "d844d37222037a6d34ecaf69f417ebd0c4ae5f80"
       }
     },
-    "note": "R5.9 catalogs and pending decisions are historical proposals. Live source pins rebound after approved D1 texture replacement; current implementation and acceptance recorded separately in ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. No new clearance or authorization implied."
+    "prior_checkpoint": {
+      "checkpoint": "R5.9a.2",
+      "original_register_git_blob": "566054c03f38beb94ebed76326be678c157dcd7f",
+      "prior_source_pins": {
+        "themes": {
+          "path": "docs/ace-theme-clarification-plan.json",
+          "git_blob": "5f6e6450fb5d8c1f791e3e12b93d8711f1f2921e"
+        },
+        "theme_dispositions": {
+          "path": "docs/ace-theme-dispositions.json",
+          "git_blob": "16c1923a5ba6e56966e53fe6fd724665449fe9ca"
+        },
+        "embedded": {
+          "path": "hass_configurator/third_party/embedded.json",
+          "git_blob": "88529e67002f533aeb17a745e388f95abbf51cea"
+        },
+        "parents": {
+          "path": "hass_configurator/third_party/inventory.json",
+          "git_blob": "af310d6c66067632bc9dda3a0fcc7728ceb4d056"
+        }
+      },
+      "note": "R5.9 catalogs and pending decisions are historical proposals. Live source pins rebound after approved D1 texture replacement; current implementation and acceptance recorded separately in ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. No new clearance or authorization implied."
+    },
+    "note": "Rebind exact updated theme registers and embedded evidence; reconcile Dracula linked A task and Smeagol response, Legacy GitHub standard scoped review, Ambiance prior remediation note. #564 setUpClass failed on stale themes pin. Preserve all pending maintainer decisions, source validation and authorization boundaries."
   }
 }

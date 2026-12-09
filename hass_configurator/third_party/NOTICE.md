@@ -169,8 +169,18 @@ unmodified SPDX BSD-2-Clause standard text (smeagol-theme-bsd-2-clause-standard-
 placeholder copyright, not an original historical LICENSE). Read the
 actual Smeagol copyright declaration together with that standard text.
 The initial 2010 Smeagol CSS and June 2012 licensed snapshot are identical;
-all 60 normalized rules match Gollum v2.0.0. Earlier GitHub CSS rights and
-exact immediate Ace input remain open. No blanket clearance or risk acceptance.
+all 60 normalized rules match Gollum v2.0.0. R5.6c.4: Tom Preston-Werner's
+2008 CSS is byte-identical to his July 2010 Gollum CSS, present at his
+2010-07-13 MIT LICENSE addition; that license is byte-identical to the
+shipped Gollum notice. 59/60 Smeagol rules match the earlier MIT snapshot;
+its sole .gu purple/bold difference is not found in initial/current Ace
+Legacy GitHub. The author of the 2012 Smeagol BSD declaration (@trans,
+issue #55, 2026-12-09) confirmed scope limited to held rights and recommended
+Gollum MIT. Treat Gollum MIT as primary scoped attribution; preserve the
+Smeagol BSD references conservatively pending independent disposition,
+not as a proven separate upstream grant. Earlier production GitHub CSS
+origin and exact immediate Ace input remain open. No blanket clearance
+or risk acceptance.
 
 SnipMate snippets collection (honza/vim-snippets): historical January 2013 MIT
 LICENSE and its referenced AUTHORS file retained verbatim. The embedded

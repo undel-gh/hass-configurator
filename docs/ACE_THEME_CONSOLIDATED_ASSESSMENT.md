@@ -11,7 +11,7 @@ Canonical matrix remains [ace-theme-dispositions.json](ace-theme-dispositions.js
 This action plan is separate from historical declaration, review priority and
 disposition; no change to these fields. Machine-readable companion:
 [ace-theme-clarification-plan.json](ace-theme-clarification-plan.json).
-48 historical theme IDs, 46 retained, 30 standard and 16 elevated (R5.9a.5.2; earlier counts below are historical);
+48 historical theme IDs, 46 retained, 31 standard and 15 elevated (R5.6c.4; earlier counts below are historical);
 two excluded. Root Ace BSD and file-level historical declarations
 are not blanket grants over original themes. Compare actual retained CSS,
 wrapper, input and embedded assets, not only names or palette overlap.
@@ -54,10 +54,10 @@ HAOS acceptance performed. Green CI does not determine legal rights.
 
 | ID | Count | Proposed next action |
 | --- | ---: | --- |
-| standard-retain-review | 30 | Independent evidence/notice review; no new author query by default |
+| standard-retain-review | 31 | Independent evidence/notice review; no new author query by default |
 | priority-license-scope | 2 | Monokai existing-thread clarification and linked Dracula inherited-material review; release gates |
 | core-linked-review | 2 | TextMate/Cloud9 Day joint review and scoped Ace request |
-| existing-clarification | 5 | Maintain existing Cobalt/Legacy GitHub/Xcode threads, Vibrant Ink scoped grant/port follow-up and iPlastic own-consent residual scope |
+| existing-clarification | 4 | Maintain existing Cobalt/Xcode threads, Vibrant Ink scoped grant/port follow-up and iPlastic own-consent residual scope; Legacy GitHub now standard review, existing unanswered Ace-port query preserved |
 | new-clarification-candidate | 7 | Grouped candidate source/rights inquiries |
 | excluded-no-restore | 2 | Preserve exclusions; no restoration or outreach by default |
 
@@ -95,7 +95,7 @@ delivery location.
 | dracula | priority-license-scope | ace-theme-dracula | R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md. [Evidence](ACE_DRACULA_INHERITED_RIGHTS.md) |
 | dreamweaver | standard-retain-review | — | Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | eclipse | standard-retain-review | — | R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
-| github | existing-clarification | ace-theme-github-gollum, ace-theme-github-smeagol | Gollum MIT and Smeagol BSD-2-Clause mapped; identical Smeagol licensed snapshot, earlier GitHub CSS origin unresolved. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
+| github | standard-retain-review | ace-theme-github-gollum, ace-theme-github-smeagol | R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_dark | standard-retain-review | ace-theme-tomorrow | Explicit PR grant and Tomorrow MIT; isolated #9fcef6 uncertainty not standalone blocker absent additional retained expression. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_light_default | standard-retain-review | ace-theme-github-light-default | Primer MIT and PR grant; exact variant unresolved, no unsupported version claim. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | gob | standard-retain-review | — | R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
@@ -143,7 +143,7 @@ maintainer; correspondence not independently accessible. Do not repost or duplic
 | cobalt-rus: https://github.com/textmate/themes.tmbundle/issues/16 | open-no-reply-2026-12-01 | Already asks Slate terms and Rus own contribution scope. Optional supplement with recovered Slate raw blob and actual retained roles if useful; no duplicate issue. |
 | slate-miner: Maintainer-reported email; not independently inspected | maintainer-reported-sent-no-reply-2026-12-01 | Original Slate terms and permission for retained derivative; optional same-thread evidence supplement, no unsolicited duplicate. |
 | github-port: https://github.com/ajaxorg/ace/pull/799#issuecomment-7282129784 | posted-no-new-reply-2026-12-01 | Immediate Gollum/GitHub/other source and terms; parent PR closed, clarification unanswered. |
-| smeagol: https://github.com/rubyworks/smeagol/issues/55 | open-no-reply-2026-12-01 | Original pygment.css source, BSD-2-Clause coverage and upstream notices. |
+| smeagol: https://github.com/rubyworks/smeagol/issues/55 | reply-received-historical-scope-reconciled-review-pending-2026-12-09 | [Reply](https://github.com/rubyunworks/smeagol/issues/55#issuecomment-7545196565): 2012 declaration author confirms limited project scope, recommends earlier Gollum MIT; no new grant. |
 | xcode-existing: https://github.com/crmne/jekyll-vitepress-theme/issues/49 | open-no-reply-2026-12-01 | Paolino own historical theme grant, independent recreation or source file, attribution; do not contact Apple absent actual proprietary source evidence. |
 
 Monokai: the original article's CC BY-NC-SA 1.0 Netherlands footer
@@ -418,3 +418,7 @@ R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his 
 ## R5.9a.5.2 — Dracula linked inherited rights disposition
 
 [Detailed assessment](ACE_DRACULA_INHERITED_RIGHTS.md). Current canonical totals 30 standard / 16 elevated / 2 excluded, and 30 standard-retain-review / 2 priority-license-scope; earlier historical snapshots and outreach counts remain historical. Dracula elevated and linked to existing Monokai release question, not an assertion that the already-posted request expressly covers Dracula. No new contact authorization; no license, runtime, exclusion or additional component change. Conditional recommendation: if compatible authority or proportionate independent review cannot resolve retained expression, prefer separately approved optional Dracula exclusion rather than piecemeal recolor. Tomorrow Night remains primary D5 research candidate. PR #36/#32 Draft/HOLD.
+
+## R5.6c.4 — Smeagol response and early Gollum MIT scope
+
+[Primary-source assessment](ACE_THEME_LINEAGE_RESEARCH.md#r56c4--smeagol-maintainer-clarification-and-historical-gollum-mit-attribution-reconciliation). Legacy GitHub moves elevated -> standard-retain-review; 31 standard / 15 elevated / 2 excluded, action groups 31 standard / 2 priority-license-scope / 2 core-linked / 4 existing-clarification / 7 new candidates / 2 excluded. Both existing contacts remain in the register; no repeat outreach. Gollum MIT is primary scoped attribution; Smeagol BSD records remain partial conservative historical attribution pending independent review; exact earlier MIT LICENSE unchanged. Dracula remains elevated; D5 decision open. No new license assignment or clearance, no runtime, profile or distribution change.

@@ -167,9 +167,9 @@
         "ace-theme-github-gollum",
         "ace-theme-github-smeagol"
       ],
-      "review_priority": "elevated",
+      "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6c closeout: conservative Gollum MIT and Smeagol BSD-2-Clause source-family notices added; Ben Johnson initial CSS 2010-09-17 identical to 2012 declared snapshot. Earlier GitHub CSS rights and exact immediate source open; bounded author clarification and independent review."
+      "remaining_review": "R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance."
     },
     {
       "theme": "github_dark",
