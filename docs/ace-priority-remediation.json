@@ -19,7 +19,7 @@
     "hass_configurator/vendor/ace/ext-themelist.js": "1c9bb5ab5e645f802b27f649b24a5a7233bc9fad",
     "hass_configurator/ace-bootstrap.js": "46c7e01828c60e7ac47618b3fd9c5c860e23d4a4",
     "hass_configurator/dev.html": "7ad7078f9ede9d0bb39511e621dbfe323445aa88",
-    "docs/ace-residual-rights-assessment.json": "4d18c4dc903cbab4ca2268989cdd0e16e3894929"
+    "docs/ace-residual-rights-assessment.json": "1469d734fe74f76afae4b98564c8319183b4ad91"
   },
   "decisions": [
     {
@@ -346,6 +346,13 @@
       "hass_configurator/vendor/ace/theme-ambiance.js": "90373604f4b32b5116c4d1ca815867837a11933b",
       "docs/ace-residual-rights-assessment.json": "566054c03f38beb94ebed76326be678c157dcd7f"
     },
-    "note": "Historical proposals not rewritten. Current Ambiance carrier checked against delivered pin; old carrier available only from independently pinned upstream archive."
+    "note": "Historical proposals not rewritten. Current Ambiance carrier checked against delivered pin; old carrier available only from independently pinned upstream archive.",
+    "parent_register_reconciliation": {
+      "checkpoint": "R5.6c.4a",
+      "previous_register_git_blob": "cb09eb9349b4ad03db8bbfc17455807da2474a01",
+      "previous_parent_git_blob": "4d18c4dc903cbab4ca2268989cdd0e16e3894929",
+      "current_parent_git_blob": "1469d734fe74f76afae4b98564c8319183b4ad91",
+      "note": "Rebind one live parent register pin after R5.6c.4. All twelve other live source pins, five historical decision proposals, four remaining A tasks and authorization boundaries preserved. Historical D5 Dracula preference is superseded as research recommendation only by R5.9a.5.2/.5.3; see ACE_COMBINED_DARK_THEME_MIGRATION.md. No implementation authorized."
+    }
   }
 }

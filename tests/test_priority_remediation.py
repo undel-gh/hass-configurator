@@ -31,6 +31,25 @@ class PriorityRemediationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "source pin drift"):
             read_pinned(bad)
 
+    def test_parent_register_priority_coverage_and_no_authorization(self):
+        path = "docs/ace-residual-rights-assessment.json"
+        parent = json.loads(self.data[path])
+        self.assertEqual({row["id"] for row in parent["tasks"] if row["priority"] == "A"},
+                         {row["id"] for row in self.register["decisions"]}
+                         | set(self.register["remaining_A_tasks"]))
+        self.assertEqual((parent["clearance"], parent["merge"]), ("not-granted", "hold"))
+        self.assertIs(parent["runtime_change_authorized"], False)
+        self.assertIs(parent["outreach_authorized"], False)
+        self.assertTrue(all(row["decision"] == "pending-maintainer"
+                            and row["clearance"] == "not-granted"
+                            and row["runtime_change_authorized"] is False
+                            and row["outreach_authorized"] is False
+                            for row in parent["tasks"]))
+        bad = copy.deepcopy(self.register)
+        bad["source_pins"][path] = "4d18c4dc903cbab4ca2268989cdd0e16e3894929"
+        with self.assertRaisesRegex(ValueError, "source pin drift: docs/ace-residual-rights-assessment.json"):
+            read_pinned(bad)
+
     def original_texture_carrier(self):
         archive = os.environ.get("HC_ACE_UPSTREAM_ARCHIVE")
         if not archive:
