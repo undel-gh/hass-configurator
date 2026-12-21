@@ -336,6 +336,12 @@ jobs:
           name: dark-theme-rendered-research
           path: e2e/artifacts/dark-theme-research/
           if-no-files-found: warn
+      - name: Check buffered Ingress response bridge
+        working-directory: e2e
+        run: node --test ingress-proxy.test.cjs
+      - name: Repeat D5 Ingress catalog test without retries
+        working-directory: e2e
+        run: npm test -- dark-theme-exclusion.spec.cjs --grep 'migration and catalog reachability ingress' --repeat-each=6 --retries=0 --workers=1 --reporter=list
       - name: Full browser E2E matrix (disposable workspace)
         working-directory: e2e
         run: npm test -- --grep-invert 'Ace dark fallback research'

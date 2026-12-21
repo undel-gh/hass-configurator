@@ -1,5 +1,6 @@
 /** Dynamic Ace and local webfont integration under browser network denial. */
 const { test, expect } = require('@playwright/test');
+const {fulfillBuffered} = require('./ingress-proxy.cjs');
 const server = process.env.EDITOR_URL || 'http://127.0.0.1:3218';
 const origin = new URL(server).origin;
 
@@ -182,8 +183,7 @@ test('simulated Ingress preserves lazy Ace mode/theme/keybinding and YAML worker
       throw new Error('Unexpected Ingress route: ' + target.pathname);
     }
     target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
-    const upstream = await route.fetch({ url: target.toString() });
-    await route.fulfill({ response: upstream });
+    await fulfillBuffered(route, target.toString());
   });
 
   await page.goto(server + '/ingress/test/', { waitUntil: 'domcontentloaded' });
@@ -268,7 +268,7 @@ test('Ace worker profile blocks excluded modes and preserves preference via ' + 
     await page.route('**/ingress/test/**', async route => {
       const target = new URL(route.request().url());
       target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
-      await route.fulfill({ response: await route.fetch({ url: target.toString() }) });
+      await fulfillBuffered(route, target.toString());
     });
   }
   await page.addInitScript(() => {
@@ -431,7 +431,7 @@ for (const variant of ['direct', 'ingress']) {
       await page.route('**/ingress/test/**', async route => {
         const target = new URL(route.request().url());
         target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
-        await route.fulfill({ response: await route.fetch({ url: target.toString() }) });
+        await fulfillBuffered(route, target.toString());
       });
     }
     await page.addInitScript(savedTheme => {
@@ -472,7 +472,7 @@ for (const variant of ['direct', 'ingress']) {
       await page.route('**/ingress/test/**', async route => {
         const target = new URL(route.request().url());
         target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
-        await route.fulfill({ response: await route.fetch({ url: target.toString() }) });
+        await fulfillBuffered(route, target.toString());
       });
     }
     await page.addInitScript(savedTheme => {
@@ -526,7 +526,7 @@ for (const variant of ['direct', 'ingress']) {
       }
       if (variant === 'ingress' && url.pathname.startsWith('/ingress/test/')) {
         url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
-        return route.fulfill({response: await route.fetch({url: url.href})});
+        return fulfillBuffered(route, url.href);
       }
       return route.continue();
     });
@@ -632,7 +632,7 @@ for (const variant of ['direct', 'ingress']) {
       await page.route('**/ingress/test/**', async route => {
         const target = new URL(route.request().url());
         target.pathname = target.pathname.replace(/^\/ingress\/test\//, '/');
-        await route.fulfill({ response: await route.fetch({ url: target.toString() }) });
+        await fulfillBuffered(route, target.toString());
       });
     }
     await page.goto(server + (variant === 'ingress' ? '/ingress/test/' : '/'), {waitUntil:'domcontentloaded'});
@@ -696,7 +696,7 @@ for (const variant of ['direct', 'ingress']) {
       }
       if (variant === 'ingress' && url.pathname.startsWith('/ingress/test/')) {
         url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
-        return route.fulfill({response: await route.fetch({url: url.href})});
+        return fulfillBuffered(route, url.href);
       }
       return route.continue();
     });
@@ -804,7 +804,7 @@ for (const variant of ['direct', 'ingress']) {
       }
       if (variant === 'ingress' && /^\/ingress\/test\//.test(url.pathname)) {
         url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
-        return route.fulfill({ response: await route.fetch({ url: url.toString() }) });
+        return fulfillBuffered(route, url.toString());
       }
       return route.continue();
     });

@@ -1,5 +1,6 @@
 /** D5 production migration, actual Ace APIs and optional catalogs. */
 const {test, expect} = require('@playwright/test');
+const {createBufferedIngressProxy} = require('./ingress-proxy.cjs');
 const server = process.env.EDITOR_URL || 'http://127.0.0.1:3218';
 const origin = new URL(server).origin;
 const excluded = ['monokai', 'dracula', 'kr_theme', 'kuroir'];
@@ -7,6 +8,7 @@ const canonical = 'ace/theme/tomorrow_night';
 for (const variant of ['direct', 'ingress']) {
   test('Ace curated theme D5 migration and catalog reachability ' + variant, async ({page}) => {
     test.setTimeout(120000);
+    const ingress = createBufferedIngressProxy();
     const forbidden = [], external = [], errors = [], posts = [];
     page.on('pageerror', err => errors.push(err.message));
     page.on('request', req => {
@@ -27,7 +29,7 @@ for (const variant of ['direct', 'ingress']) {
       }
       if (variant === 'ingress' && url.pathname.startsWith('/ingress/test/')) {
         url.pathname = url.pathname.replace(/^\/ingress\/test\//, '/');
-        return route.fulfill({response: await route.fetch({url: url.toString()})});
+        return ingress.fulfill(route, url.toString());
       }
       return route.continue();
     });
@@ -146,18 +148,29 @@ for (const variant of ['direct', 'ingress']) {
       const fixture=document.createElement('div'), t=document.createElement('textarea');
       fixture.id='d5-textarea-fixture'; fixture.appendChild(t); document.body.appendChild(fixture);
       const e=ace.require('ace/ext/textarea').transformTextarea(t);
-      e.setOption('theme','monokai');
-      return {id:e.getTheme(), values:[...fixture.querySelectorAll('select[title="theme"] option')].map(o=>o.value)};
+      try {
+        e.setOption('theme','monokai');
+        return {id:e.getTheme(), values:[...fixture.querySelectorAll('select[title="theme"] option')].map(o=>o.value)};
+      } finally {
+        e.session.setUseWorker(false);
+        e.destroy();
+        fixture.remove();
+      }
     });
     expect(textareaThemes.id).toBe(canonical);
     expect(textareaThemes.values).toHaveLength(18);
     expect(textareaThemes.values.filter(x=>excluded.includes(x))).toEqual([]);
     expect(textareaThemes.values.filter(x=>x==='tomorrow_night')).toHaveLength(1);
+    await ingress.drain();
     expect(external).toEqual([]); expect(forbidden).toEqual([]); expect(errors).toEqual([]);
     expect(await page.evaluate(()=>window.d5Violations)).toEqual([]);
     // Explicit 404 probes are deliberately after all automatic-request checks.
     expect(await page.evaluate(async names=>Promise.all(names.map(async n=>
       (await fetch(new URL('theme-'+n+'.js',ace.config.get('themePath')))).status)), excluded)).toEqual([404,404,404,404]);
+    await ingress.drain();
+    expect(forbidden.map(path => path.split('/').pop()).sort()).toEqual(excluded.map(n => 'theme-'+n+'.js').sort());
+    expect(external).toEqual([]); expect(errors).toEqual([]);
+    expect(await page.evaluate(()=>window.d5Violations)).toEqual([]);
   });
 }
 
@@ -166,6 +179,7 @@ for (const variant of ['direct', 'ingress']) {
 for (const variant of ['direct','ingress']) {
   test('Ace curated theme D5 all saved aliases at startup ' + variant, async ({page}) => {
     test.setTimeout(120000);
+    const ingress = createBufferedIngressProxy();
     const forbidden = [], errors = [], posts = [], external = [];
     page.on('pageerror', e=>errors.push(e.message));
     page.on('request', req=>{
@@ -179,7 +193,7 @@ for (const variant of ['direct','ingress']) {
       if (url.origin!==origin) return route.abort();
       if (variant==='ingress' && url.pathname.startsWith('/ingress/test/')) {
         url.pathname=url.pathname.replace(/^\/ingress\/test\//,'/');
-        return route.fulfill({response:await route.fetch({url:url.toString()})});
+        return ingress.fulfill(route, url.toString());
       }
       return route.continue();
     });
@@ -202,6 +216,7 @@ for (const variant of ['direct','ingress']) {
       expect(await page.evaluate(()=>({mode:editor.session.getMode().$id, tab:editor.session.getTabSize(),worker:editor.session.getUseWorker(),saved:JSON.parse(localStorage.pochass).theme})))
         .toEqual({mode:'ace/mode/yaml',tab:3,worker:false,saved});
     }
+    await ingress.drain();
     expect(forbidden).toEqual([]);expect(errors).toEqual([]);expect(posts).toEqual([]);expect(external).toEqual([]);
   });
 }

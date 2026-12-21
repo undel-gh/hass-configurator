@@ -1,12 +1,13 @@
 /** R5.9a.5.4 retained Tomorrow Night regression; historical three-theme matrix remains in reviewed tree. */
 const {test,expect}=require('@playwright/test');
+const {fulfillBuffered}=require('./ingress-proxy.cjs');
 const {createHash}=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const fs=require('node:fs'), path=require('node:path');
 const server=process.env.EDITOR_URL||'http://127.0.0.1:3218', origin=new URL(server).origin;
 const themePins={tomorrow_night:'89d6a631a9826fdcad72ad56d2d69526e4ddb439'};
-const backgrounds={monokai:'rgb(39, 40, 34)',dracula:'rgb(40, 42, 54)',tomorrow_night:'rgb(29, 31, 33)'};
-const comments={monokai:'rgb(117, 113, 94)',dracula:'rgb(98, 114, 164)',tomorrow_night:'rgb(150, 152, 150)'};
+const backgrounds={tomorrow_night:'rgb(29, 31, 33)'};
+const comments={tomorrow_night:'rgb(150, 152, 150)'};
 const fixtures={
  yaml:['# Synthetic Home Assistant automation','automation:','  - alias: "Research light"','    trigger:','      - platform: state','        entity_id: binary_sensor.demo','    action:','      - service: light.turn_on','        data:','          brightness_pct: 75'],
  json:['{','  "name": "Research light",','  "enabled": true,','  "threshold": 75,','  "entities": [','    {"id": "light.demo", "active": false},','    {"id": "sensor.demo", "value": null}','  ]','}'],
@@ -42,7 +43,7 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    if(u.origin!==origin){external.push(u.origin);return route.abort('blockedbyclient')}
    if(variant==='ingress'&&/^\/ingress\/test\//.test(u.pathname)){
     u.pathname=u.pathname.replace(/^\/ingress\/test\//,'/');
-    return route.fulfill({response:await route.fetch({url:u.toString()})});
+    return fulfillBuffered(route, u.toString());
    }
    return route.continue();
   });
@@ -80,7 +81,7 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    // Ace intentionally suppresses active-line highlighting with a nonempty
    // selection when the loaded theme declares $selectionColorConflict.
    const selectionConflict=await page.evaluate(()=>Boolean(editor.renderer.theme.$selectionColorConflict));
-   expect(selectionConflict).toBe(name==='dracula');
+   expect(selectionConflict).toBe(false);
    await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'selected active-line policy: '+name).toBe(!selectionConflict);
    await expect.poll(()=>page.evaluate(()=>editor.container.querySelectorAll('.ace_gutter-cell.ace_warning,.ace_gutter-cell.ace_error').length)).toBeGreaterThanOrEqual(2);
    if(mode!=='json')await expect.poll(()=>page.evaluate(()=>[...editor.container.querySelectorAll('.ace_text-layer .ace_comment')].map(e=>getComputedStyle(e).color))).toContain(comments[name]);
@@ -109,8 +110,7 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
    await expect(page.locator('.preloader-background')).toBeHidden();await expect(page.locator('.preloader-wrapper')).toBeHidden();
    const file=variant+'-'+mode+'-'+name+'.png',png=await page.locator('#editor').screenshot({animations:'disabled',caret:'hide'});
    fs.writeFileSync(path.join(out,file),png);await testInfo.attach(file,{body:png,contentType:'image/png'});
-   // Inspect the active-line state separately; do not require mutually
-   // exclusive markers to coexist in Dracula.
+   // Inspect the active-line state separately from selected-text rendering.
    await page.evaluate(()=>{editor.clearSelection();editor.renderer.updateFull(true);editor.renderer.updateBackMarkers();editor.renderer.updateFrontMarkers()});
    await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_selection')),'cleared selection: '+name).toBe(false);
    await expect.poll(()=>page.evaluate(()=>!!editor.container.querySelector('.ace_active-line')),'unselected active line: '+name).toBe(true);
