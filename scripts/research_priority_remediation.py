@@ -37,8 +37,16 @@ def blob(raw):
 def read_pinned(register, root=ROOT):
     data = {}
     for path, digest in register["source_pins"].items():
-        raw = (root / path).read_bytes()
+        raw = subprocess.check_output(["git", "show", "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c:" + path], cwd=root)
         require(blob(raw) == digest, "Priority remediation source pin drift: " + path)
+        # D5 changed these product files or the parent planning projection.
+        historical_d5 = {"hass_configurator/vendor/ace/theme-monokai.js",
+                         "hass_configurator/vendor/ace/theme-dracula.js",
+                         "hass_configurator/vendor/ace/ext-themelist.js",
+                         "hass_configurator/ace-bootstrap.js", "hass_configurator/dev.html",
+                         "docs/ace-residual-rights-assessment.json"}
+        if path not in historical_d5:
+            require((root / path).read_bytes() == raw, "Live non-D5 source pin drift: " + path)
         data[path] = raw
     return data
 
@@ -194,14 +202,16 @@ def research(register, data, original_ambiance):
     require(texture_hits == [],
             "Ambiance additional texture carrier requires review")
     return {"status": "historical-candidate-probes-and-delivered-D1-verification", "clearance": "not-granted",
-            "runtime_change_authorized": False, "authorization_scope": "Historical R5.9a proposal snapshot; D1 implemented separately under R5.9a.2.",
+            "runtime_change_authorized": False, "authorization_scope": "Historical R5.9a proposal snapshot from reviewed tree; D1 and D5 implemented separately under R5.9a.2 and R5.9a.5.4.",
             "application_files": len(files),
             "ambiance_historical_removal_candidate": texture,
             "ambiance_delivered_sha256": sha(delivered_ambiance), "exide": modes, "exide_exact_span_hits": span_hits,
             "ambiance_texture_hits": texture_hits, "html_worker_default_options":
             [x.decode() for x in defaults], "html_rule_marker_counts":
             {x.decode(): worker.count(x) for x in rules}, "monokai_references": monokai_refs,
-            "dark_candidates": alternatives, "limitations": [
+            "historical_source_tree": "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c",
+            "dark_candidates": alternatives, "dark_candidate_scope": "Historical pre-D5 reviewed tree; Monokai and Dracula now excluded.",
+            "limitations": [
                 "Historical removal candidates remain in memory; D1 delivered overlay independently checked. No behavior or license acceptance.",
                 "Exact spans, image bytes, and literal references only; no arbitrary encoded/semantic proof.",
                 "HTML worker inspected; no new BCP47 parser or SVG generator implemented.",

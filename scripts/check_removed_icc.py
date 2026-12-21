@@ -26,6 +26,11 @@ try:
 except ImportError:
     from ambiance_texture_overlay import removed_hits as removed_ambiance_hits
 
+try:
+    from .dark_theme_overlay import excluded_theme_hits
+except ImportError:
+    from dark_theme_overlay import excluded_theme_hits
+
 MAX_MEMBER = 32 * 1024 * 1024
 BLOCK = 1024 * 1024
 OVERLAP = 64 * 1024
@@ -51,7 +56,7 @@ def png_hit(raw):
 
 def inspect_bytes(raw):
     """Known original JS/PNG/profile or an ICC inside a literal PNG URI."""
-    hits = set(removed_ambiance_hits(raw))
+    hits = set(removed_ambiance_hits(raw)) | set(excluded_theme_hits(raw))
     value = digest(raw)
     if value == UPSTREAM_SHA:
         hits.add("original iPlastic JS")

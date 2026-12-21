@@ -4,7 +4,7 @@ This package includes offline third-party resources. Their upstream license
 texts are distributed unmodified in `../vendor/licenses/` and `licenses/`.
 See `inventory.json` for component-to-file ownership, checksums and
 immutable license-source references. Existing vendor manifest covers the
-492 resources on the #37 curated branch; this separate inventory covers inherited JS/font
+490 resources on the #37 curated branch; this separate inventory covers inherited JS/font
 assets and notices without making notice files web routes.
 
 - Ace 1.45.2: Ajax.org B.V., BSD-3-Clause; curated upstream build family with pinned iPlastic ICC-removal, PHP completion remediation and AutoIt vocabulary removal overlays.
@@ -50,11 +50,11 @@ adapter, raf.js (Nicolas Gryman, original polyfill Erik Möller) and
 Underscore fragments. Historical candidate notices do not establish exact
 versions of copied fragments or the full original shim license.
 
-Ace 1.45.2 retains 472 of the independently reviewed 495 upstream files.
-The 23 physical exclusions are five workers, krTheme, Kuroir and 16 snippet
+Ace 1.45.2 retains 470 of the independently reviewed 495 upstream files.
+The 25 physical exclusions are five workers, krTheme, Kuroir, Monokai, Dracula and 16 snippet
 collections. All retained bytes are unchanged except for the pinned iPlastic
 ICC-removal overlay (R5.6e.2b.2), the two PHP mode overlays (R5.7d.5c.2)
-and AutoIt vocabulary removal (R5.7d.6e.4.3);
+AutoIt vocabulary removal (R5.7d.6e.4.3), the independent Ambiance texture replacement (R5.9a.2), and four pinned catalog metadata-only overlays (R5.9a.5.4);
 the original upstream lock is unchanged.
 Current embedded attribution is partial. Source evidence for ace-legacy-linters
 (1.0.2, five retained exact published worker pairs; MIT source notice retained), @babel/parser and yaml is recorded;
@@ -112,7 +112,7 @@ CREDITS.TXT retained, MIT elected for that fragment (no exact libc++ package
 version claim). Both 2014 REx v5.30 generator headers and modern Apache-2.0
 reference retained for XQuery/JSONiq lexer modes. Historical generated output redistribution confirmed by the REx author
 in issue #80; grammar provenance and exact browser-pack version remain open.
-Dracula theme carries its own MIT notice, now also distributed verbatim.
+Historical Dracula theme carried its own MIT notice; R5.9a.5.4 excludes the theme and removes its active notice mapping. Exact prior notice and scoped evidence preserved in reviewed Git history.
 
 XQuery/JSONiq loader: browser-pack MIT prelude fragment separately mapped,
 with original notice; exact package version unspecified (shared blob across
@@ -954,6 +954,8 @@ R5.8a.3.4 — HTMLHint historical MIT copyright retention: exact original root l
 
 The historical 17,742-byte noise PNG is not retained in the delivered Ambiance theme. A deterministic first-party procedural texture is distributed with the project under its existing MIT terms; the original carrier/texture hashes remain historical evidence. The two existing indent-guide PNGs and all other CSS/JS are unchanged. This is a texture-specific remediation, not clearance of Ambiance CSS or the historical source-family review. See `docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md` for exact pins and pending acceptance gates.
 
+R5.9a.5.4: Monokai and Dracula are physically excluded; Tomorrow Night is the retained dark default. Earlier retained-status statements are historical. See docs/history/ace-dark-theme-exclusions.json. No license clearance or restoration authorization.
+
 <!-- BEGIN GENERATED SUPPLY CHAIN INDEX -->
 
 ## Current inventory-to-SBOM attribution index
@@ -1026,7 +1028,6 @@ Generated from `inventory.json` and `embedded.json`; regenerate with `python scr
 | `ace-sqlserver-microsoft-template-material` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-sqlserver-microsoft-template-material` | `third_party/licenses/embedded/microsoft-ssms-templates-mit.txt` |
 | `ace-textmate-io-snippets` | `ace` | library / partial | `LicenseRef-TextMate-Bundle` | — | — | `embedded:ace-textmate-io-snippets` | `third_party/licenses/embedded/textmate-io-bundle-license.txt` |
 | `ace-textmate-vala-snippets` | `ace` | library / partial | `LicenseRef-TextMate-Bundle AND MIT` | — | — | `embedded:ace-textmate-vala-snippets` | `third_party/licenses/embedded/vala-tmbundle-mit.txt`, `third_party/licenses/embedded/redcar-vala-bundle-license.txt` |
-| `ace-theme-dracula` | `ace` | library / identified | `MIT` | — | — | `embedded:ace-theme-dracula` | `third_party/licenses/embedded/dracula-theme-mit.txt` |
 | `ace-theme-github-gollum` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-github-gollum` | `third_party/licenses/embedded/gollum-theme-mit.txt` |
 | `ace-theme-github-light-default` | `ace` | library / partial | `MIT` | — | — | `embedded:ace-theme-github-light-default` | `third_party/licenses/embedded/github-vscode-theme-mit.txt` |
 | `ace-theme-github-smeagol` | `ace` | library / partial | `BSD-2-Clause` | — | — | `embedded:ace-theme-github-smeagol` | `third_party/licenses/embedded/smeagol-theme-license-reference.txt`, `third_party/licenses/embedded/smeagol-theme-bsd-2-clause-standard-reference.txt` |

@@ -91,7 +91,7 @@ class HAOSIngressFixtureTests(unittest.TestCase):
             self.assertTrue(result["fixture_only"])
             self.assertFalse(result["home_assistant_api"])
             self.assertFalse(result["external_host_ports"])
-            self.assertEqual(result["vendor_resource_count"], 492)
+            self.assertEqual(result["vendor_resource_count"], 490)
             ace = target / "app" / "hass_configurator" / "vendor" / "ace"
             self.assertFalse((ace / "theme-kr_theme.js").exists())
             self.assertFalse((ace / "theme-kuroir.js").exists())

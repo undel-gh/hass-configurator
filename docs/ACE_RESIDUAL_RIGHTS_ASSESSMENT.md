@@ -60,3 +60,8 @@ Every subsequent decision must name exact carrier/expression, source and rights 
 ## R5.6c.4 — live source pin and theme scope reconciliation (2026-12-09)
 
 Exact R5.9a.5.3 #564 failed in ResidualRightsTests.setUpClass due to stale `themes` Git blob after R5.9a.5.2; other research steps completed. Actual source ZIP 16189835117 SHA-256 3f66ad0f056d38b0930f3e3d0263e0bd424ca7ff72fda831cc011307390ea0cb, 315329 bytes, CRC19/19; both lineage and combined migration reports exact checkout cf414c96, latter 211 model checks. Rebind the three changed canonical source pins, update Smeagol reply status/observation, Legacy GitHub standard scoped review and both partial embedded record routes, Dracula linked Monokai A task and prior Ambiance replacement note. Monokai task updated with combined feasibility, no new authorization. Counts of catalogs/tasks and original pending decisions unchanged. Historical table above records baseline. [R5.6c.4 evidence](ACE_THEME_LINEAGE_RESEARCH.md). No new outreach or license clearance.
+
+
+## R5.9a.5.4 — Current projection
+
+D5 is maintainer-approved and implemented; independent acceptance pending. Both excluded rows now refer to historical-exclusions with a related historical Monokai task; no original rights grant inferred. Live register: 48 theme IDs (44 retained, four excluded), 104 embedded records, 114 notices and 98 source BOM components. The R5.9a proposal is replayed from the exact reviewed historical tree; its null decisions are not current implementation status. All other tasks and gates remain review-open.

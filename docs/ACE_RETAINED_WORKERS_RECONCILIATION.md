@@ -163,3 +163,8 @@ PR #36 and parent #32 remain Draft/HOLD.
 ## R5.8a.3.1 — exact nested CSS data replay
 
 [Research](ACE_WORKER_NESTED_DATA_RESEARCH.md): exact lock-integrity MDN and BCD archives and shared CC0 text, complete 888/25 field replay, 34 BCD overrides. Two scoped partial records; 24 worker records, 24 distinct notices, 40 record-worker pairs, 7 scoped records and 97 expected SBOM components. The 16 identified npm records remain unchanged. No runtime or whole-worker clearance. HTMLHint original authority remains elevated review-open. Independent review and new exact-HEAD CI pending.
+
+
+## R5.9a.5.4 — Inventory projection only
+
+No worker bytes, worker attribution or package identities changed. The unrelated Dracula theme exclusion reduces current source BOM projection to 98 components, 104 embedded records and 114 embedded notices.

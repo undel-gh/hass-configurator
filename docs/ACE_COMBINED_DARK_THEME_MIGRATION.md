@@ -1,5 +1,7 @@
 # R5.9a.5.3 — Combined Monokai/Dracula exclusion and Tomorrow Night migration feasibility
 
+Current disposition: the maintainer subsequently authorized D5 and it is implemented in [R5.9a.5.4](ACE_COMBINED_DARK_THEME_IMPLEMENTATION.md). The following is the historical research-only snapshot, not current delivery.
+
 Research-only, 2026-12-08. Exact baseline 99d20f6fe98ea09c881c1ef590ff84741e7fed90. PR #36/#32 Draft/HOLD; clearance NOT GRANTED. Last independently reviewed code 3b9368e8021644a96991805366ac1d57d568040c. Preserve permissive commercial-compatible policy; NC strategy not adopted. D5 replacement/exclusion not authorized. No new outreach or rights assignment.
 
 ## Baseline and corrective lineage gate

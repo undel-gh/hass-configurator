@@ -181,7 +181,7 @@ def check_iplastic_delivered(report):
     """Pin delivered theme coverage and reject parsed ICCs in the package."""
     themes = report["theme_files"]
     images = [row for row in report["images"] if THEME.fullmatch(row["path"])]
-    if (len(themes) != 46 or len(images) != 83 or any(row["format"] != "png" for row in images)
+    if (len(themes) != 44 or len(images) != 79 or any(row["format"] != "png" for row in images)
             or any(THEME.fullmatch(row["path"]) for row in report["issues"])
             or any(row["trailing_bytes"] for row in images)):
         raise ValueError("Retained theme image coverage drift")

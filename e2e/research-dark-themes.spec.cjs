@@ -1,10 +1,10 @@
-/** R5.9a.5.1 actual delivered themes, synthetic data only. */
+/** R5.9a.5.4 retained Tomorrow Night regression; historical three-theme matrix remains in reviewed tree. */
 const {test,expect}=require('@playwright/test');
 const {createHash}=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const fs=require('node:fs'), path=require('node:path');
 const server=process.env.EDITOR_URL||'http://127.0.0.1:3218', origin=new URL(server).origin;
-const themePins={monokai:'824a528ddd5edb6c3ff523ca885567cbe4dc25af',dracula:'75ad12708e8827f8f50963c5e1c788633a04bfd0',tomorrow_night:'89d6a631a9826fdcad72ad56d2d69526e4ddb439'};
+const themePins={tomorrow_night:'89d6a631a9826fdcad72ad56d2d69526e4ddb439'};
 const backgrounds={monokai:'rgb(39, 40, 34)',dracula:'rgb(40, 42, 54)',tomorrow_night:'rgb(29, 31, 33)'};
 const comments={monokai:'rgb(117, 113, 94)',dracula:'rgb(98, 114, 164)',tomorrow_night:'rgb(150, 152, 150)'};
 const fixtures={
@@ -130,6 +130,7 @@ for(const variant of ['direct','ingress'])for(const [mode,lines] of Object.entri
   }
   await page.evaluate(()=>editor.undo());await expect.poll(()=>page.evaluate(()=>editor.getValue())).toBe(value);
   await Promise.all(reads);
+  expect(responses.filter(r=>r.theme!=="tomorrow_night")).toEqual([]);
   for(const [name,pin] of Object.entries(themePins)){
    const rr=responses.filter(r=>r.theme===name);expect(rr.length,'loaded theme '+name).toBeGreaterThan(0);
    for(const r of rr){expect(r.error).toBeUndefined();expect(r.blob).toBe(pin);if(variant==='ingress')expect(r.path).toMatch(/^\/ingress\/test\//)}

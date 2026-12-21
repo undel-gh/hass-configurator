@@ -195,7 +195,7 @@ def main():
     tomorrow = blocks(raw["aceTomorrowParent"].decode(), ".ace-tomorrow-night")
     css = source_css(raw["aceDraculaCurrent"].decode())
     local_path = ROOT / "hass_configurator/vendor/ace/theme-dracula.js"
-    local = local_path.read_bytes()
+    local = subprocess.check_output(["git", "show", "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c:" + local_path.relative_to(ROOT).as_posix()], cwd=ROOT)
     require(blob(local) == "75ad12708e8827f8f50963c5e1c788633a04bfd0",
             "delivered Dracula pin drift")
     require(delivered_css(local.decode()) == css, "source/delivered CSS drift")
@@ -228,6 +228,8 @@ def main():
     print(json.dumps({
         "sourceCheckout": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
         "status": "research-only", "clearance": "not-granted", "witnesses": evidence,
+        "historicalDeliveredTree": "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c",
+        "recommendationScope": "Historical R5.9a.5.2; superseded by D5 physical exclusion",
         "historical": {"settings": [len(m), len(d)], "globalMatches": global_matches, "exactDictionaryIndices": exact, "normalizedDictionaryIndices": normalized},
         "originalMirror": {"originalSettings": len(original), "nonGlobalGalleryEqual": 21,
                            "nonGlobalDraculaEqualIndices": original_equal,

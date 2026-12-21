@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "914a1e8aa6ecdbd662b4da4e0d689f67a4e0e051"
+      "git_blob": "48e0a46e9e25e8186e194b787df4d14935a9b26d"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "37fa0f096d2622fa3f81498e89a8380bef2bbed8"
+      "git_blob": "7f62693564f5876bf60c387db613114ac0ac0855"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -22,11 +22,11 @@
     },
     "grammars": {
       "path": "docs/ace-grammar-consolidated-assessment.json",
-      "git_blob": "d7ccc584fdd519091538561d75278c26aaee7e2d"
+      "git_blob": "995287a9be7a9745e14ce47e9a39c27da278e3f3"
     },
     "workers": {
       "path": "docs/ace-retained-workers-reconciliation.json",
-      "git_blob": "e0098d4e2df159ab07cde06559c8d5dac1cbcefc"
+      "git_blob": "04fd1a0a8f43c57288f1976b74f4f1830ed524e5"
     },
     "htmlhint": {
       "path": "docs/ace-htmlhint-parser-disposition.json",
@@ -34,11 +34,11 @@
     },
     "embedded": {
       "path": "hass_configurator/third_party/embedded.json",
-      "git_blob": "0e49d01addb37018268beef7a0d0ce922c4dfb9f"
+      "git_blob": "8e81a61adfd0d70fc7dfa906202ddfcff6696cf4"
     },
     "parents": {
       "path": "hass_configurator/third_party/inventory.json",
-      "git_blob": "31db2560251f09b4dfd0868376be96f19f40c532"
+      "git_blob": "3d67acd31035a86a68848586770f8782a8e7d735"
     }
   },
   "counts": {
@@ -49,7 +49,7 @@
     "htmlhint": 44,
     "parents": 7,
     "python": 5,
-    "embedded": 105
+    "embedded": 104
   },
   "task_counts": {
     "A": 9,
@@ -167,10 +167,13 @@
       },
       {
         "id": "dracula",
-        "distribution": "retained",
-        "task": "monokai",
-        "gap": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md.",
-        "contact_ids": []
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "gap": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json.",
+        "contact_ids": [],
+        "related_tasks": [
+          "monokai"
+        ]
       },
       {
         "id": "dreamweaver",
@@ -272,7 +275,7 @@
         "id": "kr_theme",
         "distribution": "excluded",
         "task": "historical-exclusions",
-        "gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed.",
+        "gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; migrated to retained Tomorrow Night in R5.9a.5.4. No restoration.",
         "contact_ids": []
       },
       {
@@ -314,11 +317,14 @@
       },
       {
         "id": "monokai",
-        "distribution": "retained",
-        "task": "monokai",
-        "gap": "Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback.",
+        "distribution": "excluded",
+        "task": "historical-exclusions",
+        "gap": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json.",
         "contact_ids": [
           "monokai-existing"
+        ],
+        "related_tasks": [
+          "monokai"
         ]
       },
       {
@@ -390,7 +396,7 @@
         "id": "tomorrow_night",
         "distribution": "retained",
         "task": "theme-scoped",
-        "gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+        "gap": "Same direct contribution and MIT notice; variant-specific mapping. R5.9a.5.4 retained exact carrier becomes dark default; UX/contrast, original and later contribution scopes, and independent acceptance remain open.",
         "contact_ids": []
       },
       {
@@ -2677,14 +2683,6 @@
         ]
       },
       {
-        "id": "ace-theme-dracula",
-        "kind": "library",
-        "status": "identified",
-        "tasks": [
-          "theme-scoped"
-        ]
-      },
-      {
         "id": "ace-browser-pack-prelude",
         "kind": "library",
         "status": "identified",
@@ -3283,9 +3281,9 @@
       "id": "monokai",
       "priority": "A",
       "route": "existing-thread",
-      "functional_value": "High: dark default and krTheme fallback",
-      "gap": "2006 article CC BY-NC-SA 1.0 NL link; application to original plist and separate permissive grant unresolved. R5.9a.5.2 links retained Dracula to the same inherited-rights question; both remain in distribution.",
-      "proposal": "Wait on existing request; in parallel assess an already reviewed dark replacement, selector and saved-settings migration. Do not select/remove until approved. R5.9a.5.3 combined exclusion and Tomorrow Night migration feasible in model; no decision or runtime change.",
+      "functional_value": "Historical: dark default and krTheme fallback; replaced by Tomorrow Night",
+      "gap": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json.",
+      "proposal": "Historical planning task superseded by explicit D5 decision in ACE_PRIORITY_REMEDIATION_DECISIONS.md. Acceptance/review pending; no restoration or fresh outreach.",
       "acceptance": "Original-holder authority for retained expression including commercial redistribution/modification, or approved physical removal plus dark-default/fallback/rollback tests. Include Dracula scope if a grant is obtained, otherwise separately approve any combined physical exclusion.",
       "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",
       "contacts": [
@@ -4148,6 +4146,7 @@
       },
       "note": "R5.9 catalogs and pending decisions are historical proposals. Live source pins rebound after approved D1 texture replacement; current implementation and acceptance recorded separately in ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. No new clearance or authorization implied."
     },
-    "note": "Rebind exact updated theme registers and embedded evidence; reconcile Dracula linked A task and Smeagol response, Legacy GitHub standard scoped review, Ambiance prior remediation note. #564 setUpClass failed on stale themes pin. Preserve all pending maintainer decisions, source validation and authorization boundaries."
+    "note": "Rebind exact updated theme registers and embedded evidence; reconcile Dracula linked A task and Smeagol response, Legacy GitHub standard scoped review, Ambiance prior remediation note. #564 setUpClass failed on stale themes pin. Preserve all pending maintainer decisions, source validation and authorization boundaries.",
+    "D5": "R5.9a.5.4 live source pins reflect exclusions; historical proposal and prior records retained in exact reviewed Git tree."
   }
 }

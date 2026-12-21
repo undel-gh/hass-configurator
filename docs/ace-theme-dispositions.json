@@ -132,14 +132,12 @@
     },
     {
       "theme": "dracula",
-      "distribution": "retained",
+      "distribution": "excluded",
       "historical_declaration": "ajax-bsd",
-      "additional_components": [
-        "ace-theme-dracula"
-      ],
+      "additional_components": [],
       "review_priority": "elevated",
-      "disposition": "retained-review-open",
-      "remaining_review": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md."
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json."
     },
     {
       "theme": "dreamweaver",
@@ -312,12 +310,12 @@
     },
     {
       "theme": "monokai",
-      "distribution": "retained",
+      "distribution": "excluded",
       "historical_declaration": "ajax-bsd",
       "additional_components": [],
       "review_priority": "elevated",
-      "disposition": "retained-review-open",
-      "remaining_review": "R5.6a: licensed Ace inline CSS and 2006 original author history; no explicit original scheme grant found. High product relevance (dark UI and krTheme fallback); request narrowly scoped original Monokai permission via author channel, not Monokai Pro relicensing. R5.6e.2f.2: 2007 author-download XML matches LF-normalized 2009 mirror, 21/22 settings equal in initial/current Ace inputs. Author blog links CC BY-NC-SA 1.0 NL; applicability to download and alternative permissive grant unresolved, priority release gate."
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json."
     },
     {
       "theme": "nord_dark",
@@ -421,7 +419,7 @@
       ],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified."
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified. R5.9a.5.4 exact retained dark default; same scoped rights, independent acceptance remains open."
     },
     {
       "theme": "tomorrow_night_blue",

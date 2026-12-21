@@ -1149,7 +1149,7 @@
     "workspace_input_occurrences": 26,
     "baseline_sbom_components": 90,
     "scoped_worker_records": 9,
-    "current_expected_sbom_components": 99,
+    "current_expected_sbom_components": 98,
     "nested_review_records": 1
   }
 }

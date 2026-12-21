@@ -161,7 +161,7 @@ class ExternalThemeTests(unittest.TestCase):
             later_wrapper_declaration(b"Distributed under the BSD license:")
 
     def test_theme_history_coverage_rejects_missing_and_duplicate_rows(self):
-        early = [{"theme": "kr_theme"}, {"theme": "kuroir"}, {"theme": "a"}]
+        early = [{"theme": "kr_theme"}, {"theme": "kuroir"}, {"theme": "monokai"}, {"theme": "dracula"}, {"theme": "a"}]
         additional = [{"theme": "b"}]
         later = [{"theme": "c"}]
         self.assertEqual(verify_theme_history_coverage({"a", "b", "c"}, early, additional, later)["retained_count"], 3)
@@ -170,7 +170,7 @@ class ExternalThemeTests(unittest.TestCase):
                 verify_theme_history_coverage(retained, early, additional, extra)
 
     def test_disposition_matrix_rejects_notice_and_clearance_drift(self):
-        history = {"historical_ace_theme_licenses": {"themes": [{"theme": "kr_theme"}, {"theme": "kuroir"}]},
+        history = {"historical_ace_theme_licenses": {"themes": [{"theme": "kr_theme"}, {"theme": "kuroir"}, {"theme": "monokai"}, {"theme": "dracula"}]},
                    "additional_bsd_theme_wrappers": [],
                    "post_bsd_themes": {"themes": [{"theme": "a", "wrapper_declaration": "root-only"}]},
                    "theme_history_coverage": {"retained": ["a"]}}
@@ -186,13 +186,15 @@ class ExternalThemeTests(unittest.TestCase):
                   "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
                   "rows": [row("kr_theme", "ajax-bsd", True, []),
                            row("kuroir", "ajax-bsd", True, []),
+                           row("monokai", "ajax-bsd", True, []),
+                           row("dracula", "ajax-bsd", True, []),
                            row("a", "root-only", False, ["external-a"])]}
         self.assertEqual(verify_theme_dispositions(matrix, inventory, history), matrix)
-        matrix["rows"][2]["additional_components"] = []
+        matrix["rows"][-1]["additional_components"] = []
         with self.assertRaisesRegex(ValueError, "notice mapping"):
             verify_theme_dispositions(matrix, inventory, history)
-        matrix["rows"][2]["additional_components"] = ["external-a"]
-        matrix["rows"][2]["disposition"] = "cleared"
+        matrix["rows"][-1]["additional_components"] = ["external-a"]
+        matrix["rows"][-1]["disposition"] = "cleared"
         with self.assertRaisesRegex(ValueError, "Unexpected theme disposition"):
             verify_theme_dispositions(matrix, inventory, history)
 
@@ -300,15 +302,15 @@ class ExternalThemeTests(unittest.TestCase):
                          Counter({group["id"]: group["count"] for group in plan["groups"]}))
         self.assertEqual(Counter(row["action_group"] for row in plan["rows"]),
                          {"standard-retain-review": 31,
-                          "priority-license-scope": 2, "core-linked-review": 2,
+                          "core-linked-review": 2,
                           "existing-clarification": 4, "new-clarification-candidate": 7,
-                          "excluded-no-restore": 2})
+                          "excluded-no-restore": 4})
         dracula = canonical["dracula"]
         self.assertEqual((dracula["distribution"], dracula["review_priority"],
                           dracula["disposition"], dracula["additional_components"]),
-                         ("retained", "elevated", "retained-review-open", ["ace-theme-dracula"]))
+                         ("excluded", "elevated", "excluded-reassessment-open", []))
         dracula_plan = next(row for row in plan["rows"] if row["theme"] == "dracula")
-        self.assertEqual(dracula_plan["action_group"], "priority-license-scope")
+        self.assertEqual(dracula_plan["action_group"], "excluded-no-restore")
         self.assertEqual(dracula_plan["first_action_contacts"], [])
         self.assertEqual(dracula_plan["evidence_document"], "docs/ACE_DRACULA_INHERITED_RIGHTS.md")
         github = canonical["github"]

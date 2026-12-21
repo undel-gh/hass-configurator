@@ -29,12 +29,12 @@ test('Ace modes, themes, shortcuts, completion and workers are same-origin', asy
 
   await page.evaluate(() => {
     const e = window.editor;
-    e.setTheme('ace/theme/monokai');
+    e.setTheme('ace/theme/tomorrow_night');
     e.getSession().setMode('ace/mode/python');
     e.setKeyboardHandler('ace/keyboard/vim');
     e.setOptions({ enableBasicAutocompletion: true, enableSnippets: true });
   });
-  for (const filename of ['mode-python.js', 'theme-monokai.js', 'keybinding-vim.js']) {
+  for (const filename of ['mode-python.js', 'theme-tomorrow_night.js', 'keybinding-vim.js']) {
     await expect.poll(() => loaded.some(r => r.path.endsWith('/vendor/ace/' + filename) &&
       r.status === 200), { message: 'Ace dynamic asset ' + filename }).toBe(true);
   }
@@ -201,7 +201,7 @@ test('simulated Ingress preserves lazy Ace mode/theme/keybinding and YAML worker
     expect(new URL(configured).pathname).toMatch(prefix);
   }
   await page.evaluate(() => {
-    editor.setTheme('ace/theme/monokai');
+    editor.setTheme('ace/theme/tomorrow_night');
     editor.getSession().setMode('ace/mode/python');
     editor.setKeyboardHandler('ace/keyboard/vim');
   });
@@ -213,7 +213,7 @@ test('simulated Ingress preserves lazy Ace mode/theme/keybinding and YAML worker
       { message: 'Ace lazy file must succeed via Ingress: ' + filename }).toBe(true);
     expect(requested.some(path => prefix.test(path) && path.endsWith(end))).toBe(true);
   };
-  for (const file of ['mode-python.js', 'theme-monokai.js', 'keybinding-vim.js']) {
+  for (const file of ['mode-python.js', 'theme-tomorrow_night.js', 'keybinding-vim.js']) {
     await assertPrefixedLoad(file);
   }
 
@@ -446,10 +446,10 @@ for (const variant of ['direct', 'ingress']) {
     expect(await page.evaluate(() => [
       hcAceResolveTheme('ace/theme/kr_theme'), hcAceResolveTheme('kr_theme'),
       hcAceResolveTheme('ace/theme/github')
-    ])).toEqual(['ace/theme/monokai', 'ace/theme/monokai', 'ace/theme/github']);
+    ])).toEqual(['ace/theme/tomorrow_night', 'ace/theme/tomorrow_night', 'ace/theme/github']);
     expect(await page.evaluate(() => editor.getTheme())).not.toContain('kr_theme');
-    await page.evaluate(() => editor.setTheme('ace/theme/monokai'));
-    await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/monokai');
+    await page.evaluate(() => editor.setTheme('ace/theme/tomorrow_night'));
+    await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/tomorrow_night');
     await page.evaluate(() => editor.setTheme('ace/theme/github'));
     await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/github');
     expect(forbidden).toEqual([]);
@@ -491,8 +491,8 @@ for (const variant of ['direct', 'ingress']) {
     expect(await page.evaluate(() => editor.getTheme())).not.toContain('kuroir');
     await page.evaluate(() => editor.setTheme('ace/theme/chrome'));
     await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/chrome');
-    await page.evaluate(() => editor.setTheme('ace/theme/monokai'));
-    await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/monokai');
+    await page.evaluate(() => editor.setTheme('ace/theme/tomorrow_night'));
+    await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/tomorrow_night');
     await page.evaluate(() => editor.setTheme('ace/theme/github'));
     await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/github');
     expect(forbidden).toEqual([]);
@@ -874,7 +874,7 @@ for (const variant of ['direct', 'ingress']) {
       body: await page.locator('#editor').screenshot(), contentType: 'image/png'
     });
     // Preserve text and selection through theme switches.
-    for (const theme of ['chrome','monokai','ambiance']) {
+    for (const theme of ['chrome','tomorrow_night','ambiance']) {
       await page.evaluate(theme => editor.setTheme('ace/theme/' + theme), theme);
       await expect.poll(() => page.evaluate(() => editor.getTheme())).toBe('ace/theme/' + theme);
       expect(await page.evaluate(() => editor.getValue())).toBe(evidence.value);

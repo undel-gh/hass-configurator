@@ -9,6 +9,11 @@ import base64
 import re
 
 try:
+    from .dark_theme_overlay import CATALOG_PINS, transform_catalog
+except ImportError:
+    from dark_theme_overlay import CATALOG_PINS, transform_catalog
+
+try:
     from .ambiance_texture_overlay import AMBIANCE, transform_ambiance
 except ImportError:
     from ambiance_texture_overlay import AMBIANCE, transform_ambiance
@@ -250,6 +255,8 @@ def transform_autoit(raw):
 
 def apply_overlay(name, raw):
     """Transform only approved upstream members; all others are exact."""
+    if name in CATALOG_PINS:
+        return transform_catalog(name, raw)
     if name == AMBIANCE:
         return transform_ambiance(raw)
     if name == THEME:

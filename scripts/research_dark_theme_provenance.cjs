@@ -212,7 +212,7 @@ for(const [key,[repo,commit,file,pin]] of Object.entries(pins)){
   const url='https://raw.githubusercontent.com/'+repo+'/'+commit+'/'+file.split('/').map(encodeURIComponent).join('/');
   verify(key,execFileSync('curl',['--fail','--silent','--show-error','--location','--retry','2','--max-time','60',url],{maxBuffer:2*1024*1024}),pin,{repo,commit,file});
 }
-for(const [key,[file,pin]] of Object.entries(local))verify(key,fs.readFileSync(path.join(root,file)),pin,{file});
+for(const [key,[file,pin]] of Object.entries(local))verify(key,execFileSync('git',['show','b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c:'+file],{cwd:root,maxBuffer:4*1024*1024}),pin,{file,historicalTree:'b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c'});
 const sourceCss=s=>{const m=s.match(/^module\.exports = `([\s\S]*)`;\s*$/);check(m,'source wrapper');return m[1]};
 const delivered=s=>{const m=s.match(/n\.exports=(["'])(.*?)\1\}\),ace\.define/);check(m,'delivered carrier');return m[2].replace(/\\u([0-9a-f]{4})/gi,(_,h)=>String.fromCharCode(parseInt(h,16))).replaceAll("\\n","\n").replaceAll('\\"','"')};
 const d=delivered(f.d),t=delivered(f.t),m=delivered(f.m);

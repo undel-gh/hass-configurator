@@ -161,6 +161,7 @@ class MigrationRehearsalTests(unittest.TestCase):
             stack.enter_context(patch.object(ace_worker_profile, "PHP_PINS", {}))
             stack.enter_context(patch.object(ace_worker_profile, "AUTOIT_PINS", {}))
             stack.enter_context(patch.object(ace_worker_profile, "AMBIANCE_PINS", {}))
+            stack.enter_context(patch.object(ace_worker_profile, "CATALOG_PINS", {}))
             stack.enter_context(patch("sys.argv", argv))
             stack.enter_context(patch.object(migration, "inspect_candidate", return_value=(ace, family)))
             yaml = stack.enter_context(patch.object(migration, "inspect_yaml",
@@ -237,11 +238,11 @@ class MigrationRehearsalTests(unittest.TestCase):
                 verify.assert_called_once()
                 self.assertEqual(verify.call_args.args[0], dest / "hass_configurator")
                 result = json.loads(report.read_text("utf-8"))
-                self.assertEqual(result["curated_family_files"], 472)
+                self.assertEqual(result["curated_family_files"], 470)
                 self.assertEqual(result["overlay_verification"], {
-                    "vendor_resources_verified": 473, "js_yaml_files_verified": 2})
+                    "vendor_resources_verified": 471, "js_yaml_files_verified": 2})
                 self.assertEqual(len(result["excluded_workers"]), 5)
-                self.assertEqual(result["excluded_themes"], ["theme-kr_theme.js", "theme-kuroir.js"])
+                self.assertEqual(result["excluded_themes"], ["theme-dracula.js", "theme-kr_theme.js", "theme-kuroir.js", "theme-monokai.js"])
                 for name in result["excluded_workers"] + result["excluded_themes"] + result["excluded_snippets"]:
                     self.assertFalse((dest / "hass_configurator/vendor/ace" / name).exists())
 

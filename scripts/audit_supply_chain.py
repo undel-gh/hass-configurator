@@ -1222,7 +1222,16 @@ def installed_evidence(label, locked=False, os_packages=False):
     runtime_ambiance = {"status": "bounded-application-absence", "files": installed_files,
                         "texture_sha256": DELIVERED_TEXTURE, "guide_sha256": list(GUIDES),
                         "hits": [], "scope": "Exact raw PNG/canonical contiguous base64 and carrier digest; no arbitrary nested/dynamic encodings."}
-    result = {"label": label, "python": sys.version.split()[0],
+    try:
+        from .dark_theme_overlay import scan_theme_tree
+    except ImportError:
+        from dark_theme_overlay import scan_theme_tree
+    source_theme = scan_theme_tree(PACKAGE)
+    installed_theme = scan_theme_tree(installed)
+    if source_theme != installed_theme:
+        raise ValueError("Installed dark theme application file census drift")
+    result = {"label": label,
+              "runtime_excluded_themes": installed_theme, "python": sys.version.split()[0],
               "runtime_lodash": runtime_lodash,
               "runtime_ambiance": runtime_ambiance,
               "application_resources_verified": len(paths),

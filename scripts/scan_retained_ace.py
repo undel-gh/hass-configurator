@@ -12,6 +12,11 @@ try:
 except ImportError:
     from ace_worker_profile import ROOT, LOCK, read_profile, selected_family, validate_manifest, verify_vendor_tree
 
+try:
+    from .dark_theme_overlay import scan_theme_tree
+except ImportError:
+    from dark_theme_overlay import scan_theme_tree
+
 PACKAGE = ROOT / "hass_configurator"
 MARKERS = {
     "lodash": ("lodash/lodash.js", "Lodash <https://lodash.com", "4.17.21", "lodash.VERSION", "lodash"),
@@ -47,6 +52,7 @@ def main():
     verify_vendor_tree(PACKAGE, manifest["resources"])
     if hashlib.sha256(args.ace.read_bytes()).hexdigest() != lock["sha256"]:
         raise ValueError("Ace archive pin mismatch")
+    theme_absence = scan_theme_tree(PACKAGE)
     rows = []
     for path in sorted(PACKAGE.rglob("*")):
         if not path.is_file() or path.suffix not in {".js", ".html", ".css", ".py"}:
@@ -92,7 +98,7 @@ def main():
               "status": "marker-evidence-review-required", "excluded_workers": profile["excluded"],
               "excluded_themes": profile["excluded_themes"],
               "excluded_snippets": profile["excluded_snippets"],
-               "retained_family": len(selected), "runtime_files": rows,
+               "retained_family": len(selected), "runtime_files": rows, "excluded_theme_absence": theme_absence,
               "upstream_unminified_counterparts": upstream,
               "limitations": ["Literal indicators may be false positives or miss renamed/minified code.",
                               "Historical notices and excluded archive members are not runtime code.",

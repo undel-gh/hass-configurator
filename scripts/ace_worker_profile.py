@@ -7,6 +7,11 @@ from pathlib import Path
 import re
 
 try:
+    from .dark_theme_overlay import EXCLUDED, CATALOG_PINS
+except ImportError:
+    from dark_theme_overlay import EXCLUDED, CATALOG_PINS
+
+try:
     from .ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA, PHP_PINS, AUTOIT_PINS
 except ImportError:
     from ace_asset_overlay import THEME, UPSTREAM_SHA, DELIVERED_SHA, PHP_PINS, AUTOIT_PINS
@@ -64,10 +69,10 @@ def selected_family(profile, lock):
             or workers != set(lock["worker_files"])):
         raise ValueError("Worker profile does not exactly partition upstream family")
     themes = profile["excluded_themes"]
-    if (not isinstance(themes, list) or
+    if (themes != list(EXCLUDED) or
             any(not isinstance(name, str) or not re.fullmatch(r"theme-[a-z0-9_]+\.js", name)
                 or name not in lock["files_sha256"]
-                or name in {"theme-monokai.js", "theme-chrome.js", "theme-textmate.js"}
+                or name in {"theme-tomorrow_night.js", "theme-chrome.js", "theme-textmate.js"}
                 for name in themes) or len(set(themes)) != len(themes)):
         raise ValueError("Invalid curated theme exclusions")
     snippets = profile["excluded_snippets"]
@@ -97,6 +102,10 @@ def delivered_family(profile, lock):
     for name, (original, delivered) in AUTOIT_PINS.items():
         if selected.get(name) != original:
             raise ValueError("Unexpected AutoIt upstream lock digest: " + name)
+        selected[name] = delivered
+    for name, (original, delivered) in CATALOG_PINS.items():
+        if selected.get(name) != original:
+            raise ValueError("Unexpected theme catalog upstream lock digest: " + name)
         selected[name] = delivered
     return selected
 

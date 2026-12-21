@@ -17,8 +17,8 @@ class VendoredAssetsTests(unittest.TestCase):
     def test_hash_manifest_is_complete_and_matches_every_file(self):
         self.assertEqual(MANIFEST["schema"], 1)
         resources = MANIFEST["resources"]
-        self.assertEqual(len([p for p in resources if p.startswith("vendor/ace/")]), 472)
-        self.assertEqual(len(resources), 492)
+        self.assertEqual(len([p for p in resources if p.startswith("vendor/ace/")]), 470)
+        self.assertEqual(len(resources), 490)
         for name, checksum in resources.items():
             with self.subTest(name=name):
                 source = PACKAGE / name
@@ -63,7 +63,7 @@ class VendoredAssetsTests(unittest.TestCase):
         for name, expected_mime in (
             ("vendor/ace/ace.js", "text/javascript"),
             ("vendor/ace/mode-yaml.js", "text/javascript"),
-            ("vendor/ace/theme-monokai.js", "text/javascript"),
+            ("vendor/ace/theme-tomorrow_night.js", "text/javascript"),
             ("vendor/ace/worker-yaml.js", "text/javascript"),
             ("vendor/mdi/css/materialdesignicons.min.css", "text/css"),
             ("vendor/mdi/fonts/materialdesignicons-webfont.woff2", "font/woff2"),

@@ -118,3 +118,8 @@ open; no automatic restoration, license clearance or merge approval.
 ## R5.8c — whole-runtime Lodash disposition
 
 See [ACE_LODASH_RUNTIME_DISPOSITION.md](ACE_LODASH_RUNTIME_DISPOSITION.md) for exact prior artifact checks, full-family positive-control research, source-lock family census, advisory recheck, and new source/rebuild/installed application gates. Prior scoped XML-worker removal disposition preserved, no blanket absence, risk acceptance or VEX. New exact-HEAD CI and independent review pending.
+
+
+## R5.9a.5.4 — Current profile
+
+Retain 470 of 495 Ace assets (six workers, 44 themes); exclude five workers, four themes and 16 snippet collections. The full upstream lock is unchanged. Current dark default is Tomorrow Night; old Monokai, Dracula and krTheme aliases migrate to it, Kuroir to Chrome. Four Ace extension catalogs now have fail-closed metadata-only overlays. Previous retained Monokai and catalog name-only states above are historical. See [implementation](ACE_COMBINED_DARK_THEME_IMPLEMENTATION.md).

@@ -74,9 +74,9 @@ class EmbeddedImageProfileTests(unittest.TestCase):
         clean = {"path": "vendor/ace/theme-iplastic.js", "format": "png",
                  "sha256": STRIPPED_SHA, "trailing_bytes": 0, "profiles": []}
         other = {**clean, "sha256": "0" * 64}
-        report = {"theme_files": [str(i) for i in range(46)],
+        report = {"theme_files": [str(i) for i in range(44)],
                   "images": [clean, other, other] +
-                            [{**other, "path": "vendor/ace/theme-other.js"}] * 80,
+                            [{**other, "path": "vendor/ace/theme-other.js"}] * 76,
                   "issues": []}
         self.assertEqual(check_iplastic_delivered(report)["profile_occurrences"], 0)
         report["images"].append({**other, "path": "renamed.bin",

@@ -11,8 +11,7 @@ Canonical matrix remains [ace-theme-dispositions.json](ace-theme-dispositions.js
 This action plan is separate from historical declaration, review priority and
 disposition; no change to these fields. Machine-readable companion:
 [ace-theme-clarification-plan.json](ace-theme-clarification-plan.json).
-48 historical theme IDs, 46 retained, 31 standard and 15 elevated (R5.6c.4; earlier counts below are historical);
-two excluded. Root Ace BSD and file-level historical declarations
+48 historical theme IDs, 44 retained (31 standard and 13 elevated), four excluded after R5.9a.5.4. Earlier counts and action-plan tables below are historical; see the canonical machine registers for the current projection. Root Ace BSD and file-level historical declarations
 are not blanket grants over original themes. Compare actual retained CSS,
 wrapper, input and embedded assets, not only names or palette overlap.
 Do not require every author to reply where sufficient applicable terms
@@ -422,3 +421,7 @@ R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his 
 ## R5.6c.4 — Smeagol response and early Gollum MIT scope
 
 [Primary-source assessment](ACE_THEME_LINEAGE_RESEARCH.md#r56c4--smeagol-maintainer-clarification-and-historical-gollum-mit-attribution-reconciliation). Legacy GitHub moves elevated -> standard-retain-review; 31 standard / 15 elevated / 2 excluded, action groups 31 standard / 2 priority-license-scope / 2 core-linked / 4 existing-clarification / 7 new candidates / 2 excluded. Both existing contacts remain in the register; no repeat outreach. Gollum MIT is primary scoped attribution; Smeagol BSD records remain partial conservative historical attribution pending independent review; exact earlier MIT LICENSE unchanged. Dracula remains elevated; D5 decision open. No new license assignment or clearance, no runtime, profile or distribution change.
+
+## R5.9a.5.4 — Combined dark-theme implementation
+
+Monokai and Dracula are excluded-reassessment-open, no active payload locations. The 19 contact rows and historical scoped Dracula MIT evidence survive in the prior tree and exclusion record; neither is an active component. Tomorrow Night remains review-open and is the retained dark default. Current canonical groups: 31 standard, 2 core-linked, 4 existing clarification, 7 new clarification candidate, 4 excluded; the prior priority-license-scope group is superseded by D5. [Implementation record](ACE_COMBINED_DARK_THEME_IMPLEMENTATION.md).

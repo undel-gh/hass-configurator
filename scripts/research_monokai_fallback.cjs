@@ -169,12 +169,13 @@ function research(files) {
 const root = path.resolve(__dirname, '..');
 const files = {};
 for (const [name, expected] of Object.entries(pins)) {
-  const bytes = fs.readFileSync(path.join(root,name));
+  const bytes = execFileSync('git',['show','b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c:'+name],{cwd:root,maxBuffer:4*1024*1024});
   const hash = crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
   if (hash !== expected) throw Error('R5.9a.5 pinned source drift: '+name);
   files[name] = bytes.toString('utf8');
 }
 const result = research(files);
+result.historicalTree = "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c";
 result.sourceCheckout = execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
 result.nodeVersion = process.version;
 result.sourcePins = pins;

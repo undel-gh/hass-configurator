@@ -9,10 +9,6 @@
       "count": 31
     },
     {
-      "id": "priority-license-scope",
-      "count": 2
-    },
-    {
       "id": "core-linked-review",
       "count": 2
     },
@@ -26,7 +22,7 @@
     },
     {
       "id": "excluded-no-restore",
-      "count": 2
+      "count": 4
     }
   ],
   "rows": [
@@ -235,18 +231,14 @@
     },
     {
       "theme": "dracula",
-      "distribution": "retained",
+      "distribution": "excluded",
       "review_priority": "elevated",
-      "disposition": "retained-review-open",
-      "action_group": "priority-license-scope",
-      "locations": [
-        "vendor/ace/theme-dracula.js"
-      ],
-      "additional_components": [
-        "ace-theme-dracula"
-      ],
+      "disposition": "excluded-reassessment-open",
+      "action_group": "excluded-no-restore",
+      "locations": [],
+      "additional_components": [],
       "evidence_document": "docs/ACE_DRACULA_INHERITED_RIGHTS.md",
-      "basis_and_gap": "R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md.",
+      "basis_and_gap": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json.",
       "first_action_contacts": []
     },
     {
@@ -454,7 +446,7 @@
       "locations": [],
       "additional_components": [],
       "evidence_document": "docs/ACE_THEME_PROPORTIONAL_REVIEW.md",
-      "basis_and_gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed.",
+      "basis_and_gap": "Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; migrated to retained Tomorrow Night in R5.9a.5.4. No restoration.",
       "first_action_contacts": []
     },
     {
@@ -522,19 +514,15 @@
     },
     {
       "theme": "monokai",
-      "distribution": "retained",
+      "distribution": "excluded",
       "review_priority": "elevated",
-      "disposition": "retained-review-open",
-      "action_group": "priority-license-scope",
-      "locations": [
-        "vendor/ace/theme-monokai.js"
-      ],
+      "disposition": "excluded-reassessment-open",
+      "action_group": "excluded-no-restore",
+      "locations": [],
       "additional_components": [],
       "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
-      "basis_and_gap": "Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback.",
-      "first_action_contacts": [
-        "monokai-existing"
-      ]
+      "basis_and_gap": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json.",
+      "first_action_contacts": []
     },
     {
       "theme": "nord_dark",
@@ -690,7 +678,7 @@
         "ace-theme-tomorrow"
       ],
       "evidence_document": "docs/ACE_WORKER_ATTRIBUTION.md",
-      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping.",
+      "basis_and_gap": "Same direct contribution and MIT notice; variant-specific mapping. R5.9a.5.4 retained exact carrier becomes dark default; UX/contrast, original and later contribution scopes, and independent acceptance remain open.",
       "first_action_contacts": []
     },
     {

@@ -1514,7 +1514,7 @@ def historic_license_research(fetch, source, source_file):
                      "licensed_before_split": pre_split_pin, "split_css": css_pin,
                      "split_wrapper": split_pin, "bsd_wrapper": bsd_pin,
                      "css_source_transfer_exact": True, "bsd_wrapper_body_equal": True,
-                     "disposition": "excluded-reassessment-open" if name in {"kr_theme", "kuroir"} else "retained-review-open"})
+                     "disposition": "excluded-reassessment-open" if name in {"kr_theme", "kuroir", "monokai", "dracula"} else "retained-review-open"})
     root, root_pin = reference("ajaxorg/ace", BSD_COMMIT, "LICENSE",
                                "4760be2a6220cf545129b233e20574f2a7bb630e", fetch)
     current, _ = source_file(source, "LICENSE")
@@ -1693,12 +1693,12 @@ def post_bsd_theme_research(fetch, source, source_file):
 
 def verify_theme_history_coverage(retained, early, additional, later):
     names = [row["theme"] for group in (early, additional, later) for row in group]
-    if len(names) != len(set(names)) or set(names) != set(retained) | {"kr_theme", "kuroir"}:
+    if len(names) != len(set(names)) or set(names) != set(retained) | {"kr_theme", "kuroir", "monokai", "dracula"}:
         raise ValueError("Historical theme coverage differs from retained family")
-    if {"kr_theme", "kuroir"} & set(retained):
+    if {"kr_theme", "kuroir", "monokai", "dracula"} & set(retained):
         raise ValueError("Excluded themes remain absent during reassessment")
     return {"retained_count": len(retained), "historical_count": len(names),
-            "excluded": ["kr_theme", "kuroir"], "retained": sorted(retained),
+            "excluded": ["kr_theme", "kuroir", "monokai", "dracula"], "retained": sorted(retained),
             "status": "historical-snapshot-coverage-not-license-clearance"}
 
 
@@ -1890,11 +1890,11 @@ def verify_theme_dispositions(matrix, embedded, historical):
         expected[row["theme"]] = row["wrapper_declaration"]
     names = [row["theme"] for row in matrix["rows"]]
     if (len(names) != len(set(names)) or set(names) != set(expected)
-            or set(names) != set(historical["theme_history_coverage"]["retained"]) | {"kr_theme", "kuroir"}):
+            or set(names) != set(historical["theme_history_coverage"]["retained"]) | {"kr_theme", "kuroir", "monokai", "dracula"}):
         raise ValueError("Theme disposition coverage mismatch")
     for row in matrix["rows"]:
         theme = row["theme"]
-        excluded = theme in {"kr_theme", "kuroir"}
+        excluded = theme in {"kr_theme", "kuroir", "monokai", "dracula"}
         if (row["distribution"] != ("excluded" if excluded else "retained")
                 or row["disposition"] != ("excluded-reassessment-open" if excluded else "retained-review-open")
                 or row["historical_declaration"] != expected[theme]

@@ -161,3 +161,8 @@ R5.8a.2 live cross-check update: expected global 100 embedded records / 109 noti
 R5.8a.3.1 live cross-check update: global 102 embedded records / 110 notices / 97 BOM components after two non-grammar MDN/BCD source-family CC0 records and one shared notice. Offline foundation #536 reported the stale global counts as its only Python test failure; the existing strict live inventory assertion is preserved. All 37 grammar-family rows, 26 scoped grammar records, historical baseline artifacts and clearance dispositions unchanged. New exact-HEAD CI pending.
 
 R5.8a.3.4 live cross-check: Offline foundation #542 failed the stale global census (102/110/97 vs 105/113/99). Updated expected global census to 105 embedded records / 115 notices / 99 BOM components after two historical parser notices (no new library identity). Strict assertion unchanged; all grammar rows, scoped grammar records and historical artifact pins unchanged. New exact-HEAD CI pending.
+
+
+## R5.9a.5.4 — Inventory projection only
+
+The imported grammar scope is unchanged. Removal of the unrelated Dracula active component reduces the live counts to 104 embedded records, 114 notices and 98 source BOM components; historical artifacts and grammar mappings unchanged.
