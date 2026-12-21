@@ -72,7 +72,7 @@ for (const variant of ['direct', 'ingress']) {
     await expect.poll(()=>page.evaluate(()=>editor.session.getUndoManager().hasUndo())).toBe(true);
     const result = await page.evaluate(async ({excluded,canonical}) => {
       const eventIds = [], results = [];
-      editor.on('themeChange', e => eventIds.push(e.theme));
+      editor.renderer.on('themeChange', e => eventIds.push(e.theme));
       const original = {value:editor.getValue(),selected:editor.getSelectedText()};
       for (const id of excluded) for (const prefix of ['', 'ace/theme/', './theme/']) {
         const input = prefix+id, expected = id === 'kuroir' ? 'ace/theme/chrome' : canonical;
@@ -92,6 +92,7 @@ for (const variant of ['direct', 'ingress']) {
         mode:editor.session.getMode().$id, undo:editor.session.getUndoManager().hasUndo(), worker:editor.session.getUseWorker()};
     }, {excluded,canonical});
     expect(result.results.every(Boolean)).toBe(true);
+    expect(result.eventIds.length).toBeGreaterThanOrEqual(12);
     expect(result.eventIds.every(id=>[canonical,'ace/theme/chrome'].includes(id))).toBe(true);
     expect(result.after).toEqual(result.original);
     expect(result.mode).toBe('ace/mode/yaml'); expect(result.undo).toBe(true); expect(result.worker).toBe(false);
