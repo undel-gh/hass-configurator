@@ -95,3 +95,19 @@ scope substantially stronger; earliest Ace TextMate/Eclipse CSS,
 subsequent port/relicensing and separate assets still open. Reconciled
 live source pins and seven theme gaps, no scope/distribution/priority
 promotion. Existing contacts and HOLD unchanged, no new outreach.
+
+
+## R5.9b.5 — Earliest Ace CSS authority and BSD transition (2026-12-22)
+
+[Reassessment](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) verifies the
+April 2010 direct Jakobs HTML/editor CSS and tm.css split, Eclipse
+same-parent scaffold, September 2010 LGPL v3 root publication, November
+tri-license wrappers, January corrected initial developer attribution,
+2011 inline transfer, 2012 exact split and unchanged CSS at the BSD
+root/header transition. Current TextMate/Eclipse CSS literals equal
+delivered bytes; selected retained roles 7/7 and 6/7. This materially
+strengthens bounded Ace original/project authority evidence; does not
+prove all contributor consents, external antecedents, shared graphics
+or blanket third-party relicense. Preserve canonical dispositions and
+priorities, independent cumulative review and Draft/HOLD; no outreach
+or production/metadata changes.

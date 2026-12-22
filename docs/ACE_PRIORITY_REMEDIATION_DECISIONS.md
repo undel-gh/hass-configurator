@@ -108,3 +108,19 @@ change. Canonical and parent theme-register pins reconciled; original
 source chronology materially resolved, separate retained Ace CSS and
 independent acceptance still open. Previous B3 exact-HEAD 9/9 CI,
 native ZIP actual content inspected. PR #36/#32 Draft/HOLD.
+
+
+## R5.9b.5 — Earliest Ace CSS authority and BSD transition (2026-12-22)
+
+[Reassessment](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) verifies the
+April 2010 direct Jakobs HTML/editor CSS and tm.css split, Eclipse
+same-parent scaffold, September 2010 LGPL v3 root publication, November
+tri-license wrappers, January corrected initial developer attribution,
+2011 inline transfer, 2012 exact split and unchanged CSS at the BSD
+root/header transition. Current TextMate/Eclipse CSS literals equal
+delivered bytes; selected retained roles 7/7 and 6/7. This materially
+strengthens bounded Ace original/project authority evidence; does not
+prove all contributor consents, external antecedents, shared graphics
+or blanket third-party relicense. Preserve canonical dispositions and
+priorities, independent cumulative review and Draft/HOLD; no outreach
+or production/metadata changes.

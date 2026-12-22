@@ -124,6 +124,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_textmate_svn_authority.py
       - name: Replay original TextMate SVN-root license and exact theme import correspondence (research only)
         run: python scripts/research_textmate_svn_authority.py --output /tmp/hc-native-evidence/textmate-svn-authority.json
+      - name: Test earliest Ace theme authority and source transitions
+        run: python -m unittest discover -s tests -p test_early_ace_theme_authority.py
+      - name: Replay earliest TextMate and Eclipse CSS authority (research only)
+        run: python scripts/research_early_ace_theme_authority.py --output /tmp/hc-native-evidence/early-ace-theme-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -81,7 +81,7 @@ delivery location.
 | ambiance | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. Explicit release gate: establish identity/authority and downstream BSD redistribution scope of Space Editor #9 permission; author_association NONE and absent repository license do not establish contributor-wide rights. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | chrome | standard-retain-review | — | Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
-| cloud9_day | core-linked-review | — | 2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; recovered Mac Classic input grant is not early Ace CSS authority; evaluate actual core source rather than requesting separate Cloud9 author grant. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
+| cloud9_day | core-linked-review | — | 2016 nested Ace BSD, 2022 explicit contribution grant; R5.9b.5 strengthens linked early TextMate original Ace and transition authority; no separate grant, retain joint scope review. [Evidence](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) |
 | cloud9_night | standard-retain-review | ace-theme-tomorrow | 2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
 | cloud9_night_low_color | standard-retain-review | ace-theme-tomorrow | Same SDK/PR route and Tomorrow-family MIT notice; bounded CSS relation. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
 | cloud_editor | standard-retain-review | — | Root BSD/CONTRIBUTING and PR #5404; no explicit contributor grant in PR, no proven external CSS import; verify retained source. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
@@ -93,7 +93,7 @@ delivery location.
 | dawn | standard-retain-review | — | R5.9b.4: recovered r1279 root permission predates Powers r4563 contribution; r9020 exact Ace import. Strong original-source grant evidence; Twilight/Ace derivative scope and independent review remain. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
 | dracula | priority-license-scope | ace-theme-dracula | R5.9a.5.2: documented 2013 Monokai-sublime ancestry and retained scoped role witnesses. Existing Zeno MIT covers own material; original Monokai grant/scope unresolved. Elevated linked review; assess existing Monokai response and retained expression together. Optional Dracula exclusion preferred if unresolved at release; no new outreach or removal authorized. See ACE_DRACULA_INHERITED_RIGHTS.md. [Evidence](ACE_DRACULA_INHERITED_RIGHTS.md) |
 | dreamweaver | standard-retain-review | — | Jimenez tri-licensed CSS predates Isaacs plist, disabled converter; defer Isaacs outreach absent retained-source evidence. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
-| eclipse | standard-retain-review | — | R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
+| eclipse | standard-retain-review | — | R5.9b.5: April 2010 Jakobs CSS shares same-parent tm scaffold (19 common/9 equal blocks), 6/7 selected retained values. Inline corrected tri-license and exact split/BSD transition/current CSS verified. Earliest root license absent; contributor/title, antecedents and shared graphics review remain. [Evidence](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) |
 | github | standard-retain-review | ace-theme-github-gollum, ace-theme-github-smeagol | R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_dark | standard-retain-review | ace-theme-tomorrow | Explicit PR grant and Tomorrow MIT; isolated #9fcef6 uncertainty not standalone blocker absent additional retained expression. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | github_light_default | standard-retain-review | ace-theme-github-light-default | Primer MIT and PR grant; exact variant unresolved, no unsupported version claim. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -117,7 +117,7 @@ delivery location.
 | solarized_light | standard-retain-review | ace-theme-solarized | Same original/port evidence and notice. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | sqlserver | standard-retain-review | — | R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | terminal | standard-retain-review | ace-theme-tomorrow | R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
-| textmate | core-linked-review | — | Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. R5.9b.4: dated root permission and exact Mac Classic input favorable, but not proof of earliest Ace tm.css authority. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
+| textmate | core-linked-review | — | Core default CSS in ace.js; R5.9b.4 scoped Mac Classic grant; R5.9b.5 direct April Jakobs lineage before import (19 common/11 equal blocks), 7/7 selected retained values, inline tri-license and exact split/BSD transition/current CSS. Strong bounded Ace authority, individual contributions and joint scope remain. [Evidence](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) |
 | tomorrow | standard-retain-review | ace-theme-tomorrow | Kempson direct contribution PR #432 and MIT notice; exact original version/CLA execution unresolved, not automatic blocker. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | tomorrow_night | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | tomorrow_night_blue | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -441,3 +441,19 @@ later blanket grant. Original-source scope and still-distinct Ace
 CSS/graphics/third-party contribution authority require cumulative
 review. Retained statuses and contact decisions unchanged. No new
 mandatory author outreach solely for date; Ace #6038 remains open.
+
+
+## R5.9b.5 — Earliest Ace CSS authority and BSD transition (2026-12-22)
+
+[Reassessment](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) verifies the
+April 2010 direct Jakobs HTML/editor CSS and tm.css split, Eclipse
+same-parent scaffold, September 2010 LGPL v3 root publication, November
+tri-license wrappers, January corrected initial developer attribution,
+2011 inline transfer, 2012 exact split and unchanged CSS at the BSD
+root/header transition. Current TextMate/Eclipse CSS literals equal
+delivered bytes; selected retained roles 7/7 and 6/7. This materially
+strengthens bounded Ace original/project authority evidence; does not
+prove all contributor consents, external antecedents, shared graphics
+or blanket third-party relicense. Preserve canonical dispositions and
+priorities, independent cumulative review and Draft/HOLD; no outreach
+or production/metadata changes.

@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "a36dc650c9a104a2a3f9b49bb64fa5cce461da28"
+      "git_blob": "c4ae862aba8699720b2840c5c54135c15c53170a"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "bc8d2baa004e8019ac93970258bd5fa4ba8160cd"
+      "git_blob": "4c13a0e2ff05e805964b70b3b8e589bed5c91ceb"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -88,7 +88,7 @@
         "id": "cloud9_day",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred.",
+        "gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred. R5.9b.5: TextMate-linked early Ace source and tri-license/BSD transition now materially corroborated, including current core carrier. Not a new grant for Cloud9 Day; joint retained scope and contributor/title review remain.",
         "contact_ids": [
           "ace-maintainers"
         ]
@@ -186,7 +186,7 @@
         "id": "eclipse",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient.",
+        "gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient. R5.9b.5: first Eclipse CSS by Jakobs shares 19 selector occurrences and 9 equal blocks with same-parent tm.css; six of seven selected original values retained. Corrected tri-license header covers 2011 inline CSS, exact 2012 split and root BSD/header-only transition preserve both CSS payloads; current carrier exact. Positive Ace scaffold/project authority evidence, not proof of all contributors/antecedents or Eclipse project source import; retain release scope gate and shared graphics review.",
         "contact_ids": []
       },
       {
@@ -380,7 +380,7 @@
         "id": "textmate",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain.",
+        "gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain. R5.9b.5: immutable initial Jakobs HTML (April 2), April 6 external CSS, April 19 tm.css direct-parent split (19 shared selector occurrences, 11 equal blocks); seven selected retained roles; both 2011 inline tri-license and 2012 exact CSS split/root BSD/header-only transition verified, plus current core CSS carrier identity. Strong positive Ace original-author and project grant chronology, but individual rights/consent, external antecedents and shared scope remain open.",
         "contact_ids": [
           "ace-maintainers"
         ]
@@ -3303,7 +3303,7 @@
       "priority": "A",
       "route": "coordinated-existing",
       "functional_value": "High: TextMate and shared/default-linked CSS",
-      "gap": "R5.9b.4 recovers original SVN r1279 root license before direct official themes contributions, 8 exact Themes trees and 5 exact Ace imports. Strong scoped original-source grant/authority evidence, pre-grant Pastels followed by direct author revision; no proof of earliest Ace TextMate/Eclipse CSS, later adaptation/tri-license-BSD transition, shared graphics or third-party authority.",
+      "gap": "R5.9b.4 recovers original SVN r1279 root license before direct official themes contributions, 8 exact Themes trees and 5 exact Ace imports. Strong scoped original-source grant/authority evidence, pre-grant Pastels followed by direct author revision; no proof of earliest Ace TextMate/Eclipse CSS, later adaptation/tri-license-BSD transition, shared graphics or third-party authority. R5.9b.5 establishes bounded early Ace CSS direct-author/scaffold, corrected tri-license inline substance, exact standalone split and unchanged CSS through declared 2012 BSD transition. Positive original Ace authority evidence distinct from prior official input grant; contributor-specific consent/antecedents, inherited external CSS and later graphics remain open.",
       "proposal": "Cumulative review of recovered SVN-root grant and exact official sources; no further outreach solely for license date. Existing coordinated Ace request remains for early/core CSS, contribution/relicensing and remaining derivative scope. No modification without approval.",
       "acceptance": "Independent assessment of original source grant scope and retained attribution; resolve separate historical Ace CSS/derivative rights or approved scoped replacement, with shared CSS/themes/fallbacks checked.",
       "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",

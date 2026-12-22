@@ -83,7 +83,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred.",
+      "basis_and_gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred. R5.9b.5: TextMate-linked early Ace source and tri-license/BSD transition now materially corroborated, including current core carrier. Not a new grant for Cloud9 Day; joint retained scope and contributor/title review remain.",
       "first_action_contacts": [
         "ace-maintainers"
       ]
@@ -266,7 +266,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient.",
+      "basis_and_gap": "R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. Explicit release gate: establish historical grant/authority for April 2010 CSS and retained material; earliest tree lacks root LICENSE; later tri-license/BSD declarations alone are insufficient. R5.9b.5: first Eclipse CSS by Jakobs shares 19 selector occurrences and 9 equal blocks with same-parent tm.css; six of seven selected original values retained. Corrected tri-license header covers 2011 inline CSS, exact 2012 split and root BSD/header-only transition preserve both CSS payloads; current carrier exact. Positive Ace scaffold/project authority evidence, not proof of all contributors/antecedents or Eclipse project source import; retain release scope gate and shared graphics review.",
       "first_action_contacts": []
     },
     {
@@ -644,7 +644,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
-      "basis_and_gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain.",
+      "basis_and_gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain. R5.9b.5: immutable initial Jakobs HTML (April 2), April 6 external CSS, April 19 tm.css direct-parent split (19 shared selector occurrences, 11 equal blocks); seven selected retained roles; both 2011 inline tri-license and 2012 exact CSS split/root BSD/header-only transition verified, plus current core CSS carrier identity. Strong positive Ace original-author and project grant chronology, but individual rights/consent, external antecedents and shared scope remain open.",
       "first_action_contacts": [
         "ace-maintainers"
       ]

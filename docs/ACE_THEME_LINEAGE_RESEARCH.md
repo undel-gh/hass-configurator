@@ -186,3 +186,19 @@ Reproduced exact early CSS identity and 59/60 Smeagol equality by stripping comm
 Gollum MIT becomes primary scoped attribution for common retained highlighting roles. Preserve exact Gollum MIT notice and both Smeagol BSD reference files unchanged; Smeagol partial library record remains conservative historical attribution until independent reviewer accepts reclassification/removal, not proof of separate rights over upstream GitHub CSS. Update two embedded notes and add three exact early evidence pins to Gollum; no new component, license, ecosystem, version, PURL or OSV identity, no generated NOTICE index field change. Legacy GitHub proposed standard retention review, retained-review-open; preserve existing Ace port and Smeagol contact IDs, no new outreach. Exact immediate port source and earlier production CSS source not established; no material distinct Smeagol expression found, no adverse specific grant evidence in this bounded investigation. Independent assessment of authority/scope, UI origin, record classification and actual notice/BOM acceptance remains necessary. No whole-theme MIT clearance and no change to GitHub Dark/Light Default.
 
 New `scripts/research_legacy_github_mit.py` pins 11 upstream occurrences, checks exact shipped MIT and Smeagol declaration excerpt, initial/current role census, decoded carrier equality and bounded .gu negative witnesses; regression tests cover normalization and duplicate rejection. Isolated connector-source comparisons confirmed historical counts and 13/16 role values, new Python CLI/full CI not yet executed at new HEAD. R5.9a.5.3 baseline #564 source ZIP 16189835117 verified 315329 bytes, SHA-256 3f66ad0f056d38b0930f3e3d0263e0bd424ca7ff72fda831cc011307390ea0cb, 19/19 CRC; actual lineage and combined migration JSON exact cf414c96, 27 color role rows and 211 combined model checks; Python failed only at stale R5.9 themes pin (410 tests, one setUpClass error), other jobs and rehearsal #221/retained #206 success. Rebind three changed register pins, synchronize linked Dracula and current Smeagol observation, update combined research embedded pin; preserve all gates. No local full checkout or new exact CI/ZIP yet.
+
+
+## R5.9b.5 — Earliest Ace CSS authority and BSD transition (2026-12-22)
+
+[Reassessment](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) verifies the
+April 2010 direct Jakobs HTML/editor CSS and tm.css split, Eclipse
+same-parent scaffold, September 2010 LGPL v3 root publication, November
+tri-license wrappers, January corrected initial developer attribution,
+2011 inline transfer, 2012 exact split and unchanged CSS at the BSD
+root/header transition. Current TextMate/Eclipse CSS literals equal
+delivered bytes; selected retained roles 7/7 and 6/7. This materially
+strengthens bounded Ace original/project authority evidence; does not
+prove all contributor consents, external antecedents, shared graphics
+or blanket third-party relicense. Preserve canonical dispositions and
+priorities, independent cumulative review and Draft/HOLD; no outreach
+or production/metadata changes.
