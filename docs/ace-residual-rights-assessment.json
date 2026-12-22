@@ -22,7 +22,7 @@
     },
     "grammars": {
       "path": "docs/ace-grammar-consolidated-assessment.json",
-      "git_blob": "995287a9be7a9745e14ce47e9a39c27da278e3f3"
+      "git_blob": "e3af93a0c415088a89bf8b459d606093808f7ea4"
     },
     "workers": {
       "path": "docs/ace-retained-workers-reconciliation.json",
@@ -3494,7 +3494,7 @@
       "priority": "A",
       "route": "source-authority",
       "functional_value": "High: Jade and TypeScript share mode-vue.js",
-      "gap": "Jade original bundle rights and exact 2012 Microsoft Open Technologies TypeScript sample without specific grant; shared carrier.",
+      "gap": "Jade original bundle rights and exact 2012 Microsoft Open Technologies TypeScript sample still without specific distribution grant; five byte-identical highlighter module copies across four carriers, Vue shared dependency. Later Microsoft Apache-2.0/MIT grammar witnesses do not map exact retained fields.",
       "proposal": "Seek original scope and Microsoft rights successor/source clarification. Evaluate independently sourced replacement of only affected modules; never remove mode-vue.js blindly.",
       "acceptance": "Resolve two independent rights paths and verify mode-vue.js, TSX/Vue/Jade dependency behavior.",
       "source": "docs/ace-grammar-consolidated-assessment.json",

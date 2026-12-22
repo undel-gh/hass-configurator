@@ -2294,3 +2294,7 @@ historical pin occurrences, 90 BOM components. 37 families, 24 scoped /
 16 also review-open. Proposed batch clarification and remediation gates,
 no author requests, runtime/notice/inventory change or clearance. New
 exact-HEAD CI pending.
+
+### R5.9b.2 — Jade and TypeScript residual authority / shared Vue carrier
+
+[Research, exact pins, and disposition](ACE_SHARED_VUE_GRAMMAR_RIGHTS.md). Observed 44 default-branch Jade snapshots (21 distinct Git-verified blobs); four exact active fields separate from four source-only block-comment fields. Additional exact TypeScript identifier-fragment lineage from 2012 through 2015/2018, all three current carrier copies. Later Microsoft 2015 Apache-2.0 and 2016 MIT grammar files explicitly compared: zero exact original/current complete-pattern matches and zero examined residual substring hits; not a retroactive grant. Five byte-identical highlighter instances across four files, 470 JS files scanned, 31 lines x3 actual Node tokenizer replay across isolated and mixed load orders. Both families remain review-open; no removal, replacement, new license, grant, or outreach. Existing source credit and active runtime unchanged. CI evidence pending.

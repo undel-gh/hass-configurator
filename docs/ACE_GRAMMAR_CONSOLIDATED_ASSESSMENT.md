@@ -166,3 +166,7 @@ R5.8a.3.4 live cross-check: Offline foundation #542 failed the stale global cens
 ## R5.9a.5.4 — Inventory projection only
 
 The imported grammar scope is unchanged. Removal of the unrelated Dracula active component reduces the live counts to 104 embedded records, 114 notices and 98 source BOM components; historical artifacts and grammar mappings unchanged.
+
+## R5.9b.2 — shared Vue residual-scope update
+
+[Research evidence](ACE_SHARED_VUE_GRAMMAR_RIGHTS.md) expands Jade / TypeScript only: live historical pin occurrences 338 (formerly 316), Jade 43, TypeScript 19. Exact module and tokenizer evidence constrains any future remediation across mode-jade.js, mode-typescript.js, mode-tsx.js and mode-vue.js. Earlier baseline counts above remain historical. Both rows remain review-open with unresolved original authority; later Microsoft grammar grants are distinct comparative inputs, not assigned to the 2012 sample. All active scoped records, component identities, counts and proposed approval boundaries unchanged.

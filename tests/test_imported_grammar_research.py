@@ -637,3 +637,76 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 audit.verify_typescript_mirrors(original, bad_mirrors, bad_credit,
                                                 source, others)
+
+    def test_jade_distinct_history_and_comment_boundaries(self):
+        import json
+        from xml.sax.saxutils import escape
+
+        patterns = [r"\)", r"\.[\w-]+", r"#[\w-]+", r"[#!]\{[^\}]+\}"]
+        comments = ["$", r"^((?=(\1)([\w#\.]|$\n?))|^$\n?)", r"^(?!\1\s+)", r"^(\s*)(\:cdata)"]
+
+        def grammar(values, label):
+            return ("<plist><dict><key>patterns</key><array>" + "".join(
+                "<dict><key>match</key><string>" + escape(v) + "</string></dict>" for v in values)
+                + "</array><key>name</key><string>" + label + "</string></dict></plist>").encode()
+
+        def js(values):
+            return ("[" + ",".join("{regex:" + json.dumps(v) + "}" for v in values) + "]").encode()
+
+        sequence = ["1000"] * 7 + ["0110"] + ["1110"] * 2 + ["1111"] * 11
+        history = [grammar([p for p, bit in zip(patterns, mask) if bit == "1"], str(i))
+                   for i, mask in enumerate(sequence)]
+        origin = grammar(patterns + comments, "origin")
+        delivered = js(patterns)
+        current = delivered + b"/*" + js(comments) + b"*/" + b"/* empty */" * 6
+        self.assertEqual(audit.jade_history_replay(history, origin, current, [delivered])[
+            "retained_active_exact_count"], 4)
+        for bad in (history[:-1], history[:1] * 21, [history[1], history[0]] + history[2:7]
+                    + [grammar(patterns, "unexpected")] + history[8:]):
+            with self.assertRaises(ValueError):
+                audit.jade_history_replay(bad, origin, current, [delivered])
+        with self.assertRaisesRegex(ValueError, "commented field relation"):
+            audit.jade_history_replay(history, origin, current.replace(b"/*", b"//", 1), [delivered])
+        with self.assertRaisesRegex(ValueError, "carrier relation"):
+            audit.jade_history_replay(history, origin, current, [js(patterns[:-1])])
+
+    def test_typescript_identifier_third_fragment_and_later_grant_boundary(self):
+        import json
+        from xml.sax.saxutils import escape
+
+        fragment = r"[a-zA-Z0-9_?.$][\w?.$]*"
+        class_pattern = r"(class|type)(\s+[a-zA-Z0-9_?.$][\w?.$]*)"
+
+        def grammar(values, uuid="21e323af-f665-4161-96e7-5087d262557e"):
+            return ("<plist><dict><key>uuid</key><string>" + uuid + "</string><key>patterns</key><array>"
+                    + "".join("<dict><key>match</key><string>" + escape(v) + "</string></dict>" for v in values)
+                    + "</array></dict></plist>").encode()
+
+        def js(values):
+            return ("[" + ",".join("{regex:" + json.dumps(v) + "}" for v in values) + "]").encode()
+
+        early = [fragment, "a" + fragment + fragment]
+        original, initial = grammar(early), js(early)
+        history = [initial, js(early + ["b" + fragment + fragment]), js([class_pattern])]
+        current = js([class_pattern])
+        self.assertEqual(audit.typescript_identifier_replay(original, initial, history, current,
+            [current], fragment, class_pattern)["layer_field_and_occurrence_counts"][-1], [1, 1])
+        with self.assertRaisesRegex(ValueError, "fragment lineage drift"):
+            audit.typescript_identifier_replay(original, initial, history, current,
+                [js([fragment])], fragment, class_pattern)
+
+        later = {name: grammar([f"p{i}" for i in range(unique)] + ["p0"] * (count - unique), uuid)
+                 for name, count, unique, uuid in (
+                     ("ms-st-2015", 64, 51, "6bca3b85-82b7-4828-9573-8b91192dffe6"),
+                     ("ms-tm-2015", 99, 81, "ef98eb90-bf9b-11e4-bb52-0800200c9a66"),
+                     ("ms-tm-2016", 286, 215, "ef98eb90-bf9b-11e4-bb52-0800200c9a66"))}
+        licenses = [b"Apache License Version 2.0, January 2004"] * 2 + [b"MIT License Copyright (c) Microsoft Corporation"]
+        readme = b"TypeScript-TmLanguage shared across multiple editors"
+        result = audit.typescript_later_grammar_replay(original, current, later, licenses, readme, fragment)
+        self.assertFalse(result["original_sample_grant_established"])
+        with self.assertRaisesRegex(ValueError, "license or transfer witness"):
+            audit.typescript_later_grammar_replay(original, current, later, licenses, b"unrelated", fragment)
+        bad = dict(later)
+        bad["ms-tm-2016"] = bad["ms-tm-2016"].replace(b">p1<", (">" + escape(fragment) + "<").encode())
+        with self.assertRaisesRegex(ValueError, "pattern relation drift"):
+            audit.typescript_later_grammar_replay(original, current, bad, licenses, readme, fragment)

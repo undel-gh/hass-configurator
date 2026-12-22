@@ -496,6 +496,40 @@ def check_pattern_introductions(introductions, cached):
     return results
 
 
+def jade_history_replay(snapshots, origin, current, copies):
+    """Replay the 21 pinned distinct historical inputs, not executable JS."""
+    patterns = [r"\)", r"\.[\w-]+", r"#[\w-]+", r"[#!]\{[^\}]+\}"]
+    if len(snapshots) != 21 or len({git_blob_sha1(raw) for raw in snapshots}) != 21:
+        raise ValueError("Jade distinct history census drift")
+    history = [plist_patterns(raw) for raw in snapshots]
+    presence = ["".join("1" if p in values else "0" for p in patterns) for values in history]
+    if presence != ["1000"] * 7 + ["0110"] + ["1110"] * 2 + ["1111"] * 11:
+        raise ValueError("Jade historical four-pattern sequence drift")
+    source = set(plist_patterns(origin))
+    current_fields = set(lexical_patterns(current, quoted_keys=True)[0])
+    common = current_fields.copy()
+    for raw in copies:
+        common &= set(lexical_patterns(raw, quoted_keys=True)[0])
+    if not copies or source & common != set(patterns) or set.union(*(set(v) for v in history)) & common != set(patterns):
+        raise ValueError("Jade historical/current carrier relation drift")
+    # This is the fixed, already blob-verified Ace source, not a generic JS
+    # comment parser. The seven inspected block-comment boundaries are pinned.
+    comments = re.findall(rb"/\*[\s\S]*?\*/", current)
+    uncommented = re.sub(rb"/\*[\s\S]*?\*/", b"", current)
+    comment_fields = set(lexical_patterns(b"\n".join(comments), quoted_keys=True)[0])
+    active_fields = set(lexical_patterns(uncommented, quoted_keys=True)[0])
+    source_only = {"$", r"^((?=(\1)([\w#\.]|$\n?))|^$\n?)", r"^(?!\1\s+)", r"^(\s*)(\:cdata)"}
+    if (len(comments) != 7 or source & active_fields != set(patterns)
+            or source & comment_fields != source_only or (source & current_fields) - common != source_only):
+        raise ValueError("Jade source-only commented field relation drift")
+    return {"distinct_change_points": len(history), "pattern_presence": presence,
+            "plist_positions_unique": [[len(v), len(set(v))] for v in history],
+            "source_only_commented_count": len(source_only),
+            "source_only_commented_sha256": sorted(pattern_digest(p) for p in source_only),
+            "retained_active_exact_count": len(patterns),
+            "scope": "Fixed-source lexical and comment boundary replay; not semantic equivalence or authority."}
+
+
 def check_jade_authority(row, cached, current, carrier_raw):
     """Reconstruct original PR/template/header and retained literal lineage."""
     spec = row["jade_authority"]
@@ -557,6 +591,19 @@ def check_jade_authority(row, cached, current, carrier_raw):
     if (r"\)" not in plist_patterns(cached(old_grammar))
             or set(p for item in spec["source_introductions"] for p in item["patterns"]) != expected):
         raise ValueError("Jade historical contributor scope mismatch")
+    observed = spec["observed_history"]
+    commits = observed["commits"]
+    points = observed["change_points"]
+    first_seen = {}
+    for witness in commits:
+        first_seen.setdefault(witness["git_blob"], witness["revision"])
+    if (len(commits) != 44 or len({c["revision"] for c in commits}) != 44
+            or any(not PIN.fullmatch(c[k]) for c in commits for k in ("revision", "git_blob"))
+            or list(first_seen.items()) != [(p["git_blob"], p["revision"]) for p in points]):
+        raise ValueError("Jade observed default-branch history register drift")
+    history_report = jade_history_replay([cached(p) for p in points], cached(row["grammar"]), current,
+                                         [raw for pair in carrier_raw.values() for raw in pair])
+    history_report["observed_commits"] = len(commits)
     return {"original_pr": spec["pr"], "original_rebased_blobs_exact": True,
             "original_pr_root_tri_license": True, "rebased_root_bsd": True,
             "generated_header_exact_template": True, "wrapper_body_exact": True,
@@ -564,6 +611,7 @@ def check_jade_authority(row, cached, current, carrier_raw):
             "first_ace_retained_all_carriers": len(early & all_values),
             "retained_pattern_sha256": sorted(pattern_digest(p) for p in expected),
             "source_introductions": introductions,
+            "observed_history": history_report,
             "status": spec["status"],
             "limitations": "Pinned file and literal lineage only; historical author dates and authority assessed separately."}
 
@@ -579,6 +627,53 @@ def verify_typescript_mirrors(original, mirrors, readme, source_readme, other_re
             or any(b"sublime-text-vi-emacs-typescript-enabled.aspx" not in raw
                    for raw in other_readmes)):
         raise ValueError("Historical TypeScript sample source credit differs")
+
+
+def typescript_later_grammar_replay(original, current, later, licenses, transfer_readme, fragment):
+    """Later explicitly licensed Microsoft files are comparative witnesses only."""
+    names = ("ms-st-2015", "ms-tm-2015", "ms-tm-2016")
+    if tuple(later) != names or len(licenses) != 3:
+        raise ValueError("Later TypeScript grammar witness scope drift")
+    if (any(b"Apache License" not in raw or b"Version 2.0, January 2004" not in raw for raw in licenses[:2])
+            or b"MIT License" not in licenses[2] or b"Copyright (c) Microsoft Corporation" not in licenses[2]
+            or b"TypeScript-TmLanguage" not in transfer_readme
+            or b"shared across multiple editors" not in transfer_readme):
+        raise ValueError("Later TypeScript license or transfer witness drift")
+    source = set(plist_patterns(original))
+    retained = set(lexical_patterns(current, quoted_keys=True)[0])
+    report = {}
+    for name, counts, uuid in zip(names, ((64, 51), (99, 81), (286, 215)), (
+            "6bca3b85-82b7-4828-9573-8b91192dffe6", "ef98eb90-bf9b-11e4-bb52-0800200c9a66",
+            "ef98eb90-bf9b-11e4-bb52-0800200c9a66")):
+        raw = later[name]
+        values = plist_patterns(raw)
+        distinct = set(values)
+        if ((len(values), len(distinct)) != counts or plist_uuid(raw) != uuid
+                or distinct & source or distinct & retained
+                or any(fragment in p or "constructor|declare|interface|as|AS" in p
+                       or r"this\.|string\b|bool\b" in p for p in values)):
+            raise ValueError("Later TypeScript original/current pattern relation drift: " + name)
+        report[name] = {"positions": len(values), "unique": len(distinct), "uuid": uuid,
+                        "exact_original_fields": 0, "exact_current_fields": 0,
+                        "retained_fragment_hits": 0}
+    return {"witnesses": report, "later_license_scope_only": True,
+            "clearance": "not-granted", "original_sample_grant_established": False}
+
+
+def typescript_identifier_replay(original, initial, history, current, copies, fragment, class_pattern):
+    """Third retained ordered fragment, separate from keyword and type lists."""
+    if (fragment != r"[a-zA-Z0-9_?.$][\w?.$]*"
+            or class_pattern != r"(class|type)(\s+[a-zA-Z0-9_?.$][\w?.$]*)" or len(history) != 3):
+        raise ValueError("TypeScript identifier specification drift")
+    layers = [plist_patterns(original)] + [lexical_patterns(raw, quoted_keys=True)[0]
+        for raw in (initial, *history, current)]
+    counts = [[sum(fragment in p for p in values), sum(p.count(fragment) for p in values)] for values in layers]
+    if (counts != [[2, 3], [2, 3], [2, 3], [3, 5], [1, 1], [1, 1]]
+            or class_pattern not in layers[-2] or class_pattern not in layers[-1]
+            or not copies or any(class_pattern not in lexical_patterns(raw, quoted_keys=True)[0] for raw in copies)):
+        raise ValueError("TypeScript identifier-fragment lineage drift")
+    return {"layer_field_and_occurrence_counts": counts,
+            "class_pattern_sha256": pattern_digest(class_pattern), "all_carriers": True}
 
 
 def check_typescript_authority(row, cached, current, carrier_raw):
@@ -609,11 +704,20 @@ def check_typescript_authority(row, cached, current, carrier_raw):
         for raw in pair:
             if not retained <= set(lexical_patterns(raw, quoted_keys=True)[0]):
                 raise ValueError("TypeScript retained keyword/type witness differs")
+    later = spec["later_official_grammars"]
+    later_report = typescript_later_grammar_replay(original, current,
+        {name: cached(later[name]) for name in ("ms-st-2015", "ms-tm-2015", "ms-tm-2016")},
+        [cached(later[name]) for name in ("ms-st-license", "ms-tm-2015-license", "ms-tm-2016-license")],
+        cached(later["ms-st-transfer"]), spec["identifier_fragment"])
+    identifier = typescript_identifier_replay(original, cached(row["ace_history"]),
+        [cached(p) for p in spec["history"]], current,
+        [raw for pair in carrier_raw.values() for raw in pair], spec["identifier_fragment"], spec["current_class_pattern"])
     return {"mirror_count": 3, "byte_exact_mirrors": True,
             "sample_credit": spec["attributed_author"], "source_unique": len(source),
             "initial_unique": len(early), "current_unique": len(now),
             "exact_source_current": len(source & now), "exact_initial_current": len(early & now),
             "retained_keyword_type_sha256": sorted(pattern_digest(p) for p in retained),
+            "identifier_fragment_lineage": identifier, "later_official_grammars": later_report,
             "historical_expansion_and_rewrite": True, "status": spec["status"],
             "limitations": "Exact mirror and lexical lineage only; original sample distribution license not established."}
 

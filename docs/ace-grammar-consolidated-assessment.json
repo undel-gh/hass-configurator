@@ -8,7 +8,7 @@
     "source_grammar_recovered": 33,
     "carriers": 40,
     "module_carrier_occurrences": 41,
-    "historical_pin_occurrences": 316,
+    "historical_pin_occurrences": 338,
     "scoped_families": 24,
     "scoped_records": 26,
     "without_scoped": 13,
@@ -428,12 +428,12 @@
         "mode-vue.js"
       ],
       "source_grammar_recovered": true,
-      "historical_pin_occurrences": 28,
+      "historical_pin_occurrences": 43,
       "scoped_records": [],
       "residual_review_records": [
         "ace-generated-grammar-local-input-review"
       ],
-      "remaining_scope": "External original contributions; generated BSD header and Ace transition do not establish grant.",
+      "remaining_scope": "44 observed default-branch snapshots, 21 distinct blobs; four exact retained active patterns plus four source-only commented fields. External original contributions remain unresolved; generated BSD header and Ace transition do not establish grant.",
       "proposed_route": "author-clarification",
       "proposed_contact": "Luke Gallagher; Micheil Smith; historical Jade bundle contributors; Garen Torikian / Ace",
       "remediation_candidate": "Prefer verified scope or replacement; Vue carrier dependency must be preserved.",
@@ -843,12 +843,12 @@
         "mode-vue.js"
       ],
       "source_grammar_recovered": true,
-      "historical_pin_occurrences": 12,
+      "historical_pin_occurrences": 19,
       "scoped_records": [],
       "residual_review_records": [
         "ace-generated-grammar-local-input-review"
       ],
-      "remaining_scope": "Exact 2012 Microsoft sample; no specific distribution license, conditional MS-LPL lead only.",
+      "remaining_scope": "Exact 2012 Microsoft sample; keyword/type and identifier fragment lineage retained. 2015 Apache-2.0 and 2016 MIT official grammar witnesses have no exact 2012/current field overlap; no specific original distribution license, conditional MS-LPL lead only.",
       "proposed_route": "source-acquisition",
       "proposed_contact": "Microsoft Open Technologies rights successor / Olivier Bloch; Garen Torikian / Ace",
       "remediation_candidate": "High functional priority; recover sample terms or approve verified substitute; TSX/Vue shared dependencies.",

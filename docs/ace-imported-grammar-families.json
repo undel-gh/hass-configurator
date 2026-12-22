@@ -1687,10 +1687,100 @@
           "revision": "cc565c710073bd2cd3297d82907f1a93ce267abc",
           "path": "Syntaxes/Jade.tmLanguage",
           "git_blob": "66f2d6b709b6f10d1c857527f59090b23077bb32"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "c3afd3666bd919e84918c1d01ebc350e25f05885",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "342f891dcd709fa5642fbfdd48bc74b6a23ec269",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "66312b6da6191214e22d016ba3e2594ac80ab2af"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "721c46df29dbf665fb7fce411f0da4855740c459",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "106a3f6aba4e0425a82e13d9999f03d703b8d543"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "9507c7f59a22ee7a7b0b9753e27567c1b08e0ccc",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "c86a3dbf9fc7ec065bb579f95190c761c2970762"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "44ff1a539ba7967415506d886bbb40e1ef5da8b2",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "425fc413b017ab0a9688ed9375bc0fdb0491616a"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "d61d368553fbea71023480905afbac7b092e7b22",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "e33cce115c1ef5248440e0d862c1645624ca9fa8"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "4462237fa52d0f112c80ca186749dc42bc36860a",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "15209049a5bdfc6b9e14a2037b6ac11093795b2e"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "001a7a95d217f769fe7cf369e9271bd304996ee3",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "934ebca457765fec2223d22e3e6152e76a0284af"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "2e3010352ba7bcd923b268dd51e8e56f32421595",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "afe5afdd77ed82f4b7ed45cb44bf94481a9fc3b3"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "ebb02e08580510c0894951e36530f9abdea1b4d4",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "817e766f36bee70b3e9d7fd1e964463e6a06edb4"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "3bb3027ef07eb30c40c4803cd1b418a91001b298",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "34b9d1c7076fd69dd07565107ad38570a3b0409d"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "e9823213081c0dc4332dede9c13914a4b72bb42b",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "d544ce298323e229767fbe810d4991e689223b10"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "952e45c044792fb798b4253bc70cdc9c5259e704",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "80ad338f8ed6b29f955165fd4d42f7f838aa2ebb",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "819bf6864c81872a6e6a48fefaf3d8d6eaf13f6a"
+        },
+        {
+          "repository": "ThisIsMissEm/jade-tmbundle",
+          "revision": "ca21b51104d1d7ec6e7ca4a290ca24a07f72aeb6",
+          "path": "Syntaxes/Jade.tmLanguage",
+          "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "R5.7d.6e.2 supersedes the earlier date inference: PR #930 preserves original July commit 7ecbe036 with tri-license root and byte-identical initial highlighter 781b85f5. Actual root Ace transition 40aeec69 (2012-09-06) is independently corroborated by 2012-09-17 Mozilla Hacks announcement. Rebased 83e0a6b8 has July author date but September 11 committer date and September 10 BSD parent. Original September 7 generated branch 118574c8 still has tri-license root but generated BSD header exactly equals template; rebased 8e199d4b is byte-identical generated body. Wrapper jade.js has byte-identical body after header change, removed Hanhikoski credit; specific authority for initial contributions not established. PR #930 Garen Torikian confirms converter use, not external grant. Four exact historical Jade grammar expressions persist across both carriers, three first observed in Luke Gallagher August 2011 contributions; parent/child pins, paren present in 2010 Micheil Smith source then removed/restored. No express grant in checked historical bundle, maintainer TJ Holowaychuk not exclusive owner, later nested Ace modes separate. Root BSD and generated header do not establish original external rights; no active whole-mode copyleft conclusion, no new license assignment. Retain review-only.",
+      "rights": "R5.7d.6e.2 supersedes the earlier date inference: PR #930 preserves original July commit 7ecbe036 with tri-license root and byte-identical initial highlighter 781b85f5. Actual root Ace transition 40aeec69 (2012-09-06) is independently corroborated by 2012-09-17 Mozilla Hacks announcement. Rebased 83e0a6b8 has July author date but September 11 committer date and September 10 BSD parent. Original September 7 generated branch 118574c8 still has tri-license root but generated BSD header exactly equals template; rebased 8e199d4b is byte-identical generated body. Wrapper jade.js has byte-identical body after header change, removed Hanhikoski credit; specific authority for initial contributions not established. PR #930 Garen Torikian confirms converter use, not external grant. Four exact historical Jade grammar expressions persist across both carriers, three first observed in Luke Gallagher August 2011 contributions; parent/child pins, paren present in 2010 Micheil Smith source then removed/restored. No express grant in checked historical bundle, maintainer TJ Holowaychuk not exclusive owner, later nested Ace modes separate. Root BSD and generated header do not establish original external rights; no active whole-mode copyleft conclusion, no new license assignment. Retain review-only. R5.9b.2: 44 observed default-branch snapshots, 21 distinct exact blobs; four exact active retained patterns and four additional source-only block-comment fields; no new authority or distribution license.",
       "uuid_provenance": {
         "uuid": "C5B73B98-5F2A-42E3-9F0E-028A74A9FE4B",
         "uuid_ace": {
@@ -1869,7 +1959,316 @@
           "root_bsd_author": "2012-09-06T16:28:23Z",
           "root_bsd_committer": "2012-09-06T20:39:19Z"
         },
-        "status": "original-branch-and-template-provenance-established-contributor-authority-open"
+        "status": "original-branch-and-template-provenance-established-contributor-authority-open",
+        "observed_history": {
+          "scope": "GitHub default-branch list observed 2026-12-22; not all branches/forks",
+          "commits": [
+            {
+              "revision": "648fadc3c69ebf55af15523381d205f36fd65ad6",
+              "git_blob": "4d1f047226453afe534bfc340ef2fce563195116"
+            },
+            {
+              "revision": "c3afd3666bd919e84918c1d01ebc350e25f05885",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "3ab189ec8bef4b0cbef2ea872c94bfb9bc85af00",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "cdf0afb2f751a83b02d83d6a86a940ce926b851d",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "5cba88d3cf6c8a86414dc0bf43ee0bd9a873879e",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "342f891dcd709fa5642fbfdd48bc74b6a23ec269",
+              "git_blob": "66312b6da6191214e22d016ba3e2594ac80ab2af"
+            },
+            {
+              "revision": "721c46df29dbf665fb7fce411f0da4855740c459",
+              "git_blob": "106a3f6aba4e0425a82e13d9999f03d703b8d543"
+            },
+            {
+              "revision": "9507c7f59a22ee7a7b0b9753e27567c1b08e0ccc",
+              "git_blob": "c86a3dbf9fc7ec065bb579f95190c761c2970762"
+            },
+            {
+              "revision": "60e031590610f41855fe2288144bba4886ace2d1",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "d294b804d25d7defb8ffe0cde13d3ea07aae45d2",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "revision": "f2fb4d6f75ee4e0c403e272d9a21adb0b15b5621",
+              "git_blob": "c86a3dbf9fc7ec065bb579f95190c761c2970762"
+            },
+            {
+              "revision": "44ff1a539ba7967415506d886bbb40e1ef5da8b2",
+              "git_blob": "425fc413b017ab0a9688ed9375bc0fdb0491616a"
+            },
+            {
+              "revision": "cfcafee4841348f97e779f042307e1c47128d865",
+              "git_blob": "425fc413b017ab0a9688ed9375bc0fdb0491616a"
+            },
+            {
+              "revision": "ebc6fd07a878cab98baf8a2a79abcceea61c89be",
+              "git_blob": "4de12bc70508d903feb04096552116af40c11967"
+            },
+            {
+              "revision": "a51beb5e91dd3004b00d65cbaa96d8a86555d429",
+              "git_blob": "4de12bc70508d903feb04096552116af40c11967"
+            },
+            {
+              "revision": "cd99cdc3d03c5c298484c89e087b8e7d9572efa4",
+              "git_blob": "67ea7d79f1fe54a0286add7dd42d622a53e3093f"
+            },
+            {
+              "revision": "9b8930eeaca9cb3b9e9c60eaad444762957502c4",
+              "git_blob": "244e12fe0bd647feb132b0e554d52a9bc880664c"
+            },
+            {
+              "revision": "1e4fd46e575ef3545ee51c4798150e1f2c0283f6",
+              "git_blob": "244e12fe0bd647feb132b0e554d52a9bc880664c"
+            },
+            {
+              "revision": "0276d306a7b0a21efab02d576094af844886cbd6",
+              "git_blob": "482c2bb34239054f4e80a5be4f48c78782b6cbf5"
+            },
+            {
+              "revision": "cc565c710073bd2cd3297d82907f1a93ce267abc",
+              "git_blob": "66f2d6b709b6f10d1c857527f59090b23077bb32"
+            },
+            {
+              "revision": "d61d368553fbea71023480905afbac7b092e7b22",
+              "git_blob": "e33cce115c1ef5248440e0d862c1645624ca9fa8"
+            },
+            {
+              "revision": "4462237fa52d0f112c80ca186749dc42bc36860a",
+              "git_blob": "15209049a5bdfc6b9e14a2037b6ac11093795b2e"
+            },
+            {
+              "revision": "001a7a95d217f769fe7cf369e9271bd304996ee3",
+              "git_blob": "934ebca457765fec2223d22e3e6152e76a0284af"
+            },
+            {
+              "revision": "2e3010352ba7bcd923b268dd51e8e56f32421595",
+              "git_blob": "afe5afdd77ed82f4b7ed45cb44bf94481a9fc3b3"
+            },
+            {
+              "revision": "ebb02e08580510c0894951e36530f9abdea1b4d4",
+              "git_blob": "817e766f36bee70b3e9d7fd1e964463e6a06edb4"
+            },
+            {
+              "revision": "3bb3027ef07eb30c40c4803cd1b418a91001b298",
+              "git_blob": "34b9d1c7076fd69dd07565107ad38570a3b0409d"
+            },
+            {
+              "revision": "e9823213081c0dc4332dede9c13914a4b72bb42b",
+              "git_blob": "d544ce298323e229767fbe810d4991e689223b10"
+            },
+            {
+              "revision": "952e45c044792fb798b4253bc70cdc9c5259e704",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "5705f258e923852f41139e9d2e37196b6c234ee8",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "70c37a4c27b078b4ec58faacfc03442f0215cf19",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "7aa2bc13777abd872dd754acde6a003017edbdde",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "f6d48128a9edce7b4ba8f2cdc08d8900b3f391a7",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "855512f0a5d03a79773d7a7206b963e56eb61836",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "ce5c11182585474d14ef4906b3742370f83a0b6b",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "1965a1807eec91bd8c7a4fb0666a9496fa8cb511",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "54f58ba792a0ae642a2342729a665825654b956a",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "revision": "80ad338f8ed6b29f955165fd4d42f7f838aa2ebb",
+              "git_blob": "819bf6864c81872a6e6a48fefaf3d8d6eaf13f6a"
+            },
+            {
+              "revision": "367ef78a5d047829b435c78a6ff9fdf833c9516a",
+              "git_blob": "819bf6864c81872a6e6a48fefaf3d8d6eaf13f6a"
+            },
+            {
+              "revision": "ca21b51104d1d7ec6e7ca4a290ca24a07f72aeb6",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            },
+            {
+              "revision": "8d96299a8ea7ec55838f3c35377809164bb1cb3d",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            },
+            {
+              "revision": "7fa92e185c1f2d1f10ce4f38c67f10e5d46cfed7",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            },
+            {
+              "revision": "2558ee0c78557f7b311d55d5c6ebe2e807ca199b",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            },
+            {
+              "revision": "9f2f0a2cf76609667a276c8b1990dd63349adb5c",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            },
+            {
+              "revision": "bb6a869bc12d366fe8f1ee186f33ae5372f9d21a",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            }
+          ],
+          "change_points": [
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "648fadc3c69ebf55af15523381d205f36fd65ad6",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "4d1f047226453afe534bfc340ef2fce563195116"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "c3afd3666bd919e84918c1d01ebc350e25f05885",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "98f7cb11aa7c8ce091de33abbdc79a7d17365883"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "342f891dcd709fa5642fbfdd48bc74b6a23ec269",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "66312b6da6191214e22d016ba3e2594ac80ab2af"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "721c46df29dbf665fb7fce411f0da4855740c459",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "106a3f6aba4e0425a82e13d9999f03d703b8d543"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "9507c7f59a22ee7a7b0b9753e27567c1b08e0ccc",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "c86a3dbf9fc7ec065bb579f95190c761c2970762"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "44ff1a539ba7967415506d886bbb40e1ef5da8b2",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "425fc413b017ab0a9688ed9375bc0fdb0491616a"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "ebc6fd07a878cab98baf8a2a79abcceea61c89be",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "4de12bc70508d903feb04096552116af40c11967"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "cd99cdc3d03c5c298484c89e087b8e7d9572efa4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "67ea7d79f1fe54a0286add7dd42d622a53e3093f"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "9b8930eeaca9cb3b9e9c60eaad444762957502c4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "244e12fe0bd647feb132b0e554d52a9bc880664c"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "0276d306a7b0a21efab02d576094af844886cbd6",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "482c2bb34239054f4e80a5be4f48c78782b6cbf5"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "cc565c710073bd2cd3297d82907f1a93ce267abc",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "66f2d6b709b6f10d1c857527f59090b23077bb32"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "d61d368553fbea71023480905afbac7b092e7b22",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "e33cce115c1ef5248440e0d862c1645624ca9fa8"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "4462237fa52d0f112c80ca186749dc42bc36860a",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "15209049a5bdfc6b9e14a2037b6ac11093795b2e"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "001a7a95d217f769fe7cf369e9271bd304996ee3",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "934ebca457765fec2223d22e3e6152e76a0284af"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "2e3010352ba7bcd923b268dd51e8e56f32421595",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "afe5afdd77ed82f4b7ed45cb44bf94481a9fc3b3"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "ebb02e08580510c0894951e36530f9abdea1b4d4",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "817e766f36bee70b3e9d7fd1e964463e6a06edb4"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "3bb3027ef07eb30c40c4803cd1b418a91001b298",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "34b9d1c7076fd69dd07565107ad38570a3b0409d"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "e9823213081c0dc4332dede9c13914a4b72bb42b",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "d544ce298323e229767fbe810d4991e689223b10"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "952e45c044792fb798b4253bc70cdc9c5259e704",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "487d5a6e7ce6e6308e81021d8e556f9415854ef7"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "80ad338f8ed6b29f955165fd4d42f7f838aa2ebb",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "819bf6864c81872a6e6a48fefaf3d8d6eaf13f6a"
+            },
+            {
+              "repository": "ThisIsMissEm/jade-tmbundle",
+              "revision": "ca21b51104d1d7ec6e7ca4a290ca24a07f72aeb6",
+              "path": "Syntaxes/Jade.tmLanguage",
+              "git_blob": "6cc45b7ee4249ebfa7eb65bd84318d895465234e"
+            }
+          ]
+        }
       }
     },
     {
@@ -4036,10 +4435,52 @@
           "revision": "fc4746b8f222cf33bd396d56509c4118cb152cd4",
           "path": "lib/ace/mode/typescript_highlight_rules.js",
           "git_blob": "0eb82458aaae13db4989cd69f84bb79cca95f249"
+        },
+        {
+          "repository": "microsoft/TypeScript-Sublime-Plugin",
+          "revision": "dac8c43199e6f0dd1af3929ba82dc3414ca3236e",
+          "path": "TypeScript.tmLanguage",
+          "git_blob": "2ce22af264b5d32b984d0b59ab0a94015372b8e7"
+        },
+        {
+          "repository": "microsoft/TypeScript-Sublime-Plugin",
+          "revision": "dac8c43199e6f0dd1af3929ba82dc3414ca3236e",
+          "path": "LICENSE",
+          "git_blob": "e06d2081865a766a8668acc12878f98b27fc9ea0"
+        },
+        {
+          "repository": "microsoft/TypeScript-TmLanguage",
+          "revision": "ab17d24fed148cd789fd632d74f170c7308d75ff",
+          "path": "TypeScript.tmLanguage",
+          "git_blob": "9c20b2e6b8bae34fe6654df63076065ba9c4948d"
+        },
+        {
+          "repository": "microsoft/TypeScript-TmLanguage",
+          "revision": "ab17d24fed148cd789fd632d74f170c7308d75ff",
+          "path": "LICENSE.txt",
+          "git_blob": "2bb9ad240fa04c8cf706a4901c4807878e90c2dc"
+        },
+        {
+          "repository": "microsoft/TypeScript-TmLanguage",
+          "revision": "eb922b670083dc9b0e93930daa64f3bfa8ab0a2f",
+          "path": "TypeScript.tmLanguage",
+          "git_blob": "6c56e4fc755bc28f2f5342c14743dc3c7177be80"
+        },
+        {
+          "repository": "microsoft/TypeScript-TmLanguage",
+          "revision": "eb922b670083dc9b0e93930daa64f3bfa8ab0a2f",
+          "path": "LICENSE.txt",
+          "git_blob": "249d95d4b207d7d5d80d058f00f572fca66ea582"
+        },
+        {
+          "repository": "microsoft/TypeScript-Sublime-Plugin",
+          "revision": "2657fdcd8f52ee05716b26075ebf30b84ec1b332",
+          "path": "README.md",
+          "git_blob": "bc769cf3c82f49fbc0351c69a28f8d83d847994f"
         }
       ],
       "disposition": "historical-input-candidate-review-open",
-      "rights": "R5.7d.6e.2: exact input XML recovered from Ace PR #1001 plus three byte-identical historical Sublime copies (October 15/24, November 21 2012), same Git blob and UUID. Preserved accompanying sample README explicitly attributes Microsoft Open Technologies, Inc.; mirror READMEs and initial commit identify Microsoft source and October 1 MSDN publication. Official archived publication by Olivier Bloch offers sample syntax files, invites improvements, and explicitly welcomes third-party packages in November 2012 comments (Eran Medan and Eric Clemmons); no express distribution license text for the specific sample located, original ZIP unavailable. Compiler Apache-2.0 and later Microsoft grammar repos are not evidence of this particular grant. Garen Torikian credited for Ace conversion, not presumed original XML author. PR #1001 refers to unavailable email and Cloud9 PR #2255 (404); public merge acknowledgment not license grant. Initial seven source patterns, six literal Ace fields, current five, no exact full source/current equality; specific ordered keyword/type lineage persists through 2012 expansion and 2018 TSX rewrite. No independent Microsoft package/version/PURL/OSV identity. No new license assignment; retain review-only. Contemporary January 2012 Chromium MSDN sample license reproduction is a conditional MS-LPL lead only, not a grant for this sample; potential source-distribution and platform restrictions require specific grant verification.",
+      "rights": "R5.7d.6e.2: exact input XML recovered from Ace PR #1001 plus three byte-identical historical Sublime copies (October 15/24, November 21 2012), same Git blob and UUID. Preserved accompanying sample README explicitly attributes Microsoft Open Technologies, Inc.; mirror READMEs and initial commit identify Microsoft source and October 1 MSDN publication. Official archived publication by Olivier Bloch offers sample syntax files, invites improvements, and explicitly welcomes third-party packages in November 2012 comments (Eran Medan and Eric Clemmons); no express distribution license text for the specific sample located, original ZIP unavailable. Compiler Apache-2.0 and later Microsoft grammar repos are not evidence of this particular grant. Garen Torikian credited for Ace conversion, not presumed original XML author. PR #1001 refers to unavailable email and Cloud9 PR #2255 (404); public merge acknowledgment not license grant. Initial seven source patterns, six literal Ace fields, current five, no exact full source/current equality; specific ordered keyword/type lineage persists through 2012 expansion and 2018 TSX rewrite. No independent Microsoft package/version/PURL/OSV identity. No new license assignment; retain review-only. Contemporary January 2012 Chromium MSDN sample license reproduction is a conditional MS-LPL lead only, not a grant for this sample; potential source-distribution and platform restrictions require specific grant verification. R5.9b.2: an additional exact identifier-class fragment is traced from three positions in the 2012 sample through the 2015 class rule and the 2018/current (class|type) rule in all three carriers. Official later Microsoft Sublime/TypeScript-TmLanguage witnesses (2015 Apache-2.0 and 2016 MIT) have zero exact full-pattern matches with the 2012 sample or current Ace fields; no retroactive or independent grant inferred.",
       "uuid_provenance": {
         "uuid": "21e323af-f665-4161-96e7-5087d262557e",
         "uuid_ace": {
@@ -4164,7 +4605,53 @@
           "reference_date": "2012-01-31",
           "license_reference": "https://spdx.org/licenses/MS-LPL",
           "limitations": "Chromium r119924 reproduces then-existing MSDN sample/example fallback terms, including MS-LPL sections 3(D) and 3(F); this is not evidence that these terms applied to the specific October 2012 Microsoft Open Technologies blog download. Original ZIP and applicable publication/download terms remain unavailable. Do not assign MS-LPL or Apache-2.0; if applicable, Windows-only restriction is material to Linux/HAOS distribution."
-        }
+        },
+        "later_official_grammars": {
+          "ms-st-2015": {
+            "repository": "microsoft/TypeScript-Sublime-Plugin",
+            "revision": "dac8c43199e6f0dd1af3929ba82dc3414ca3236e",
+            "path": "TypeScript.tmLanguage",
+            "git_blob": "2ce22af264b5d32b984d0b59ab0a94015372b8e7"
+          },
+          "ms-st-license": {
+            "repository": "microsoft/TypeScript-Sublime-Plugin",
+            "revision": "dac8c43199e6f0dd1af3929ba82dc3414ca3236e",
+            "path": "LICENSE",
+            "git_blob": "e06d2081865a766a8668acc12878f98b27fc9ea0"
+          },
+          "ms-tm-2015": {
+            "repository": "microsoft/TypeScript-TmLanguage",
+            "revision": "ab17d24fed148cd789fd632d74f170c7308d75ff",
+            "path": "TypeScript.tmLanguage",
+            "git_blob": "9c20b2e6b8bae34fe6654df63076065ba9c4948d"
+          },
+          "ms-tm-2015-license": {
+            "repository": "microsoft/TypeScript-TmLanguage",
+            "revision": "ab17d24fed148cd789fd632d74f170c7308d75ff",
+            "path": "LICENSE.txt",
+            "git_blob": "2bb9ad240fa04c8cf706a4901c4807878e90c2dc"
+          },
+          "ms-tm-2016": {
+            "repository": "microsoft/TypeScript-TmLanguage",
+            "revision": "eb922b670083dc9b0e93930daa64f3bfa8ab0a2f",
+            "path": "TypeScript.tmLanguage",
+            "git_blob": "6c56e4fc755bc28f2f5342c14743dc3c7177be80"
+          },
+          "ms-tm-2016-license": {
+            "repository": "microsoft/TypeScript-TmLanguage",
+            "revision": "eb922b670083dc9b0e93930daa64f3bfa8ab0a2f",
+            "path": "LICENSE.txt",
+            "git_blob": "249d95d4b207d7d5d80d058f00f572fca66ea582"
+          },
+          "ms-st-transfer": {
+            "repository": "microsoft/TypeScript-Sublime-Plugin",
+            "revision": "2657fdcd8f52ee05716b26075ebf30b84ec1b332",
+            "path": "README.md",
+            "git_blob": "bc769cf3c82f49fbc0351c69a28f8d83d847994f"
+          }
+        },
+        "identifier_fragment": "[a-zA-Z0-9_?.$][\\w?.$]*",
+        "current_class_pattern": "(class|type)(\\s+[a-zA-Z0-9_?.$][\\w?.$]*)"
       }
     },
     {
