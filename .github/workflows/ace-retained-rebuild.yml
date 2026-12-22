@@ -132,6 +132,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_chaos_authority.py
       - name: Replay Chaos historical backup and original contribution scope (research only)
         run: python scripts/research_chaos_authority.py --output /tmp/hc-native-evidence/chaos-authority.json
+      - name: Test original Merbivore authority proof
+        run: python -m unittest discover -s tests -p test_merbivore_authority.py
+      - name: Replay original Merbivore authority and linked Chaos scope (research only)
+        run: python scripts/research_merbivore_authority.py --chaos-report /tmp/hc-native-evidence/chaos-authority.json --output /tmp/hc-native-evidence/merbivore-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

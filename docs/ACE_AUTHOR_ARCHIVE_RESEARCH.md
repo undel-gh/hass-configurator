@@ -707,3 +707,18 @@ ACE_VIBRANT_INK_RESEARCH.md. Existing full MIT reference reused,
 no extra notice file or version/PURL. Original theme grant resolved
 at author scope; Schwartz port/relicensing and subsequent changes
 remain open. No additional outreach or clearance.
+
+
+## R5.9b.7 — Original Merbivore authority and linked Chaos (2026-12-22)
+
+[Reassessment](ACE_MERBIVORE_AUTHORITY_REASSESSMENT.md): the two
+original 2008 Swasey commits and exact Merbivore/Soft bytes are recovered
+from two preserved Git histories, superseding the earlier original-byte
+gap. The complete bounded 12-commit author segment contains no rights
+file; Railscasts is present before Merbivore, and the original pair
+matches the exact 2011 Ace input. Ten inherited Chaos field/value
+relations are now tied to original author bytes. March 2012 contributor
+header replacement and September BSD transition are verified; header
+history does not establish individual consent. Original grant, old
+Wiki and linked Space/port downstream rights remain open. No new
+outreach, exclusion, license designation, priority or release approval.
