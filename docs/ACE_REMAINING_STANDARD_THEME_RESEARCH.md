@@ -102,11 +102,97 @@ selector occurrences versus first Ace 34, 33 common/31 equal;
 current 42, 30 common/25 equal. Named syntax roles (e.g.
 keyword #00698F, operator #FF308F, number/string #58C554,
 support.function #00AEEF, meta.tag #BE53E6) demonstrate source
-lineage beyond generic UI. Original and current contain no PNG.
+lineage beyond generic UI. The latest pre-port snapshot and current
+Ace theme contain no PNG (earlier Space Editor snapshots did; see below).
 Retain existing wrapper notice, credit Chaos Collective and
 Pardee; direct permission is strong positive evidence under
 existing BSD context. No new license file for Space project,
 no automatic outreach; independent assessment of scope/authority.
+
+### R5.9b.1 — complete observed pre-port CSS change-point census (2026-12-22)
+
+Reviewed baseline `0381e8e5599afa7a91581d61f3b7e2248e1dd535`, tree
+`3b830568367de15e028ead530fd7edc6949fd291`. Listed the 23 commits returned by
+GitHub for Space Editor's default branch (limit 100), from 2012-01-26 to
+2012-10-27; fetched `public/js/theme-chaos.js` at all 23 immutable SHAs.
+All 23 resolved, five distinct blobs in five successive groups (7, 3, 3,
+1, 9 observations in chronological order). This bounds the observed
+default-branch history, not every fork, unpublished revision or contributor.
+Fetched all five bodies as base64, decoded and independently verified Git
+blob SHA-1 and calculated SHA-256. The January and March changes and first
+May change were not previously replayed. Last May and October bytes match.
+
+| First observed revision | File Git blob | SHA-256 | Bytes |
+| --- | --- | --- | ---: |
+| [2012-01-26](https://github.com/chaoscollective/Space_Editor/blob/a3bfaa44505faf41c6f3f5f450138cb6be0035ac/public/js/theme-chaos.js) | `b02f6604e8e7d7d76601694ff38644caa8c0f553` | `38ba48948544722f9dd41588e77904c0adc9ab16be65c8cc8d033afe4ca5a1be` | 4371 |
+| [2012-01-29](https://github.com/chaoscollective/Space_Editor/blob/f5323dc67a68bc6f0e0edde87fd9b10b37cf18f5/public/js/theme-chaos.js) | `371192f615239d47238f69d15a62c647f736ae6a` | `3d7448d2da1700453b327c3c62767ee04db6acd08ed911c05e46c9e99ea09bbb` | 4448 |
+| [2012-03-30](https://github.com/chaoscollective/Space_Editor/blob/45dc19c03363f812d0df37f576f0db192cc1d100/public/js/theme-chaos.js) | `dcb05ee6a28da4d0751d03c0d76286cd748eeca0` | `bef347321bb2079ae2c3fb173329af8032b9637e8f16318ca613fc56464d98a6` | 3391 |
+| [2012-05-26](https://github.com/chaoscollective/Space_Editor/blob/d0fa8ecf19cb2b2446cc9b18818459722ac7b722/public/js/theme-chaos.js) | `3bfcca8cacdce9f7d49e378a86cdf08c3edbdd06` | `74e74b063d073b6ef028570b07968a4467543fe3b106b7be2ca7b163440b55b9` | 3474 |
+| [2012-05-29](https://github.com/chaoscollective/Space_Editor/blob/6178b182a1b9548b9bc42b44edf345bf00cb88d9/public/js/theme-chaos.js) | `5db6d481f0644ad98230ef47ef55161d80be8440` | `3bc90bc6b6f0bf702f33449343f0d13de7ac44247f11ef15cc20e77e7aaeb51c` | 3491 |
+
+Replayed the existing `standard_css_blocks` multiset normalization (not
+CSS cascade or a measure of protectable expression). The initial Ace CSS
+34 rows is pinned at `a2b6c9eb8a3528188e3a7a6a97e540f6e14dc174`;
+current CSS 42 rows is pinned at `503669d5dc8e82e82ffbc3ed7c91a8c90ab28125`
+in the historical Ace CSS module. Independently decoded the delivered
+`theme-chaos.js` JSON string without evaluating its JS; byte-identical to
+the 3029-byte source CSS literal after removing the inspected CommonJS
+wrapper, SHA-256 `ab9a937d827ba9d13423e3328345df839517801c249fc4cb5543ba3504f4a709`.
+Delivered Git blob `14b93d1d38e40edbb33adbfeda0f2c4bbf5310c0`, SHA-256
+`f9f4b8c1a5ff24eafeca38a17679588e48599ac0f387dc033db538f4c11f7498`.
+
+| Space revision | Rows | Equal / common vs preceding | Equal / common vs first Ace | Equal / common vs delivered CSS |
+| --- | ---: | ---: | ---: | ---: |
+| Jan 26 | 54 | — | 27 / 32 | 22 / 30 |
+| Jan 29 | 55 | 51 / 54 | 29 / 33 | 23 / 30 |
+| Mar 30 | 55 | 53 / 55 | 29 / 33 | 23 / 30 |
+| May 26 | 55 | 50 / 55 | 31 / 33 | 25 / 30 |
+| May 29/Oct 27 | 55 | 52 / 55 | 31 / 33 | 25 / 30 |
+
+22 nonempty normalized selector/declaration rows are shared by all five
+Space snapshots and the delivered CSS. They include cursor, bracket,
+keyword/operator, constant, string/comment, variable, tag and attribute
+roles. Three further retained rows align with the May snapshots, including
+the fold change and CSS-only warning/error presentation. The first observed
+snapshot therefore matters for remaining CSS authority: later port consent
+and contribution alone do not identify its original authors. No conclusion
+about creative authorship from the count. The first two snapshots contain
+two exact historical PNGs (warning/error), removed by March 30:
+340 bytes `d631409e41aebec94f9b4a9ab4e0e872c7622d7be9b65b143575efcd43acd6fd`,
+478 bytes `4aabb2174f650b9c2d9d2e6762766be00aa44b098704dbeae053658b762c4ab3`.
+Neither present in subsequent three Space snapshots, initial Ace CSS or
+current CSS. Bounded exact raw PNG and canonical base64 byte scans across
+627 tracked `hass_configurator/` files found zero hits. No PNG binaries
+copied into this repo; no claim about transformed encodings, wheel/sdist,
+Docker layers or upstream repository licensing of historical images.
+
+**Authority:** re-read all three [issue #9 comments](https://github.com/chaoscollective/Space_Editor/issues/9),
+including Wolfe's [express affirmative response](https://github.com/chaoscollective/Space_Editor/issues/9#issuecomment-11356170)
+to modifying the theme and including it in Ace core for general public
+use, and Pardee's follow-up reporting merge. [Ace #1156](https://github.com/ajaxorg/ace/pull/1156)
+merged at `de81444deb671efdae264014fa3fec54f1374c98` Dec 14; [#1332](https://github.com/ajaxorg/ace/pull/1332)
+by Adam Kumpf merged `5f71ad1ecb69bdc9780a4466be2dbeefd46ed8e3`.
+The latter is specifically about synchronizing fold/indent with Space.
+The project account in [issue #7](https://github.com/chaoscollective/Space_Editor/issues/7#issuecomment-9838004)
+described the project as its own initial code dump and in [issue #3](https://github.com/chaoscollective/Space_Editor/issues/3#issuecomment-9837861)
+discussed the collaborators' own editor design choices. These support
+project-level development/publication context, not Wolfe's exclusive
+authority for every row or an explicit grant covering all contributors.
+The observed commit list did not expose reliable Git author/account details
+for the three additional changes; no assignment inferred. Keep existing
+scoped historical credits/permission (already in NOTICE), not a new BSD/MIT
+assignment or separate dependency. `chaos-authority` remains review-open:
+seek original CSS ownership/authority and downstream distribution scope
+only if separately authorized, or evaluate optional theme exclusion if the
+gap remains material. No fresh outreach or runtime authorization.
+
+Reproducibility: existing external-theme research now fetches all five
+change-point pins plus the unchanged October witness, compares transitions,
+first/current multiset relations, the stable rows and exact PNG census.
+The verifier was run locally on the five actual Git-blob-verified snapshots
+and pinned Ace CSS; all comparisons passed, five palette mutations rejected.
+No change to the historical comparison's normalization. The CI report's
+new `space_chaos_history` field is evidence, not clearance.
 
 ## Crimson Editor
 

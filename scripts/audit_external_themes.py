@@ -1276,6 +1276,56 @@ def compare_standard_theme_css(earlier, later):
             "equal_nonempty_blocks": sum(n for (_, body), n in equal.items() if body)}
 
 
+def space_chaos_css(raw):
+    # Inspect the minified literal only; never evaluate the historical JS.
+    matches = re.findall(rb'b\.cssText="([^"]*)",b\.cssClass', raw)
+    if len(matches) != 1 or b"\\" in matches[0]:
+        raise ValueError("Unexpected Space Editor CSS literal")
+    return matches[0]
+
+
+def space_chaos_history(snapshots, initial, current):
+    """Five exact pre-port CSS change points; compare without attributing authorship."""
+    from collections import Counter
+    import base64
+
+    if len(snapshots) != 5:
+        raise ValueError("Space Editor change point census drift")
+    css = [space_chaos_css(raw) for raw in snapshots]
+    transitions = [compare_standard_theme_css(a, b) for a, b in zip(css, css[1:])]
+    first = [compare_standard_theme_css(a, initial) for a in css]
+    retained = [compare_standard_theme_css(a, current) for a in css]
+
+    def counts(rows):
+        return [(r["earlier_rows"], r["later_rows"], r["common_rows"], r["equal_blocks"])
+                for r in rows]
+
+    if (counts(transitions) != [(54, 55, 54, 51), (55, 55, 55, 53),
+                               (55, 55, 55, 50), (55, 55, 55, 52)]
+            or counts(first) != [(54, 34, 32, 27), (55, 34, 33, 29), (55, 34, 33, 29),
+                                 (55, 34, 33, 31), (55, 34, 33, 31)]
+            or counts(retained) != [(54, 42, 30, 22), (55, 42, 30, 23), (55, 42, 30, 23),
+                                    (55, 42, 30, 25), (55, 42, 30, 25)]):
+        raise ValueError("Space Editor historical CSS relation changed")
+    stable = Counter(standard_css_blocks(current))
+    for snapshot in css:
+        stable &= Counter(standard_css_blocks(snapshot))
+    if sum(stable.values()) != 22 or any(not body for _, body in stable):
+        raise ValueError("Space Editor stable retained CSS relation changed")
+    images = [[{"bytes": len(png), "sha256": sha(png)}
+               for png in (base64.b64decode(value, validate=True) for value in
+                           re.findall(rb"data:image/png;base64,([A-Za-z0-9+/=]+)", raw))]
+              for raw in snapshots + [initial, current]]
+    expected_images = [{"bytes": 340, "sha256": "d631409e41aebec94f9b4a9ab4e0e872c7622d7be9b65b143575efcd43acd6fd"},
+                       {"bytes": 478, "sha256": "4aabb2174f650b9c2d9d2e6762766be00aa44b098704dbeae053658b762c4ab3"}]
+    if images != [expected_images, expected_images, [], [], [], [], []]:
+        raise ValueError("Space Editor historical image relation changed")
+    return {"transitions": transitions, "vs_first_ace": first, "vs_retained_ace": retained,
+            "stable_retained_nonempty_rows": sum(stable.values()),
+            "stable_retained_selectors": sorted(k.decode("ascii") for (k, _), n in stable.items() for _ in range(n)),
+            "embedded_pngs": images, "authority_status": "review-open"}
+
+
 def remaining_standard_theme_research(source, fetch, source_file):
     import base64
 
@@ -1395,13 +1445,23 @@ def remaining_standard_theme_research(source, fetch, source_file):
 
     pin("space_first", "chaoscollective/Space_Editor", "a3bfaa44505faf41c6f3f5f450138cb6be0035ac",
         "public/js/theme-chaos.js", "b02f6604e8e7d7d76601694ff38644caa8c0f553")
+    pin("space_january_update", "chaoscollective/Space_Editor", "f5323dc67a68bc6f0e0edde87fd9b10b37cf18f5",
+        "public/js/theme-chaos.js", "371192f615239d47238f69d15a62c647f736ae6a")
+    pin("space_march_update", "chaoscollective/Space_Editor", "45dc19c03363f812d0df37f576f0db192cc1d100",
+        "public/js/theme-chaos.js", "dcb05ee6a28da4d0751d03c0d76286cd748eeca0")
+    pin("space_may_update", "chaoscollective/Space_Editor", "d0fa8ecf19cb2b2446cc9b18818459722ac7b722",
+        "public/js/theme-chaos.js", "3bfcca8cacdce9f7d49e378a86cdf08c3edbdd06")
+    pin("space_may_final", "chaoscollective/Space_Editor", "6178b182a1b9548b9bc42b44edf345bf00cb88d9",
+        "public/js/theme-chaos.js", "5db6d481f0644ad98230ef47ef55161d80be8440")
     pin("space_before_ace", "chaoscollective/Space_Editor", "c7a9a38cbac8cb7bc0bde19e78e7c78b78273b5f",
         "public/js/theme-chaos.js", "5db6d481f0644ad98230ef47ef55161d80be8440")
-    match = re.search(rb'b\.cssText="([^"]*)",b\.cssClass', raw["space_before_ace"])
-    if match is None or b"\\" in match[1]:
-        raise ValueError("Unexpected Space Editor CSS literal")
-    comparison("space_ace_initial", match[1], raw["chaos_initial"], (55, 34, 33, 31))
-    comparison("space_ace_current", match[1], raw["chaos_current"], (55, 42, 30, 25))
+    if raw["space_may_final"] != raw["space_before_ace"]:
+        raise ValueError("Space Editor pre-port bytes changed after May update")
+    space_history = space_chaos_history([raw[k] for k in ("space_first", "space_january_update",
+        "space_march_update", "space_may_update", "space_may_final")], raw["chaos_initial"], raw["chaos_current"])
+    space_css = space_chaos_css(raw["space_before_ace"])
+    comparison("space_ace_initial", space_css, raw["chaos_initial"], (55, 34, 33, 31))
+    comparison("space_ace_current", space_css, raw["chaos_current"], (55, 42, 30, 25))
 
     ace("crimson_first", "3ce714ebd42c0bd0a887f4ec4a63fd6ad844cd59",
         "lib/ace/theme/crimson_editor.js", "e48349ceb20ee7635797854db1d20ff568abc658")
@@ -1441,6 +1501,7 @@ def remaining_standard_theme_research(source, fetch, source_file):
     if not dark[0] == dark[1] == dark[2]:
         raise ValueError("Shared dark-theme active PNG relation changed")
     return {"pins": pins, "comparisons": comparisons, "graphics": graphics,
+            "space_chaos_history": space_history,
             "ambiance_noise_sha256": sha(noise), "ambiance_noise_git_blob": git_blob_sha1(noise),
             "license_status": "review-open",
             "limitations": ["Flat-rule multiset comparison, not cascade or complete converter replay.",

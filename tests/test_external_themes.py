@@ -445,3 +445,16 @@ class ExternalThemeTests(unittest.TestCase):
         self.assertEqual(compare_standard_theme_css(a, changed)['equal_blocks'], 0)
         with self.assertRaisesRegex(ValueError, 'Incomplete flat CSS'):
             compare_standard_theme_css(a, b'.ace-new { color: red; } trailing')
+
+    def test_space_chaos_history_rejects_ambiguous_or_drifted_inputs(self):
+        from scripts.audit_external_themes import space_chaos_css, space_chaos_history
+        css = b'.ace-chaos .ace_keyword {color:red}'
+        raw = b'b.cssText="' + css + b'",b.cssClass'
+        self.assertEqual(space_chaos_css(raw), css)
+        for bad in (b'', raw + raw, raw.replace(b'red', b'\\nred')):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, 'CSS literal'):
+                space_chaos_css(bad)
+        with self.assertRaisesRegex(ValueError, 'change point census'):
+            space_chaos_history([raw] * 4, css, css)
+        with self.assertRaisesRegex(ValueError, 'historical CSS relation'):
+            space_chaos_history([raw] * 5, css, css)
