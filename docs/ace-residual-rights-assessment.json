@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "d426d8aa3ec50256f10b394fd5836d804315c055"
+      "git_blob": "5dbcda38a52d9fc69fb55bb4e8cc17004dda332f"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "3c2a026902c4918c26ab133619b73f920bb347db"
+      "git_blob": "8ef9f6053c8cae85736cc51c9ef5b91f113e0f02"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -125,7 +125,7 @@
         "id": "clouds",
         "distribution": "retained",
         "task": "theme-new",
-        "gap": "Exact author input, Atom-specific 2014 consent and author credit; clarify current redistribution and derivative scope.",
+        "gap": "R5.9b.9: complete Fred author Git and Rob Atom history; exact first Ace carrier replay. Atom consent precedes port commits; all 9 MIT metadata declarations are downstream. 17 light-only, 7 shared and no Midnight-only role matches in 27 comparisons. Original grant, historical directory authority and Ace redistribution/derivative scope remain open; existing follow-up unanswered.",
         "contact_ids": [
           "fredleblanc",
           "ace-maintainers"
@@ -135,7 +135,7 @@
         "id": "clouds_midnight",
         "distribution": "retained",
         "task": "theme-new",
-        "gap": "Exact author input; Clouds consent may not cover Midnight; ask both in one request.",
+        "gap": "R5.9b.9: exact original input and first Ace carrier replay; 2014 permitted light Atom port has 7 shared role matches but no Midnight-only matches in 27 comparisons. No express Midnight grant or downstream Ace authority; existing coordinated follow-up unanswered.",
         "contact_ids": [
           "fredleblanc",
           "ace-maintainers"
@@ -3374,7 +3374,7 @@
       "priority": "B",
       "route": "candidate-contact",
       "functional_value": "Optional themes",
-      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope.",
+      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope. R5.9b.9: both Clouds first carriers exactly replayed; complete author and Atom histories and distinct light-port roles verified; original/downstream authority and Midnight consent remain open, existing follow-up unanswered.",
       "proposal": "Preserve posted threads; verify Matthew Swasey channel and original-author identity for Mono Industrial. Contact mirror only for provenance, not grant.",
       "acceptance": "Grant for exact retained own expression or approved removal; no presumed delivery, no duplicate posts.",
       "source": "docs/ace-theme-clarification-plan.json",

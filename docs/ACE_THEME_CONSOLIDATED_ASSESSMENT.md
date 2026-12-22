@@ -86,8 +86,8 @@ delivery location.
 | cloud9_night_low_color | standard-retain-review | ace-theme-tomorrow | Same SDK/PR route and Tomorrow-family MIT notice; bounded CSS relation. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
 | cloud_editor | standard-retain-review | — | Root BSD/CONTRIBUTING and PR #5404; no explicit contributor grant in PR, no proven external CSS import; verify retained source. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
 | cloud_editor_dark | standard-retain-review | — | Same root and PR route; only limited palette/One Dark similarities; no proven external import. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
-| clouds | new-clarification-candidate | — | Exact author input, Atom-specific 2014 consent and author credit; clarify current redistribution and derivative scope. [Evidence](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) |
-| clouds_midnight | new-clarification-candidate | — | Exact author input; Clouds consent may not cover Midnight; ask both in one request. [Evidence](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) |
+| clouds | new-clarification-candidate | — | R5.9b.9: complete Fred author Git and Rob Atom history; exact first Ace carrier replay. Atom consent precedes port commits; all 9 MIT metadata declarations are downstream. 17 light-only, 7 shared and no Midnight-only role matches in 27 comparisons. Original grant, historical directory authority and Ace redistribution/derivative scope remain open; existing follow-up unanswered. [Evidence](ACE_CLOUDS_AUTHORITY_REASSESSMENT.md) |
+| clouds_midnight | new-clarification-candidate | — | R5.9b.9: exact original input and first Ace carrier replay; 2014 permitted light Atom port has 7 shared role matches but no Midnight-only matches in 27 comparisons. No express Midnight grant or downstream Ace authority; existing coordinated follow-up unanswered. [Evidence](ACE_CLOUDS_AUTHORITY_REASSESSMENT.md) |
 | cobalt | existing-clarification | — | Official Rus contribution under recovered r1279 grant, exact r11567 Ace input; existing scoped Slate MIT attribution and residual Rus/Ace rights review. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
 | crimson_editor | standard-retain-review | — | R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
 | dawn | standard-retain-review | — | R5.9b.4: recovered r1279 root permission predates Powers r4563 contribution; r9020 exact Ace import. Strong original-source grant evidence; Twilight/Ace derivative scope and independent review remain. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
@@ -505,3 +505,18 @@ foreground, italic comment); no new direct idleFingers-to-Chaos CSS
 derivation or broader grant. Original pre-Git publication/terms and
 individual downstream authority remain open. Existing request and
 B6/B7 linked gates unchanged. No outreach, exclusion or clearance.
+
+
+## R5.9b.9 — Clouds / Clouds Midnight original authority and Atom permission boundary (2026-12-22)
+
+[Reassessment](ACE_CLOUDS_AUTHORITY_REASSESSMENT.md): all four Fred
+LeBlanc author-history commits and all nine Rob Middleton Atom-port
+commits verified. The exact first Ace carriers replay for both source
+inputs; 12 and 11 exact retained nonempty CSS blocks respectively.
+2014 author consent precedes first Atom commit; all nine package MIT
+declarations are downstream. In 27 explicitly compared roles the
+actual Atom port has 17 light-only matches, 7 shared, zero
+Midnight-only, and 3 neither. No express grant for Midnight or
+general downstream Ace licensing identified. The existing coordinated
+follow-up remains unanswered; no new outreach, priority, runtime,
+NOTICE, component, exclusion or clearance change.
