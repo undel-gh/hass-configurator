@@ -41,7 +41,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.1: 2016 c9 SDK nested Ace BSD; 2022 PR #4715 explicit grant. TextMate shares all 39 historical selectors, 32 identical declarations; current 33/40. Proposed elevated linked TextMate retained-expression review; no separate outreach or grant inferred."
+      "remaining_review": "R5.6e.1: 2016 c9 SDK nested Ace BSD; 2022 PR #4715 explicit grant. TextMate shares all 39 historical selectors, 32 identical declarations; current 33/40. Proposed elevated linked TextMate retained-expression review; no separate outreach or grant inferred. R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred."
     },
     {
       "theme": "cloud9_night",
@@ -110,7 +110,7 @@
       ],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open. R5.6e.4b: original Slate material now mapped to scoped MIT grant/notice; attribution integrated-review-pending, not an original 2005 MIT declaration. Rus own contribution, official TextMate/Ace scope and independent evidence/attribution review remain open."
+      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open. R5.6e.4b: original Slate material now mapped to scoped MIT grant/notice; attribution integrated-review-pending, not an original 2005 MIT declaration. Rus own contribution, official TextMate/Ace scope and independent evidence/attribution review remain open. R5.6e.4b: scoped original Slate MIT attribution integrated; original Rus/Ace scope not fully cleared. R5.9b.4: r1279 root permission predates Rus r4000 contribution; r11567 exact official/Ace input, full Themes trees, explicit Based on marker preserves Slate-derived scope. Official chronology resolved; inherited material, Rus/Ace scope and independent attribution review remain."
     },
     {
       "theme": "crimson_editor",
@@ -128,7 +128,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open. R5.6e.2g: direct Powers contribution and Wiki reversal of Twilight; first pair 19 common/1 equal settings, current 19/0. 2006 open SVN policy witness and exact official bundle input support standard review; no separate grant inferred."
+      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open. R5.6e.2g: direct Powers contribution and Wiki reversal of Twilight; first pair 19 common/1 equal settings, current 19/0. 2006 open SVN policy witness and exact official bundle input support standard review; no separate grant inferred. R5.9b.4: recovered repository-wide permission at SVN r1279 (2005-07-01), before first Dawn contribution r4563 and Dawn import source r9020; complete official Themes trees and exact source/import match, no bounded file-specific exception. Chronology materially resolved; Powers/Twilight source scope has strong affirmative evidence, subject to independent review of contributors, retained Ace CSS/graphics and other applicable rights."
     },
     {
       "theme": "dracula",
@@ -198,7 +198,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established."
+      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 selectors, 5 equal blocks; 38/38 original blocks retained plus guide. R5.9b.4: inherited official Twilight input now has dated pre-contribution permission; separate Twilight/Ace CSS adaptation history remains, no new Gob grant or blanket clearance."
     },
     {
       "theme": "gruvbox",
@@ -346,7 +346,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review. R5.6e.2g: direct Persson July 2005 edit, scoped 2006 CodeStyler consent, Fiedler 2010 Ace port with 35 common/24 equal CSS blocks versus prior Twilight; 45/58 official settings unchanged, four Twilight globals adopted. Official bundle terms positive, standard review-open."
+      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review. R5.6e.2g: direct Persson July 2005 edit, scoped 2006 CodeStyler consent, Fiedler 2010 Ace port with 35 common/24 equal CSS blocks versus prior Twilight; 45/58 official settings unchanged, four Twilight globals adopted. Official bundle terms positive, standard review-open. R5.9b.4: Mats Persson prior settings r1050 byte-identical at SVN r1279 (2005-07-01) root-license addition; r1358 conversion only removes first scope label, direct post-grant author edit r1363. r7505 official tree and exact Ace input match, no bounded file-specific exception. Strong official source authority evidence; antecedent material, Fiedler/Twilight Ace CSS rights and independent scope review remain."
     },
     {
       "theme": "solarized_dark",
@@ -397,7 +397,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6b: exact Mac Classic 2007 input imported 2010 with directory grant, renamed 2012. Ace tm.css predates import; 2012 converter disables TextMate and CSS unchanged by rename. Current core CSS follows early Ace lineage; precise external scope/rights not cleared. High architectural importance (core default); retain pending independent review."
+      "remaining_review": "R5.6b: exact Mac Classic 2007 input imported 2010 with directory grant, renamed 2012. Ace tm.css predates import; 2012 converter disables TextMate and CSS unchanged by rename. Current core CSS follows early Ace lineage; precise external scope/rights not cleared. High architectural importance (core default); retain pending independent review. R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain."
     },
     {
       "theme": "tomorrow",
@@ -461,7 +461,7 @@
       "additional_components": [],
       "review_priority": "standard",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open."
+      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open. R5.9b.4: SVN r1279 root permission predates Michael Sheets r1546 contribution; complete official trees and exact r7505 Ace input, no bounded file-specific exception. Strong official original/contributor source authority evidence; later Ace scope/CSS/graphics and independent review remain."
     },
     {
       "theme": "vibrant_ink",

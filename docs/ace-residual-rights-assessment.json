@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "48e0a46e9e25e8186e194b787df4d14935a9b26d"
+      "git_blob": "a36dc650c9a104a2a3f9b49bb64fa5cce461da28"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "7f62693564f5876bf60c387db613114ac0ac0855"
+      "git_blob": "bc8d2baa004e8019ac93970258bd5fa4ba8160cd"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -88,7 +88,7 @@
         "id": "cloud9_day",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; evaluate actual core source rather than requesting separate Cloud9 author grant.",
+        "gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred.",
         "contact_ids": [
           "ace-maintainers"
         ]
@@ -145,7 +145,7 @@
         "id": "cobalt",
         "distribution": "retained",
         "task": "theme-existing",
-        "gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped attribution integrated in ace-theme-slate-original (NOTICE plus existing full MIT text); independent custody/scope/attribution review pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
+        "gap": "R5.6e.4b: scoped original Slate MIT attribution integrated; original Rus/Ace scope not fully cleared. R5.9b.4: r1279 root permission predates Rus r4000 contribution; r11567 exact official/Ace input, full Themes trees, explicit Based on marker preserves Slate-derived scope. Official chronology resolved; inherited material, Rus/Ace scope and independent attribution review remain.",
         "contact_ids": [
           "cobalt-rus",
           "slate-miner"
@@ -162,7 +162,7 @@
         "id": "dawn",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights.",
+        "gap": "R5.9b.4: recovered repository-wide permission at SVN r1279 (2005-07-01), before first Dawn contribution r4563 and Dawn import source r9020; complete official Themes trees and exact source/import match, no bounded file-specific exception. Chronology materially resolved; Powers/Twilight source scope has strong affirmative evidence, subject to independent review of contributors, retained Ace CSS/graphics and other applicable rights.",
         "contact_ids": []
       },
       {
@@ -217,7 +217,7 @@
         "id": "gob",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact.",
+        "gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 selectors, 5 equal blocks; 38/38 original blocks retained plus guide. R5.9b.4: inherited official Twilight input now has dated pre-contribution permission; separate Twilight/Ace CSS adaptation history remains, no new Gob grant or blanket clearance.",
         "contact_ids": []
       },
       {
@@ -345,7 +345,7 @@
         "id": "pastel_on_dark",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. Explicit release gate: establish applicable official bundle grant/authority for 2005 contribution and inherited Twilight expression.",
+        "gap": "R5.9b.4: Mats Persson prior settings r1050 byte-identical at SVN r1279 (2005-07-01) root-license addition; r1358 conversion only removes first scope label, direct post-grant author edit r1363. r7505 official tree and exact Ace input match, no bounded file-specific exception. Strong official source authority evidence; antecedent material, Fiedler/Twilight Ace CSS rights and independent scope review remain.",
         "contact_ids": []
       },
       {
@@ -380,7 +380,7 @@
         "id": "textmate",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. Official bundle evidence favorable but not sufficient alone.",
+        "gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain.",
         "contact_ids": [
           "ace-maintainers"
         ]
@@ -424,7 +424,7 @@
         "id": "twilight",
         "distribution": "retained",
         "task": "official-theme",
-        "gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant.",
+        "gap": "R5.9b.4: SVN r1279 root permission predates Michael Sheets r1546 contribution; complete official trees and exact r7505 Ace input, no bounded file-specific exception. Strong official original/contributor source authority evidence; later Ace scope/CSS/graphics and independent review remain.",
         "contact_ids": []
       },
       {
@@ -3303,9 +3303,9 @@
       "priority": "A",
       "route": "coordinated-existing",
       "functional_value": "High: TextMate and shared/default-linked CSS",
-      "gap": "Historical official TextMate directory grant/authority (Dawn, Pastel on Dark, Twilight, inherited Gob, TextMate/Cloud9 Day); early Eclipse and historic Ace tri-license/BSD transition; CLA scope not receipt.",
-      "proposal": "One coordinated Ace request already open. Use dated source-specific evidence, not general retrospective BSD; assess replacement only if unresolved.",
-      "acceptance": "Specific applicable grant/authority or approved scoped replacement; shared CSS, themes and fallbacks checked.",
+      "gap": "R5.9b.4 recovers original SVN r1279 root license before direct official themes contributions, 8 exact Themes trees and 5 exact Ace imports. Strong scoped original-source grant/authority evidence, pre-grant Pastels followed by direct author revision; no proof of earliest Ace TextMate/Eclipse CSS, later adaptation/tri-license-BSD transition, shared graphics or third-party authority.",
+      "proposal": "Cumulative review of recovered SVN-root grant and exact official sources; no further outreach solely for license date. Existing coordinated Ace request remains for early/core CSS, contribution/relicensing and remaining derivative scope. No modification without approval.",
+      "acceptance": "Independent assessment of original source grant scope and retained attribution; resolve separate historical Ace CSS/derivative rights or approved scoped replacement, with shared CSS/themes/fallbacks checked.",
       "source": "docs/ACE_THEME_CONSOLIDATED_ASSESSMENT.md",
       "contacts": [
         {

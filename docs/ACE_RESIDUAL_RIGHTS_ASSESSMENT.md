@@ -83,3 +83,15 @@ corroboration, not original document authority. Exact Ace 2025 deltas,
 proportional retention is subject to cumulative assessment; no outreach
 or independent rewrite authorized. Live grammar source pin reconciled;
 existing scopes and HOLD unchanged.
+
+## R5.9b.4 — original TextMate SVN-root evidence
+
+[Reassessment](ACE_TEXTMATE_SVN_AUTHORITY_REASSESSMENT.md): recovered
+2005-07-01 root-license addition r1279 and corrected r1608, exact
+pre-grant/post-grant Pastels source lineage, eight whole Themes trees
+identical to official subtree import, five exact initial Ace inputs.
+Chronology gap resolved at evidence level, original-source grant
+scope substantially stronger; earliest Ace TextMate/Eclipse CSS,
+subsequent port/relicensing and separate assets still open. Reconciled
+live source pins and seven theme gaps, no scope/distribution/priority
+promotion. Existing contacts and HOLD unchanged, no new outreach.

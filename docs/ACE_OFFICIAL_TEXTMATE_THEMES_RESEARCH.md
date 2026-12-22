@@ -239,3 +239,15 @@ release, full converter replay and independent license signoff
 not established. No local full suite or current artifact inspection.
 New pinned native-source audit and negative regression need CI.
 PR #36/#32 Draft/HOLD; issues #9/#24/#33/#34/#35/#37 remain open.
+
+## R5.9b.4 — chronology update
+
+The historical limitation above is superseded **only for dated official
+repository permission** by [the recovered root LICENSE and full Git
+object evidence](ACE_TEXTMATE_SVN_AUTHORITY_REASSESSMENT.md). SVN r1279,
+2005-07-01, added the permission as the sole root-tree delta, before
+the selected themes and directly documented post-grant contributions.
+r1608 exact correction, eight matching complete Themes trees and five
+exact Ace imports; Persson's predecessor also linked. Source-specific
+authority materially strengthened; independent disposition and Ace
+CSS/graphics/third-party scope remain distinct. No blanket clearance.

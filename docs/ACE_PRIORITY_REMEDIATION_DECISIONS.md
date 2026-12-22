@@ -96,3 +96,15 @@ No new permissions, outreach, runtime, license assignment or distribution
 metadata changes. 344 pin occurrences; cumulative review pending. PR #36/#32
 Draft/HOLD. Previous R5.9b.2 CI 9/9 and inspected native ZIP content
 corroborated.
+
+## R5.9b.4 — original TextMate SVN-root license (2026-12-22)
+
+[Evidence](ACE_TEXTMATE_SVN_AUTHORITY_REASSESSMENT.md): dated 2005 root
+permission recovered, not merely quoted from later README. Verify 20
+commit and 32 tree Git object preimages, eight whole official Themes
+tree matches, 15 file witnesses, five exact Ace imports. Existing
+license notice equivalent; no new runtime, embedded or SBOM metadata
+change. Canonical and parent theme-register pins reconciled; original
+source chronology materially resolved, separate retained Ace CSS and
+independent acceptance still open. Previous B3 exact-HEAD 9/9 CI,
+native ZIP actual content inspected. PR #36/#32 Draft/HOLD.

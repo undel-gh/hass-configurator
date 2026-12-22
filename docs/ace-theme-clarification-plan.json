@@ -83,7 +83,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_CLOUD_THEME_RESEARCH.md",
-      "basis_and_gap": "2016 nested Ace BSD, 2022 explicit contribution grant; TextMate-linked retained CSS; evaluate actual core source rather than requesting separate Cloud9 author grant.",
+      "basis_and_gap": "R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred.",
       "first_action_contacts": [
         "ace-maintainers"
       ]
@@ -195,7 +195,7 @@
         "ace-theme-slate-original"
       ],
       "evidence_document": "docs/ACE_AUTHOR_ARCHIVE_RESEARCH.md",
-      "basis_and_gap": "Official Rus contribution and exact Ace input; recovered Slate raw source and retained CSS comparison. Wilson Miner 2026-12-02 private email grants MIT permission for original Slate material to extent of his rights, preferred credit Slate theme by Wilson Miner. Scoped attribution integrated in ace-theme-slate-original (NOTICE plus existing full MIT text); independent custody/scope/attribution review pending. Rus contribution/official TextMate scope remains open; no whole-Cobalt MIT assignment.",
+      "basis_and_gap": "R5.6e.4b: scoped original Slate MIT attribution integrated; original Rus/Ace scope not fully cleared. R5.9b.4: r1279 root permission predates Rus r4000 contribution; r11567 exact official/Ace input, full Themes trees, explicit Based on marker preserves Slate-derived scope. Official chronology resolved; inherited material, Rus/Ace scope and independent attribution review remain.",
       "first_action_contacts": [
         "cobalt-rus",
         "slate-miner"
@@ -226,7 +226,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Official Powers contribution, Twilight relationship, 2006 SVN policy witness and directory terms; independent scope review, no individual request by default. Explicit release gate: establish applicable official TextMate bundle grant/authority for August 2006 contribution and derivative material; later directory texts are not proof of retrospective rights.",
+      "basis_and_gap": "R5.9b.4: recovered repository-wide permission at SVN r1279 (2005-07-01), before first Dawn contribution r4563 and Dawn import source r9020; complete official Themes trees and exact source/import match, no bounded file-specific exception. Chronology materially resolved; Powers/Twilight source scope has strong affirmative evidence, subject to independent review of contributors, retained Ace CSS/graphics and other applicable rights.",
       "first_action_contacts": []
     },
     {
@@ -332,7 +332,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_REMAINING_STANDARD_THEME_RESEARCH.md",
-      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. Explicit release gate: resolve inherited Twilight CSS rights together with official TextMate family; no automatic separate author contact.",
+      "basis_and_gap": "R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 selectors, 5 equal blocks; 38/38 original blocks retained plus guide. R5.9b.4: inherited official Twilight input now has dated pre-contribution permission; separate Twilight/Ace CSS adaptation history remains, no new Gob grant or blanket clearance.",
       "first_action_contacts": []
     },
     {
@@ -567,7 +567,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Direct Persson contribution, scoped CodeStyler consent and official bundle terms; Fiedler Ace CSS linked to Twilight; review shared family rights. Explicit release gate: establish applicable official bundle grant/authority for 2005 contribution and inherited Twilight expression.",
+      "basis_and_gap": "R5.9b.4: Mats Persson prior settings r1050 byte-identical at SVN r1279 (2005-07-01) root-license addition; r1358 conversion only removes first scope label, direct post-grant author edit r1363. r7505 official tree and exact Ace input match, no bounded file-specific exception. Strong official source authority evidence; antecedent material, Fiedler/Twilight Ace CSS rights and independent scope review remain.",
       "first_action_contacts": []
     },
     {
@@ -644,7 +644,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_THEME_LINEAGE_RESEARCH.md",
-      "basis_and_gap": "Core renderer default, CSS in ace.js, early Ace CSS predates Mac Classic reference and disabled converter; no exact earlier source permission established. Official bundle evidence favorable but not sufficient alone.",
+      "basis_and_gap": "R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain.",
       "first_action_contacts": [
         "ace-maintainers"
       ]
@@ -740,7 +740,7 @@
       ],
       "additional_components": [],
       "evidence_document": "docs/ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md",
-      "basis_and_gap": "Sheets direct 2005 contribution, Powers/Ballard edits, 42/42 official settings unchanged plus Ace function scope; bundle terms and 2006 SVN witness. Explicit release gate: establish applicable official bundle grant/authority for 2005 contributions; December 2006 policy witness and 2010/2011 texts do not establish exact earlier grant.",
+      "basis_and_gap": "R5.9b.4: SVN r1279 root permission predates Michael Sheets r1546 contribution; complete official trees and exact r7505 Ace input, no bounded file-specific exception. Strong official original/contributor source authority evidence; later Ace scope/CSS/graphics and independent review remain.",
       "first_action_contacts": []
     },
     {
