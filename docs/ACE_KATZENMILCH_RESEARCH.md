@@ -33,8 +33,7 @@ Bastien Dejean's author repository [Coal Graal](https://github.com/baskerville/C
 has six commits. 4acaa1b729b83badadb74111bbf1af1d3d9a53cc (2010-07-31)
 first upload identifies him in its comment. Current default snapshot
 33d4a4f43745fb6acad755b172bfd8c7388e3e6a still has identical theme blob.
-Initial tree contains theme and preview README, no license; repository
-license metadata null. A 2010 third-party collection copy of Text Ex
+Initial theme-containing tree has theme, preview README and GPLv3 gpl.txt; the original observation incorrectly omitted the latter. See the R5.9b.10 reassessment below for verified complete history and scope limits. Repository license metadata null. A 2010 third-party collection copy of Text Ex
 Machina (filmgirl) has UUID 1D52A317-43FC-0001-7F76-169092E81006, no
 author/grant identified in the file; repository describes itself as a
 collection. Not the established exact input. Monokai 2010 and 2013 Ace
@@ -89,7 +88,7 @@ gave the necessary authority or executed an Ace CLA. Search of Ace
 issues and commits for Katzenmilch/Bubububububad yielded no relevant
 permission or import PR beyond historical path history; not exhaustive.
 
-Initial 2013 CSS and 2015 cleanup snapshot 659f7fa6b8d9798dc15c00e67b57b00ad8a3ca1d
+Initial 2013 CSS and 2015 cleanup commit 6d3de383c09b7cf59bfd523908ac28a0d10d9473 (CSS blob 659f7fa6b8d9798dc15c00e67b57b00ad8a3ca1d)
 contain no PNG data URIs. Exact parent 17cce9b9f6b4d3dc7a99003e9a72f09e72ffe612
 of 2022 commit f1f6517a30d6819d1c8ca045744cdeb2925ccf0a (PR #4895)
 contains no PNG URI; patch adds both indent-guide and active-indent-guide
@@ -110,7 +109,7 @@ the separate package. Its CC BY-SA 3.0 statement concerns SoDaReloaded;
 not evidence for the original Katzenmilch license. Atom-inspired ports
 and later collection/port licensing cannot supply original rights
 without source-specific authority. No exact original Text Ex Machina
-author or grant established in this bounded search. Forks, tags, web
+author or grant established in that bounded search (see subsequent addenda). Forks, tags, web
 archives, source-author private correspondence and executed CLA not
 inspected. No author outreach sent.
 
@@ -168,3 +167,21 @@ text. No explicit grant, raw HTTP provenance unavailable. Prior
 15 common scopes/zero equal settings remains valid on exact same
 bytes. Attribution to Matthew Ratzloff supported by historical Wiki;
 no new component/notice or priority change.
+
+
+## R5.9b.10 — Katzenmilch original contribution authority and historical upstream lineage (2026-12-22)
+
+[Reassessment](ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md): seven Eibbor
+and six Coal Graal source-history commits verified. Material correction:
+GPLv3 gpl.txt was co-added with original Coal Graal, retained in five
+trees; applicability/version and derivative scope require review.
+Ten bounded Coal Graal RGB role/field relations via Bubububububad,
+four survive in five historical/current CSS declarations (including
+nonoperative keyword and invalid backgrounds). Public merged Ace
+PRs #1702/#2175 identified; JS wrapper exact, candidate CSS not exact
+(9 equal blocks, 26 only after explicitly counterfactual property
+normalization). Later guide contribution #4895 separate. Original
+grant, scope, execution of contributor CLA and downstream authority
+remain open. Existing requests unanswered; conditional Dejean
+question refined, not sent. No new runtime, NOTICE, component,
+license designation, exclusion, priority or clearance.

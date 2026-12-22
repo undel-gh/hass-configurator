@@ -103,7 +103,7 @@ delivery location.
 | gruvbox_light_hard | standard-retain-review | ace-theme-gruvbox-hard, ace-theme-gruvbox-original | Same scoped original/port MIT evidence; exact port version unresolved. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | idle_fingers | new-clarification-candidate | — | Exact author input evolution, DOCTYPE-only import; original grant unresolved. [Evidence](ACE_CLOUDS_IDLEFINGERS_RESEARCH.md) |
 | iplastic | existing-clarification | — | Public own-contribution consent, exact Colorsublime 2013/2015 catalog witness; original grant, personal source, express terms and shared/retained graphics scope open. [Evidence](ACE_IPLASTIC_ICC_RESEARCH.md) |
-| katzenmilch | new-clarification-candidate | — | Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant. [Evidence](ACE_KATZENMILCH_RESEARCH.md) |
+| katzenmilch | new-clarification-candidate | — | R5.9b.10: seven Eibbor and six Coal Graal commits verified; GPLv3 gpl.txt co-added with original Coal Graal (correction to earlier no-license-file statement). Ten Coal role/field RGB links, four retained in five Ace declarations including nonoperative keyword/invalid backgrounds. PRs #1702/#2175 merged, wrapper exact, CSS replay bounded and not exact; original grant, GPL scope, CLA/port authority open. Existing Eibbor/Ace requests unanswered; conditional Dejean clarification only with approval. [Evidence](ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md) |
 | kr_theme | excluded-no-restore | — | Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed. [Evidence](ACE_THEME_PROPORTIONAL_REVIEW.md) |
 | kuroir | excluded-no-restore | — | Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | merbivore | new-clarification-candidate | — | Swasey original/Schwartz port and Wiki/Railscasts leads remain open. R5.9b.6: exact historical Merbivore-to-Chaos ancestor, 13 inherited retained Chaos blocks (7 also current Merbivore); linked authority/remediation scope. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
@@ -207,7 +207,7 @@ applicable rights and scope.
 | --- | --- |
 | textmate-maintainers | Only if independent review or first Ace response leaves substantive common scope unresolved: historical SVN root license text/date, coverage/exceptions for official contributors. Coordinate with existing Cobalt request; not GPL editor question. |
 | mjschwart | One bundled clarification for own ports and original acquisition/permission, if Ace maintainer response does not resolve historical BSD transition. |
-| baskerville | If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, ask Dejean specifically about invalid/selection roles and downstream permissions. |
+| baskerville | If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, clarify contemporaneous GPLv3 gpl.txt applicability/version and separate compatible permissive terms for exact retained invalid, selection and keyword roles and downstream modifications/redistribution. Conditional route remains unsent; no automatic outreach. |
 | van-der-ham | If actual customized source retains original material and official bundle permission judged insufficient, ask own original theme rights and credit; not the Ace graphics. |
 | mono-original | Own original theme terms and permission; Nagao/da Silva are only source leads if Rix/Ace cannot identify origin. |
 
@@ -520,3 +520,21 @@ Midnight-only, and 3 neither. No express grant for Midnight or
 general downstream Ace licensing identified. The existing coordinated
 follow-up remains unanswered; no new outreach, priority, runtime,
 NOTICE, component, exclusion or clearance change.
+
+
+## R5.9b.10 — Katzenmilch original contribution authority and historical upstream lineage (2026-12-22)
+
+[Reassessment](ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md): seven Eibbor
+and six Coal Graal source-history commits verified. Material correction:
+GPLv3 gpl.txt was co-added with original Coal Graal, retained in five
+trees; applicability/version and derivative scope require review.
+Ten bounded Coal Graal RGB role/field relations via Bubububububad,
+four survive in five historical/current CSS declarations (including
+nonoperative keyword and invalid backgrounds). Public merged Ace
+PRs #1702/#2175 identified; JS wrapper exact, candidate CSS not exact
+(9 equal blocks, 26 only after explicitly counterfactual property
+normalization). Later guide contribution #4895 separate. Original
+grant, scope, execution of contributor CLA and downstream authority
+remain open. Existing requests unanswered; conditional Dejean
+question refined, not sent. No new runtime, NOTICE, component,
+license designation, exclusion, priority or clearance.

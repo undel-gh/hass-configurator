@@ -174,3 +174,21 @@ Midnight-only, and 3 neither. No express grant for Midnight or
 general downstream Ace licensing identified. The existing coordinated
 follow-up remains unanswered; no new outreach, priority, runtime,
 NOTICE, component, exclusion or clearance change.
+
+
+## R5.9b.10 — Katzenmilch original contribution authority and historical upstream lineage (2026-12-22)
+
+[Reassessment](ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md): seven Eibbor
+and six Coal Graal source-history commits verified. Material correction:
+GPLv3 gpl.txt was co-added with original Coal Graal, retained in five
+trees; applicability/version and derivative scope require review.
+Ten bounded Coal Graal RGB role/field relations via Bubububububad,
+four survive in five historical/current CSS declarations (including
+nonoperative keyword and invalid backgrounds). Public merged Ace
+PRs #1702/#2175 identified; JS wrapper exact, candidate CSS not exact
+(9 equal blocks, 26 only after explicitly counterfactual property
+normalization). Later guide contribution #4895 separate. Original
+grant, scope, execution of contributor CLA and downstream authority
+remain open. Existing requests unanswered; conditional Dejean
+question refined, not sent. No new runtime, NOTICE, component,
+license designation, exclusion, priority or clearance.

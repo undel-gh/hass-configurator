@@ -144,6 +144,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_clouds_authority.py
       - name: Replay Clouds original authority and Atom permission boundary (research only)
         run: python scripts/research_clouds_authority.py --output /tmp/hc-native-evidence/clouds-authority.json
+      - name: Test Katzenmilch original authority and GPL scope proof
+        run: python -m unittest discover -s tests -p test_katzenmilch_authority.py
+      - name: Replay Katzenmilch original contribution authority and upstream lineage (research only)
+        run: python scripts/research_katzenmilch_authority.py --output /tmp/hc-native-evidence/katzenmilch-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

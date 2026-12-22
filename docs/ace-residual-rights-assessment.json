@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "5dbcda38a52d9fc69fb55bb4e8cc17004dda332f"
+      "git_blob": "b21fca04fc25831cf3c21a708c97371c4c4cf174"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "8ef9f6053c8cae85736cc51c9ef5b91f113e0f02"
+      "git_blob": "e85b35065a1d69a5da8824472ebe386f6282143b"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -265,7 +265,7 @@
         "id": "katzenmilch",
         "distribution": "retained",
         "task": "theme-new",
-        "gap": "Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant.",
+        "gap": "R5.9b.10: seven Eibbor and six Coal Graal commits verified; GPLv3 gpl.txt co-added with original Coal Graal (correction to earlier no-license-file statement). Ten Coal role/field RGB links, four retained in five Ace declarations including nonoperative keyword/invalid backgrounds. PRs #1702/#2175 merged, wrapper exact, CSS replay bounded and not exact; original grant, GPL scope, CLA/port authority open. Existing Eibbor/Ace requests unanswered; conditional Dejean clarification only with approval.",
         "contact_ids": [
           "eibbors",
           "ace-maintainers"
@@ -3374,7 +3374,7 @@
       "priority": "B",
       "route": "candidate-contact",
       "functional_value": "Optional themes",
-      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope. R5.9b.9: both Clouds first carriers exactly replayed; complete author and Atom histories and distinct light-port roles verified; original/downstream authority and Midnight consent remain open, existing follow-up unanswered.",
+      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope. R5.9b.9: both Clouds first carriers exactly replayed; complete author and Atom histories and distinct light-port roles verified; original/downstream authority and Midnight consent remain open, existing follow-up unanswered. R5.9b.10: Coal Graal GPLv3 gpl.txt co-added with original theme, recovered merged Ace PRs and four retained original role/field links; scope/authority and compatible terms review open. No automatic outreach or physical exclusion.",
       "proposal": "Preserve posted threads; verify Matthew Swasey channel and original-author identity for Mono Industrial. Contact mirror only for provenance, not grant.",
       "acceptance": "Grant for exact retained own expression or approved removal; no presumed delivery, no duplicate posts.",
       "source": "docs/ace-theme-clarification-plan.json",
@@ -3999,7 +3999,7 @@
       ],
       "route": "https://github.com/baskerville/Coal-Graal.tmTheme",
       "source_status": "not-sent",
-      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, ask Dejean specifically about invalid/selection roles and downstream permissions.",
+      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, clarify contemporaneous GPLv3 gpl.txt applicability/version and separate compatible permissive terms for exact retained invalid, selection and keyword roles and downstream modifications/redistribution. Conditional route remains unsent; no automatic outreach.",
       "authorization": "not-authorized-by-R5.9"
     },
     {

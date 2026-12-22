@@ -430,8 +430,8 @@
         "vendor/ace/theme-katzenmilch.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_KATZENMILCH_RESEARCH.md",
-      "basis_and_gap": "Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant.",
+      "evidence_document": "docs/ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md",
+      "basis_and_gap": "R5.9b.10: seven Eibbor and six Coal Graal commits verified; GPLv3 gpl.txt co-added with original Coal Graal (correction to earlier no-license-file statement). Ten Coal role/field RGB links, four retained in five Ace declarations including nonoperative keyword/invalid backgrounds. PRs #1702/#2175 merged, wrapper exact, CSS replay bounded and not exact; original grant, GPL scope, CLA/port authority open. Existing Eibbor/Ace requests unanswered; conditional Dejean clarification only with approval.",
       "first_action_contacts": [
         "eibbors",
         "ace-maintainers"
@@ -968,7 +968,7 @@
       ],
       "route": "https://github.com/baskerville/Coal-Graal.tmTheme",
       "status": "not-sent",
-      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, ask Dejean specifically about invalid/selection roles and downstream permissions."
+      "question": "If Eibbor/reviewer confirms retained Coal Graal expression needs own grant, clarify contemporaneous GPLv3 gpl.txt applicability/version and separate compatible permissive terms for exact retained invalid, selection and keyword roles and downstream modifications/redistribution. Conditional route remains unsent; no automatic outreach."
     },
     {
       "id": "van-der-ham",
