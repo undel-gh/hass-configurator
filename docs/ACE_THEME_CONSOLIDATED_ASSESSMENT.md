@@ -79,7 +79,7 @@ delivery location.
 | Theme | Group | Existing library mapping | Basis / residual issue |
 | --- | --- | --- | --- |
 | ambiance | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
-| chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. Explicit release gate: establish identity/authority and downstream BSD redistribution scope of Space Editor #9 permission; author_association NONE and absent repository license do not establish contributor-wide rights. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
+| chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.9b.6: Space #9 express modification/inclusion, Kumpf direct Ace contribution; exact historical Merbivore ancestor and 13 nonempty inherited retained blocks. Positive own-contribution evidence; downstream scope/anonymous changes and linked Merbivore authority remain release gates. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
 | chrome | standard-retain-review | — | Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
 | cloud9_day | core-linked-review | — | 2016 nested Ace BSD, 2022 explicit contribution grant; R5.9b.5 strengthens linked early TextMate original Ace and transition authority; no separate grant, retain joint scope review. [Evidence](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) |
 | cloud9_night | standard-retain-review | ace-theme-tomorrow | 2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
@@ -106,7 +106,7 @@ delivery location.
 | katzenmilch | new-clarification-candidate | — | Exact Eibbor input and Coal Graal retained roles; Text Ex Machina/Monokai influence weaker; clarify actual inherited material and own grant. [Evidence](ACE_KATZENMILCH_RESEARCH.md) |
 | kr_theme | excluded-no-restore | — | Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed. [Evidence](ACE_THEME_PROPORTIONAL_REVIEW.md) |
 | kuroir | excluded-no-restore | — | Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
-| merbivore | new-clarification-candidate | — | Swasey authorship/2008 development and old Wiki color inspiration; Railscasts MIT review-only reference and Schwartz port; source/permission unresolved. [Evidence](ACE_MERBIVORE_RESEARCH.md) |
+| merbivore | new-clarification-candidate | — | Swasey original/Schwartz port and Wiki/Railscasts leads remain open. R5.9b.6: exact historical Merbivore-to-Chaos ancestor, 13 inherited retained Chaos blocks (7 also current Merbivore); linked authority/remediation scope. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
 | merbivore_soft | new-clarification-candidate | — | Same author/family; separate Soft scope included; old Wiki source and own grant open. [Evidence](ACE_MERBIVORE_RESEARCH.md) |
 | mono_industrial | new-clarification-candidate | — | Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open. [Evidence](ACE_MONO_INDUSTRIAL_RESEARCH.md) |
 | monokai | priority-license-scope | — | Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
@@ -457,3 +457,19 @@ prove all contributor consents, external antecedents, shared graphics
 or blanket third-party relicense. Preserve canonical dispositions and
 priorities, independent cumulative review and Draft/HOLD; no outreach
 or production/metadata changes.
+
+
+## R5.9b.6 — Chaos / Space Editor authority and linked Merbivore scope (2026-12-22)
+
+[Reassessment](ACE_CHAOS_AUTHORITY_REASSESSMENT.md): recovered four
+earliest Space-tree backup paths and all 23 bundled theme candidates.
+Exact August 2011 Ace Merbivore CSS is the precursor of the earliest
+labelled Chaos backup (prefix rename and one gutter block only).
+13 nonempty inherited rows survive in current Chaos, 11 from initial
+Ace Merbivore, 7 also current Merbivore. Ten specific original-input
+field/value mappings across nine retained blocks. Wolfe's project
+participation and Kumpf's linked Space/Ace contribution strengthen
+original modification authority evidence but anonymous early changes,
+downstream license and inherited Merbivore scope remain open. Linked
+acceptance/optional remediation, no new outreach, no priority or
+disposition change, no runtime/NOTICE/inventory/SBOM change. Draft/HOLD.

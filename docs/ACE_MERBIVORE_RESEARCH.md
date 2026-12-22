@@ -170,3 +170,19 @@ Exact old Wiki syntax palette remains unresolved; maintainer found
 no captures for the two historical Mig commit URLs, themes.pggbee.com
 or solace.homeip.net. Keep review-open; no repeated archive requests
 without new leads.
+
+
+## R5.9b.6 — Chaos / Space Editor authority and linked Merbivore scope (2026-12-22)
+
+[Reassessment](ACE_CHAOS_AUTHORITY_REASSESSMENT.md): recovered four
+earliest Space-tree backup paths and all 23 bundled theme candidates.
+Exact August 2011 Ace Merbivore CSS is the precursor of the earliest
+labelled Chaos backup (prefix rename and one gutter block only).
+13 nonempty inherited rows survive in current Chaos, 11 from initial
+Ace Merbivore, 7 also current Merbivore. Ten specific original-input
+field/value mappings across nine retained blocks. Wolfe's project
+participation and Kumpf's linked Space/Ace contribution strengthen
+original modification authority evidence but anonymous early changes,
+downstream license and inherited Merbivore scope remain open. Linked
+acceptance/optional remediation, no new outreach, no priority or
+disposition change, no runtime/NOTICE/inventory/SBOM change. Draft/HOLD.
