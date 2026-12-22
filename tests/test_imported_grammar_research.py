@@ -451,6 +451,61 @@ class ImportedGrammarResearchTests(unittest.TestCase):
             audit.plsql_vocabulary_witness(
                 dict(spec, parent_keyword_additions=["missing"]), parent, first, current)
 
+    def test_plsql_reference_literal_scope_and_duplicates(self):
+        header = (b"/** Licensed under the Apache License, Version 2.0 */\n"
+                  b"lexer grammar PlSqlLexer;\noptions { caseInsensitive = true; }\n")
+        body = b"A: 'A';\nNULL_: 'NULL';\n// COMMENT: 'COMMENT';\nX: 'A' 'B';\n"
+        self.assertEqual(audit.plsql_reference_literals(header + body), {"a", "null"})
+        for bad in (header.replace(b"Apache", b"Other") + body,
+                    header + body + b"B: 'A';\n",
+                    header + body + b"A: 'OTHER';\n", header):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                audit.plsql_reference_literals(bad)
+
+    def test_plsql_reference_change_points_and_overlap_negative_controls(self):
+        first = (b'var keywords = ("case|order,overlaps|public|extra");'
+                 b'var builtinConstants = ("true|false");'
+                 b'var builtinFunctions = ("case|rownum|sum");'
+                 b'var dataTypes = ("int");')
+        delimiter = first.replace(b"order,overlaps", b"order|overlaps") + b"\n"
+        current = delimiter.replace(b"|public|", b"|public|qualify|").replace(
+            b"|rownum|", b"|row_number|rownum|")
+        lexer = (b"/** Licensed under the Apache License, Version 2.0 */\n"
+                 b"lexer grammar PlSqlLexer;\noptions { caseInsensitive = true; }\n"
+                 b"CASE: 'CASE';\nORDER: 'ORDER';\nOVERLAPS: 'OVERLAPS';\n"
+                 b"PUBLIC: 'PUBLIC';\nTRUE: 'TRUE';\nFALSE: 'FALSE';\n"
+                 b"ROWNUM: 'ROWNUM';\nROW_NUMBER: 'ROW_NUMBER';\n"
+                 b"SUM: 'SUM';\nINT: 'INT';\n")
+        overlap = {
+            "early": {"keywords": {"matched": 2, "unmatched": ["extra", "order,overlaps"]},
+                      "builtinConstants": {"matched": 2, "unmatched": []},
+                      "builtinFunctions": {"matched": 3, "unmatched": []},
+                      "dataTypes": {"matched": 1, "unmatched": []}},
+            "current": {"keywords": {"matched": 4, "unmatched": ["extra", "qualify"]},
+                        "builtinConstants": {"matched": 2, "unmatched": []},
+                        "builtinFunctions": {"matched": 4, "unmatched": []},
+                        "dataTypes": {"matched": 1, "unmatched": []}}
+        }
+        spec = {"delimiter": "delim", "qualify": "qualify", "current_positions": 13,
+                "current_distinct": 12, "category_collisions": ["case"],
+                "reference_lexers": [
+                    {"lexer": "old", "readme": "old-readme", "literal_count": 10, "overlap": overlap},
+                    {"lexer": "new", "readme": "new-readme", "literal_count": 11, "overlap": overlap}
+                ]}
+        cache = {"delim": delimiter, "qualify": current, "old": lexer,
+                 "new": lexer + b"OTHER: 'OTHER';\n", "old-readme": b"PL/SQL",
+                 "new-readme": b"PL/SQL"}
+        row = {"plsql_reference_vocabulary": spec}
+        report = audit.check_plsql_reference_vocabulary(row, cache.__getitem__, first, current)
+        self.assertEqual(report["current_distinct"], 12)
+        for key, bad in (("delim", delimiter + b" "),
+                         ("qualify", current + b" "),
+                         ("old", lexer.replace(b"SUM: 'SUM';", b"ZZ: 'ZZ';")),
+                         ("new-readme", b"Other language")):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                audit.check_plsql_reference_vocabulary(
+                    row, dict(cache, **{key: bad}).__getitem__, first, current)
+
     def test_geshi_autoit_literal_groups_and_carrier_equality(self):
         php = (b"    'KEYWORDS' => array(1 => array('and'), 2 => array('@macro'),"
                b"3 => array('abs'), 4 => array('fn()'), 5 => array('include-once'),"

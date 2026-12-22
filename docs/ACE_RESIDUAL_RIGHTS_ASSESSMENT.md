@@ -73,3 +73,13 @@ The [new checkpoint](ACE_PRIORITY_REMEDIATION_DECISIONS.md#r59b1--cumulative-att
 ## R5.9b.2 — Jade/TypeScript shared grammar residual scope
 
 [Exact evidence](ACE_SHARED_VUE_GRAMMAR_RIGHTS.md): 44 observed default-branch Jade snapshots, 21 distinct blobs, four active retained literals and four source-only commented matches; TypeScript third identifier fragment independently replayed and three later explicitly licensed Microsoft grammar snapshots not exact original/current field sources. Five exact highlighter instances in four retained carriers; isolated and mixed-order actual Node tokenizer baseline. Reconciled the live grammar source pin and grammar-vue task gap, without promotion of either family, new outreach or runtime authorization. Historical R5.9a pin snapshot remains historic. Prior R5.9b.1 exact-head 9/9 success and native ZIP content corroborated; cumulative review not waived. PR #36/#32 Draft/HOLD.
+
+## R5.9b.3 — PL/SQL functional vocabulary
+
+[Scoped assessment](ACE_PLSQL_VOCABULARY_RIGHTS.md): early and modern
+separately published Apache-2.0 lexer spellings provide stronger factual
+corroboration, not original document authority. Exact Ace 2025 deltas,
+272 distinct retained identifiers and SQL isolation replayed. Proposed
+proportional retention is subject to cumulative assessment; no outreach
+or independent rewrite authorized. Live grammar source pin reconciled;
+existing scopes and HOLD unchanged.

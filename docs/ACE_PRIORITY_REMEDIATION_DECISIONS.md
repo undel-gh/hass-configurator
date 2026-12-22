@@ -85,3 +85,14 @@ Local Python suite: 425 discovered, 410 passed, 15 archive/environment-gated ski
 ## R5.9b.2 — shared Vue grammar attribution research (2026-12-22)
 
 [Exact Jade/TypeScript current and historical assessment](ACE_SHARED_VUE_GRAMMAR_RIGHTS.md): 44 observed Jade commits / 21 distinct blobs; four source-only commented fields, four exact active; third retained TypeScript identifier fragment; later Microsoft Apache-2.0/MIT comparative witnesses do not map original/current full fields. Five byte-identical highlighter copies in four carrier files; isolated and two mixed load orders, 31 synthetic tokenizer lines each. 338 historical grammar pin occurrences; canonical and parent register reconciled. Previous R5.9b.1 exact-HEAD 9/9 CI and actual native ZIP 17530321281 CRC7/7 content verified. No new grant or runtime/remediation or outreach authorization; existing notice/inventory/BOM untouched. Local Python 427 tests OK, 15 archive skips. New CI pending, cumulative review later, PR #36/#32 Draft/HOLD. Next candidate PL/SQL vocabulary provenance and proportional assessment.
+
+## R5.9b.3 — PL/SQL vocabulary provenance (2026-12-22)
+
+[PL/SQL findings](ACE_PLSQL_VOCABULARY_RIGHTS.md): additional exact
+Ace change-point and historical/current ANTLR comparisons, full retained
+word classification and SQL isolation. Proportional retention candidate
+only; original acquisition and document-specific rights remain open.
+No new permissions, outreach, runtime, license assignment or distribution
+metadata changes. 344 pin occurrences; cumulative review pending. PR #36/#32
+Draft/HOLD. Previous R5.9b.2 CI 9/9 and inspected native ZIP content
+corroborated.

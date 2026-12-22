@@ -22,7 +22,7 @@
     },
     "grammars": {
       "path": "docs/ace-grammar-consolidated-assessment.json",
-      "git_blob": "e3af93a0c415088a89bf8b459d606093808f7ea4"
+      "git_blob": "4dd7fceab1eea8acd8a8a1a42595b5123d02b8a8"
     },
     "workers": {
       "path": "docs/ace-retained-workers-reconciliation.json",
@@ -3550,9 +3550,9 @@
       "priority": "A",
       "route": "vocabulary-rights",
       "functional_value": "SQL-related mode; value to confirm",
-      "gap": "Oracle/TechOnTheNet selection, arrangement and possible contract/database rights; PR grant covers own contribution only.",
-      "proposal": "Trace acquisition via PR #5037; independent factual vocabulary selection from appropriately licensed sources or approved scoped removal if necessary.",
-      "acceptance": "Evidence for new vocabulary authority and independent selection; test all shared syntax/SQL consumers.",
+      "gap": "Oracle/TechOnTheNet selection, arrangement and possible contract/database rights; PR grant covers own contribution only. ANTLR reference snapshots corroborate spellings, not original acquisition/authority.",
+      "proposal": "Proportional retention assessment in cumulative review; seek acquisition clarification only if separately approved. Independent factual specification using reviewed references is a candidate, not an authorized rewrite or license grant.",
+      "acceptance": "Distinguish functional facts from nonmechanical selection and applicable terms. If independently specified replacement approved, test exact PL/SQL vocabulary, token categories/states, SQL isolation and file mapping; recheck source/carrier/distribution closure.",
       "source": "docs/ace-grammar-consolidated-assessment.json",
       "contacts": [
         {

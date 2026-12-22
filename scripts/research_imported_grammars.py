@@ -771,6 +771,75 @@ def plsql_vocabulary_witness(spec, sql, early, current):
             "function_counts": counts, "functions_unique_and_sorted": True}
 
 
+
+def plsql_reference_literals(raw):
+    """Bounded line-form vocabulary witness, not a full lexer or category parser."""
+    if not 0 < len(raw) <= MAX_SOURCE:
+        raise ValueError("Invalid reference lexer size")
+    text = raw.decode("utf-8")
+    header, sep, body = text.partition("*/")
+    if (not sep or not header.startswith("/**")
+            or "Licensed under the Apache License, Version 2.0" not in header
+            or "lexer grammar PlSqlLexer;" not in body
+            or "caseInsensitive = true;" not in body):
+        raise ValueError("PL/SQL reference lexer header or grammar drift")
+    pairs = re.findall(r"(?m)^([A-Z][A-Z0-9_]*)[ \t]*:[ \t]*'([A-Z][A-Z0-9_]*)';[ \t]*$", body)
+    literals = {value.lower() for _, value in pairs}
+    if not pairs or len(literals) != len(pairs) or len({name for name, _ in pairs}) != len(pairs):
+        raise ValueError("Empty or duplicate PL/SQL reference rule")
+    return literals
+
+
+def check_plsql_reference_vocabulary(row, cached, early, current):
+    """Exact Ace change points and independently published factual spellings.
+
+    A matching literal does not establish a category or origin, and the
+    reference license is not an authority finding for earlier Ace inputs.
+    """
+    spec = row["plsql_reference_vocabulary"]
+    delimiter, qualify = cached(spec["delimiter"]), cached(spec["qualify"])
+    if (early.count(b"order,overlaps") != 1 or early.endswith(b"\n")
+            or delimiter != early.replace(b"order,overlaps", b"order|overlaps") + b"\n"
+            or delimiter.count(b"|public|") != 1 or delimiter.count(b"|rownum|") != 1
+            or qualify != delimiter.replace(b"|public|", b"|public|qualify|").replace(
+                b"|rownum|", b"|row_number|rownum|")
+            or qualify != current):
+        raise ValueError("PL/SQL exact intermediate change point drift")
+    # The existing compare_plsql gate separately verifies all four dictionaries
+    # and every ordered regex field through the current plain/minified carrier.
+    dictionaries = {label: {name: plsql_dictionary(raw, name).split("|")
+                            for name in PLSQL_DICTIONARIES}
+                    for label, raw in (("early", early), ("current", current))}
+    counts = {}
+    for words in dictionaries["current"].values():
+        for word in words:
+            counts[word] = counts.get(word, 0) + 1
+    if (sum(counts.values()) != spec["current_positions"]
+            or len(counts) != spec["current_distinct"]
+            or sorted(w for w, count in counts.items() if count > 1) != spec["category_collisions"]):
+        raise ValueError("PL/SQL dictionary category census drift")
+    refs = []
+    if len(spec["reference_lexers"]) != 2:
+        raise ValueError("Missing PL/SQL historical/current reference pair")
+    for ref in spec["reference_lexers"]:
+        raw, readme = cached(ref["lexer"]), cached(ref["readme"])
+        if b"PL/SQL" not in readme:
+            raise ValueError("PL/SQL reference README scope drift")
+        literals = plsql_reference_literals(raw)
+        overlap = {label: {name: {"matched": len(set(words) & literals),
+                                  "unmatched": sorted(set(words) - literals)}
+                           for name, words in fields.items()}
+                   for label, fields in dictionaries.items()}
+        if len(literals) != ref["literal_count"] or overlap != ref["overlap"]:
+            raise ValueError("PL/SQL reference vocabulary witness drift")
+        refs.append({"lexer": ref["lexer"], "readme": ref["readme"],
+                     "literal_count": len(literals), "overlap": overlap})
+    return {"status": "comparative-source-only-not-original-authority",
+            "delimiter_exact": True, "qualify_byte_exact_current": True,
+            "current_positions": sum(counts.values()), "current_distinct": len(counts),
+            "category_collisions": spec["category_collisions"], "references": refs}
+
+
 def compare_plsql(row, sql, early, current, carrier_raw):
     """Exact common Ace SQL rule sequence and reviewed vocabulary deltas."""
     spec = row["ace_sql_lineage"]
@@ -1997,6 +2066,11 @@ def run(source, archive, residual_path, output):
                     result["ace_sql_lineage"] = compare_plsql(
                         row, cached(row["ace_sql_lineage"]["pin"]),
                         cached(row["ace_history"]), current_raw, raw_carriers)
+                if row["id"] == "plsql":
+                    if not row.get("plsql_reference_vocabulary"):
+                        raise ValueError("Missing PL/SQL reference vocabulary specification")
+                    result["plsql_reference_vocabulary"] = check_plsql_reference_vocabulary(
+                        row, cached, cached(row["ace_history"]), current_raw)
                 if row.get("vbscript_inherited"):
                     result["vbscript_inherited"] = check_vbscript_inherited(
                         row, cached, current_raw, raw_carriers)

@@ -8,7 +8,7 @@
     "source_grammar_recovered": 33,
     "carriers": 40,
     "module_carrier_occurrences": 41,
-    "historical_pin_occurrences": 338,
+    "historical_pin_occurrences": 344,
     "scoped_families": 24,
     "scoped_records": 26,
     "without_scoped": 13,
@@ -614,15 +614,15 @@
         "mode-plsql.js"
       ],
       "source_grammar_recovered": false,
-      "historical_pin_occurrences": 2,
+      "historical_pin_occurrences": 8,
       "scoped_records": [],
       "residual_review_records": [
         "ace-generated-grammar-local-input-review"
       ],
-      "remaining_scope": "Ace SQL derivation and PR grant; Oracle/TechOnTheNet vocabulary selection, contract/database rights open.",
+      "remaining_scope": "Ace SQL derivation and PR grant; original Oracle/TechOnTheNet vocabulary selection, acquisition, contract/database rights open. Two explicitly Apache-2.0 ANTLR lexer snapshots corroborate the names (not selection, category or original authority).",
       "proposed_route": "vocabulary-rights",
       "proposed_contact": "Ace PR #5037 contributor for acquisition; document publishers if needed",
-      "remediation_candidate": "Assess functional/mechanical list and applicable terms; independently specified vocabulary replacement only with approval.",
+      "remediation_candidate": "Consider proportional retention of functional names under existing Ace attribution at cumulative review; if authority remains insufficient, separately approve independent vocabulary specification and source-scoped review. Preserve SQL/PLSQL classification, case, states and mapping.",
       "clearance": "not-granted",
       "exclusion_authorized": false
     },

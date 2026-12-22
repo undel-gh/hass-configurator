@@ -2791,10 +2791,46 @@
           "revision": "95e9664a28096606c77cc0569260550b705623e0",
           "path": "src/mode/sql_highlight_rules.js",
           "git_blob": "25abee028d2566f1bf826821cf3e7395c6ef17ec"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "7c35a89a9a7418a4a7e0315d00952db7018a1170",
+          "path": "src/mode/plsql_highlight_rules.js",
+          "git_blob": "132e8e25f93051c5a65d82f31c52ffd161625efa"
+        },
+        {
+          "repository": "ajaxorg/ace",
+          "revision": "0ff33c16aeab40db02bfbb68aaf2a459c09ec52f",
+          "path": "src/mode/plsql_highlight_rules.js",
+          "git_blob": "591a820473e379db963ba57cba55e889941cc3ed"
+        },
+        {
+          "repository": "antlr/grammars-v4",
+          "revision": "c59afdbe12c110f709a8e3bc7969a20abe874413",
+          "path": "sql/plsql/PlSqlLexer.g4",
+          "git_blob": "3d04d23516b74fb17674900bb8dc5e99051eb30d"
+        },
+        {
+          "repository": "antlr/grammars-v4",
+          "revision": "c59afdbe12c110f709a8e3bc7969a20abe874413",
+          "path": "sql/plsql/README.md",
+          "git_blob": "4183ba36c8c99b8d4299c069f2b2f15325d8505f"
+        },
+        {
+          "repository": "antlr/grammars-v4",
+          "revision": "5afe5908bb98b635d7bd9db6f2fc7a5f4e41e602",
+          "path": "sql/plsql/PlSqlLexer.g4",
+          "git_blob": "faa8707cdb0e663fa02e6ce8deb013d579060924"
+        },
+        {
+          "repository": "antlr/grammars-v4",
+          "revision": "5afe5908bb98b635d7bd9db6f2fc7a5f4e41e602",
+          "path": "sql/plsql/README.md",
+          "git_blob": "18ee352ef9324ba077414b2931beb4af93d2417c"
         }
       ],
       "disposition": "ace-derived-rules-vocabulary-review-open",
-      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136/136 initial function identifiers exactly same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment. R5.7d.6e.3: all twelve extra keywords occur in pinned parent Ace SQL; initial/current functions are unique and lexicographically sorted. Document prose is not in the four dictionary strings. Oracle 10g documentary lineage is strong; TechOnTheNet historical snapshot and selection rights remain open. No open document grant established; functional identifiers and mechanical order are distinct from creative selection, contract and database rights. Retain pending consolidated review; no new notice, component, runtime overlay or license assignment.",
+      "rights": "PR #5037 explicitly grants use/modify/copy/redistribute contribution; initial empty generator label is not evidence of a separate TextMate grammar. Contemporaneous Ace SQL source has identical nine ordered regex fields and block-comment start/end; only backtick-string rule removed. Oracle 10g R2 Appendix D Table D-1 and XE Table B-2: 92/93 displayed positions in initial keyword list, same relative order including ORDER,OVERLAPS comma; excludes DECIMAL, adds twelve identifiers. TechOnTheNet alphabetic functions page candidate (current search witness, date of exact list pre-2023 not established); 136/136 initial function identifiers exactly same list/order after collapsing labelled duplicate variants. No external grammar/license inferred; document-specific vocabulary source and rights review open. 2025 delimiters and qualify/row_number changes separately observed. No Oracle database component, proprietary source code or license assignment. R5.7d.6e.3: all twelve extra keywords occur in pinned parent Ace SQL; initial/current functions are unique and lexicographically sorted. Document prose is not in the four dictionary strings. Oracle 10g documentary lineage is strong; TechOnTheNet historical snapshot and selection rights remain open. No open document grant established; functional identifiers and mechanical order are distinct from creative selection, contract and database rights. Retain pending consolidated review; no new notice, component, runtime overlay or license assignment. R5.9b.3: two exact Ace 2025 change points and Jan 2023 / Dec 2026 Apache-2.0 ANTLR lexer line-form vocabulary comparisons corroborate all retained function, constant and type spellings and 99/106 keyword spellings; source-only comparative inputs, not evidence of original acquisition or a transferable grant from Oracle/TechOnTheNet. Current runtime classification verified separately; no integration or change.",
       "ace_sql_lineage": {
         "pin": {
           "repository": "ajaxorg/ace",
@@ -2853,6 +2889,165 @@
             137
           ]
         }
+      },
+      "plsql_reference_vocabulary": {
+        "delimiter": {
+          "repository": "ajaxorg/ace",
+          "revision": "7c35a89a9a7418a4a7e0315d00952db7018a1170",
+          "path": "src/mode/plsql_highlight_rules.js",
+          "git_blob": "132e8e25f93051c5a65d82f31c52ffd161625efa"
+        },
+        "qualify": {
+          "repository": "ajaxorg/ace",
+          "revision": "0ff33c16aeab40db02bfbb68aaf2a459c09ec52f",
+          "path": "src/mode/plsql_highlight_rules.js",
+          "git_blob": "591a820473e379db963ba57cba55e889941cc3ed"
+        },
+        "reference_lexers": [
+          {
+            "lexer": {
+              "repository": "antlr/grammars-v4",
+              "revision": "c59afdbe12c110f709a8e3bc7969a20abe874413",
+              "path": "sql/plsql/PlSqlLexer.g4",
+              "git_blob": "3d04d23516b74fb17674900bb8dc5e99051eb30d"
+            },
+            "readme": {
+              "repository": "antlr/grammars-v4",
+              "revision": "c59afdbe12c110f709a8e3bc7969a20abe874413",
+              "path": "sql/plsql/README.md",
+              "git_blob": "4183ba36c8c99b8d4299c069f2b2f15325d8505f"
+            },
+            "literal_count": 2198,
+            "overlap": {
+              "early": {
+                "keywords": {
+                  "matched": 97,
+                  "unmatched": [
+                    "arrow",
+                    "clusters",
+                    "colauth",
+                    "form",
+                    "order,overlaps",
+                    "tabauth",
+                    "views"
+                  ]
+                },
+                "builtinConstants": {
+                  "matched": 2,
+                  "unmatched": []
+                },
+                "builtinFunctions": {
+                  "matched": 136,
+                  "unmatched": []
+                },
+                "dataTypes": {
+                  "matched": 28,
+                  "unmatched": []
+                }
+              },
+              "current": {
+                "keywords": {
+                  "matched": 99,
+                  "unmatched": [
+                    "arrow",
+                    "clusters",
+                    "colauth",
+                    "form",
+                    "qualify",
+                    "tabauth",
+                    "views"
+                  ]
+                },
+                "builtinConstants": {
+                  "matched": 2,
+                  "unmatched": []
+                },
+                "builtinFunctions": {
+                  "matched": 137,
+                  "unmatched": []
+                },
+                "dataTypes": {
+                  "matched": 28,
+                  "unmatched": []
+                }
+              }
+            }
+          },
+          {
+            "lexer": {
+              "repository": "antlr/grammars-v4",
+              "revision": "5afe5908bb98b635d7bd9db6f2fc7a5f4e41e602",
+              "path": "sql/plsql/PlSqlLexer.g4",
+              "git_blob": "faa8707cdb0e663fa02e6ce8deb013d579060924"
+            },
+            "readme": {
+              "repository": "antlr/grammars-v4",
+              "revision": "5afe5908bb98b635d7bd9db6f2fc7a5f4e41e602",
+              "path": "sql/plsql/README.md",
+              "git_blob": "18ee352ef9324ba077414b2931beb4af93d2417c"
+            },
+            "literal_count": 2414,
+            "overlap": {
+              "early": {
+                "keywords": {
+                  "matched": 97,
+                  "unmatched": [
+                    "arrow",
+                    "clusters",
+                    "colauth",
+                    "form",
+                    "order,overlaps",
+                    "tabauth",
+                    "views"
+                  ]
+                },
+                "builtinConstants": {
+                  "matched": 2,
+                  "unmatched": []
+                },
+                "builtinFunctions": {
+                  "matched": 136,
+                  "unmatched": []
+                },
+                "dataTypes": {
+                  "matched": 28,
+                  "unmatched": []
+                }
+              },
+              "current": {
+                "keywords": {
+                  "matched": 99,
+                  "unmatched": [
+                    "arrow",
+                    "clusters",
+                    "colauth",
+                    "form",
+                    "qualify",
+                    "tabauth",
+                    "views"
+                  ]
+                },
+                "builtinConstants": {
+                  "matched": 2,
+                  "unmatched": []
+                },
+                "builtinFunctions": {
+                  "matched": 137,
+                  "unmatched": []
+                },
+                "dataTypes": {
+                  "matched": 28,
+                  "unmatched": []
+                }
+              }
+            }
+          }
+        ],
+        "current_positions": 273,
+        "current_distinct": 272,
+        "category_collisions": [
+          "case"
+        ]
       }
     },
     {
