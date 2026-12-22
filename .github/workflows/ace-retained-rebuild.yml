@@ -136,6 +136,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_merbivore_authority.py
       - name: Replay original Merbivore authority and linked Chaos scope (research only)
         run: python scripts/research_merbivore_authority.py --chaos-report /tmp/hc-native-evidence/chaos-authority.json --output /tmp/hc-native-evidence/merbivore-authority.json
+      - name: Test idleFingers original authority and first carrier replay
+        run: python -m unittest discover -s tests -p test_idlefingers_authority.py
+      - name: Replay idleFingers original authority and Railscasts lineage (research only)
+        run: python scripts/research_idlefingers_authority.py --output /tmp/hc-native-evidence/idlefingers-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

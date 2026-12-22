@@ -195,3 +195,20 @@ CI/artifact inspection remain pending.
 No runtime, vendor, NOTICE, inventory, SBOM, package identity or
 distribution-gate change. No license clearance, merge, issue closure
 or public-release/P1/AT-12 signoff. PR #36 and PR #32 remain Draft/HOLD.
+
+
+## R5.9b.8 — idleFingers original authority and upstream Railscasts (2026-12-22)
+
+[Reassessment](ACE_IDLEFINGERS_AUTHORITY_REASSESSMENT.md): the complete
+four-commit Timewell history and three separate TextMate bundle commits
+are verified, without a root/adjacent rights file. Dated first-person
+Bates June 2008 About credit links the RailsForum post; December link
+change identifies FluidSyntax. Exact first 2010 Ace idleFingers module
+reproduced from original input and pinned converter/templates; nine
+unchanged CSS blocks, 21 original-field/current-CSS correspondences.
+Comparison to Bates and both Swasey inputs distinguishes exact scopes,
+semantic aliases and ordinary shared values (invisibles, invalid
+foreground, italic comment); no new direct idleFingers-to-Chaos CSS
+derivation or broader grant. Original pre-Git publication/terms and
+individual downstream authority remain open. Existing request and
+B6/B7 linked gates unchanged. No outreach, exclusion or clearance.
