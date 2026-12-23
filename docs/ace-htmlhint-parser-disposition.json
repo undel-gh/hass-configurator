@@ -1,0 +1,454 @@
+{
+  "schema": 1,
+  "status": "bounded-parser-lineage-review-open",
+  "release": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+  "clearance": "not-granted",
+  "runtime_remediation": "not-authorized",
+  "path_history": {
+    "src/htmlparser.js": [
+      {
+        "sha": "bdd82b58855071c40d69a73acd885037f750667a",
+        "date": "2020-05-25T18:26:04Z",
+        "author": "Shinigami",
+        "subject": "chore: migrate to TypeScript (no runtime code changes) (#410)"
+      },
+      {
+        "sha": "1ccca7eb46534cb4ab6705deccb334cdd1dbb7d1",
+        "date": "2020-05-19T14:10:21Z",
+        "author": "Shinigami",
+        "subject": "chore: modernize code / no-var (#394)"
+      },
+      {
+        "sha": "4f3bd50e34e365ad023189c5c4a001909a3da400",
+        "date": "2020-05-19T12:33:59Z",
+        "author": "Shinigami",
+        "subject": "chore: modernize code / prefer arrow functions (#393)"
+      },
+      {
+        "sha": "771376d850af2406ffef8cba72d2b5c1bfa1492e",
+        "date": "2020-05-17T18:46:37Z",
+        "author": "Shinigami",
+        "subject": "chore: add lint rule one-var:never (#392)"
+      },
+      {
+        "sha": "1aacc36eb9c7e764349bb8c676b983a7cc29b3ea",
+        "date": "2020-05-17T18:00:41Z",
+        "author": "Shinigami",
+        "subject": "chore: improve code readability (#390)"
+      },
+      {
+        "sha": "aba3249652181055f5897e0b4367b243f83ede3f",
+        "date": "2020-05-17T17:04:13Z",
+        "author": "David Dias",
+        "subject": "fix: add prettier and eslint (#388)"
+      },
+      {
+        "sha": "878304a03c5322ecda4d3784c3d370af5533ec9e",
+        "date": "2020-05-13T01:40:03Z",
+        "author": "David Dias",
+        "subject": "Merge develop <> Master (#366)"
+      },
+      {
+        "sha": "85a1c78984a8ec09ab17595efba2e6ac479e6f31",
+        "date": "2019-02-23T20:35:18Z",
+        "author": "Zhixing Zhang",
+        "subject": "Migrate to Webpack & ES6 modules (#325)"
+      },
+      {
+        "sha": "80dcb10e9d8ad89bc384c7daeef4abeb7ca0a40a",
+        "date": "2018-09-04T16:12:59Z",
+        "author": "David Dias",
+        "subject": "refactor(htmlhint): merge branch 'develop'"
+      },
+      {
+        "sha": "e72f7b75e46697d9abf193ab093d61c924408ba7",
+        "date": "2018-09-03T14:21:28Z",
+        "author": "Shinigami",
+        "subject": "chore(htmlhint): basic code improvements (#262)"
+      },
+      {
+        "sha": "6ae0c7eca432ca8c1ba75f7704da45ad9e5de6d0",
+        "date": "2018-08-27T16:27:23Z",
+        "author": "Shinigami",
+        "subject": "style: remove all license headers from code (#274)"
+      },
+      {
+        "sha": "1307ba8620eb948babe854703fbd92c611575d86",
+        "date": "2018-08-26T17:39:07Z",
+        "author": "Shinigami",
+        "subject": "style: translated chinese comments (#265)"
+      },
+      {
+        "sha": "aa961779d5e3bb543afe98319a2f14fdf89e6fcc",
+        "date": "2018-08-27T16:27:23Z",
+        "author": "Shinigami",
+        "subject": "style: remove all license headers from code (#274)"
+      },
+      {
+        "sha": "4115caaf059f6f76400e676f9cd39ec85be00395",
+        "date": "2018-08-24T21:29:31Z",
+        "author": "Shinigami",
+        "subject": "style: translated chinese comments (#261)"
+      },
+      {
+        "sha": "67c89226fd7dc5085167c1af4aa7f703ac54108e",
+        "date": "2016-05-01T08:38:53Z",
+        "author": "Yanis Wang",
+        "subject": "fix tag name"
+      },
+      {
+        "sha": "b6a4d1a41994933bf183729c19ee61a32c872921",
+        "date": "2016-05-01T02:34:02Z",
+        "author": "Yanis Wang",
+        "subject": "attr name support all w3c defined characters"
+      },
+      {
+        "sha": "4db9b6e989cf583523cf65fd9a6a00f8a0d2d18f",
+        "date": "2015-10-09T14:10:56Z",
+        "author": "Yanis Wang",
+        "subject": "title-require(rule): report error when `<html><head><title></title></head><body></body></html>`"
+      },
+      {
+        "sha": "9825860209f38df79ccd1a9732873b0465786d8b",
+        "date": "2015-10-07T13:55:14Z",
+        "author": "Yanis Wang",
+        "subject": "fix end event col"
+      },
+      {
+        "sha": "8576cd4f5558f603547522ece310e74bff085325",
+        "date": "2015-10-07T04:39:51Z",
+        "author": "Yanis Wang",
+        "subject": "Make cli logs more clear to people"
+      },
+      {
+        "sha": "09ae82126c34865bf419ec9ec793f33c68ba764b",
+        "date": "2015-10-06T14:06:07Z",
+        "author": "Yanis Wang",
+        "subject": "htmlparser:fix special empty attr"
+      },
+      {
+        "sha": "ed33566d874437a294d1d90ca43f9c8308512ad3",
+        "date": "2015-10-06T07:54:35Z",
+        "author": "Yanis Wang",
+        "subject": "fix issue: #72"
+      },
+      {
+        "sha": "449f039c9cab7f57f151f89a05572c1b508ad014",
+        "date": "2015-03-08T04:44:33Z",
+        "author": "Yanis Wang",
+        "subject": "1. head-script-disabled: not match template script"
+      },
+      {
+        "sha": "7ad64d7c02063db7f8f7bae19fedd86a86c1d01c",
+        "date": "2013-05-14T10:08:46Z",
+        "author": "Yanis Wang",
+        "subject": "fix parser for: <div class=\"foo\"\"><a><span\">"
+      },
+      {
+        "sha": "b7471ed3366890ea3089702640c516d712a4109d",
+        "date": "2013-03-30T08:34:03Z",
+        "author": "Yanis Wang",
+        "subject": "fix rule jshint: Only scan text/javascript"
+      },
+      {
+        "sha": "f44a39f0ce88eb95ee7038ae68f632c76d16c8d9",
+        "date": "2013-03-28T01:18:04Z",
+        "author": "Yanis Wang",
+        "subject": "compatible with："
+      },
+      {
+        "sha": "183bebc29b4b98d5db9daa14e3b25874569f7c05",
+        "date": "2013-03-22T01:01:22Z",
+        "author": "Yanis Wang",
+        "subject": "edit README"
+      },
+      {
+        "sha": "fd23a75cb8a6a9ef10a86d91d0d343e52125f58f",
+        "date": "2013-03-21T12:34:53Z",
+        "author": "Yanis Wang",
+        "subject": "htmlparser add fixPos"
+      },
+      {
+        "sha": "dbe45d158316372896766a31184e7cd2596b9110",
+        "date": "2013-03-17T12:36:01Z",
+        "author": "Yanis Wang",
+        "subject": "add jshint support"
+      },
+      {
+        "sha": "38420495da7fa7ec8d8def4601f447526e7ec026",
+        "date": "2013-03-14T03:27:12Z",
+        "author": "Yanis Wang",
+        "subject": "修正</span >无法识别问题"
+      },
+      {
+        "sha": "a4c1b11be6d8068bdc6499259408dec4c06f9164",
+        "date": "2013-02-24T13:52:44Z",
+        "author": "Yanis Wang",
+        "subject": "A Static Code Analysis Tool for HTML"
+      }
+    ],
+    "src/core/htmlparser.ts": [
+      {
+        "sha": "32d427fe6f62cbb65dd63ab810b49c445d810d57",
+        "date": "2025-05-08T03:03:55Z",
+        "author": "Christian Oliff",
+        "subject": "chore(deps): bump prettier from 2.8.8 to 3.5.3 (#1533)"
+      },
+      {
+        "sha": "014e5b7f46ac69d5a808a9e0a2f4daa076843476",
+        "date": "2021-11-24T19:01:26Z",
+        "author": "Nick Schonning",
+        "subject": "refactor(htmlparser): remove unused variable for @typescript-eslint/no-unused-vars"
+      },
+      {
+        "sha": "9b4cfc2a1266c97a8eced392decc4d844eac9caf",
+        "date": "2021-11-24T00:21:36Z",
+        "author": "Nick Schonning",
+        "subject": "style: apply latest Prettier formatting (#743)"
+      },
+      {
+        "sha": "628e1f20ba8147f59c521de08849d8872c0ab43e",
+        "date": "2021-06-10T20:27:42Z",
+        "author": "lexer2086",
+        "subject": "Added parsing angular's template (#651)"
+      },
+      {
+        "sha": "0637fad6d4fac291f13e4ab2ea7248c7eecde8db",
+        "date": "2020-05-30T18:58:38Z",
+        "author": "Shinigami",
+        "subject": "refactor: migrate to TypeScript (runtime code changes) (#423)"
+      },
+      {
+        "sha": "bdd82b58855071c40d69a73acd885037f750667a",
+        "date": "2020-05-25T18:26:04Z",
+        "author": "Shinigami",
+        "subject": "chore: migrate to TypeScript (no runtime code changes) (#410)"
+      }
+    ]
+  },
+  "snapshots": [
+    {
+      "revision": "a4c1b11be6d8068bdc6499259408dec4c06f9164",
+      "git_blob": "6fda8c21d6762d468689e221537e609a19149c00",
+      "path": "src/htmlparser.js",
+      "change": "initial",
+      "changed": []
+    },
+    {
+      "revision": "38420495da7fa7ec8d8def4601f447526e7ec026",
+      "git_blob": "162e025a7d2856d6744815b7b3de1f5599847522",
+      "path": "src/htmlparser.js",
+      "change": "closing-tag whitespace",
+      "changed": [
+        "regTag"
+      ]
+    },
+    {
+      "revision": "7ad64d7c02063db7f8f7bae19fedd86a86c1d01c",
+      "git_blob": "3612ed345458e60e45cdbfe81440fc7512fb4cc0",
+      "path": "src/htmlparser.js",
+      "change": "malformed attributes",
+      "changed": [
+        "regTag",
+        "regAttr"
+      ]
+    },
+    {
+      "revision": "ed33566d874437a294d1d90ca43f9c8308512ad3",
+      "git_blob": "7777390fdc637020bb3a585e0ed09a80c468b995",
+      "path": "src/htmlparser.js",
+      "change": "unquoted tag boundary",
+      "changed": [
+        "regTag"
+      ]
+    },
+    {
+      "revision": "09ae82126c34865bf419ec9ec793f33c68ba764b",
+      "git_blob": "3758420efba5205b8057c699fcdb87de1333540e",
+      "path": "src/htmlparser.js",
+      "change": "empty attributes",
+      "changed": [
+        "regTag",
+        "regAttr"
+      ]
+    },
+    {
+      "revision": "8576cd4f5558f603547522ece310e74bff085325",
+      "git_blob": "43733c15eaad5b8af1a9529bd8919fa0582282a9",
+      "path": "src/htmlparser.js",
+      "change": "unquoted slash",
+      "changed": [
+        "regTag",
+        "regAttr"
+      ]
+    },
+    {
+      "revision": "b6a4d1a41994933bf183729c19ee61a32c872921",
+      "git_blob": "74a8b3055531c6aa5a5b478c70576c93fe3521c1",
+      "path": "src/htmlparser.js",
+      "change": "attribute names",
+      "changed": [
+        "regTag",
+        "regAttr"
+      ]
+    },
+    {
+      "revision": "67c89226fd7dc5085167c1af4aa7f703ac54108e",
+      "git_blob": "0b2302a7aea1307597a1aac0933f933f685e119f",
+      "path": "src/htmlparser.js",
+      "change": "tag name narrowed",
+      "changed": [
+        "regTag"
+      ]
+    },
+    {
+      "revision": "1ccca7eb46534cb4ab6705deccb334cdd1dbb7d1",
+      "git_blob": "e357d40ae86674ca845317da42e402383279c084",
+      "path": "src/htmlparser.js",
+      "change": "ES6 modernized",
+      "changed": []
+    },
+    {
+      "revision": "bdd82b58855071c40d69a73acd885037f750667a",
+      "git_blob": "08ccdb8ec5751dfc74daa848789f12e11826c3ec",
+      "path": "src/core/htmlparser.ts",
+      "change": "TS migration",
+      "changed": []
+    },
+    {
+      "revision": "0637fad6d4fac291f13e4ab2ea7248c7eecde8db",
+      "git_blob": "ec0615a9eba6fd875056a2b85507be69d98cf672",
+      "path": "src/core/htmlparser.ts",
+      "change": "CDATA state initialization",
+      "changed": []
+    },
+    {
+      "revision": "628e1f20ba8147f59c521de08849d8872c0ab43e",
+      "git_blob": "78821400e490dcdeb008abcb1a6afca81f27dd61",
+      "path": "src/core/htmlparser.ts",
+      "change": "Angular template exception",
+      "changed": []
+    },
+    {
+      "revision": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+      "git_blob": "5dcf18a56fabe4a892edc6abd25ea3a07ab25f3d",
+      "path": "src/core/htmlparser.ts",
+      "change": "retained release",
+      "changed": []
+    }
+  ],
+  "parser_archive_member": "node_modules/htmlhint/dist/core/htmlparser.js",
+  "parser_archive_sha256": "38bbeef47c73adde01e3ebb5bfbbf2b9e872d7d5eda7d42c31cb4681844c6bea",
+  "retained_carrier_blob": "63e2c21f5fbe7987bae23da5abacb78bf9f4131b",
+  "reviewed_rules": [
+    "attr-lowercase",
+    "tagname-lowercase",
+    "tag-no-obsolete",
+    "tag-pair",
+    "tag-self-close",
+    "empty-tag-not-self-closed",
+    "attr-sorted",
+    "attr-unsafe-chars",
+    "html-lang-require"
+  ],
+  "all_rules": [
+    "alt-require",
+    "attr-lowercase",
+    "attr-no-duplication",
+    "attr-no-unnecessary-whitespace",
+    "attr-sorted",
+    "attr-unsafe-chars",
+    "attr-value-double-quotes",
+    "attr-value-no-duplication",
+    "attr-value-not-empty",
+    "attr-value-single-quotes",
+    "attr-whitespace",
+    "button-type-require",
+    "doctype-first",
+    "doctype-html5",
+    "empty-tag-not-self-closed",
+    "form-method-require",
+    "frame-title-require",
+    "h1-require",
+    "head-script-disabled",
+    "href-abs-or-rel",
+    "html-lang-require",
+    "id-class-ad-disabled",
+    "id-class-value",
+    "id-unique",
+    "inline-script-disabled",
+    "inline-style-disabled",
+    "input-requires-label",
+    "link-rel-canonical-require",
+    "main-require",
+    "meta-charset-require",
+    "meta-description-require",
+    "meta-viewport-require",
+    "script-disabled",
+    "space-tab-mixed-disabled",
+    "spec-char-escape",
+    "src-not-empty",
+    "style-disabled",
+    "tag-no-obsolete",
+    "tag-pair",
+    "tag-self-close",
+    "tagname-lowercase",
+    "tagname-specialchars",
+    "tags-check",
+    "title-require"
+  ],
+  "other_rules": [
+    "alt-require",
+    "attr-no-duplication",
+    "attr-no-unnecessary-whitespace",
+    "attr-value-double-quotes",
+    "attr-value-no-duplication",
+    "attr-value-not-empty",
+    "attr-value-single-quotes",
+    "attr-whitespace",
+    "button-type-require",
+    "doctype-first",
+    "doctype-html5",
+    "form-method-require",
+    "frame-title-require",
+    "h1-require",
+    "head-script-disabled",
+    "href-abs-or-rel",
+    "id-class-ad-disabled",
+    "id-class-value",
+    "id-unique",
+    "inline-script-disabled",
+    "inline-style-disabled",
+    "input-requires-label",
+    "link-rel-canonical-require",
+    "main-require",
+    "meta-charset-require",
+    "meta-description-require",
+    "meta-viewport-require",
+    "script-disabled",
+    "space-tab-mixed-disabled",
+    "spec-char-escape",
+    "src-not-empty",
+    "style-disabled",
+    "tagname-specialchars",
+    "tags-check",
+    "title-require"
+  ],
+  "dispositions": {
+    "html-lang-require": "elevated-original-authority-open",
+    "attr-unsafe-chars": "public-domain-declaration-review-open",
+    "tag-no-obsolete": "scoped-BSD-3-Clause-integrated-review-open",
+    "attr-sorted": "scoped-MIT-integrated-review-open",
+    "tagname-lowercase": "independent-BCD-generation-candidate",
+    "attr-lowercase": "BCD-WHATWG-generation-and-nine-exceptions-review-open",
+    "tag-pair": "historical-policy-retain-review-open",
+    "tag-self-close": "historical-policy-retain-review-open",
+    "empty-tag-not-self-closed": "internal-lineage-retain-review-open",
+    "htmlparser": "historical-MIT-notices-retain-review-open"
+  },
+  "limitations": [
+    "GitHub path history is bounded to two paths and the release; it is not proof of every pre-squash contribution or original authority.",
+    "Nine rules have focused nested research; the other 35 rules and remaining core files have archive identity and prior census, not exhaustive original-author clearance.",
+    "No runtime exclusion, remediation, or author contact authorized."
+  ]
+}

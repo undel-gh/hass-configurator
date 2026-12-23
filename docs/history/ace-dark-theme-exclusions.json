@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "baseline": "c48d5236def7bf792677fd7deb7b52937274e6ed",
+  "baseline_tree": "b9be1af89fc0a9fce1bd4380adc8cff1e29d8f1c",
+  "decision_date": "2026-12-21",
+  "decision": "Maintainer explicitly approved R5.9a.5.4 combined physical exclusion and Tomorrow Night migration. No infringement determination or new grant. No restoration without separate review and explicit approval.",
+  "removed": [
+    {
+      "file": "vendor/ace/theme-monokai.js",
+      "sha256": "418b51182005d851256bdc39a7095a1202afb9fdd2100aa4f9075b9623fb1c15"
+    },
+    {
+      "file": "vendor/ace/theme-dracula.js",
+      "sha256": "242d9d64ed144d21dfc624fcac105bbc49d167d98ae6e58dbd421632bbf659ac"
+    }
+  ],
+  "historical_dracula_component": {
+    "ecosystem": null,
+    "evidence": [
+      {
+        "git_blob": "75ad12708e8827f8f50963c5e1c788633a04bfd0",
+        "marker": "Zeno Rocha",
+        "url": "https://github.com/ajaxorg/ace-builds/blob/c9ea63c0a0a436fbb477c918d6736644f77cab9f/src-min-noconflict/theme-dracula.js"
+      },
+      {
+        "git_blob": "ff467e926e173a3be791988a081dc27a0d3da9ce",
+        "marker": "Copyright © 2017 Zeno Rocha",
+        "url": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/dracula-css.js"
+      }
+    ],
+    "id": "ace-theme-dracula",
+    "kind": "library",
+    "license": "MIT",
+    "locations": [
+      {
+        "file": "vendor/ace/theme-dracula.js",
+        "marker": "Zeno Rocha"
+      }
+    ],
+    "name": "Dracula theme (Ace port)",
+    "note": "MIT permission/copyright/warranty block survives in the CSS string of the exact published theme. Original source block also distributed verbatim. No asserted external package version; other themes remain subject to per-file review.",
+    "notices": [
+      "third_party/licenses/embedded/dracula-theme-mit.txt"
+    ],
+    "parent": "ace",
+    "status": "identified",
+    "version": null
+  },
+  "historical_dracula_notice": {
+    "third_party/licenses/embedded/dracula-theme-mit.txt": {
+      "kind": "source-excerpt",
+      "sha256": "fa954228e5772fd56b7de83e168982929b19a68efe6868ba7efde99b5235c465",
+      "source": "https://github.com/ajaxorg/ace/blob/68d7fd1c0f5ac50cdb610bf06b86074eab3be652/src/theme/dracula-css.js",
+      "source_blob": "ff467e926e173a3be791988a081dc27a0d3da9ce"
+    }
+  },
+  "historical_notice_blob": "31dfc8c94d094ab3a2d272c3d937207e0fc3da22",
+  "catalog_overlays": {
+    "ext-themelist.js": [
+      "a7f2c3971d3fb97c139a57a43eeb80eb77f27aed3dad23227114b132c90b2fa2",
+      "46a9761e3d24e9ecc18c3fb3df1195c9bb69c1f53b6f36c2946af37aa66c18f7"
+    ],
+    "ext-options.js": [
+      "f666b3d399021116628b1ebedb887850d468555f7d023ec1f7c5b79bc96bdf6d",
+      "12a62eb29cbbca569b738808f834687c8023d74c1eb64298fde89143c1e50190"
+    ],
+    "ext-settings_menu.js": [
+      "f8e80d1adee370523f52010ae697fdc126ca219cc38af4d0cef2dbea602e5526",
+      "653593f541eab673a2ad3c225d5930aa4b7f8a25f7cd740a7d9c3d69d6c464a1"
+    ],
+    "ext-textarea.js": [
+      "35bb441b3c78cbd1f4e2aad0d7549062615044b60d1f976900dbaaee3ba4c82e",
+      "aa15f1b26c9f6f7ac202f10f9c930a32e334284ad7e4c947b11ef69bdc40c448"
+    ]
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "schema": 1,
+  "ace_source_commit": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
+  "review_status": "independent-review-pending",
+  "rows": [
+    {
+      "theme": "ambiance",
+      "distribution": "retained",
+      "historical_declaration": "mit-labelled-bsd",
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT wrapper notice retained; CSS origin and external rights review. R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. R5.9a.2: original noise PNG removed from the delivered carrier and replaced with the independently generated project texture; historical upstream lineage remains evidence only. Exact source/target pins and pending distribution/browser gates: docs/ACE_AMBIANCE_TEXTURE_REPLACEMENT.md. CSS rights remain review-open."
+    },
+    {
+      "theme": "chaos",
+      "distribution": "retained",
+      "historical_declaration": "mit-labelled-bsd",
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT wrapper notice retained; CSS origin and external rights review. R5.6e.3a: Space Editor #9 express permission to modify/include in Ace core; PR #1156 and #1332 confirm origin; 31/34 initial CSS blocks equal, no PNG. Scope/authority review, no new query by default. R5.9b.6: first Space tree contains four historical-labeled backups; earliest CSS is exact renamed August 2011 Ace Merbivore with one gutter change (48/49 equal blocks). 13 nonempty inherited rows remain in Chaos across all normal backups, active sources and first Ace port; 11 match original Merbivore port, 7 current Merbivore, and 10 input field/value correspondences across 9 rows. Wolfe co-creator corroborated, Kumpf same account actively contributed to both projects; anonymous early changes, downstream license scope and linked Merbivore title/permissions remain unresolved. Preserve existing scope/credits, no outreach or exclusion authorization. R5.9b.7: recovered original 2008 Swasey source is byte-identical to Ace import; all ten B6 original-input field/value mappings now tied to those author bytes. The exact Railscasts-matching invalid block survives in Chaos; no blanket MIT or Space downstream grant. Preserve linked original/port and Space gates. R5.9b.8: first-person historical Bates idleFingers ancestry and bounded indirect lineage comparison. Common invisibles and invalid foreground are individual values, not full idleFingers CSS blocks in Chaos; no additional direct import or new grant inferred. B6/B7 inherited Merbivore scope unchanged. R5.9b.12: public Ace PR #172 adds contemporaneous evidence that its Merbivore/Soft importer had not established original permission; same three Schwartz carriers in SourceKit and Ace, no new grant. Linked Chaos scope from R5.9b.6/7 unchanged."
+    },
+    {
+      "theme": "chrome",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6a: Cummings-generated CSS introduced f1e5e6f, restored to pre-import palette at 520c0b8 and merge 994a0b3. None of nine import-only color values in current CSS; current 33 values subset of pre-import 35. Prefer retain, no separate Cummings outreach unless retained expression found; independent CSS lineage review remains open."
+    },
+    {
+      "theme": "cloud9_day",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.1: 2016 c9 SDK nested Ace BSD; 2022 PR #4715 explicit grant. TextMate shares all 39 historical selectors, 32 identical declarations; current 33/40. Proposed elevated linked TextMate retained-expression review; no separate outreach or grant inferred. R5.6e.1: original 2016 nested Ace BSD and 2022 explicit contribution grant; TextMate-linked retained CSS. R5.9b.4: official Mac Classic source grant chronology materially resolved, not earliest Ace TextMate CSS authority. Joint core source and retained expression review remains; no separate grant inferred. R5.9b.5: TextMate-linked early Ace source and tri-license/BSD transition now materially corroborated, including current core carrier. Not a new grant for Cloud9 Day; joint retained scope and contributor/title review remain."
+    },
+    {
+      "theme": "cloud9_night",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.1: 2016 nested Ace BSD and 2022 PR #4715 grant; Tomorrow Night Bright-derived CSS, 38/44 historical and 39/45 current common declarations equal. Scoped original Tomorrow MIT notice mapped; exact original c9 authorship and source scope open."
+    },
+    {
+      "theme": "cloud9_night_low_color",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.1: 2016 nested Ace BSD and 2022 PR #4715 grant; Night/Tomorrow Night Bright-derived CSS, 26/36 historical and 27/37 current common declarations equal to Bright. Scoped original Tomorrow MIT notice mapped; exact original c9 authorship and source scope open."
+    },
+    {
+      "theme": "cloud_editor",
+      "distribution": "retained",
+      "historical_declaration": "root-only",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.1: initial PR #5404 lacks explicit grant despite template; contemporaneous root BSD and CONTRIBUTING, source history traced. Pre-import Apache-2.0 Cloudscape palette color matches only; downstream #1951 uses Ace. No proven external CSS import or separate component; standard independent review."
+    },
+    {
+      "theme": "cloud_editor_dark",
+      "distribution": "retained",
+      "historical_declaration": "root-only",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.1: same #5404/root BSD and CONTRIBUTING; 1/26 common original declarations equal to pre-import One Dark, two color matches. Pre-import Apache-2.0 Cloudscape palette color matches only. No proven external CSS import or separate component; standard independent review."
+    },
+    {
+      "theme": "clouds",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.9b.9: complete Fred author Git and Rob Atom history; exact first Ace carrier replay. Atom consent precedes port commits; all 9 MIT metadata declarations are downstream. 17 light-only, 7 shared and no Midnight-only role matches in 27 comparisons. Original grant, historical directory authority and Ace redistribution/derivative scope remain open; existing follow-up unanswered."
+    },
+    {
+      "theme": "clouds_midnight",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.9b.9: exact original input and first Ace carrier replay; 2014 permitted light Atom port has 7 shared role matches but no Midnight-only matches in 27 comparisons. No express Midnight grant or downstream Ace authority; existing coordinated follow-up unanswered."
+    },
+    {
+      "theme": "cobalt",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-slate-original"
+      ],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6b: Jacob Rus original 2006 contribution credits Wilson Miner Slate, exact 2009 source imported with 2010 directory grant; current converter active and payload mapped. Original Slate attachment/terms and retained derivative scope unresolved. Seek bounded clarification from Rus/Miner, prefer retain if sufficient. R5.6e.2f.2: supplied Slate 35-row raw source recovered, 32/14 common/equal with 2006 Cobalt, 28/10 current; two named retained CSS colors. Terms and exact historical acquisition open. R5.6e.4b: original Slate material now mapped to scoped MIT grant/notice; attribution integrated-review-pending, not an original 2005 MIT declaration. Rus own contribution, official TextMate/Ace scope and independent evidence/attribution review remain open. R5.6e.4b: scoped original Slate MIT attribution integrated; original Rus/Ace scope not fully cleared. R5.9b.4: r1279 root permission predates Rus r4000 contribution; r11567 exact official/Ace input, full Themes trees, explicit Based on marker preserves Slate-derived scope. Official chronology resolved; inherited material, Rus/Ace scope and independent attribution review remain."
+    },
+    {
+      "theme": "crimson_editor",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: iebuggy 2011 initial tri-licensed Ace inline CSS, exact split and later BSD wrapper; retained named RGB roles, no established original proprietary file import."
+    },
+    {
+      "theme": "dawn",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2: David Powers initial 2006 contribution and exact 2008 TextMate source; official bundle and Ace directory permission evidence. Timing/authority and independent review open. R5.6e.2f.2: supplied early Dawn raw plist differs from official Aug 13 2006 only string scope; 29/31 settings equal in current input. No express grant in file; standard review-open. R5.6e.2g: direct Powers contribution and Wiki reversal of Twilight; first pair 19 common/1 equal settings, current 19/0. 2006 open SVN policy witness and exact official bundle input support standard review; no separate grant inferred. R5.9b.4: recovered repository-wide permission at SVN r1279 (2005-07-01), before first Dawn contribution r4563 and Dawn import source r9020; complete official Themes trees and exact source/import match, no bounded file-specific exception. Chronology materially resolved; Powers/Twilight source scope has strong affirmative evidence, subject to independent review of contributors, retained Ace CSS/graphics and other applicable rights."
+    },
+    {
+      "theme": "dracula",
+      "distribution": "excluded",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json."
+    },
+    {
+      "theme": "dreamweaver",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6b: Adam Jimenez 2011 inline tri-licensed Ace contribution precedes Jim Isaacs plist addition; 2012 CSS unchanged at import and converter disabled. Current 35/43 selectors match normalized initial declarations; only 3/34 current color values in Isaacs input. Proposed retain and standard review priority; defer Isaacs outreach absent retained-source evidence. Independent lineage review open."
+    },
+    {
+      "theme": "eclipse",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "BSD and exact 2012 split; pre-inline CSS origin review. R5.6e.3a: Jakobs April 2010 earliest separate CSS, Viereck 2011 inline conversion, 2012 split; retained original RGB roles and shared Ace guide PNGs. Earliest root license absent, later historical declarations verified. R5.9b.5: first Eclipse CSS by Jakobs shares 19 selector occurrences and 9 equal blocks with same-parent tm.css; six of seven selected original values retained. Corrected tri-license header covers 2011 inline CSS, exact 2012 split and root BSD/header-only transition preserve both CSS payloads; current carrier exact. Positive Ace scaffold/project authority evidence, not proof of all contributors/antecedents or Eclipse project source import; retain release scope gate and shared graphics review."
+    },
+    {
+      "theme": "github",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-github-gollum",
+        "ace-theme-github-smeagol"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6c.4: @trans (author of Smeagol 2012 license declaration) confirms bounded project BSD scope; Tom Preston-Werner's 2008 CSS is byte-identical to Gollum 2010 CSS and remains present at his 2010-07-13 MIT grant. 59/60 Smeagol rules match that licensed CSS; only .gu differs and its purple/bold rule is not found in initial/current Ace Legacy GitHub. Existing exact Gollum MIT notice is primary scoped attribution; retain Smeagol BSD references conservatively pending independent disposition. Immediate Ace input and earlier production GitHub origin still open; proposed standard retention review, no new outreach or clearance."
+    },
+    {
+      "theme": "github_dark",
+      "distribution": "retained",
+      "historical_declaration": "root-only",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6c closeout: retain Tomorrow MIT attribution and explicit PR #5154 grant; three of four changed palette values match historical MIT palettes, #9fcef6 unresolved. Proposed standard priority for independent review; isolated color uncertainty not a standalone blocker absent evidence of retained third-party expression. No Primer grant inferred."
+    },
+    {
+      "theme": "github_light_default",
+      "distribution": "retained",
+      "historical_declaration": "root-only",
+      "additional_components": [
+        "ace-theme-github-light-default"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "Primer MIT notice retained; exact source variant/version open."
+    },
+    {
+      "theme": "gob",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 common and 5 equal blocks, 38/38 original blocks retained in current plus active guide. Internal template evidence, no external import established. R5.6e.3a: Totten PR #3263 under BSD; same-parent Twilight 38/38 selectors, 5 equal blocks; 38/38 original blocks retained plus guide. R5.9b.4: inherited official Twilight input now has dated pre-contribution permission; separate Twilight/Ace CSS adaptation history remains, no new Gob grant or blanket clearance."
+    },
+    {
+      "theme": "gruvbox",
+      "distribution": "retained",
+      "historical_declaration": "mit-labelled-bsd",
+      "additional_components": [
+        "ace-theme-gozalishvili-wrappers",
+        "ace-theme-gruvbox-original"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT scheme/wrapper notices retained; independently review proposed non-blocking 2016 revert/2017 re-addition disposition."
+    },
+    {
+      "theme": "gruvbox_dark_hard",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-gruvbox-hard",
+        "ace-theme-gruvbox-original"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "Original and port MIT notices retained; exact Briles version open."
+    },
+    {
+      "theme": "gruvbox_light_hard",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-gruvbox-hard",
+        "ace-theme-gruvbox-original"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "Original and port MIT notices retained; exact Briles version open."
+    },
+    {
+      "theme": "idle_fingers",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2a: Damien Timewell July 2008 author input differs from first Ace only XML DOCTYPE; current input appends collab.user1 only. 2011 official TextMate organization bundle preserves later author version but no own license found. Historical ports not original grant. Elevated, original rights open. R5.9b.8: all four original author and three separate TextMate bundle commits verified; no root/adjacent rights file. First-person June 2008 Bates About links RailsForum, December FluidSyntax; exact 2010 Ace converter replay reproduces entire first module. Nine exact retained blocks and 21 original input/CSS role correspondences. Original pre-Git publication/license and individual downstream authority remain open; existing Timewell request unchanged."
+    },
+    {
+      "theme": "iplastic",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2b.3: mortalis13 public reply 2026-12-06 gives consent to use/include his contribution, qualified Colorsublime and PNG recollections, not explicit confirmation of all BSD-3-Clause terms or third-party rights. Colorsublime 2013/2015 catalog theme is byte-identical to historical TextMate/Ace and Sublime legacy input; 2015 pre-import BSD-4-Clause-like advertising text and November MIT transition are catalog provenance only, holder authority unresolved. Original fold-widget already in parent Ace editor CSS, initial indent already in parent Monokai CSS (replaced before merge); normal indent personal creation uncertain, 2022 active indent separate shared Ace contribution. Existing ICC-only overlay and elevated retained-review-open preserved; no new license assignment, component, notice bytes, outreach or runtime change. Original author grant, personal source, CLA execution, specific scope, final normal-indent origin, later contributor authority, independent new increment review and real HAOS gates open. R5.9b.14: original April 2005 Simple Theme publication by jeroen, exact May rename, July root permission addition with unchanged iPlastic settings and exact Settings-to-Themes copy; August/September original author contributions under published policy and 2011 original author edit under official README materially strengthen historical TextMate authority. Three matched SVN/subtree revisions; September attribute color/style retained. 2013 Colorsublime initial Apache root had no iPlastic; first theme under BSD-like advertising terms, November 2015 MIT change not original-holder grant. 2017 Sublime legacy publication corroborates distribution only. Three 2015 port commits, 41 equal current blocks and exact existing ICC overlay; inherited fold/initial Monokai guide, 2015 normal guide and separate 2022 active guide distinguished. Exact personal input, original third-party scope, catalog authority, express downstream terms/CLA and graphics residuals still open. No new license assignment, outreach or runtime change."
+    },
+    {
+      "theme": "katzenmilch",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.9b.10: seven Eibbor and six Coal Graal commits verified; GPLv3 gpl.txt co-added with original Coal Graal (correction to earlier no-license-file statement). Ten Coal role/field RGB links, four retained in five Ace declarations including nonoperative keyword/invalid backgrounds. PRs #1702/#2175 merged, wrapper exact, CSS replay bounded and not exact; original grant, GPL scope, CLA/port authority open. Existing Eibbor/Ace requests unanswered; conditional Dejean clarification only with approval. Text Ex Machina/Monokai influence controls unchanged; earlier Text Ex Machina source archive recorded separately. Later guide PR #4895 scoped permission; no new grant or component."
+    },
+    {
+      "theme": "kr_theme",
+      "distribution": "excluded",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "Near-identical Reitz TextMate input (two color changes); All Rights Reserved. Sphinx license separate. No restoration without independent reassessment and explicit approval."
+    },
+    {
+      "theme": "kuroir",
+      "distribution": "excluded",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "R5.6d.1: maintainer-approved physical exclusion; optional light theme, unresolved Stanley Rost source and Ricalde adaptations, disproportionate outreach cost. Historical pins retained; no infringement finding. Restore only after rights reassessment, independent review and explicit approval."
+    },
+    {
+      "theme": "merbivore",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open. R5.6e.2f.2: 2008 development commits and 2009 Swasey post explicitly credit old Merbivore wiki color inspiration; exact wiki source and theme grant open. R5.6e.2f.2 addendum: Merb homepage and Collective extracted Wiki CSS do not establish original syntax palette; framework MIT not theme grant. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7: original Swasey 2008 Git commits and exact theme bytes recovered from two preserved histories; 12 author trees contain only theme files, no rights file; same-tree Railscasts antecedent predates Merbivore. Exact original input equals 2011 Ace import; ten inherited Chaos role mappings now bound to original 2008 bytes. Individual Swasey/Schwartz, Wiki and linked Space downstream authority remain open; no new clearance. R5.9b.8: dated Bates first-person idleFingers ancestry and bounded source/role comparison strengthen upstream source-family evidence. Only ordinary shared invisibles/invalid foreground/italic style persist across all four carriers; no direct idleFingers-to-Merbivore CSS or new grant inferred. R5.9b.12: March 1 SourceKit and March 2 Ace carriers exactly match for all three Schwartz ports. Public PR #172 discussion explicitly identifies missing demonstrated original permission at that time; no separate grant or executed CLA established. Palmer MIT scoped to Vibrant Ink only; Swasey original, Schwartz port and linked Chaos residual authority remain open."
+    },
+    {
+      "theme": "merbivore_soft",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open. R5.6e.2f.2: 2008 muted-version commit and 2009 author post; old wiki color inspiration distinct from inferred Railscasts scope ancestry, grant open. R5.6e.2f.2 addendum: Merb homepage and Collective CSS are bounded negative palette witnesses; old Wiki source remains open. R5.9b.7: original Swasey September 2008 addition and source bytes recovered, exact 2011 Ace input; 12 author trees contain only theme files, no original grant recovered. Separate Soft settings and Schwartz port authority remain open; no clearance. R5.9b.8: dated Bates idleFingers ancestry and bounded source/role comparison; only ordinary common invisibles/invalid foreground/italic style persist through this family. No direct import or new grant inferred. R5.9b.12: March 1 SourceKit and March 2 Ace carriers exactly match for all three Schwartz ports. Public PR #172 discussion explicitly identifies missing demonstrated original permission at that time; no separate grant or executed CLA established. Palmer MIT scoped to Vibrant Ink only; Swasey original, Schwartz port and linked Chaos residual authority remain open."
+    },
+    {
+      "theme": "mono_industrial",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2e: 2009 GMate/Notepad++ independent port witnesses; 2008 Nagao copyright not publication proof. 2010 collection and unchanged Ace plist exact except DOCTYPE, 34 settings. Fabian Jakobs 2010 Ace port, historical tri-license/BSD; four alpha roles and 17/21 RGB prefixes retained. PNG history traced. Original author/grant open; no third-party port license assigned. R5.6e.2f.1: Wiki identifies Rob Rix as mirror publisher and solace.homeip.net as author's host; original author still unresolved. R5.9b.11: 2009-12-05 Garside plist predates known 2010 collections, exact except DOCTYPE to Ace. Notepad++ 2009-11-25 addition and unchanged December rename verified. First 2010 Ace JS exactly reproduced, 12 equal nonempty retained CSS blocks; two GMate alpha-composite roles and RGB-only interpolation confirmed. Original author and grant, author-host/mirror recovery and downstream authority open; no new license from port notices."
+    },
+    {
+      "theme": "monokai",
+      "distribution": "excluded",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "excluded-reassessment-open",
+      "remaining_review": "R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json."
+    },
+    {
+      "theme": "nord_dark",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-nord"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "Original MIT notice and contribution grant; exact source/intermediate port open."
+    },
+    {
+      "theme": "one_dark",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-one-dark"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "Original MIT notice and contribution grant; exact source/intermediate port open."
+    },
+    {
+      "theme": "pastel_on_dark",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2: Mats Persson historical official TextMate input; 2006 author consent for distinct CodeStyler adaptation (not general grant), later Ace input modified; independent scope review. R5.6e.2g: direct Persson July 2005 edit, scoped 2006 CodeStyler consent, Fiedler 2010 Ace port with 35 common/24 equal CSS blocks versus prior Twilight; 45/58 official settings unchanged, four Twilight globals adopted. Official bundle terms positive, standard review-open. R5.9b.4: Mats Persson prior settings r1050 byte-identical at SVN r1279 (2005-07-01) root-license addition; r1358 conversion only removes first scope label, direct post-grant author edit r1363. r7505 official tree and exact Ace input match, no bounded file-specific exception. Strong official source authority evidence; antecedent material, Fiedler/Twilight Ace CSS rights and independent scope review remain."
+    },
+    {
+      "theme": "solarized_dark",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-solarized"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice retained; exact external version and individual relicensing evidence open."
+    },
+    {
+      "theme": "solarized_light",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-solarized"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice retained; exact external version and individual relicensing evidence open."
+    },
+    {
+      "theme": "sqlserver",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: Yarbrough PR #2457 states SSMS visual imitation; immediate-parent Chrome 38 common/37 equal blocks, current 33/23. No Microsoft code/assets established; theme separate from snippet/folding."
+    },
+    {
+      "theme": "terminal",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "BSD wrapper; separate CSS and external source review. R5.6e.3a: h3rb 2013 BSD contribution; immediate-parent Tomorrow Night Bright 45 common/29 equal blocks, current 40/24. Extend existing Tomorrow MIT attribution for retained material; no new library."
+    },
+    {
+      "theme": "textmate",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6b: exact Mac Classic 2007 input imported 2010 with directory grant, renamed 2012. Ace tm.css predates import; 2012 converter disables TextMate and CSS unchanged by rename. Current core CSS follows early Ace lineage; precise external scope/rights not cleared. High architectural importance (core default); retain pending independent review. R5.9b.4: root license predates official Mac Classic r1358 and r7505 exact initial Ace input. Favorable for that source, not a proof of early Ace tm.css rights: it predates plist import and disabled converter. Separate historical CSS authority and core default/shared scope remain. R5.9b.5: immutable initial Jakobs HTML (April 2), April 6 external CSS, April 19 tm.css direct-parent split (19 shared selector occurrences, 11 equal blocks); seven selected retained roles; both 2011 inline tri-license and 2012 exact CSS split/root BSD/header-only transition verified, plus current core CSS carrier identity. Strong positive Ace original-author and project grant chronology, but individual rights/consent, external antecedents and shared scope remain open."
+    },
+    {
+      "theme": "tomorrow",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified."
+    },
+    {
+      "theme": "tomorrow_night",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified. R5.9a.5.4 exact retained dark default; same scoped rights, independent acceptance remains open."
+    },
+    {
+      "theme": "tomorrow_night_blue",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified."
+    },
+    {
+      "theme": "tomorrow_night_bright",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified."
+    },
+    {
+      "theme": "tomorrow_night_eighties",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-tomorrow"
+      ],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "MIT notice and direct author contribution; exact version and promised CLA unverified."
+    },
+    {
+      "theme": "twilight",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "standard",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open. R5.9b.4: SVN r1279 root permission predates Michael Sheets r1546 contribution; complete official trees and exact r7505 Ace input, no bounded file-specific exception. Strong official original/contributor source authority evidence; later Ace scope/CSS/graphics and independent review remain."
+    },
+    {
+      "theme": "vibrant_ink",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [
+        "ace-theme-vibrant-ink-original"
+      ],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6e.2f/2f.2: Palmer original 2006 theme, recovered ZIP exact first Ace input, 34/37 original settings unchanged in current input, seven retained selector/color roles mapped, 2011 Schwartz port and later CSS/PNG history. R5.6e.4c: direct MIT confirmation dated 2026-12-02 integrated as scoped original-theme record and holder-specific NOTICE with pinned full MIT text. Original-author permission resolved at scoped level; no historical license document inferred. Prototype/Script.aculo.us excluded; original HTTP provenance, Schwartz port/relicensing, later Ace additions and independent attribution integration review remain open. No whole-theme MIT assignment. R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open."
+    },
+    {
+      "theme": "xcode",
+      "distribution": "retained",
+      "historical_declaration": "ajax-bsd",
+      "additional_components": [],
+      "review_priority": "elevated",
+      "disposition": "retained-review-open",
+      "remaining_review": "R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered."
+    }
+  ]
+}

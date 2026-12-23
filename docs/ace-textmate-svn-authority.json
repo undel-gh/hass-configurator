@@ -1,0 +1,2347 @@
+{
+  "commits": {
+    "cobalt_first": {
+      "author": {
+        "date": "2006-07-03T21:59:48Z",
+        "email": "jrus@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "jrus"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2006-07-03T21:59:48Z",
+        "email": "jrus@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "jrus"
+      },
+      "committer_offset": "+0000",
+      "message": "check in Sunburst and Cobalt themes, for r4000.  Both rule over the realm of TM themes, with brightly-colored fists.\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@4000 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "80e0d392092be63bc7d1540e3eead2a873b96eee"
+      ],
+      "sha": "1ef1d721d6463b7eec217346f56b7483dd29bc77",
+      "trailing_lf": 1,
+      "tree": "5ff122ef95423ae056281ad0a76f88875798a63c"
+    },
+    "cobalt_import": {
+      "author": {
+        "date": "2009-05-27T07:39:55Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2009-05-27T07:39:55Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "committer_offset": "+0000",
+      "message": "• a scope selector was using ‘||’ instead of ‘|’.\n\nSince the empty string is a valid scope selector (matching everything) adding ‘||’ would make it match everything (though it was used in an asymmetric difference, so the style was never used).\n\n\ngit-svn-id: http://svn.textmate.org/trunk@11567 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "3a7c31c2c0e9c69a13b39cca561532723d56f20e"
+      ],
+      "sha": "26577b3519f37546c393adeab8c0bb3322c18b84",
+      "trailing_lf": 1,
+      "tree": "813ab8b618a4adda282a7144f485507b6ca267e1"
+    },
+    "dawn_first": {
+      "author": {
+        "date": "2006-08-05T14:08:07Z",
+        "email": "dpowers@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "dpowers"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2006-08-05T14:08:07Z",
+        "email": "dpowers@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "dpowers"
+      },
+      "committer_offset": "+0000",
+      "message": "Add Dawn theme\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@4563 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "ac093a869367f7b82b193224d17c6f46af0f3e56"
+      ],
+      "sha": "5d016cc2b259059c4b1ce0231b1dcecb6d41d859",
+      "trailing_lf": 1,
+      "tree": "1be63baf64f915c6c715650421ef54710532d58e"
+    },
+    "dawn_import": {
+      "author": {
+        "date": "2008-02-28T15:08:34Z",
+        "email": "dpowers@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "dpowers"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2008-02-28T15:08:34Z",
+        "email": "dpowers@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "dpowers"
+      },
+      "committer_offset": "+0000",
+      "message": "tweak to Dawn theme\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@9020 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "9a5b8ca2e6f1c7da7f9bebfd42bb72105f2a8363"
+      ],
+      "sha": "133abc58306b38c6b816b4ff0151a923f667bca0",
+      "trailing_lf": 1,
+      "tree": "25f41014250be151ae0dde0726723e253f45fd5b"
+    },
+    "license_fix": {
+      "author": {
+        "date": "2005-08-23T14:49:56Z",
+        "email": "cryo@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "cryo"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-08-23T14:49:56Z",
+        "email": "cryo@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "cryo"
+      },
+      "committer_offset": "+0000",
+      "message": "Adjusted README and corrected an error in LICENSE (falls -> fall). A must — update as soon as you can ;-).\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1608 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "4ae5a85f71c210c43adba04a65662ab59d30f963"
+      ],
+      "sha": "e80aa7021d1c2ecfe8b992a116ec99ef88df1bc2",
+      "trailing_lf": 1,
+      "tree": "0fd29b68b8e625ae43e9029a84591a2ca40048ed"
+    },
+    "license_intro": {
+      "author": {
+        "date": "2005-07-01T10:55:27Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-07-01T10:55:27Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "committer_offset": "+0000",
+      "message": "Now it's official, you can do whatever you want with (most of) these files! :)\n\nFrom the submitted file, unless otherwise stated, files fall under this license:\n   Permission to copy, use, modify, sell and distribute this\n   software is granted. This software is provided \"as is\" without\n   express or implied warranty, and with no claim as to its\n   suitability for any purpose.\n\nExceptions should normally only be made for the 3rd party software added to the support directory.\n\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1279 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "9e83339f76d0a9522b15c25abfca33eef6a6d5a4"
+      ],
+      "sha": "24f9916c478ba2534032005c91e662130908d2f6",
+      "trailing_lf": 1,
+      "tree": "8ec929060ebbe3a481953c7561066405fc9bd44f"
+    },
+    "official_2007": {
+      "author": {
+        "date": "2007-06-11T14:56:57Z",
+        "email": "ciaran@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "ciaran"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2007-06-11T14:56:57Z",
+        "email": "ciaran@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "ciaran"
+      },
+      "committer_offset": "+0000",
+      "message": "I've added an “author” key to each of the themes in the repository, taking a best guess at the value from using ‘svn log’.\nApologies if any of them are wrong, please go ahead and correct them.\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@7505 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "8442ad4f3033167694e5d0b7b4aba3cbb4788497"
+      ],
+      "sha": "2d50fd07b0d9db37cb1af01629f82f5fb2504653",
+      "trailing_lf": 1,
+      "tree": "33282020fe6c6cea21177b517753c077c37e9833"
+    },
+    "pastels_edit": {
+      "author": {
+        "date": "2005-07-22T17:06:25Z",
+        "email": "mats@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "mats"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-07-22T17:06:25Z",
+        "email": "mats@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "mats"
+      },
+      "committer_offset": "+0000",
+      "message": "added the PHP/CSS/HTML specific items to this theme as a temporary item. NOT ideal, but..\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1363 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "fbdd470aad757858558ee71417abe603777990d8"
+      ],
+      "sha": "a13caf41925ecdf76dbc2c2982128d02ee5db67b",
+      "trailing_lf": 1,
+      "tree": "d87892adcb1db374976e8e7da947cf0e121c26b8"
+    },
+    "pre_license": {
+      "author": {
+        "date": "2005-07-01T10:31:39Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-07-01T10:31:39Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "committer_offset": "+0000",
+      "message": "• added “experimental” to scope name\n• removed css from file types\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1278 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "ae5f46b6a09909513c5273d24ae90e2244e97955"
+      ],
+      "sha": "9e83339f76d0a9522b15c25abfca33eef6a6d5a4",
+      "trailing_lf": 1,
+      "tree": "885c6f1d8a9d25b84b5c77be055789f79ad982c0"
+    },
+    "pre_pastels": {
+      "author": {
+        "date": "2005-05-22T09:53:39Z",
+        "email": "mats@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "mats"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-05-22T09:53:39Z",
+        "email": "mats@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "mats"
+      },
+      "committer_offset": "+0000",
+      "message": "Initial submission of a new version of the old (b5) PHP-HTML-CSS-JS Syntax highlighting style.\nNow known as \"Pastels on Dark\"\nPLEASE NOTE!! This is still work in progress and will be cleaned up/structured further later on. There are way too many options in there, and some of them does not make sense to me, but maybe to others.\n\n-- also added language specific settings for PHP, CSS, HTML  and JavaScript\nThese Specific settings may be incorporated into the default theme later on, but I don't really see the point or need in that.\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1050 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "a596b4e0a4fb777214ac3ddc2c86a03ca3ef0d66"
+      ],
+      "sha": "51780919a6058b3c3bdb0facf049ca509582c7f7",
+      "trailing_lf": 1,
+      "tree": "02de3eed6a279aa85f382413044a68dadbdcd789"
+    },
+    "theme_conversion": {
+      "author": {
+        "date": "2005-07-22T02:11:38Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-07-22T02:11:38Z",
+        "email": "duff@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "duff"
+      },
+      "committer_offset": "+0000",
+      "message": "I've given this some thought, and I'm “starting from scratch” so to speak with the new theme system -- i.e. I'm not going to try to “import” what changes the user may have done in the old theme editor.\n\nThe file format of a settings group is however the same as that of a theme. So if you've created your own settings groups (color sets), you can just copy them from Settings to Themes (and change extension to plist), and the color set will then show up as a theme (in 1.1b15).\n\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1358 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "23ed8f672893bc466c8b55800794338a814e1c8f"
+      ],
+      "sha": "22d77eaf89b35a61f3e48e8c65ea816fcaf57e12",
+      "trailing_lf": 1,
+      "tree": "0dc6139a9f4c490afd216197b4dbc3a11e41ad42"
+    },
+    "twilight_first": {
+      "author": {
+        "date": "2005-08-14T00:31:02Z",
+        "email": "msheets@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "msheets"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2005-08-14T00:31:02Z",
+        "email": "msheets@dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+        "name": "msheets"
+      },
+      "committer_offset": "+0000",
+      "message": "First commit of the theme I've been working on for quite a while now.\n\nLooking for heavy feedback, especially with any customizations for language I'm not familiar with.\n\n\ngit-svn-id: http://macromates.com/svn/Bundles/trunk@1546 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "966c5a362db1208209c0831affb41d5dae2bd025"
+      ],
+      "sha": "24342edf89b595a5bd6280b63a119c1875b11f01",
+      "trailing_lf": 1,
+      "tree": "01b1ac32fe51bcf51d8f75433c86715ac93ec36c"
+    }
+  },
+  "file_witnesses": [
+    {
+      "label": "license_intro",
+      "official": false,
+      "path": "LICENSE",
+      "sha": "2ceedafcf0d4884a6da5ed82f9928f061ea064c7"
+    },
+    {
+      "label": "license_fix",
+      "official": false,
+      "path": "LICENSE",
+      "sha": "4446030e4815a6abda7152a72dabc028ff7e042f"
+    },
+    {
+      "label": "pre_pastels",
+      "official": false,
+      "path": "Settings/PastelsOnDark.tmScopeSettings",
+      "sha": "82caf64962bfd5d77d51668b198b43cb8c51920e"
+    },
+    {
+      "label": "theme_conversion",
+      "official": true,
+      "path": "Themes/Pastels on Dark.plist",
+      "sha": "470b474bdb28d0e271d9bf84b45b6ddae6de6759"
+    },
+    {
+      "label": "theme_conversion",
+      "official": true,
+      "path": "Themes/Mac Classic.plist",
+      "sha": "c15e23f9551d23def7f2eaa5f2ca2be57ce0f4ba"
+    },
+    {
+      "label": "pastels_edit",
+      "official": true,
+      "path": "Themes/Pastels on Dark.plist",
+      "sha": "da229678260ce98d457134c3f31913f2b6a9b310"
+    },
+    {
+      "label": "twilight_first",
+      "official": true,
+      "path": "Themes/Twilight.plist",
+      "sha": "0b7bd29fd577b6afe881e389ae63f1829a184af7"
+    },
+    {
+      "label": "cobalt_first",
+      "official": true,
+      "path": "Themes/Cobalt.tmTheme",
+      "sha": "21aea24e85732c2d588db8de8d32190a73c6c1d2"
+    },
+    {
+      "label": "dawn_first",
+      "official": true,
+      "path": "Themes/Dawn.tmTheme",
+      "sha": "a6092b33d6800cbd8dac2f7b6ca9d26abfc286fc"
+    },
+    {
+      "label": "dawn_first",
+      "official": true,
+      "path": "Themes/Twilight.tmTheme",
+      "sha": "7d5a406f415726b09598e2883a4b18e773875b76"
+    },
+    {
+      "ace": {
+        "path": "tool/tmthemes/Pastels on Dark.tmTheme",
+        "revision": "cba64d86be96864665b26e109603f021e1141e67"
+      },
+      "label": "official_2007",
+      "official": true,
+      "path": "Themes/Pastels on Dark.tmTheme",
+      "sha": "e3928606e60f437527a03eb5f96fda92cde95bf4"
+    },
+    {
+      "ace": {
+        "path": "tool/tmthemes/Twilight.tmTheme",
+        "revision": "242cfb76eb3eb68d3ad8806c98b1e79428eac336"
+      },
+      "label": "official_2007",
+      "official": true,
+      "path": "Themes/Twilight.tmTheme",
+      "sha": "a83f7ecbbe46792e321a1c823fb56d159bade152"
+    },
+    {
+      "ace": {
+        "path": "tool/tmthemes/Mac Classic.tmTheme",
+        "revision": "cba64d86be96864665b26e109603f021e1141e67"
+      },
+      "label": "official_2007",
+      "official": true,
+      "path": "Themes/Mac Classic.tmTheme",
+      "sha": "4b789dfea34e1328a9b4a6fa4c7172aeb023310f"
+    },
+    {
+      "ace": {
+        "path": "tool/tmthemes/Dawn.tmTheme",
+        "revision": "242cfb76eb3eb68d3ad8806c98b1e79428eac336"
+      },
+      "label": "dawn_import",
+      "official": true,
+      "path": "Themes/Dawn.tmTheme",
+      "sha": "12cff9b6e2e9d6e1255678e7af2a685116c5ac32"
+    },
+    {
+      "ace": {
+        "path": "tool/tmthemes/Cobalt.tmTheme",
+        "revision": "cba64d86be96864665b26e109603f021e1141e67"
+      },
+      "label": "cobalt_import",
+      "official": true,
+      "path": "Themes/Cobalt.tmTheme",
+      "sha": "3c685f253c723122c55800f7ce7ee7374963c428"
+    }
+  ],
+  "official_commits": {
+    "cobalt_first": {
+      "author": {
+        "date": "2006-07-03T21:59:48Z",
+        "email": "jacobolus@gmail.com",
+        "name": "Jacob Rus"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:09Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "check in Sunburst and Cobalt themes, for r4000. Both rule over the realm of TM themes, with brightly-colored fists.\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@4000 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "f34de36fa8ad4cdfc5356d94f0e006e0a76fe915"
+      ],
+      "sha": "1460c67affd930b7ee5d75346719eca10f38e304",
+      "trailing_lf": 1,
+      "tree": "239de28648e05f525ab8402f2f595ce1e324c57b"
+    },
+    "cobalt_import": {
+      "author": {
+        "date": "2009-05-27T07:39:55Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:10Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "• a scope selector was using ‘||’ instead of ‘|’.\n\nSince the empty string is a valid scope selector (matching everything) adding ‘||’ would make it match everything (though it was used in an asymmetric difference, so the style was never used).\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@11567 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "b7d0bb9aef1ffccca2fada0893d033c36979d995"
+      ],
+      "sha": "0635502e6a3c8ca63c05cb80cdcb372a9c1340ce",
+      "trailing_lf": 1,
+      "tree": "338156bd03e7c7a854427714831510c312a9cdff"
+    },
+    "dawn_first": {
+      "author": {
+        "date": "2006-08-05T14:08:07Z",
+        "email": "dpowers@svn.textmate.org",
+        "name": "David Powers"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:09Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "Add Dawn theme\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@4563 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "27d498b3089908b933746baed7ffc47042f23afd"
+      ],
+      "sha": "2051f9e0de00ba461cd6f64cac770bc6eb86f9ad",
+      "trailing_lf": 1,
+      "tree": "b9042a023b3ff292476c12bb45d6fa5d4ecf6206"
+    },
+    "dawn_import": {
+      "author": {
+        "date": "2008-02-28T15:08:34Z",
+        "email": "dpowers@svn.textmate.org",
+        "name": "David Powers"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:10Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "tweak to Dawn theme\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@9020 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "23de1aeebc9a1b945eae6f9d8e1cc0721ed25c2e"
+      ],
+      "sha": "2746dd84db7e3ba0d6a40000c42278854cb73460",
+      "trailing_lf": 1,
+      "tree": "8a5ab71e34a327a4425affbef0f45786d204b8a3"
+    },
+    "official_2007": {
+      "author": {
+        "date": "2007-06-11T14:56:57Z",
+        "email": "github@ciaranwal.sh",
+        "name": "Ciarán Walsh"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:10Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "I've added an “author” key to each of the themes in the repository, taking a best guess at the value from using ‘svn log’. Apologies if any of them are wrong, please go ahead and correct them.\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@7505 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "f736d04af156f2cfb841f0fe66eb5c5a65ffbf2a"
+      ],
+      "sha": "c2fcd871773e33529fecd77fd484f8aa9b66fe8b",
+      "trailing_lf": 1,
+      "tree": "1bb7258a9d3a2903ebb89fa77a4e8dd5066ec994"
+    },
+    "pastels_edit": {
+      "author": {
+        "date": "2005-07-22T17:06:25Z",
+        "email": "mats@svn.textmate.org",
+        "name": "Mats Persson"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:08Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "added the PHP/CSS/HTML specific items to this theme as a temporary item. NOT ideal, but..\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@1363 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "9d6f8af3309af967a94d87fa8e21688b902b0cc7"
+      ],
+      "sha": "2d56b38ff0676f8bbeab79ad794b72fcaa5c412c",
+      "trailing_lf": 1,
+      "tree": "13c4e1376854530e5ef85f87030ec68802856651"
+    },
+    "theme_conversion": {
+      "author": {
+        "date": "2005-07-22T02:11:38Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:08Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "I've given this some thought, and I'm “starting from scratch” so to speak with the new theme system -- i.e. I'm not going to try to “import” what changes the user may have done in the old theme editor.\n\nThe file format of a settings group is however the same as that of a theme. So if you've created your own settings groups (color sets), you can just copy them from Settings to Themes (and change extension to plist), and the color set will then show up as a theme (in 1.1b15).\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@1358 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "592df397a4cd8d0ea8c51a24f2f28804aaec4568"
+      ],
+      "sha": "54c6aca1206e6b02a07d3259eabc683b0fafe33e",
+      "trailing_lf": 1,
+      "tree": "a6ebd6b48f8506568dbaf56236bb131d7d09caa1"
+    },
+    "twilight_first": {
+      "author": {
+        "date": "2005-08-14T00:31:02Z",
+        "email": "git@whitefalls.org",
+        "name": "Michael Sheets"
+      },
+      "author_offset": "+0000",
+      "committer": {
+        "date": "2011-05-19T17:45:08Z",
+        "email": "git@abetarda.com",
+        "name": "Allan Odgaard"
+      },
+      "committer_offset": "+0200",
+      "message": "First commit of the theme I've been working on for quite a while now.\n\nLooking for heavy feedback, especially with any customizations for language I'm not familiar with.\n\ngit-svn-id: http://svn.textmate.org/trunk/Themes@1546 dfb7d73b-c2ec-0310-8fea-fb051d288c6d",
+      "parents": [
+        "f20716f52a9bd3bce687d6df157f5a64c44ade4d"
+      ],
+      "sha": "0abc270ac68f7c87414e90298f9248424e860995",
+      "trailing_lf": 1,
+      "tree": "ffcc60459a7db37f863d7bb35f336b571a0803ff"
+    }
+  },
+  "official_repository": "textmate/themes.tmbundle",
+  "repository": "lilyball/textmate-bundles",
+  "schema": 1,
+  "trees": {
+    "00018e5c0b796199b4e4b4868153f4c16f133eb0": [
+      {
+        "mode": "100644",
+        "path": "Active4D.tmTheme",
+        "sha": "bdb19d903a86fee4517fc9ec3268b9eb4e1ef3ad",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.tmTheme",
+        "sha": "47a67978414955520399ea5c88f3d09aa7f712d3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Amy.tmTheme",
+        "sha": "b3258c468c4a4360bab292b1036c0ac9219b8370",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Blackboard.tmTheme",
+        "sha": "18bb72e333b671879ab246c73c7a166aae07eb7d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Black.tmTheme",
+        "sha": "560c825bac1b992c32ec018f6a57ce7ca5cdd7a6",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Dull.tmTheme",
+        "sha": "39f90ae22e7fee31c43e9e9ea8b3e3e52ad78e06",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Cobalt.tmTheme",
+        "sha": "3c685f253c723122c55800f7ce7ee7374963c428",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Dawn.tmTheme",
+        "sha": "12cff9b6e2e9d6e1255678e7af2a685116c5ac32",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Eiffel.tmTheme",
+        "sha": "1e8160c65209bb77146f9d2cd243a1e64a60a6aa",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.tmTheme",
+        "sha": "2ccae6448ad43f04df4a4e047384d7de6a499fa7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "IDLE.tmTheme",
+        "sha": "704296f5c7d56229411b3545fefbc7ad53b48e5a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LAZY.tmTheme",
+        "sha": "09ff51116710c221a0ee589ea345fe8572f4a072",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.tmTheme",
+        "sha": "4b789dfea34e1328a9b4a6fa4c7172aeb023310f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "MagicWB (Amiga).tmTheme",
+        "sha": "7897886b1c6ad66c6b35b7e38e0b0a8e38506c3f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.tmTheme",
+        "sha": "e3928606e60f437527a03eb5f96fda92cde95bf4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Slush & Poppies.tmTheme",
+        "sha": "02ecbcbe24ec41c1a8f68738df6e3011e39d312c",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SpaceCadet.tmTheme",
+        "sha": "156f43dee38684b8274f6053542093c2b5e12d38",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Sunburst.tmTheme",
+        "sha": "694c2c8c4001c61bbea77839770e0dd625305ed1",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.tmTheme",
+        "sha": "a83f7ecbbe46792e321a1c823fb56d159bade152",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Zenburnesque.tmTheme",
+        "sha": "8631f9867d120446cbc4f8ad2ee2553b7d4cd2af",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.tmTheme",
+        "sha": "7253df6a7516986b50acb280acb6d8d2959d8b7b",
+        "type": "blob"
+      }
+    ],
+    "01b1ac32fe51bcf51d8f75433c86715ac93ec36c": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "90f44ae23dd17c9f52fdd2da2b85c604a02e410b",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "205a1aa63cedea7b247ff58dc3d18f8a26d6dcc3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "2ceedafcf0d4884a6da5ed82f9928f061ea064c7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "0f2fa514f3a0bf41ff65b6b74d11361676bc474b",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "35fcc17ca733cbe0ec82b9617bddd24d79620196",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "9e2f0053bbdc1a1c775cec2d43588a998972f0bf",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "e6d98070ca6db7f74452e6783807df2107dcef97",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "127efe9b21d88ca05b6b9422569f33c448e3ccd9",
+        "type": "tree"
+      }
+    ],
+    "02de3eed6a279aa85f382413044a68dadbdcd789": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "e9af0b352ec42d0dbbe61d5d8722d6884cb4c5f8",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "2efff48300335e1f91447162c518d0733f29b3ea",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Scripts",
+        "sha": "d536bc0b6667ebe7b6ab5ac5632c62f505175548",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "6413584bd452946edcc04a5980ea1005be0eabe6",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "df1630b4b06138c55d765e3b3ff9f478102d25e9",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "16bc4ed556c1da0e38c6d50cadbe859db7b8716a",
+        "type": "tree"
+      }
+    ],
+    "071c066b0b83c0816077c1ef49640b534aa009e0": [
+      {
+        "mode": "100644",
+        "path": "Active4D.tmTheme",
+        "sha": "2951ddf3550147da0e951643a6ddbd6377337d7d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.tmTheme",
+        "sha": "47a67978414955520399ea5c88f3d09aa7f712d3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Amy.tmTheme",
+        "sha": "b3258c468c4a4360bab292b1036c0ac9219b8370",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Blackboard.tmTheme",
+        "sha": "18bb72e333b671879ab246c73c7a166aae07eb7d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Black.tmTheme",
+        "sha": "0c2f38f6cdb1842c555975e6519301e4fc7a5c99",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Dull.tmTheme",
+        "sha": "63e01f00d22aa057a2e86eba58754e6f9fc34653",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Cobalt.tmTheme",
+        "sha": "ccc3ea03b1f10ff0539a23d0dd4849c9f292ec21",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Dawn.tmTheme",
+        "sha": "55893387d968b624f942acf50b3076943d297ff4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Eiffel.tmTheme",
+        "sha": "1e8160c65209bb77146f9d2cd243a1e64a60a6aa",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.tmTheme",
+        "sha": "2ccae6448ad43f04df4a4e047384d7de6a499fa7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "IDLE.tmTheme",
+        "sha": "704296f5c7d56229411b3545fefbc7ad53b48e5a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LAZY.tmTheme",
+        "sha": "09ff51116710c221a0ee589ea345fe8572f4a072",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.tmTheme",
+        "sha": "4b789dfea34e1328a9b4a6fa4c7172aeb023310f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "MagicWB (Amiga).tmTheme",
+        "sha": "7897886b1c6ad66c6b35b7e38e0b0a8e38506c3f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.tmTheme",
+        "sha": "e3928606e60f437527a03eb5f96fda92cde95bf4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Slush & Poppies.tmTheme",
+        "sha": "02ecbcbe24ec41c1a8f68738df6e3011e39d312c",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SpaceCadet.tmTheme",
+        "sha": "c08db44c047ad9400aefa4e785caeb451826b8b9",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Sunburst.tmTheme",
+        "sha": "c48337b924fab602cc6a72a78a3f1aa54ce97efc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.tmTheme",
+        "sha": "a83f7ecbbe46792e321a1c823fb56d159bade152",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Zenburnesque.tmTheme",
+        "sha": "8631f9867d120446cbc4f8ad2ee2553b7d4cd2af",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.tmTheme",
+        "sha": "7253df6a7516986b50acb280acb6d8d2959d8b7b",
+        "type": "blob"
+      }
+    ],
+    "083e40592667e026a06d47a01432c91dab7d9cce": [
+      {
+        "mode": "100644",
+        "path": "Active4D.tmTheme",
+        "sha": "2951ddf3550147da0e951643a6ddbd6377337d7d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.tmTheme",
+        "sha": "47a67978414955520399ea5c88f3d09aa7f712d3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Amy.tmTheme",
+        "sha": "b3258c468c4a4360bab292b1036c0ac9219b8370",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Blackboard.tmTheme",
+        "sha": "18bb72e333b671879ab246c73c7a166aae07eb7d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Black.tmTheme",
+        "sha": "f2c78e56026074e589801b93ed188f36e72e80ba",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Dull.tmTheme",
+        "sha": "85fc8aaecb017b32da5e088c9084df5f8e9bd98a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Cobalt.tmTheme",
+        "sha": "97903587545d27f4d69501fc5579285cd6f16a72",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Dawn.tmTheme",
+        "sha": "12cff9b6e2e9d6e1255678e7af2a685116c5ac32",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Eiffel.tmTheme",
+        "sha": "1e8160c65209bb77146f9d2cd243a1e64a60a6aa",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.tmTheme",
+        "sha": "2ccae6448ad43f04df4a4e047384d7de6a499fa7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "IDLE.tmTheme",
+        "sha": "704296f5c7d56229411b3545fefbc7ad53b48e5a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LAZY.tmTheme",
+        "sha": "09ff51116710c221a0ee589ea345fe8572f4a072",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.tmTheme",
+        "sha": "4b789dfea34e1328a9b4a6fa4c7172aeb023310f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "MagicWB (Amiga).tmTheme",
+        "sha": "7897886b1c6ad66c6b35b7e38e0b0a8e38506c3f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.tmTheme",
+        "sha": "e3928606e60f437527a03eb5f96fda92cde95bf4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Slush & Poppies.tmTheme",
+        "sha": "02ecbcbe24ec41c1a8f68738df6e3011e39d312c",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SpaceCadet.tmTheme",
+        "sha": "156f43dee38684b8274f6053542093c2b5e12d38",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Sunburst.tmTheme",
+        "sha": "c48337b924fab602cc6a72a78a3f1aa54ce97efc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.tmTheme",
+        "sha": "a83f7ecbbe46792e321a1c823fb56d159bade152",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Zenburnesque.tmTheme",
+        "sha": "8631f9867d120446cbc4f8ad2ee2553b7d4cd2af",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.tmTheme",
+        "sha": "7253df6a7516986b50acb280acb6d8d2959d8b7b",
+        "type": "blob"
+      }
+    ],
+    "0dc6139a9f4c490afd216197b4dbc3a11e41ad42": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "d89f4e3f701aa3b0206bbf6ff76ee529349bcaaa",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "205a1aa63cedea7b247ff58dc3d18f8a26d6dcc3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "2ceedafcf0d4884a6da5ed82f9928f061ea064c7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "107e0f2c0eb5dd77ecc6ab8dc53e3e112e249792",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "35fcc17ca733cbe0ec82b9617bddd24d79620196",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "f6d8dbd38748aecee76d994629dfd6fe880d6276",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "179abbfb9f64c5ec2d21302bd84c6991e3ed59ea",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "d3109c5d61bf079cb780eb3cb4c1519ba94d1b68",
+        "type": "tree"
+      }
+    ],
+    "0fd29b68b8e625ae43e9029a84591a2ca40048ed": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "ceed158e8939d1d1486d53303fc6240200cc0043",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "205a1aa63cedea7b247ff58dc3d18f8a26d6dcc3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "c55af2b611ba4eb526ea264e27915ef35a404466",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "35fcc17ca733cbe0ec82b9617bddd24d79620196",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "9e2f0053bbdc1a1c775cec2d43588a998972f0bf",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "3018c4d9e7276905425b341b8739cedebb854dd8",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "cb91632b688c47ea37c65550c6fb5617283312a9",
+        "type": "tree"
+      }
+    ],
+    "13c4e1376854530e5ef85f87030ec68802856651": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "b075ad06478085b63fbf2c1f3d4593e06117d382",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "179abbfb9f64c5ec2d21302bd84c6991e3ed59ea": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.plist",
+        "sha": "22c6b884d0cf45d41888e33df5c8cb329b75099b",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.plist",
+        "sha": "c15e23f9551d23def7f2eaa5f2ca2be57ce0f4ba",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.plist",
+        "sha": "470b474bdb28d0e271d9bf84b45b6ddae6de6759",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.plist",
+        "sha": "401130733bbe2e05cf9519196f11bc012f680798",
+        "type": "blob"
+      }
+    ],
+    "1bb7258a9d3a2903ebb89fa77a4e8dd5066ec994": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "071c066b0b83c0816077c1ef49640b534aa009e0",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "1be63baf64f915c6c715650421ef54710532d58e": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "1a7e3dd1c6a2a6e260d68cb92cda1059d9a7960c",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "f2b66794b0064569864dc41a58a79017f0410495",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "41ec3239e386a3b5562a473f4fa10bb42111bebb",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "b3a173d085d49b3edbe26c9faa5585a718a7a7ec",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "33ee05738119817fa58d2b040766b2cbabd2e9c2",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "2a4e98f649aeb9403c0621af1d2dff7d6c9187df",
+        "type": "tree"
+      }
+    ],
+    "239de28648e05f525ab8402f2f595ce1e324c57b": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "313e5134e853df47825f9408f9d1c88474dfdee6",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "25f41014250be151ae0dde0726723e253f45fd5b": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "fb8d8e67abab925c98af3c389a725c4d6c1e3faa",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "f2b66794b0064569864dc41a58a79017f0410495",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Disabled Bundles",
+        "sha": "6eb3a06d820b52edde9797bd099419889dfe8764",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Manual",
+        "sha": "a6934764212071c62a9c8b2df8a0e0f1294fdecc",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "PlugIns",
+        "sha": "aa7244472f0fe62f577816565e83a89c1c1a454f",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "0dc599c2fb37552a7dd8b87b7d987b0433b0ef86",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Review",
+        "sha": "602df1c19b273b0192af6a2a5104e507bd458938",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "e3b610ae3eddb73bb830c52848ea44a1e33e5021",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "083e40592667e026a06d47a01432c91dab7d9cce",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "d31e9f8cc40cc8e6ec383aafefec5354e424cd9d",
+        "type": "tree"
+      }
+    ],
+    "3018c4d9e7276905425b341b8739cedebb854dd8": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.plist",
+        "sha": "a5cd5132ee4aa2bee64eab34326617b45a77a36a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.plist",
+        "sha": "c90ba67177550898127c3ed1791bcbe5ab472d82",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.plist",
+        "sha": "d77923df51b6aef388a3f545137b0fdd7d89b44e",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.plist",
+        "sha": "b44961413c6c35f7b6c19b3118fe1c8709e8528a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.plist",
+        "sha": "2ce23dbc46ff89bfa17d415c38c3f9d751d973be",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.plist",
+        "sha": "f0cd103a053c455866d7f814530102f14eed1d51",
+        "type": "blob"
+      }
+    ],
+    "313e5134e853df47825f9408f9d1c88474dfdee6": [
+      {
+        "mode": "100644",
+        "path": "Active4D.tmTheme",
+        "sha": "623e82be192a9173f3925be790e330278d7dd60f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.tmTheme",
+        "sha": "a5cd5132ee4aa2bee64eab34326617b45a77a36a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Blackboard.tmTheme",
+        "sha": "e34920c785b24891859fc8b1340b065bf227df57",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Black.tmTheme",
+        "sha": "726f05f65f2e79c25f7a17ceded30800be41bac5",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Cobalt.tmTheme",
+        "sha": "21aea24e85732c2d588db8de8d32190a73c6c1d2",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Eiffel.tmTheme",
+        "sha": "b39605141454383f6f4892e8c43467762fdd9f5f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.tmTheme",
+        "sha": "4c76d49311a2ad1cd46ad0c759ff90caaad43d42",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "IDLE.tmTheme",
+        "sha": "4970be2125de2efd2e26c96c6d058d1cfa88eded",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LAZY.tmTheme",
+        "sha": "71d3003af4f1944103d1794daaeef6eae755c919",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.tmTheme",
+        "sha": "0cce3f99d94bc6f2b194b8cfb4417ba275d96f9d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "MagicWB (Amiga).tmTheme",
+        "sha": "6daa91d5cb3de89bea9de58c1b160f703b80e9f8",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.tmTheme",
+        "sha": "fa216d75c75889059fe3483a2482af5efa2d77ac",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Slush & Poppies.tmTheme",
+        "sha": "7640513d392ac15432ac2c62af37d00811f5fe37",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Sunburst.tmTheme",
+        "sha": "ac0141c0aaaf6f65a52a4066119d8a5733219a6d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.tmTheme",
+        "sha": "e389415197a65bbea736528970ee342e39b59912",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Zenburnesque.tmTheme",
+        "sha": "223096608c60712cf84a0219b4ef5415661fe5ce",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.tmTheme",
+        "sha": "27e1711dfc6325d1db425ab319531fbd3f7afbc7",
+        "type": "blob"
+      }
+    ],
+    "33282020fe6c6cea21177b517753c077c37e9833": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "6b53b7803ddb2091dc3373c383e6d7a42fff0502",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "f2b66794b0064569864dc41a58a79017f0410495",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Disabled Bundles",
+        "sha": "aa6bf4b9ba742a3e77a4fd1ebb5c53f3d4f84a32",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Manual",
+        "sha": "ff691cad15a85f449165d9f0880261269286e026",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "PlugIns",
+        "sha": "f1d8cc82fe8e0b654af0118add1f094e3d7ba9e2",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "b4cf6cfaf825cc7e3b84464433abb4a2f2a8d405",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Review",
+        "sha": "e8b15bbe5a6e0235117b7f9e5a53b3095d47efd0",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "435b84fc985303ad9314f86a75ce0e8ba6c68da3",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "071c066b0b83c0816077c1ef49640b534aa009e0",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "07b80728fa97e54cd0f3125726d25d2bcdb93f1f",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Work in Progress",
+        "sha": "2e803b80585ffa4c2129cdccec5377ab4a0800c3",
+        "type": "tree"
+      }
+    ],
+    "338156bd03e7c7a854427714831510c312a9cdff": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "00018e5c0b796199b4e4b4868153f4c16f133eb0",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "33ee05738119817fa58d2b040766b2cbabd2e9c2": [
+      {
+        "mode": "100644",
+        "path": "Active4D.tmTheme",
+        "sha": "1a59ef6c48e593313cc7bae7166e13a5dab29a77",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.tmTheme",
+        "sha": "2b17e642e108a4d75aee56119ff93bdad6b08e33",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Blackboard.tmTheme",
+        "sha": "e34920c785b24891859fc8b1340b065bf227df57",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Brilliance Black.tmTheme",
+        "sha": "a159e5723f6211d151a1f41a31a89935d6c714db",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Cobalt.tmTheme",
+        "sha": "8a7a795c154e1d86ba945ceae3e12d7dbd4d6bb2",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Dawn.tmTheme",
+        "sha": "a6092b33d6800cbd8dac2f7b6ca9d26abfc286fc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Eiffel.tmTheme",
+        "sha": "6c40a0fc6d1bab1870487a6198dcc3c4e03117ae",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.tmTheme",
+        "sha": "a5e72baf09531c64ed8b656e4c0ff0d7017ded2d",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "IDLE.tmTheme",
+        "sha": "531f8d90163514a9e6e26b8b72e9abe64794b646",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LAZY.tmTheme",
+        "sha": "71d3003af4f1944103d1794daaeef6eae755c919",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.tmTheme",
+        "sha": "71c3fb943cbdb9736f1541fb225eaf8733c8fa06",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "MagicWB (Amiga).tmTheme",
+        "sha": "862482d629e8bae82d2776f77f6d64a7f5e1e740",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.tmTheme",
+        "sha": "d10dff6b902bf46eee4c2efce9edc8d3fcd81403",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Slush & Poppies.tmTheme",
+        "sha": "0bca21504df83bd1d2138436c28bd20fa05b59e6",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Sunburst.tmTheme",
+        "sha": "1290c678294539c9516250ed209ecfa8bb0337e1",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.tmTheme",
+        "sha": "7d5a406f415726b09598e2883a4b18e773875b76",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Zenburnesque.tmTheme",
+        "sha": "410e216d6e9a36e5b924e4d87efee13be8481f62",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.tmTheme",
+        "sha": "789d34f08b7e4f803a743659f4971f222209348f",
+        "type": "blob"
+      }
+    ],
+    "35fcc17ca733cbe0ec82b9617bddd24d79620196": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve background.tmScopeSettings",
+        "sha": "22c6b884d0cf45d41888e33df5c8cb329b75099b",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Basic settings.tmScopeSettings",
+        "sha": "c2bf85c68a7d5d9e8c3d175d2e1d9b771d081776",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "CSS Completions.tmScopeSettings",
+        "sha": "0cbb4269f8af5ca5147d4f060d8f48e6e1817f1b",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "CSS_Specifics.tmScopeSettings",
+        "sha": "d93519f4662c3c6061e8799a9cd73f7d03ef3eea",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Diff coloring.tmScopeSettings",
+        "sha": "3cc948f2a23680423d96562bc5038aa025d4ba8e",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "HTML_Specifics.tmScopeSettings",
+        "sha": "b78867dadc205fec433e459adf202491d0fa3c4a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Java.tmScopeSettings",
+        "sha": "76ae6b4be31bf3792b3e25702fabbdb44ac4b1d4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "JavaScript_Specifics.tmScopeSettings",
+        "sha": "f42cb6cee7e5437f7e5d33657e535484b248dad7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LatexTheme.tmScopeSettings",
+        "sha": "5c24ac910716ec750457a71f6895efaa48eef0b6",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Logtalk Theme.tmScopeSettings",
+        "sha": "00dcb5ec47a8f7e782ce157bcabe0ebe1e22de4f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "OCaml extras.tmScopeSettings",
+        "sha": "a2f5f9f9ed9f01f6a8e13ad0f5519acb4873da2a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PHP_Specifics.tmScopeSettings",
+        "sha": "35748c4cf4e0862b3ddfbcc8d7d78f54b2adff54",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PastelsOnDark.tmScopeSettings",
+        "sha": "470b474bdb28d0e271d9bf84b45b6ddae6de6759",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Python Theme.tmScopeSettings",
+        "sha": "aeaf9756faf2f0bc730c1844799e22fba7f2cb01",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SimpleMarkup.tmScopeSettings",
+        "sha": "f7d217eb193d900aa05d24730927b54474708427",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Smarty_Specifics.tmScopeSettings",
+        "sha": "27e3662358cda9dbf223bb49716c7bb73b0048cd",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "White background.tmScopeSettings",
+        "sha": "c15e23f9551d23def7f2eaa5f2ca2be57ce0f4ba",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "XML.tmScopeSettings",
+        "sha": "17a8c8b6eead7ab656d31c4d4ec23826682f7e9f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic colors.tmScopeSettings",
+        "sha": "401130733bbe2e05cf9519196f11bc012f680798",
+        "type": "blob"
+      }
+    ],
+    "5ff122ef95423ae056281ad0a76f88875798a63c": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "135b34b41251ea8b0fae3d064f1595be661b5b21",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "f2b66794b0064569864dc41a58a79017f0410495",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "7a19d3b4c006ad2a16cbee5d70e6aaefc47b991d",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "9830a139261721219aee111410b8dd840ddb1476",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "313e5134e853df47825f9408f9d1c88474dfdee6",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "624fcd0e6470bc84f62861b671e836fa41fe2ea1",
+        "type": "tree"
+      }
+    ],
+    "6413584bd452946edcc04a5980ea1005be0eabe6": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve background.tmScopeSettings",
+        "sha": "e7145385d028ea5541a26e5c3f5e225b893da9f1",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Basic settings.tmScopeSettings",
+        "sha": "5fc094b0a6bfd7b88817e44accb016b9c53cf13a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Black background.tmScopeSettings",
+        "sha": "a2533ca4b3403a98db20f4e9d5803c6bf8099e8b",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "CSS_Specifics.tmScopeSettings",
+        "sha": "d93519f4662c3c6061e8799a9cd73f7d03ef3eea",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Diff coloring.tmScopeSettings",
+        "sha": "de18e480a7d743c7ecdabaf3861f922c2edfed17",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Grey background.tmScopeSettings",
+        "sha": "d5036df9b416c02c97b7e6f1d448b7d8fbeb8fc1",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "HTML_Specifics.tmScopeSettings",
+        "sha": "b78867dadc205fec433e459adf202491d0fa3c4a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Java.tmScopeSettings",
+        "sha": "76ae6b4be31bf3792b3e25702fabbdb44ac4b1d4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "JavaScript_Specifics.tmScopeSettings",
+        "sha": "cb0908fceb830b0419672427fc24a36588c12ddc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LatexTheme.tmScopeSettings",
+        "sha": "2bc5c13d0d248d712e3c4df7387f3667619fcec1",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Logtalk Theme.tmScopeSettings",
+        "sha": "3b23b392ed05901b2cb108bf39f7e0de8bec3f85",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "OCaml extras.tmScopeSettings",
+        "sha": "a2f5f9f9ed9f01f6a8e13ad0f5519acb4873da2a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PHP_Specifics.tmScopeSettings",
+        "sha": "2a749a809a42219864175a254c39376505847178",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PastelsOnDark.tmScopeSettings",
+        "sha": "82caf64962bfd5d77d51668b198b43cb8c51920e",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Python Theme.tmScopeSettings",
+        "sha": "19d4fbf60ed55390a76070a35a38c44296263194",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Simple Theme.tmScopeSettings",
+        "sha": "de7d7d6bae9fc6f8a57207d38d9776a1230cd9d0",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SimpleMarkup.tmScopeSettings",
+        "sha": "f7d217eb193d900aa05d24730927b54474708427",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "White background.tmScopeSettings",
+        "sha": "4d06703f916f938e93219d17a30f3b232d2331a7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "XML.tmScopeSettings",
+        "sha": "75ad6ea6e31861eec6e9fec7de4fb289edac2238",
+        "type": "blob"
+      }
+    ],
+    "813ab8b618a4adda282a7144f485507b6ca267e1": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "d9ec59d40c5b3f316200c6b691f53558c444b00c",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "f2b66794b0064569864dc41a58a79017f0410495",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Disabled Bundles",
+        "sha": "6eb3a06d820b52edde9797bd099419889dfe8764",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "4446030e4815a6abda7152a72dabc028ff7e042f",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Manual",
+        "sha": "20f61402aa79c57fa96aa6f3b7457bca75f8a4b9",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "PlugIns",
+        "sha": "a292aad8381254af321b704747383865d9cb627c",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "7c9408e8216c411bfa9087dd2f7aee232843071c",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Review",
+        "sha": "874d8dbe5567dae1dedfcd9f2108a97c8f9b1ce4",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "f3197ec2e5dfd901ab1bf416640e7029cde1d1b5",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "00018e5c0b796199b4e4b4868153f4c16f133eb0",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "529dc7f6bd01cc7a78cb8be235809a8ff1ce07d0",
+        "type": "tree"
+      }
+    ],
+    "885c6f1d8a9d25b84b5c77be055789f79ad982c0": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "0b1334396a1e3d5e3edca0b4f1c750d1c72fbea2",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "107e0f2c0eb5dd77ecc6ab8dc53e3e112e249792",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Scripts",
+        "sha": "d536bc0b6667ebe7b6ab5ac5632c62f505175548",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "e841f7db4747bff4ab7f487b1c85f00b66a4d79c",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "b7dc35b4c610ff1484dfa29b1d2911601af4d430",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "16bc4ed556c1da0e38c6d50cadbe859db7b8716a",
+        "type": "tree"
+      }
+    ],
+    "8a5ab71e34a327a4425affbef0f45786d204b8a3": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "083e40592667e026a06d47a01432c91dab7d9cce",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "8ec929060ebbe3a481953c7561066405fc9bd44f": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "0b1334396a1e3d5e3edca0b4f1c750d1c72fbea2",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "2ceedafcf0d4884a6da5ed82f9928f061ea064c7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "107e0f2c0eb5dd77ecc6ab8dc53e3e112e249792",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Scripts",
+        "sha": "d536bc0b6667ebe7b6ab5ac5632c62f505175548",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "e841f7db4747bff4ab7f487b1c85f00b66a4d79c",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "b7dc35b4c610ff1484dfa29b1d2911601af4d430",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "16bc4ed556c1da0e38c6d50cadbe859db7b8716a",
+        "type": "tree"
+      }
+    ],
+    "a6ebd6b48f8506568dbaf56236bb131d7d09caa1": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "179abbfb9f64c5ec2d21302bd84c6991e3ed59ea",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "b075ad06478085b63fbf2c1f3d4593e06117d382": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.plist",
+        "sha": "5ea1cdf1de0f22b5014de69154eb09f648398d77",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.plist",
+        "sha": "7e2cb034433502bf602123256e44057aab48dc74",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.plist",
+        "sha": "da229678260ce98d457134c3f31913f2b6a9b310",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.plist",
+        "sha": "5c4e810949c79bff3905a0a2c84263f8fe4c7c63",
+        "type": "blob"
+      }
+    ],
+    "b9042a023b3ff292476c12bb45d6fa5d4ecf6206": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "33ee05738119817fa58d2b040766b2cbabd2e9c2",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ],
+    "d87892adcb1db374976e8e7da947cf0e121c26b8": [
+      {
+        "mode": "040000",
+        "path": "Bundles",
+        "sha": "b145d89c9638806445731da4c8d16f9a3e6dc662",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "Conventions.txt",
+        "sha": "205a1aa63cedea7b247ff58dc3d18f8a26d6dcc3",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LICENSE",
+        "sha": "2ceedafcf0d4884a6da5ed82f9928f061ea064c7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "README",
+        "sha": "107e0f2c0eb5dd77ecc6ab8dc53e3e112e249792",
+        "type": "blob"
+      },
+      {
+        "mode": "040000",
+        "path": "Settings",
+        "sha": "35fcc17ca733cbe0ec82b9617bddd24d79620196",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Support",
+        "sha": "f6d8dbd38748aecee76d994629dfd6fe880d6276",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "b075ad06478085b63fbf2c1f3d4593e06117d382",
+        "type": "tree"
+      },
+      {
+        "mode": "040000",
+        "path": "Tools",
+        "sha": "d3109c5d61bf079cb780eb3cb4c1519ba94d1b68",
+        "type": "tree"
+      }
+    ],
+    "e6d98070ca6db7f74452e6783807df2107dcef97": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve.plist",
+        "sha": "a5cd5132ee4aa2bee64eab34326617b45a77a36a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Espresso Libre.plist",
+        "sha": "3ebb8fd33b2251903353e6db14f21d023f8f7f62",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Mac Classic.plist",
+        "sha": "dd78b1fa5c4e1803c335211b97b708e5fbd379ac",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Pastels on Dark.plist",
+        "sha": "56cf85d14996d6ea33ac3e947f2afa05360e11a8",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Twilight.plist",
+        "sha": "0b7bd29fd577b6afe881e389ae63f1829a184af7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic.plist",
+        "sha": "7d3074949f616c86834a7ee473ce57f9752f6892",
+        "type": "blob"
+      }
+    ],
+    "e841f7db4747bff4ab7f487b1c85f00b66a4d79c": [
+      {
+        "mode": "100644",
+        "path": "All Hallow's Eve background.tmScopeSettings",
+        "sha": "61f9418f74287b7da030c25a02bc207ad724d0fc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Basic settings.tmScopeSettings",
+        "sha": "751e82c56d81ebbbaa066d7386050362e8452cb2",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "CSS Completions.tmScopeSettings",
+        "sha": "0cbb4269f8af5ca5147d4f060d8f48e6e1817f1b",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "CSS_Specifics.tmScopeSettings",
+        "sha": "d93519f4662c3c6061e8799a9cd73f7d03ef3eea",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Diff coloring.tmScopeSettings",
+        "sha": "cd91a57b458b78bec552f0aec3b017607735edfc",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "HTML_Specifics.tmScopeSettings",
+        "sha": "b78867dadc205fec433e459adf202491d0fa3c4a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Java.tmScopeSettings",
+        "sha": "76ae6b4be31bf3792b3e25702fabbdb44ac4b1d4",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "JavaScript_Specifics.tmScopeSettings",
+        "sha": "f42cb6cee7e5437f7e5d33657e535484b248dad7",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "LatexTheme.tmScopeSettings",
+        "sha": "5c24ac910716ec750457a71f6895efaa48eef0b6",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Logtalk Theme.tmScopeSettings",
+        "sha": "00dcb5ec47a8f7e782ce157bcabe0ebe1e22de4f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "OCaml extras.tmScopeSettings",
+        "sha": "a2f5f9f9ed9f01f6a8e13ad0f5519acb4873da2a",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PHP_Specifics.tmScopeSettings",
+        "sha": "35748c4cf4e0862b3ddfbcc8d7d78f54b2adff54",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "PastelsOnDark.tmScopeSettings",
+        "sha": "82caf64962bfd5d77d51668b198b43cb8c51920e",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Python Theme.tmScopeSettings",
+        "sha": "aeaf9756faf2f0bc730c1844799e22fba7f2cb01",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "SimpleMarkup.tmScopeSettings",
+        "sha": "f7d217eb193d900aa05d24730927b54474708427",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "Smarty_Specifics.tmScopeSettings",
+        "sha": "27e3662358cda9dbf223bb49716c7bb73b0048cd",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "White background.tmScopeSettings",
+        "sha": "1e4c04dff8fd262a5cabc88f524a321502f7739c",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "XML.tmScopeSettings",
+        "sha": "17a8c8b6eead7ab656d31c4d4ec23826682f7e9f",
+        "type": "blob"
+      },
+      {
+        "mode": "100644",
+        "path": "iPlastic colors.tmScopeSettings",
+        "sha": "401130733bbe2e05cf9519196f11bc012f680798",
+        "type": "blob"
+      }
+    ],
+    "ffcc60459a7db37f863d7bb35f336b571a0803ff": [
+      {
+        "mode": "040000",
+        "path": "Themes",
+        "sha": "e6d98070ca6db7f74452e6783807df2107dcef97",
+        "type": "tree"
+      },
+      {
+        "mode": "100644",
+        "path": "info.plist",
+        "sha": "cb7f08270b7db859571758711ccb0d4a4932728f",
+        "type": "blob"
+      }
+    ]
+  }
+}

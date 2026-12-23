@@ -280,7 +280,7 @@ test('real HA OS Ingress: full HTML, font, API, route and cache behavior', async
     .test(new URL(v).pathname)).toBe(true);
 
   await page.evaluate(() => {
-    editor.setTheme('ace/theme/monokai');
+    editor.setTheme('ace/theme/tomorrow_night');
     editor.getSession().setMode('ace/mode/yaml');
     editor.getSession().setUseWorker(true);
     editor.setValue('invalid: [list' + String.fromCharCode(10), -1);

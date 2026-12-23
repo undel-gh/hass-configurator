@@ -64,3 +64,8 @@ See [P1 supply-chain audit](P1_SUPPLY_CHAIN.md) for separate legacy JS/font
 checksums, notices, source SBOM, actual installed inventories and dated
 vulnerability decisions. Re-run it when changing any dependency. The
 original 460-resource manifest and HTTP asset routes are unchanged.
+
+
+## R5.9a.5.4 current delivery
+
+The full upstream Ace 1.45.2 lock stays at 495; curated delivery is 470 Ace assets and 490 vendor resources. Monokai and Dracula physically excluded, Tomorrow Night is the retained dark default; four bundled catalogs are pinned metadata overlays. See [implementation](ACE_COMBINED_DARK_THEME_IMPLEMENTATION.md). Historical 1.9.6 descriptions above are not the current delivery.

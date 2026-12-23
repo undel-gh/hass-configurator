@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "baseline": "6639390c60a6ed5c9da7d37db5b2b76443e96944",
+  "status": "scoped-attribution-review-open",
+  "clearance": "not-granted",
+  "pins": {
+    "ace_license": {
+      "repository": "ajaxorg/ace",
+      "revision": "b8f7b909b64adfe13e5fa5a092b1986ef2dd3068",
+      "path": "LICENSE",
+      "git_blob": "4760be2a6220cf545129b233e20574f2a7bb630e"
+    },
+    "ace_document": {
+      "repository": "ajaxorg/ace",
+      "revision": "b8f7b909b64adfe13e5fa5a092b1986ef2dd3068",
+      "path": "src/document.js",
+      "git_blob": "8501e1027fc2ce68c62e747c3a7e93ce2c1973f1"
+    },
+    "ace_mirror": {
+      "repository": "ajaxorg/ace",
+      "revision": "b8f7b909b64adfe13e5fa5a092b1986ef2dd3068",
+      "path": "lib/ace/worker/mirror.js",
+      "git_blob": "37d8db7d48768d012c81c2a2dbc36dcaf3746bdd"
+    },
+    "ace_bootstrap": {
+      "repository": "ajaxorg/ace",
+      "revision": "b8f7b909b64adfe13e5fa5a092b1986ef2dd3068",
+      "path": "lib/ace/worker/worker.js",
+      "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575"
+    },
+    "ace_current_bootstrap": {
+      "repository": "ajaxorg/ace",
+      "revision": "68d7fd1c0f5ac50cdb610bf06b86074eab3be652",
+      "path": "lib/ace/worker/worker.js",
+      "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575"
+    },
+    "local_document_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "6e9764a567a9ee57f6bac76bb330753ea00efd4c",
+      "path": "packages/ace-legacy-linters/src/min-document.ts",
+      "git_blob": "bd7210497704f457a834669ff31835ee5ddbff70"
+    },
+    "local_document": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/min-document.ts",
+      "git_blob": "11d13a0950f16feef050a50bb06da7bbd1e8b5f5"
+    },
+    "local_mirror_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "84d45efcc1b1cdab3ea4be544092f6ea977bc82f",
+      "path": "packages/ace-legacy-linters/src/mirror.ts",
+      "git_blob": "66cdfcdec9e5774b79e04444fa0b8bc5d8664172"
+    },
+    "local_mirror": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/mirror.ts",
+      "git_blob": "3602c36244fc587e43310d6173108ebad7415377"
+    },
+    "local_bootstrap_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "84d45efcc1b1cdab3ea4be544092f6ea977bc82f",
+      "path": "packages/ace-legacy-linters/src/worker.js",
+      "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575"
+    },
+    "local_bootstrap": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/worker.js",
+      "git_blob": "e243a6c57ff763e2862c7c87844ab1134b13c575"
+    },
+    "text_license": {
+      "repository": "microsoft/vscode-languageserver-node",
+      "revision": "b51c6d57975e84c688daeb84111578580a2cb147",
+      "path": "textDocument/License.txt",
+      "git_blob": "a07e3ae825f86b6d1f966659954bffc0768bef66"
+    },
+    "text_upstream": {
+      "repository": "microsoft/vscode-languageserver-node",
+      "revision": "b51c6d57975e84c688daeb84111578580a2cb147",
+      "path": "textDocument/src/main.ts",
+      "git_blob": "8cc624c93baf591e225369ab6e0c8f54d03c1545"
+    },
+    "local_text_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "f1ecfc02f1dc42751e315e29ef3f15c1960570a8",
+      "path": "packages/ace-legacy-linters/src/vscode-text-document-min.ts",
+      "git_blob": "e8f69b38dfa380ea7f0339f9e9c9468bb9080bb8"
+    },
+    "local_text": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/vscode-text-document-min.ts",
+      "git_blob": "e8f69b38dfa380ea7f0339f9e9c9468bb9080bb8"
+    },
+    "css_license": {
+      "repository": "microsoft/vscode-css-languageservice",
+      "revision": "3cc501502dd8af1e0b75d78895c795cbc5c6075a",
+      "path": "LICENSE.md",
+      "git_blob": "1c65de1db32e326f2bd84b036db911248779eaa7"
+    },
+    "css_manager": {
+      "repository": "microsoft/vscode-css-languageservice",
+      "revision": "3cc501502dd8af1e0b75d78895c795cbc5c6075a",
+      "path": "src/languageFacts/dataManager.ts",
+      "git_blob": "bec293ca58b9d84a04009b6b4c305f553c792a62"
+    },
+    "local_css_manager_initial": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "2840fbad0637448e2509242a1fc8d827ead17c41",
+      "path": "packages/ace-legacy-linters/src/workers/css-diagnostics-service.ts",
+      "git_blob": "0bfa5e66ec24675a529a75ef1469afafeb929e30"
+    },
+    "local_css_manager": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/src/workers/css-diagnostics-service.ts",
+      "git_blob": "0bfa5e66ec24675a529a75ef1469afafeb929e30"
+    },
+    "local_generator": {
+      "repository": "mkslanc/ace-linters",
+      "revision": "e0d223c5a880cb2f258c96ccd22feaaffb29e5a5",
+      "path": "packages/ace-legacy-linters/generate-css-diagnostics-data.js",
+      "git_blob": "864a62977458ca8a35909345073fcca213d1d615"
+    },
+    "css_data": {
+      "repository": "microsoft/vscode-css-languageservice",
+      "revision": "3cc501502dd8af1e0b75d78895c795cbc5c6075a",
+      "path": "src/data/webCustomData.ts",
+      "git_blob": "8d6c5a71cc1a0dcbfcba6d7819d22f32b6b87f9d"
+    },
+    "css_generator": {
+      "repository": "microsoft/vscode-css-languageservice",
+      "revision": "3cc501502dd8af1e0b75d78895c795cbc5c6075a",
+      "path": "build/generateData.js",
+      "git_blob": "f0187acde541d9ea8e9fe77a66a101e2b59103a4"
+    },
+    "css_lock": {
+      "repository": "microsoft/vscode-css-languageservice",
+      "revision": "3cc501502dd8af1e0b75d78895c795cbc5c6075a",
+      "path": "package-lock.json",
+      "git_blob": "f3d492f6c09d57a148deff523c30ea8ce4416f21"
+    },
+    "data_license": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/LICENSE.md",
+      "git_blob": "3d8b93bc7987d14c848448c089e2ae15311380d7"
+    },
+    "data_readme": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/README.md",
+      "git_blob": "c9a2a2bd4988a05700989e64b8e3df03bfb1d130"
+    },
+    "data_json": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/data/browsers.css-data.json",
+      "git_blob": "5c22045a30adb33091e629c34a9013da0788fe41"
+    },
+    "data_generator": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/css/generateData.mjs",
+      "git_blob": "ff8cf3ec2633a973780b88273b1ad7d2607e5b0a"
+    },
+    "data_lock": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/package-lock.json",
+      "git_blob": "f9d357f6d491f19f330103ca60a4a7be5d905dd3"
+    },
+    "data_mdn": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/css/mdn/mdn-data-importer.mjs",
+      "git_blob": "77d3b22089a2464a8b76b4765fbeb6c8f3a78da7"
+    },
+    "data_selectors": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/css/mdn/mdn-data-selector-importer.mjs",
+      "git_blob": "e606503180bf3484dbcfd6f2a5f6b9c5457ae8d5"
+    },
+    "data_descriptors": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/css/add-atrule-descriptors.mjs",
+      "git_blob": "5c26adb777994724c574fa04c0143d8ec595d95e"
+    },
+    "data_relevance": {
+      "repository": "microsoft/vscode-custom-data",
+      "revision": "23b85b992e52a06bebee444bd788ccaa549ae5a1",
+      "path": "web-data/css/chromestatus/applyRelevance.mjs",
+      "git_blob": "f862b7e899ed5b0aa539c898e740df434ebc5aec"
+    },
+    "html_license": {
+      "repository": "htmlhint/HTMLHint",
+      "revision": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+      "path": "LICENSE.md",
+      "git_blob": "09b58e03bf8bdac27a7d4e8375023bd6f97d6efc"
+    },
+    "html_package": {
+      "repository": "htmlhint/HTMLHint",
+      "revision": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+      "path": "package.json",
+      "git_blob": "1cdb369570b9b6ebe49d8c665b103d563f790352"
+    },
+    "html_parser": {
+      "repository": "htmlhint/HTMLHint",
+      "revision": "2f60ba4c2e5a93feab8880cbc22d915b46954271",
+      "path": "src/core/htmlparser.ts",
+      "git_blob": "5dcf18a56fabe4a892edc6abd25ea3a07ab25f3d"
+    }
+  },
+  "workers": {
+    "css": [
+      "5fdf223b3f75d56960a9b7f2011c7b81b7f22d13",
+      "ef3eb06052f1f2ff941aff408021280de9d6d0ed"
+    ],
+    "html": [
+      "35016a50e8e75c714072584a49645df5f45ee484",
+      "63e2c21f5fbe7987bae23da5abacb78bf9f4131b"
+    ],
+    "javascript": [
+      "03fb19fd0cd3053da5d23b1aac19b9f0fefe7afa",
+      "1beece92ae3317ce6453fb693afa7503a13285e3"
+    ],
+    "json": [
+      "09863bc2a5c34314779897daef1fa0052d434792",
+      "72b056dfd9ee8f48c3a4ff234a6f078c3bda132b"
+    ],
+    "yaml": [
+      "dd7047ff77151fe0035ae8844af41bc179ba73df",
+      "d640dd3456722a4b6c56edc39beae695ea6c757f"
+    ]
+  },
+  "doc_methods": [
+    "constructor",
+    "setValue",
+    "$detectNewLine",
+    "getNewLineCharacter",
+    "setNewLineMode",
+    "getNewLineMode",
+    "isNewLine",
+    "getLine",
+    "getLines",
+    "getAllLines",
+    "getLength",
+    "getTextRange",
+    "getLinesForRange",
+    "insert",
+    "insertInLine",
+    "clippedPos",
+    "clonePos",
+    "pos",
+    "$clipPosition",
+    "insertFullLines",
+    "insertMergedLines",
+    "remove",
+    "removeInLine",
+    "removeFullLines",
+    "removeNewLine",
+    "replace",
+    "applyDeltas",
+    "revertDeltas",
+    "applyDelta",
+    "$safeApplyDelta",
+    "$splitAndapplyLargeDelta",
+    "revertDelta",
+    "indexToPosition",
+    "positionToIndex",
+    "$split"
+  ],
+  "text_methods": [
+    "constructor",
+    "uri",
+    "languageId",
+    "version",
+    "getText",
+    "getLineOffsets",
+    "positionAt",
+    "offsetAt",
+    "ensureBeforeEOL",
+    "lineCount"
+  ],
+  "text_helpers": [
+    "computeLineOffsets",
+    "isEOL"
+  ],
+  "mirror_methods": [
+    "setTimeout",
+    "setValue",
+    "getValue",
+    "isPending"
+  ],
+  "css_methods": [
+    "setDataProviders",
+    "collectData",
+    "getProperties",
+    "getAtDirectives",
+    "getPseudoClasses",
+    "getPseudoElements",
+    "isKnownProperty",
+    "isStandardProperty"
+  ],
+  "css_inline_getters": [
+    "getProperty",
+    "getAtDirective",
+    "getPseudoClass",
+    "getPseudoElement"
+  ],
+  "notices": {
+    "ace": "third_party/licenses/embedded/npm-code-1.43.6-license.txt",
+    "text": "third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt",
+    "css": "third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt",
+    "data": "third_party/licenses/embedded/vscode-web-custom-data-mit.txt",
+    "html": "third_party/licenses/embedded/npm-htmlhint-1.9.2-license.md.txt"
+  },
+  "source_prefix": "packages/ace-legacy-linters/src/",
+  "records": [
+    {
+      "id": "ace-worker-document-bootstrap-source",
+      "license": "BSD-3-Clause",
+      "notice": "third_party/licenses/embedded/npm-code-1.43.6-license.txt",
+      "carriers": [
+        "css",
+        "html",
+        "javascript",
+        "json",
+        "yaml"
+      ],
+      "markers": [
+        "worker.js require() accepts only (parentId, id) as arguments",
+        "Invalid delta",
+        "$splitAndapplyLargeDelta"
+      ]
+    },
+    {
+      "id": "ace-worker-min-textdocument-source",
+      "license": "MIT",
+      "notice": "third_party/licenses/embedded/npm-vscode-languageserver-textdocument-1.0.12-license.txt.txt",
+      "carriers": [
+        "css",
+        "json"
+      ],
+      "markers": {
+        "css": "ensureBeforeEOL(e,t){for(;e>t&&I(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function I(e){return 13===e||10===e}",
+        "json": "ensureBeforeEOL(e,t){for(;e>t&&Rr(this._content.charCodeAt(e-1));)e--;return e}get lineCount(){return this.getLineOffsets().length}};function Rr(e){return 13===e||10===e}"
+      }
+    },
+    {
+      "id": "ace-worker-css-data-manager-source",
+      "license": "MIT",
+      "notice": "third_party/licenses/embedded/npm-vscode-css-languageservice-6.3.10-license.md.txt",
+      "carriers": [
+        "css"
+      ],
+      "markers": [
+        "collectData(){this._propertySet={},this._atDirectiveSet={},this._pseudoClassSet={},this._pseudoElementSet={},this.dataProviders.forEach"
+      ]
+    },
+    {
+      "id": "ace-worker-css-web-data-source",
+      "license": "MIT",
+      "notice": "third_party/licenses/embedded/vscode-web-custom-data-mit.txt",
+      "carriers": [
+        "css"
+      ],
+      "markers": [
+        "{version:1.1,properties:[{name:\"-moz-animation\"}",
+        "pseudoClasses:[],pseudoElements:[]}"
+      ]
+    }
+  ],
+  "data_counts": {
+    "version": 1.1,
+    "properties": 888,
+    "atDirectives": 25,
+    "pseudoClasses": 111,
+    "pseudoElements": 90,
+    "retained_pseudoClasses": 0,
+    "retained_pseudoElements": 0,
+    "absent": 750,
+    "nonstandard": 95,
+    "obsolete": 27,
+    "experimental": 16,
+    "minified_object_bytes": 26927
+  },
+  "htmlhint_contributing_members": 48,
+  "baseline_rebuild": {
+    "id": 16051598972,
+    "sha256": "507aca667a9193e16c67c52ea9463820051a2d221d055be5f5ec977689a74b61"
+  },
+  "limits": [
+    "Source-level normalized body relations are bounded lexical witnesses, not semantic equivalence or copyrightability determinations.",
+    "Exact rebuild binds source inputs and minified delivery; no assertion of exact copied source revision beyond identical witnessed files.",
+    "Microsoft dataset MIT scope is the mapped curated layer, not all nested MDN/BCD/spec input rights; CC BY-SA descriptions and CC BY relevance absent from this projection, not necessarily every other payload.",
+    "HTMLHint archive census and root notice verified; full nested source history not cleared.",
+    "No new version/PURL/OSV identity. All six worker clearance not-granted."
+  ]
+}

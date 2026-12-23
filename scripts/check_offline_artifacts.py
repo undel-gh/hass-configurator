@@ -11,11 +11,44 @@ import zipfile
 from hass_configurator.http_routing import PACKAGE_ASSETS
 from hass_configurator._version import VERSION
 
+try:
+    from .check_removed_icc import inspect_stream
+except ImportError:
+    from check_removed_icc import inspect_stream
+
+try:
+    from .dark_theme_overlay import EXCLUDED
+except ImportError:
+    from dark_theme_overlay import EXCLUDED
+
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = json.loads((ROOT / "hass_configurator/vendor/manifest.json").read_text("utf8"))
 PACKAGE = ROOT / "hass_configurator"
+ACE_ARCHIVE_SHA = MANIFEST["provenance"]["ace"]["sha256"]
 NOTICE_FILES = {p.relative_to(PACKAGE).as_posix() for p in
                 (PACKAGE / "third_party").rglob("*") if p.is_file()}
+
+
+def verify_removed_icc(stream, size, name, label):
+    # The sdist includes the unchanged historical comparator unit-test fixture,
+    # whose synthetic malformed/duplicate CSS selectors are not a shipped theme.
+    # Exempt only its exact bytes and path from the selector-marker finding.
+    # Exact carrier and all other payload gates remain active.
+    if label == "sdist" and name.split("/", 1)[-1] == "tests/test_dracula_monokai_lineage.py":
+        import io
+        raw = stream.read()
+        if len(raw) != size:
+            raise ValueError("Truncated historical unit-test witness")
+        hits, _ = inspect_stream(io.BytesIO(raw), size, ACE_ARCHIVE_SHA)
+        if hashlib.sha256(raw).hexdigest() == "ffc5da57d6d3147c53744c02f98e73a32f568cbda80b85b53d7e1904ee35fe84":
+            hits = [hit for hit in hits if hit != "excluded theme definition: dracula"]
+    else:
+        hits, _ = inspect_stream(stream, size, ACE_ARCHIVE_SHA)
+    if Path(name).name in EXCLUDED:
+        hits.append("excluded theme filename")
+    if hits:
+        raise RuntimeError("%s contains removed payload evidence: %s (%s)" %
+                           (label, name, ", ".join(hits)))
 
 
 def verify(files, label):
@@ -39,6 +72,11 @@ def verify(files, label):
     if missing or different:
         raise RuntimeError("%s incomplete/corrupted packaged resources: missing=%s changed=%s" %
                            (label, missing[:5], different[:5]))
+    vendor_paths = {name for name in files if name.startswith("hass_configurator/vendor/")}
+    expected_vendor = {"hass_configurator/" + name for name in MANIFEST["resources"]} | {
+        "hass_configurator/vendor/manifest.json"}
+    if vendor_paths != expected_vendor:
+        raise RuntimeError("%s unexpected packaged vendor inventory" % label)
     version_file = "hass_configurator/_version.py"
     if files.get(version_file) != (ROOT / version_file).read_bytes():
         raise RuntimeError("%s missing or stale shared runtime version file" % label)
@@ -78,7 +116,16 @@ def main(wheel_dir, sdist_dir):
         if len(dist_info) != 1:
             raise RuntimeError("wheel missing unique distribution METADATA")
         assert_metadata(archive.read(dist_info[0]), "wheel")
-        verify({n: archive.read(n) for n in archive.namelist() if
+        names = [item.filename for item in archive.infolist() if not item.is_dir()]
+        if len(names) != len(set(names)):
+            raise RuntimeError("Duplicate wheel member")
+        for item in archive.infolist():
+            if item.filename.startswith("hass_configurator/vendor/") and (item.external_attr >> 16) & 0o170000 == 0o120000:
+                raise RuntimeError("Unsafe vendor wheel symlink")
+            if not item.is_dir():
+                with archive.open(item) as stream:
+                    verify_removed_icc(stream, item.file_size, item.filename, "wheel")
+        verify({n: archive.read(n) for n in names if
                 n.startswith(("hass_configurator/vendor/", "hass_configurator/third_party/")) or
                 n == "hass_configurator/_version.py" or
                 n in {"hass_configurator/" + filename for filename in (set(PACKAGE_ASSETS) | {"dev.html"})}},
@@ -94,9 +141,18 @@ def main(wheel_dir, sdist_dir):
             raise RuntimeError("sdist missing unique root PKG-INFO")
         assert_metadata(archive.extractfile(top_metadata[0]).read(), "sdist")
         for member in archive.getmembers():
-            if not member.isfile() or "hass_configurator/" not in member.name:
+            if member.isfile():
+                with archive.extractfile(member) as stream:
+                    verify_removed_icc(stream, member.size, member.name, "sdist")
+            if "hass_configurator/" not in member.name:
                 continue
             path = member.name[member.name.index("hass_configurator/"):]
+            if path.startswith("hass_configurator/vendor/") and not member.isfile() and not member.isdir():
+                raise RuntimeError("Unsafe vendor sdist member")
+            if not member.isfile():
+                continue
+            if path in files:
+                raise RuntimeError("Duplicate sdist member")
             if path.startswith(("hass_configurator/vendor/", "hass_configurator/third_party/")) or path == "hass_configurator/_version.py" or path in {
                     "hass_configurator/" + name for name in (set(PACKAGE_ASSETS) | {"dev.html"})}:
                 files[path] = archive.extractfile(member).read()
