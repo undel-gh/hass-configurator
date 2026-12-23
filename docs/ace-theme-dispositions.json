@@ -306,7 +306,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6e.2e: 2009 GMate/Notepad++ independent port witnesses; 2008 Nagao copyright not publication proof. 2010 collection and unchanged Ace plist exact except DOCTYPE, 34 settings. Fabian Jakobs 2010 Ace port, historical tri-license/BSD; four alpha roles and 17/21 RGB prefixes retained. PNG history traced. Original author/grant open; no third-party port license assigned. R5.6e.2f.1: Wiki identifies Rob Rix as mirror publisher and solace.homeip.net as author's host; original author still unresolved."
+      "remaining_review": "R5.6e.2e: 2009 GMate/Notepad++ independent port witnesses; 2008 Nagao copyright not publication proof. 2010 collection and unchanged Ace plist exact except DOCTYPE, 34 settings. Fabian Jakobs 2010 Ace port, historical tri-license/BSD; four alpha roles and 17/21 RGB prefixes retained. PNG history traced. Original author/grant open; no third-party port license assigned. R5.6e.2f.1: Wiki identifies Rob Rix as mirror publisher and solace.homeip.net as author's host; original author still unresolved. R5.9b.11: 2009-12-05 Garside plist predates known 2010 collections, exact except DOCTYPE to Ace. Notepad++ 2009-11-25 addition and unchanged December rename verified. First 2010 Ace JS exactly reproduced, 12 equal nonempty retained CSS blocks; two GMate alpha-composite roles and RGB-only interpolation confirmed. Original author and grant, author-host/mirror recovery and downstream authority open; no new license from port notices."
     },
     {
       "theme": "monokai",

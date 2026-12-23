@@ -505,8 +505,8 @@
         "vendor/ace/theme-mono_industrial.js"
       ],
       "additional_components": [],
-      "evidence_document": "docs/ACE_MONO_INDUSTRIAL_RESEARCH.md",
-      "basis_and_gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open.",
+      "evidence_document": "docs/ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md",
+      "basis_and_gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open. R5.9b.11: 2009-12-05 Garside plist predates known 2010 collections, exact except DOCTYPE to Ace. Notepad++ 2009-11-25 addition and unchanged December rename verified. First 2010 Ace JS exactly reproduced, 12 equal nonempty retained CSS blocks; two GMate alpha-composite roles and RGB-only interpolation confirmed. Original author and grant, author-host/mirror recovery and downstream authority open; no new license from port notices.",
       "first_action_contacts": [
         "rob-rix",
         "ace-maintainers"

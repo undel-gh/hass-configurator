@@ -148,6 +148,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_katzenmilch_authority.py
       - name: Replay Katzenmilch original contribution authority and upstream lineage (research only)
         run: python scripts/research_katzenmilch_authority.py --output /tmp/hc-native-evidence/katzenmilch-authority.json
+      - name: Test Mono Industrial original authority and upstream lineage proof
+        run: python -m unittest discover -s tests -p test_mono_industrial_authority.py
+      - name: Replay Mono Industrial original authority and historical upstream lineage (research only)
+        run: python scripts/research_mono_industrial_authority.py --output /tmp/hc-native-evidence/mono-industrial-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4

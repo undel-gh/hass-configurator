@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "b21fca04fc25831cf3c21a708c97371c4c4cf174"
+      "git_blob": "57878347a638d7db2259dad5837e9724308a8a6d"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "e85b35065a1d69a5da8824472ebe386f6282143b"
+      "git_blob": "6f383138d96ab792eca26f86ea56648f7abcedb6"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -309,7 +309,7 @@
         "id": "mono_industrial",
         "distribution": "retained",
         "task": "theme-new",
-        "gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open.",
+        "gap": "Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open. R5.9b.11: 2009-12-05 Garside plist predates known 2010 collections, exact except DOCTYPE to Ace. Notepad++ 2009-11-25 addition and unchanged December rename verified. First 2010 Ace JS exactly reproduced, 12 equal nonempty retained CSS blocks; two GMate alpha-composite roles and RGB-only interpolation confirmed. Original author and grant, author-host/mirror recovery and downstream authority open; no new license from port notices.",
         "contact_ids": [
           "rob-rix",
           "ace-maintainers"
@@ -3374,7 +3374,7 @@
       "priority": "B",
       "route": "candidate-contact",
       "functional_value": "Optional themes",
-      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope. R5.9b.9: both Clouds first carriers exactly replayed; complete author and Atom histories and distinct light-port roles verified; original/downstream authority and Midnight consent remain open, existing follow-up unanswered. R5.9b.10: Coal Graal GPLv3 gpl.txt co-added with original theme, recovered merged Ace PRs and four retained original role/field links; scope/authority and compatible terms review open. No automatic outreach or physical exclusion.",
+      "gap": "Clouds/Midnight, idleFingers, Merbivore/Soft, Katzenmilch and Mono Industrial original or intermediate rights. R5.9b.6: Chaos is an independently verified descendant of the August 2011 Ace Merbivore CSS via the first Space tree backups. 13 inherited nonempty rows in current Chaos, 11 also initial Ace Merbivore and 7 also current Merbivore; removing only Merbivore does not remove this linked expression. Extend existing coordinated original/port scope if separately authorized; no new license/priority/contact inferred. R5.9b.7 recovered exact 2008 Swasey author commits and both theme inputs. Original license, Wiki antecedent and port authority remain open; linked Chaos scope unchanged. R5.9b.8 verified original idleFingers and separate bundle authority evidence, exact first Ace generated carrier and dated Bates source-family attribution. Pre-Git original publication/grant and downstream authority remain open. No automatic expansion of physical-exclusion scope. R5.9b.9: both Clouds first carriers exactly replayed; complete author and Atom histories and distinct light-port roles verified; original/downstream authority and Midnight consent remain open, existing follow-up unanswered. R5.9b.10: Coal Graal GPLv3 gpl.txt co-added with original theme, recovered merged Ace PRs and four retained original role/field links; scope/authority and compatible terms review open. No automatic outreach or physical exclusion. R5.9b.11: 2009-12-05 Garside plist predates known 2010 collections, exact except DOCTYPE to Ace. Notepad++ 2009-11-25 addition and unchanged December rename verified. First 2010 Ace JS exactly reproduced, 12 equal nonempty retained CSS blocks; two GMate alpha-composite roles and RGB-only interpolation confirmed. Original author and grant, author-host/mirror recovery and downstream authority open; no new license from port notices.",
       "proposal": "Preserve posted threads; verify Matthew Swasey channel and original-author identity for Mono Industrial. Contact mirror only for provenance, not grant.",
       "acceptance": "Grant for exact retained own expression or approved removal; no presumed delivery, no duplicate posts.",
       "source": "docs/ace-theme-clarification-plan.json",

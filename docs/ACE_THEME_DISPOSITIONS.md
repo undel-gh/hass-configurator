@@ -34,7 +34,7 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | kuroir | ajax-bsd | — | elevated | excluded-reassessment-open | R5.6d.1: maintainer-approved physical exclusion; optional light theme, unresolved Stanley Rost source and Ricalde adaptations, disproportionate outreach cost. Historical pins retained; no infringement finding. Restore only after rights reassessment, independent review and explicit approval. |
 | merbivore | ajax-bsd | — | elevated | retained-review-open | R5.6e.2d: 2009 GMate generated witness; 2011 Michael Schwartz Ace tri-license port and exact pre-existing plist import; 2012 exact CSS split and BSD wrapper. Strong Railscasts 2008 MIT source-family relation (20 ordered scope/name rows; retained palette/structure); original grant and individual relicensing scope open. Review-only MIT reference; no whole-theme license assignment. R5.6e.2f.1: Wiki credits Mig; historical commits strongly corroborate Matthew Swasey, who cloned Railscasts in March 2008. Original grant remains open. R5.6e.2f.2: 2008 development commits and 2009 Swasey post explicitly credit old Merbivore wiki color inspiration; exact wiki source and theme grant open. R5.6e.2f.2 addendum: Merb homepage and Collective extracted Wiki CSS do not establish original syntax palette; framework MIT not theme grant. |
 | merbivore_soft | ajax-bsd | — | elevated | retained-review-open | R5.6e.2d: Same 23 ordered scope/name rows as Merbivore; 2009 GMate witness and 2011 Michael Schwartz port/import. Railscasts 2008 MIT related source-family, zero equal complete settings in Soft, shared globals and family lineage. Review-only MIT reference; original grant and individual relicensing scope open. R5.6e.2f.1: Wiki credits Mig; corroborated Matthew Swasey attribution, original grant remains open. R5.6e.2f.2: 2008 muted-version commit and 2009 author post; old wiki color inspiration distinct from inferred Railscasts scope ancestry, grant open. R5.6e.2f.2 addendum: Merb homepage and Collective CSS are bounded negative palette witnesses; old Wiki source remains open. |
-| mono_industrial | ajax-bsd | — | elevated | retained-review-open | R5.6e.2e: 2009 GMate/Notepad++ independent port witnesses; 2008 Nagao copyright not publication proof. 2010 collection and unchanged Ace plist exact except DOCTYPE, 34 settings. Fabian Jakobs 2010 Ace port, historical tri-license/BSD; four alpha roles and 17/21 RGB prefixes retained. PNG history traced. Original author/grant open; no third-party port license assigned. R5.6e.2f.1: Wiki identifies Rob Rix as mirror publisher and solace.homeip.net as author's host; original author still unresolved. |
+| mono_industrial | ajax-bsd | — | elevated | retained-review-open | R5.6e.2e: 2009 GMate/Notepad++ independent port witnesses; 2008 Nagao copyright not publication proof. 2010 collection and unchanged Ace plist exact except DOCTYPE, 34 settings. Fabian Jakobs 2010 Ace port, historical tri-license/BSD; four alpha roles and 17/21 RGB prefixes retained. PNG history traced. Original author/grant open; no third-party port license assigned. R5.6e.2f.1: Wiki identifies Rob Rix as mirror publisher and solace.homeip.net as author's host; original author still unresolved. R5.9b.11: November 2009 Notepad++ add/December rename, December 2009 Garside exact plist and first Ace JS replay; 12 equal retained blocks, two GMate alpha-composite roles. Original/dependent authority still open. |
 | monokai | ajax-bsd | — | elevated | excluded-reassessment-open | R5.9a.5.4: maintainer-approved physical exclusion; original Monokai grant and linked Dracula inherited-material rights unresolved. Tomorrow Night retained as dark default; no restoration without new rights review and explicit approval. Historical evidence in ACE_DRACULA_INHERITED_RIGHTS.md and history/ace-dark-theme-exclusions.json. |
 | nord_dark | ajax-bsd | ace-theme-nord | standard | retained-review-open | Original MIT notice and contribution grant; exact source/intermediate port open. |
 | one_dark | ajax-bsd | ace-theme-one-dark | standard | retained-review-open | Original MIT notice and contribution grant; exact source/intermediate port open. |
@@ -60,3 +60,18 @@ The canonical matrix above is unchanged by the proposed
 The [machine-readable action plan](ace-theme-clarification-plan.json)
 covers all 48 IDs and distinguishes further research, review,
 existing and proposed contact routes, and excluded themes.
+
+## R5.9b.11 — Mono Industrial original authority and historical upstream lineage (2026-12-23)
+
+[Reassessment](ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md):
+26 commits, 83 trees, 36 file witnesses (24 unique) and six absent
+paths. Notepad++ November 2009 first addition and unchanged December
+rename; earlier complete December 2009 Garside plist exact except
+DOCTYPE to Ace. Independent 2010 converter replay produces the
+entire 2,897-byte first JS carrier; 12 equal nonempty current CSS
+blocks. GMate alpha-composite roles and RGB-only interpolation
+confirmed; both port notices remain documentary only. Rob Rix is
+a mirror/source-history lead, not established original author;
+original host/mirror, original grant and downstream authority remain
+open. No new outreach, runtime, license designation, NOTICE,
+component, exclusion, priority or clearance.

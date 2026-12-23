@@ -108,7 +108,7 @@ delivery location.
 | kuroir | excluded-no-restore | — | Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
 | merbivore | new-clarification-candidate | — | Swasey original/Schwartz port and Wiki/Railscasts leads remain open. R5.9b.6: exact historical Merbivore-to-Chaos ancestor, 13 inherited retained Chaos blocks (7 also current Merbivore); linked authority/remediation scope. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
 | merbivore_soft | new-clarification-candidate | — | Same author/family; separate Soft scope included; old Wiki source and own grant open. [Evidence](ACE_MERBIVORE_RESEARCH.md) |
-| mono_industrial | new-clarification-candidate | — | Anonymous original exact apart from DOCTYPE, retained alpha roles; Rob Rix mirror lead, not established author; original terms open. [Evidence](ACE_MONO_INDUSTRIAL_RESEARCH.md) |
+| mono_industrial | new-clarification-candidate | — | December 2009 Garside anonymous plist exact except DOCTYPE to Ace, exact first JS replay, 12 retained equal blocks; Rob Rix mirror lead only, original grant/downstream authority open. [Evidence](ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md) |
 | monokai | priority-license-scope | — | Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
 | nord_dark | standard-retain-review | ace-theme-nord | Original MIT and explicit PR #4203 grant; exact revision/intermediate open. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | one_dark | standard-retain-review | ace-theme-one-dark | Original MIT and explicit PR #4415 grant; exact revision/intermediate open. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -538,3 +538,18 @@ grant, scope, execution of contributor CLA and downstream authority
 remain open. Existing requests unanswered; conditional Dejean
 question refined, not sent. No new runtime, NOTICE, component,
 license designation, exclusion, priority or clearance.
+
+## R5.9b.11 — Mono Industrial original authority and historical upstream lineage (2026-12-23)
+
+[Reassessment](ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md):
+26 commits, 83 trees, 36 file witnesses (24 unique) and six absent
+paths. Notepad++ November 2009 first addition and unchanged December
+rename; earlier complete December 2009 Garside plist exact except
+DOCTYPE to Ace. Independent 2010 converter replay produces the
+entire 2,897-byte first JS carrier; 12 equal nonempty current CSS
+blocks. GMate alpha-composite roles and RGB-only interpolation
+confirmed; both port notices remain documentary only. Rob Rix is
+a mirror/source-history lead, not established original author;
+original host/mirror, original grant and downstream authority remain
+open. No new outreach, runtime, license designation, NOTICE,
+component, exclusion, priority or clearance.

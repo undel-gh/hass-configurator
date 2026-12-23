@@ -133,3 +133,18 @@ original author. Historical mirror http://yeahnah.org/files/monoindustrial.tmThe
 author-host lead http://solace.homeip.net/. Both remain unrecovered,
 no original grant found. Rix is now a priority source-history contact
 before unrelated converter authors. No license/priority change.
+
+## R5.9b.11 — Mono Industrial original authority and historical upstream lineage (2026-12-23)
+
+[Reassessment](ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md):
+26 commits, 83 trees, 36 file witnesses (24 unique) and six absent
+paths. Notepad++ November 2009 first addition and unchanged December
+rename; earlier complete December 2009 Garside plist exact except
+DOCTYPE to Ace. Independent 2010 converter replay produces the
+entire 2,897-byte first JS carrier; 12 equal nonempty current CSS
+blocks. GMate alpha-composite roles and RGB-only interpolation
+confirmed; both port notices remain documentary only. Rob Rix is
+a mirror/source-history lead, not established original author;
+original host/mirror, original grant and downstream authority remain
+open. No new outreach, runtime, license designation, NOTICE,
+component, exclusion, priority or clearance.
