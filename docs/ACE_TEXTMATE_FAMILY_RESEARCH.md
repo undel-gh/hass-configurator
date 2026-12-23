@@ -432,3 +432,23 @@ a mirror/source-history lead, not established original author;
 original host/mirror, original grant and downstream authority remain
 open. No new outreach, runtime, license designation, NOTICE,
 component, exclusion, priority or clearance.
+
+
+## R5.9b.12 — Vibrant Ink original authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_VIBRANT_INK_AUTHORITY_REASSESSMENT.md): 40 exact
+commit objects, four separately pinned Vim API roots, 146 exact
+trees, 85 file witnesses (53 unique) and 15 path absences. Exact
+private ZIP CRC and three member hashes rechecked; theme equals
+initial Ace input. March 1 SourceKit predecessor and March 2 Ace
+three Schwartz carriers identical. Public PR #172 contemporaneously
+records unresolved original permission, relevant also to
+Merbivore/Soft and linked Chaos. December CSS replay exact (2,016
+bytes, 27 nonempty blocks); March first carrier not a pure
+conversion, ten equal nonempty current CSS blocks. Historical
+contributor header and BSD wrapper changes do not establish later
+individual authority. Existing Palmer scoped MIT unchanged;
+Schwartz port/relicensing, later graphics/contributions, historical
+HTTP provenance and independent review remain open. No new
+outreach, runtime, license designation, NOTICE, component,
+exclusion, priority or clearance.

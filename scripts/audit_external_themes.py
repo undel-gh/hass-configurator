@@ -983,7 +983,7 @@ def vibrant_ink_research(source, fetch, source_file):
             "replacement_active_png": changed_pin, "current_css": verify_blob(css, css_blob),
             "png_count": len(d), "retained_color_roles": [r[0] for r in retained],
             "license_status": "review-open",
-            "limitations": ["Original author-attributed publication bytes and theme grant not recovered.",
+            "limitations": ["Historical HTTP provenance and contemporaneous original license not recovered; later scoped Palmer MIT confirmation recorded in R5.6e.4c, not reproduced by this public-source gate.",
                             "Historical consent for a JavaScript syntax addon does not cover the color theme.",
                             "Early port declarations are not original-source grants or evidence of Ace importing port code.",
                             "Pinned source and palette relations are not legal clearance."]}

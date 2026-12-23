@@ -218,3 +218,8 @@ foreground, italic comment); no new direct idleFingers-to-Chaos CSS
 derivation or broader grant. Original pre-Git publication/terms and
 individual downstream authority remain open. Existing request and
 B6/B7 linked gates unchanged. No outreach, exclusion or clearance.
+
+
+## R5.9b.12 linked authority evidence
+
+R5.9b.12: March 1 SourceKit and March 2 Ace carriers exactly match for all three Schwartz ports. Public PR #172 discussion explicitly identifies missing demonstrated original permission at that time; no separate grant or executed CLA established. Palmer MIT scoped to Vibrant Ink only; Swasey original, Schwartz port and linked Chaos residual authority remain open. See [Vibrant Ink reassessment](ACE_VIBRANT_INK_AUTHORITY_REASSESSMENT.md). No change to existing linked-exclusion or outreach decisions.

@@ -79,7 +79,7 @@ delivery location.
 | Theme | Group | Existing library mapping | Basis / residual issue |
 | --- | --- | --- | --- |
 | ambiance | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.6e.3a: Sky Edit MIT package declaration and same-author CodeMirror/Ace contributions; exact 17742-byte noise image identity across all three. CodeMirror MIT review-only reference added; pre-Sky texture origin remains open. Explicit release gate: establish asset-specific rights/authority for the 17742-byte pre-Sky Edit noise PNG, or separately approve a bounded replacement/removal; package-level MIT does not establish texture rights. [Evidence](ACE_REMAINING_STANDARD_THEME_RESEARCH.md) |
-| chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.9b.6: Space #9 express modification/inclusion, Kumpf direct Ace contribution; exact historical Merbivore ancestor and 13 nonempty inherited retained blocks. Positive own-contribution evidence; downstream scope/anonymous changes and linked Merbivore authority remain release gates. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
+| chaos | standard-retain-review | ace-theme-gozalishvili-wrappers | R5.9b.6: Space #9 express modification/inclusion, Kumpf direct Ace contribution; exact historical Merbivore ancestor and 13 nonempty inherited retained blocks. Positive own-contribution evidence; downstream scope/anonymous changes and linked Merbivore authority remain release gates. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) R5.9b.12: public Ace PR #172 adds contemporaneous evidence that its Merbivore/Soft importer had not established original permission; same three Schwartz carriers in SourceKit and Ace, no new grant. Linked Chaos scope from R5.9b.6/7 unchanged. |
 | chrome | standard-retain-review | — | Current palette restored to pre-Cummings import, no import-only colors retained; review CSS expression, default light role. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
 | cloud9_day | core-linked-review | — | 2016 nested Ace BSD, 2022 explicit contribution grant; R5.9b.5 strengthens linked early TextMate original Ace and transition authority; no separate grant, retain joint scope review. [Evidence](ACE_EARLY_THEME_AUTHORITY_REASSESSMENT.md) |
 | cloud9_night | standard-retain-review | ace-theme-tomorrow | 2016 SDK BSD and explicit 2022 contributor grant; Tomorrow Bright relationship and mapped MIT notice. [Evidence](ACE_CLOUD_THEME_RESEARCH.md) |
@@ -106,8 +106,8 @@ delivery location.
 | katzenmilch | new-clarification-candidate | — | R5.9b.10: seven Eibbor and six Coal Graal commits verified; GPLv3 gpl.txt co-added with original Coal Graal (correction to earlier no-license-file statement). Ten Coal role/field RGB links, four retained in five Ace declarations including nonoperative keyword/invalid backgrounds. PRs #1702/#2175 merged, wrapper exact, CSS replay bounded and not exact; original grant, GPL scope, CLA/port authority open. Existing Eibbor/Ace requests unanswered; conditional Dejean clarification only with approval. [Evidence](ACE_KATZENMILCH_AUTHORITY_REASSESSMENT.md) |
 | kr_theme | excluded-no-restore | — | Physically excluded; original All Rights Reserved evidence, unrelated Sphinx license; Monokai fallback must be reconsidered if Monokai removed. [Evidence](ACE_THEME_PROPORTIONAL_REVIEW.md) |
 | kuroir | excluded-no-restore | — | Physically excluded by maintainer; unresolved Rost/Ricalde scope, Chrome fallback; no restoration without approval. [Evidence](ACE_THEME_LINEAGE_RESEARCH.md) |
-| merbivore | new-clarification-candidate | — | Swasey original/Schwartz port and Wiki/Railscasts leads remain open. R5.9b.6: exact historical Merbivore-to-Chaos ancestor, 13 inherited retained Chaos blocks (7 also current Merbivore); linked authority/remediation scope. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) |
-| merbivore_soft | new-clarification-candidate | — | Same author/family; separate Soft scope included; old Wiki source and own grant open. [Evidence](ACE_MERBIVORE_RESEARCH.md) |
+| merbivore | new-clarification-candidate | — | Swasey original/Schwartz port and Wiki/Railscasts leads remain open. R5.9b.6: exact historical Merbivore-to-Chaos ancestor, 13 inherited retained Chaos blocks (7 also current Merbivore); linked authority/remediation scope. [Evidence](ACE_CHAOS_AUTHORITY_REASSESSMENT.md) R5.9b.12: March 1 SourceKit and March 2 Ace carriers exactly match for all three Schwartz ports. Public PR #172 discussion explicitly identifies missing demonstrated original permission at that time; no separate grant or executed CLA established. Palmer MIT scoped to Vibrant Ink only; Swasey original, Schwartz port and linked Chaos residual authority remain open. |
+| merbivore_soft | new-clarification-candidate | — | Same author/family; separate Soft scope included; old Wiki source and own grant open. [Evidence](ACE_MERBIVORE_RESEARCH.md) R5.9b.12: March 1 SourceKit and March 2 Ace carriers exactly match for all three Schwartz ports. Public PR #172 discussion explicitly identifies missing demonstrated original permission at that time; no separate grant or executed CLA established. Palmer MIT scoped to Vibrant Ink only; Swasey original, Schwartz port and linked Chaos residual authority remain open. |
 | mono_industrial | new-clarification-candidate | — | December 2009 Garside anonymous plist exact except DOCTYPE to Ace, exact first JS replay, 12 retained equal blocks; Rob Rix mirror lead only, original grant/downstream authority open. [Evidence](ACE_MONO_INDUSTRIAL_AUTHORITY_REASSESSMENT.md) |
 | monokai | priority-license-scope | — | Author archive exact input lineage plus site-wide CC BY-NC-SA 1.0 NL link; applicability and alternative permissive permission unresolved. App dark default and krTheme fallback. [Evidence](ACE_AUTHOR_ARCHIVE_RESEARCH.md) |
 | nord_dark | standard-retain-review | ace-theme-nord | Original MIT and explicit PR #4203 grant; exact revision/intermediate open. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
@@ -124,7 +124,7 @@ delivery location.
 | tomorrow_night_bright | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | tomorrow_night_eighties | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | twilight | standard-retain-review | — | R5.9b.4: r1279 permission predates Sheets r1546 contribution, exact r7505 Ace import and 42/42 original settings unchanged plus Ace function scope. Strong official source grant evidence; later CSS/graphics and independent review remain. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
-| vibrant_ink | existing-clarification | ace-theme-vibrant-ink-original | Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded. [Evidence](ACE_VIBRANT_INK_RESEARCH.md) |
+| vibrant_ink | existing-clarification | ace-theme-vibrant-ink-original | Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded. [Evidence](ACE_VIBRANT_INK_RESEARCH.md) R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open. |
 | xcode | existing-clarification | — | Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
 
 ## Existing requests — fresh status
@@ -553,3 +553,23 @@ a mirror/source-history lead, not established original author;
 original host/mirror, original grant and downstream authority remain
 open. No new outreach, runtime, license designation, NOTICE,
 component, exclusion, priority or clearance.
+
+
+## R5.9b.12 — Vibrant Ink original authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_VIBRANT_INK_AUTHORITY_REASSESSMENT.md): 40 exact
+commit objects, four separately pinned Vim API roots, 146 exact
+trees, 85 file witnesses (53 unique) and 15 path absences. Exact
+private ZIP CRC and three member hashes rechecked; theme equals
+initial Ace input. March 1 SourceKit predecessor and March 2 Ace
+three Schwartz carriers identical. Public PR #172 contemporaneously
+records unresolved original permission, relevant also to
+Merbivore/Soft and linked Chaos. December CSS replay exact (2,016
+bytes, 27 nonempty blocks); March first carrier not a pure
+conversion, ten equal nonempty current CSS blocks. Historical
+contributor header and BSD wrapper changes do not establish later
+individual authority. Existing Palmer scoped MIT unchanged;
+Schwartz port/relicensing, later graphics/contributions, historical
+HTTP provenance and independent review remain open. No new
+outreach, runtime, license designation, NOTICE, component,
+exclusion, priority or clearance.

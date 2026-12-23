@@ -94,7 +94,8 @@ or quantified protected expression.
 At 2012-05-03 pre-split JS (0e6bf2bd), historical header credits
 Fabian Jakobs rather than Schwartz; exact physical CSS extraction
 matches 2012-05-11 split at 8a3e7b0f. Existing BSD wrapper audit pins
-2012-09-06 28bd0496a30b9adbb47f1c8a68959623204e7b56.
+2012-09-06 commit 8b971619b73f23df37c8ef915bd76d656b711943,
+JS blob 28bd0496a30b9adbb47f1c8a68959623204e7b56.
 Header changes not proof of assignment or individual consent. No
 historical tri-license carried forward as a new active designation.
 
@@ -310,3 +311,23 @@ wrong revision including swapped valid revision/path, other path,
 owner/repo, aliases, encoded separators/control/dot/query, raw spaces,
 double encoding and query/fragment rejection. No runtime change or
 reduced provenance validation; new exact HEAD CI required.
+
+
+## R5.9b.12 — Vibrant Ink original authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_VIBRANT_INK_AUTHORITY_REASSESSMENT.md): 40 exact
+commit objects, four separately pinned Vim API roots, 146 exact
+trees, 85 file witnesses (53 unique) and 15 path absences. Exact
+private ZIP CRC and three member hashes rechecked; theme equals
+initial Ace input. March 1 SourceKit predecessor and March 2 Ace
+three Schwartz carriers identical. Public PR #172 contemporaneously
+records unresolved original permission, relevant also to
+Merbivore/Soft and linked Chaos. December CSS replay exact (2,016
+bytes, 27 nonempty blocks); March first carrier not a pure
+conversion, ten equal nonempty current CSS blocks. Historical
+contributor header and BSD wrapper changes do not establish later
+individual authority. Existing Palmer scoped MIT unchanged;
+Schwartz port/relicensing, later graphics/contributions, historical
+HTTP provenance and independent review remain open. No new
+outreach, runtime, license designation, NOTICE, component,
+exclusion, priority or clearance.
