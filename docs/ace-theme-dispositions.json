@@ -481,7 +481,7 @@
       "additional_components": [],
       "review_priority": "elevated",
       "disposition": "retained-review-open",
-      "remaining_review": "R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact."
+      "remaining_review": "R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered."
     }
   ]
 }

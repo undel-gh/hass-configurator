@@ -10,11 +10,11 @@
   "source_pins": {
     "themes": {
       "path": "docs/ace-theme-clarification-plan.json",
-      "git_blob": "e91a77cffc16eb378f129f2586af5afdc4c5e49b"
+      "git_blob": "75a0ec28f5fdf2a0581129aaa36dbca9eea8e6dd"
     },
     "theme_dispositions": {
       "path": "docs/ace-theme-dispositions.json",
-      "git_blob": "ebacc91207538a208f1385219a514c5c82f45c41"
+      "git_blob": "e868253c7e7f1c5df5a92c6f1b3a1cf7f7bde7de"
     },
     "snippets": {
       "path": "docs/ace-snippet-dispositions.json",
@@ -440,7 +440,7 @@
         "id": "xcode",
         "distribution": "retained",
         "task": "theme-existing",
-        "gap": "Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope.",
+        "gap": "Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope. R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered.",
         "contact_ids": [
           "xcode-existing"
         ]
@@ -3359,7 +3359,7 @@
       "priority": "B",
       "route": "existing-and-conditional",
       "functional_value": "Optional themes; preserve appearance if justified",
-      "gap": "Cobalt/Rus, Xcode, Vibrant Ink port and iPlastic residual scope; scoped grants do not cover whole themes. Legacy GitHub moved to bounded standard review in R5.6c.4; retain existing unanswered port query and independent scope review. R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open.",
+      "gap": "Cobalt/Rus, Xcode, Vibrant Ink port and iPlastic residual scope; scoped grants do not cover whole themes. Legacy GitHub moved to bounded standard review in R5.6c.4; retain existing unanswered port query and independent scope review. R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open. R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered.",
       "proposal": "Keep existing threads; ask only new bounded scope questions if needed. No repeat request to Palmer or Miner by default; mortalis13 consent is not executed CLA.",
       "acceptance": "Resolve each remaining original/port/graphics question or approved replacement/exclusion; retain all scoped notices.",
       "source": "docs/ace-theme-clarification-plan.json",

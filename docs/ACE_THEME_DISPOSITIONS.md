@@ -51,7 +51,7 @@ Proposed review dispositions, not legal clearance or release acceptance. The [ma
 | tomorrow_night_eighties | ajax-bsd | ace-theme-tomorrow | standard | retained-review-open | MIT notice and direct author contribution; exact version and promised CLA unverified. |
 | twilight | ajax-bsd | — | standard | retained-review-open | R5.6e.2: Michael Sheets historical contribution and exact initial official TextMate input; later Ace scope change; independent review of directory grant and authority. R5.6e.2f.2: December 2006 cosmix article corroborates bundled TextMate distribution; no separate grant inferred. R5.6e.2g: Sheets first August 2005 .plist, Powers/Ballard contributions, 42/42 official settings unchanged plus Ace function scope; 2006 open SVN policy witness, Dawn/Pastel family relations traced. Standard review-open. |
 | vibrant_ink | ajax-bsd | ace-theme-vibrant-ink-original | elevated | retained-review-open | R5.6e.2f/2f.2: Palmer original 2006 theme, recovered ZIP exact first Ace input, 34/37 original settings unchanged in current input, seven retained selector/color roles mapped, 2011 Schwartz port and later CSS/PNG history. R5.6e.4c: direct MIT confirmation dated 2026-12-02 integrated as scoped original-theme record and holder-specific NOTICE with pinned full MIT text. Original-author permission resolved at scoped level; no historical license document inferred. Prototype/Script.aculo.us excluded; original HTTP provenance, Schwartz port/relicensing, later Ace additions and independent attribution integration review remain open. No whole-theme MIT assignment. R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open. |
-| xcode | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. |
+| xcode | ajax-bsd | — | elevated | retained-review-open | R5.6a: exact Paolino source at 88df84da; matching UUID and 12/13 six-digit CSS colors, not full conversion replay. Original repository archived, no express grant in its two-commit history; seek author's own contribution permission and source clarification through public contact. R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered. |
 
 ## R5.6e.3 action plan
 
@@ -95,3 +95,21 @@ Schwartz port/relicensing, later graphics/contributions, historical
 HTTP provenance and independent review remain open. No new
 outreach, runtime, license designation, NOTICE, component,
 exclusion, priority or clearance.
+
+
+## R5.9b.13 — Xcode original contribution authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_XCODE_AUTHORITY_REASSESSMENT.md): 33 exact
+commit objects (five signed preimages), 100 trees, 71 file
+witnesses (37 unique), 12 absences. Two Paolino original commits
+and contemporaneous first-person publication; August tag and
+attribute additions exactly retained. Lickel 2011 and ElDeveloper
+2012 fork history separated, 2014 Atom MIT metadata not original
+authority. First Ace PR #931 / merged #957 wrapper exact, first
+CSS reproduced from 2,296-byte formatted template plus one
+explicit duplicate editor rule. 26 equal nonempty first/current
+selector rows, 22 named original role links. #4715/#4802 exact
+inverse later Xcode edits; normal and active guide history verified.
+Existing request unanswered; original grant, construction method
+and downstream authority open. No new outreach, runtime, license
+designation, NOTICE, component, exclusion, priority or clearance.

@@ -125,7 +125,7 @@ delivery location.
 | tomorrow_night_eighties | standard-retain-review | ace-theme-tomorrow | Same direct contribution and MIT notice; variant-specific mapping. [Evidence](ACE_WORKER_ATTRIBUTION.md) |
 | twilight | standard-retain-review | — | R5.9b.4: r1279 permission predates Sheets r1546 contribution, exact r7505 Ace import and 42/42 original settings unchanged plus Ace function scope. Strong official source grant evidence; later CSS/graphics and independent review remain. [Evidence](ACE_OFFICIAL_TEXTMATE_THEMES_RESEARCH.md) |
 | vibrant_ink | existing-clarification | ace-theme-vibrant-ink-original | Recovered 2006 ZIP exact first Ace input; Palmer expressly confirms MIT for original theme on 2026-12-02, scoped attribution integrated in ace-theme-vibrant-ink-original. Seven retained CSS roles mapped, private EML custody pinned and reviewer 2 reports valid DKIM RSA. Original-author grant resolved at scoped level; Schwartz port/relicensing, later Ace modifications, independent integration review and original HTTP provenance remain open; separate JS syntax addon excluded. [Evidence](ACE_VIBRANT_INK_RESEARCH.md) R5.9b.12: exact March 1 SourceKit predecessor and all three Schwartz port blobs match March 2 Ace; PR #172 explicitly discussed unresolved historical original permission. December updated-input CSS exactly replayed (2016 bytes, 27 blocks), March first-port replay nonexact, ten equal nonempty retained blocks. March 2012 contributor header change preserves CSS; September BSD wrapper body/CSS unchanged. Existing Palmer scoped MIT grant unchanged; individual downstream port/relicensing, later contributions/graphics and original HTTP provenance remain open. |
-| xcode | existing-clarification | — | Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) |
+| xcode | existing-clarification | — | Exact archived Paolino source and retained CSS correspondence; existing query asks independent recreation vs copied material and scope. [Evidence](ACE_THEME_TARGETED_RESEARCH.md) R5.9b.13: both original Paolino commits and first-person July 2010 publication verified; two August tag/attribute additions persist in Ace; 2011 Lickel and 2012 ElDeveloper fork changes distinct, 2014 Atom MIT metadata with later explicit credits not upstream grant. Ace PRs #931/#957 recovered; exact wrapper and first CSS 2296-byte formatted candidate plus one explicit duplicate, 26 equal nonempty retained blocks and 22 named original role links. PRs #4715/#4802 exact inverse Xcode edits, #4895 separate active guide permission. Original grant/method and individual downstream scope remain open; existing request unanswered. |
 
 ## Existing requests — fresh status
 
@@ -573,3 +573,21 @@ Schwartz port/relicensing, later graphics/contributions, historical
 HTTP provenance and independent review remain open. No new
 outreach, runtime, license designation, NOTICE, component,
 exclusion, priority or clearance.
+
+
+## R5.9b.13 — Xcode original contribution authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_XCODE_AUTHORITY_REASSESSMENT.md): 33 exact
+commit objects (five signed preimages), 100 trees, 71 file
+witnesses (37 unique), 12 absences. Two Paolino original commits
+and contemporaneous first-person publication; August tag and
+attribute additions exactly retained. Lickel 2011 and ElDeveloper
+2012 fork history separated, 2014 Atom MIT metadata not original
+authority. First Ace PR #931 / merged #957 wrapper exact, first
+CSS reproduced from 2,296-byte formatted template plus one
+explicit duplicate editor rule. 26 equal nonempty first/current
+selector rows, 22 named original role links. #4715/#4802 exact
+inverse later Xcode edits; normal and active guide history verified.
+Existing request unanswered; original grant, construction method
+and downstream authority open. No new outreach, runtime, license
+designation, NOTICE, component, exclusion, priority or clearance.

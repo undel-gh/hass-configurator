@@ -240,3 +240,21 @@ Schwartz port/relicensing, later graphics/contributions, historical
 HTTP provenance and independent review remain open. No new
 outreach, runtime, license designation, NOTICE, component,
 exclusion, priority or clearance.
+
+
+## R5.9b.13 — Xcode original contribution authority and historical downstream licensing scope (2026-12-23)
+
+[Reassessment](ACE_XCODE_AUTHORITY_REASSESSMENT.md): 33 exact
+commit objects (five signed preimages), 100 trees, 71 file
+witnesses (37 unique), 12 absences. Two Paolino original commits
+and contemporaneous first-person publication; August tag and
+attribute additions exactly retained. Lickel 2011 and ElDeveloper
+2012 fork history separated, 2014 Atom MIT metadata not original
+authority. First Ace PR #931 / merged #957 wrapper exact, first
+CSS reproduced from 2,296-byte formatted template plus one
+explicit duplicate editor rule. 26 equal nonempty first/current
+selector rows, 22 named original role links. #4715/#4802 exact
+inverse later Xcode edits; normal and active guide history verified.
+Existing request unanswered; original grant, construction method
+and downstream authority open. No new outreach, runtime, license
+designation, NOTICE, component, exclusion, priority or clearance.
