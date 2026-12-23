@@ -379,3 +379,22 @@ to mortalis13 only if a specific scope gap warrants it; source acquisition,
 van der Ham authority, existing Ace CLA coordination and later graphics
 scope remain open. Independent review of this increment and exact-HEAD
 CI/artifacts pending; full local suite not run.
+
+## R5.9b.14 — iPlastic original contribution authority and historical Colorsublime licensing boundary (2026-12-23)
+
+[Reassessment](ACE_IPLASTIC_AUTHORITY_REASSESSMENT.md): 35 Git
+commits, 80 trees, 71 file witnesses (34 unique), 25 absences.
+April original Simple Theme, May exact rename, July root
+permission addition with unchanged iPlastic and exact copy to
+Themes; August/September original author contributions under the
+published permission and 2011 official author edit. Three exact
+SVN/subtree correspondences; September attribute role persists.
+Colorsublime initial Apache root predates iPlastic, first theme
+under advertising-condition text, November 2015 MIT transition is
+not original-holder authority. Three 2015 Ace port commits, 41
+equal retained CSS blocks and exact existing ICC-only overlay.
+Original third-party scope, precise personal input, downstream
+catalog authority, express terms/CLA and shared/retained graphics
+remain open. Retained/elevated/retained-review-open; no outreach,
+license designation, NOTICE, component, runtime, exclusion,
+priority or clearance change.

@@ -160,6 +160,10 @@ jobs:
         run: python -m unittest discover -s tests -p test_xcode_authority.py
       - name: Replay Xcode original authority and historical downstream scope (research only)
         run: python scripts/research_xcode_authority.py --output /tmp/hc-native-evidence/xcode-authority.json
+      - name: Test iPlastic original authority and downstream proof
+        run: python -m unittest discover -s tests -p test_iplastic_authority.py
+      - name: Replay iPlastic original authority and historical downstream scope (research only)
+        run: python scripts/research_iplastic_authority.py --output /tmp/hc-native-evidence/iplastic-authority.json
       - name: Retain source and payload evidence
         if: always()
         uses: actions/upload-artifact@v4
